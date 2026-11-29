@@ -137,6 +137,8 @@ $w.onReady(async function () {
   JA = isJa;
   const isEn = lang === 'en';
   const base = isJa ? '/jp' : (lang && lang !== 'en' ? '/' + lang : '');
+  // Links inside Wix text elements: Wix Multilingual adds the /id prefix itself, so they use /review… (or /jp/review…).
+  const rtBase = isJa ? '/jp' : '';
   const t = TXT[isJa ? 'ja' : (isEn ? 'en' : 'id')];
   const item = localize(raw, lang);
   const zi = zoneInfo(item.category);
@@ -176,7 +178,7 @@ $w.onReady(async function () {
 
   // Headline block
   const head = [];
-  head.push(`<p style="font-size:13px"><span style="${SANS}; color:${SUB}"><a href="${base}/review"><span style="color:${SUB}">${t.news}</span></a>${zi.hubSlug ? ` &nbsp;›&nbsp; <a href="${base}/review?kategori=${zi.hubSlug}"><span style="color:${SUB}">${esc(zi.hub)}</span></a>` : ''} &nbsp;›&nbsp; <a href="${base}/review?kategori=${catSlug}"><span style="color:${SUB}">${esc(catLabel)}</span></a> &nbsp;›&nbsp; ${type}</span></p>`);
+  head.push(`<p style="font-size:13px"><span style="${SANS}; color:${SUB}"><a href="${rtBase}/review"><span style="color:${SUB}">${t.news}</span></a>${zi.hubSlug ? ` &nbsp;›&nbsp; <a href="${rtBase}/review?kategori=${zi.hubSlug}"><span style="color:${SUB}">${esc(zi.hub)}</span></a>` : ''} &nbsp;›&nbsp; <a href="${rtBase}/review?kategori=${catSlug}"><span style="color:${SUB}">${esc(catLabel)}</span></a> &nbsp;›&nbsp; ${type}</span></p>`);
   head.push(gap(8));
   head.push(`<p style="font-size:12px; letter-spacing:0.1em"><span style="${SANS}; color:${RED}"><strong>${type.toUpperCase()}</strong></span><span style="${SANS}; color:${NAVY}"><strong> &nbsp;·&nbsp; ${esc(catLabel).toUpperCase()}</strong></span></p>`);
   head.push(`<h1 style="font-size:${S(46, 27, 23)}px; line-height:${MOBILE ? 1.3 : 1.12}"><span style="${SERIF}; color:${INK}"><strong>${esc(item.title)}</strong></span></h1>`);
@@ -221,7 +223,7 @@ $w.onReady(async function () {
   if (newest.length) {
     b.push(gap(24));
     b.push(kicker(t.newest));
-    newest.map((r) => localize(r, lang)).forEach((r) => b.push(`<p style="font-size:${S(17, 15)}px; line-height:1.55; margin-left:18px; text-indent:-18px"><span style="${SANS}; color:${BODY}">›&nbsp;&nbsp;<a href="${base}/review/${esc(r.slug)}"><span style="color:${NAVY}">${esc(r.title)}</span></a></span></p>`));
+    newest.map((r) => localize(r, lang)).forEach((r) => b.push(`<p style="font-size:${S(17, 15)}px; line-height:1.55; margin-left:18px; text-indent:-18px"><span style="${SANS}; color:${BODY}">›&nbsp;&nbsp;<a href="${rtBase}/review/${esc(r.slug)}"><span style="color:${NAVY}">${esc(r.title)}</span></a></span></p>`));
   }
   $w('#text748').html = b.join('');
 

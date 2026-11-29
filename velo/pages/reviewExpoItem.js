@@ -147,6 +147,8 @@ $w.onReady(async function () {
   MOBILE = wixWindowFrontend.formFactor === 'Mobile';
   JA = isJa;
   const base = isJa ? '/jp' : (isEn ? '' : '/id');
+  // Links inside Wix text elements: Wix Multilingual adds the /id prefix itself.
+  const rtBase = isJa ? '/jp' : '';
   const t = TXT[L];
   // Indonesian text is on the item; English and Japanese come from enJson / jaJson.
   const tx = Object.assign({ summaryHtml: raw.summaryHtml, faqHtml: raw.faqHtml, seoTitle: raw.seoTitle, seoDescription: raw.seoDescription }, L === 'id' ? {} : (parse(raw[L + 'Json']) || {}));
@@ -187,7 +189,7 @@ $w.onReady(async function () {
   // Name, status and facts
   const badge = status === 'cancelled' ? t.cancelled : (dated ? t.confirmed : t.tba);
   const head = [];
-  head.push(`<p style="font-size:13px"><span style="${SANS}; color:${SUB}"><a href="${base}/review"><span style="color:${SUB}">${t.news}</span></a> &nbsp;›&nbsp; <a href="${base}${EXPO_PATH}"><span style="color:${SUB}">${t.cal}</span></a> &nbsp;›&nbsp; ${esc(raw.title)}</span></p>`);
+  head.push(`<p style="font-size:13px"><span style="${SANS}; color:${SUB}"><a href="${rtBase}/review"><span style="color:${SUB}">${t.news}</span></a> &nbsp;›&nbsp; <a href="${rtBase}${EXPO_PATH}"><span style="color:${SUB}">${t.cal}</span></a> &nbsp;›&nbsp; ${esc(raw.title)}</span></p>`);
   head.push(gap(8));
   head.push(`<p style="font-size:12px; letter-spacing:0.1em"><span style="${SANS}; color:${status === 'cancelled' || !dated ? RED : NAVY}"><strong>${badge}</strong></span>${raw.isOwnEvent ? `<span style="${SANS}; color:${SUB}"><strong> &nbsp;·&nbsp; ${t.own}</strong></span>` : ''}</p>`);
   head.push(`<h1 style="font-size:${S(44, 27, 24)}px; line-height:${MOBILE ? 1.3 : 1.14}"><span style="${SERIF}; color:${INK}"><strong>${esc(raw.title)}</strong></span></h1>`);
