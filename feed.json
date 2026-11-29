@@ -1,7 +1,367 @@
 {
-  "generatedAt": "2026-11-27T02:58:35+07:00",
+  "generatedAt": "2026-11-30T02:57:26+07:00",
   "site": "B2B Tech Asia Review",
   "articles": [
+    {
+      "slug": "pelindo-siapkan-platform-adhara-digitalisasi-122-pelabuhan-19-8-juta-teus",
+      "title": "Pelindo Siapkan Platform ADHARA, Peti Kemas 2025 Capai 19,8 Juta TEUs: Digitalisasi 122 Pelabuhan Jelang 2027",
+      "category": "Logistics & Supply Chain Tech",
+      "articleType": "analisis",
+      "dek": "Pelindo sedang mengembangkan ADHARA, platform digital yang dirancang menghubungkan seluruh rantai distribusi dari pemilik barang hingga pelanggan akhir. Di saat yang sama, arus peti kemas 2025 naik sekitar 5% menjadi 19,8 juta TEUs, sehingga integrasi data antar pihak menjadi kunci agar lonjakan kargo 2027 tidak tertahan di pelabuhan.",
+      "summaryHtml": "<ul><li>Direktur Pengembangan Usaha Pelindo, Prasetyo, menyampaikan bahwa Pelindo menyiapkan ADHARA untuk mengintegrasikan rantai pasok logistik nasional, dari konsolidator atau pemilik barang, first mile, angkutan, mid mile, hingga last mile. Ia menyebut “ADHARA adalah platform yang dapat mengakomodasi seluruh proses bisnis distribusi logistik.” Platform dikembangkan lebih dulu untuk ekosistem pelabuhan, lalu diperluas ke ekosistem maritim (CNN Indonesia, 26 November 2026).</li><li>Pernyataan itu disampaikan dalam Global Marine Spatial Planning Conference &amp; Expo 2026 di Nusa Dua, Bali. Pelindo, hasil penggabungan empat entitas Pelindo pada Oktober 2021, mengelola lebih dari 122 pelabuhan dan terminal dengan konsep hub and spoke serta pelabuhan berpasangan (CNN Indonesia).</li><li>Menurut Direktur Operasi Pelindo Prasetyadi, arus peti kemas 2025 mencapai 19,8 juta TEUs, naik sekitar 5% dari 18,8 juta TEUs tahun sebelumnya. Jaringan Pelindo mencakup 122 pelabuhan di 32 provinsi (Akurat).</li><li>Digitalisasi diperluas ke operasional terminal, layanan kapal, dan administrasi pelabuhan. Proyek yang disebut antara lain Belawan New Container Terminal, Kuala Tanjung, Terminal Kijing, Makassar New Port, New Priok Container Terminal 2, dan New Priok Eastern Access. Prasetyadi menyebut “peran Pelindo berkembang dari operator pelabuhan menjadi penyedia layanan menyeluruh” (Akurat).</li><li>Dirjen Perdagangan Luar Negeri Kementerian Perdagangan Tommy Andana menyatakan pemerintah memperkuat efisiensi rantai pasok lewat deregulasi, digitalisasi, dan integrasi sistem perdagangan untuk mendukung ekspansi ekspor 2027 (Akurat).</li></ul>",
+      "analysisHtml": "<h3>Dari operator pelabuhan ke pemilik data rantai pasok</h3><p>ADHARA penting bukan karena Pelindo membuat aplikasi baru, tetapi karena cakupannya melampaui pagar pelabuhan. Jika platform ini benar-benar menghubungkan first mile hingga last mile, Pelindo akan memegang data pergerakan barang di luar terminal, wilayah yang selama ini dikuasai forwarder, perusahaan truk, dan penyedia sistem manajemen transportasi. Ini sejalan dengan pernyataan Direktur Operasi bahwa Pelindo bergerak menjadi penyedia layanan menyeluruh. Bagi pemilik barang, peluangnya adalah visibilitas ujung ke ujung. Bagi pelaku logistik swasta, perlu dicermati apakah ADHARA menjadi platform terbuka atau pesaing langsung.</p><h3>Yang belum dijelaskan</h3><p>Sumber-sumber yang ada tidak menyebut jadwal peluncuran, nilai investasi, model bisnis, standar data, maupun cara ADHARA terhubung dengan sistem milik pelaku usaha dan platform pemerintah yang sudah berjalan. CNN Indonesia juga mencatat platform ini masih tahap pengembangan. Tanpa standar antarmuka yang terbuka, platform baru berisiko menambah satu lagi portal yang harus diisi, bukan mengurangi pekerjaan administrasi.</p><h3>Pertumbuhan 5% dan tekanan kapasitas 2027</h3><p>Kenaikan arus peti kemas dari 18,8 juta menjadi 19,8 juta TEUs berarti tambahan sekitar 1 juta TEUs dalam setahun. Pelindo menyatakan menyiapkan kapasitas tambahan agar lonjakan kargo 2027 tidak tertahan di simpul utama, tanpa merinci angka. Penambahan dermaga dan terminal baru memang menambah kapasitas fisik, tetapi waktu tunggu dan bongkar muat juga ditentukan oleh kecepatan pertukaran dokumen dan jadwal antara pelabuhan, kapal, dan angkutan darat. Di sinilah digitalisasi operasional terminal dan layanan kapal kemungkinan memberi dampak lebih cepat dibanding proyek konstruksi.</p><h3>Catatan atas angka dan pernyataan</h3><p>Pernyataan tentang ADHARA dan pernyataan tentang kinerja 2025 datang dari dua direktur berbeda di dua acara berbeda, yaitu konferensi di Bali dan seminar outlook di Jakarta. Target penurunan waktu tunggu dan biaya logistik yang disampaikan masih berupa harapan, belum disertai angka terukur. Pembaca sebaiknya menunggu rincian teknis dan komersial sebelum menyusun rencana integrasi.</p>",
+      "actionHtml": "<h3>Untuk Supply Chain Director dan Operations Head</h3><ol><li>Petakan titik data yang hilang dalam rantai pengiriman Anda (status kapal, jadwal bongkar, posisi truk) untuk menilai manfaat nyata ADHARA saat rinciannya diumumkan.</li><li>Siapkan rencana kapasitas pengiriman 2027 dengan memperhitungkan proyek terminal baru seperti New Priok Container Terminal 2 dan Makassar New Port.</li></ol><h3>Untuk CIO</h3><ol><li>Pastikan sistem TMS, WMS, dan ERP mendukung pertukaran data berbasis API agar siap terhubung ke platform pelabuhan.</li><li>Minta kejelasan soal kepemilikan dan penggunaan data pengiriman sebelum bergabung ke platform pihak ketiga mana pun.</li></ol><h3>Untuk vendor teknologi logistik</h3><ol><li>Jajaki posisi sebagai mitra integrasi ADHARA, misalnya untuk first mile atau last mile, alih-alih bersaing langsung di fungsi yang akan dicakup platform.</li></ol>",
+      "faqHtml": "<h3>Apa itu platform ADHARA Pelindo?</h3><p>Platform digital yang sedang dikembangkan Pelindo untuk mengintegrasikan rantai distribusi logistik, dari pemilik barang, first mile, angkutan, mid mile, hingga last mile. Tahap awal untuk ekosistem pelabuhan, kemudian ekosistem maritim.</p><h3>Berapa arus peti kemas Pelindo pada 2025?</h3><p>19,8 juta TEUs, naik sekitar 5% dari 18,8 juta TEUs pada tahun sebelumnya, menurut Direktur Operasi Pelindo.</p><h3>Berapa pelabuhan yang dikelola Pelindo?</h3><p>Sebanyak 122 pelabuhan di 32 provinsi; CNN Indonesia menyebut lebih dari 122 pelabuhan dan terminal.</p>",
+      "dataFigure": "19,8 juta",
+      "dataLabel": "TEUs arus peti kemas Pelindo pada 2025, naik sekitar 5%",
+      "dataSource": "Pelindo via Akurat, 27 November 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "2024",
+            "value": 18.8,
+            "display": "18,8 jt"
+          },
+          {
+            "label": "2025",
+            "value": 19.8,
+            "display": "19,8 jt"
+          }
+        ]
+      },
+      "audience": [
+        "Supply Chain Director",
+        "Operations Head",
+        "CIO",
+        "Vendor teknologi logistik"
+      ],
+      "tags": [
+        "Pelindo",
+        "ADHARA",
+        "Pelabuhan",
+        "Digitalisasi pelabuhan",
+        "Peti kemas",
+        "Kementerian Perdagangan"
+      ],
+      "sources": [
+        {
+          "name": "CNN Indonesia",
+          "title": "Pelindo Siapkan Platform ADHARA untuk Integrasikan Logistik Nasional",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261126121949-92-1431763/pelindo-siapkan-platform-adhara-untuk-integrasikan-logistik-nasional",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Akurat",
+          "title": "Pelindo Perkuat 122 Pelabuhan, Bidik Peluang Bisnis Logistik 2027",
+          "url": "https://www.akurat.co/riil/910281/pelindo-perkuat-122-pelabuhan-bidik-peluang-bisnis-logistik-2027",
+          "date": "2026-11-27"
+        },
+        {
+          "name": "BeritaSela",
+          "title": "Pelindo Genjot Digitalisasi 122 Pelabuhan, Bidik Lonjakan Perdagangan 2027",
+          "url": "https://beritasela.id/detail/598788/pelindo-genjot-digitalisasi-122-pelabuhan-bidik-lonjakan-perdagangan-2027",
+          "date": "2026-11-27"
+        }
+      ],
+      "seoTitle": "Platform ADHARA Pelindo dan Digitalisasi 122 Pelabuhan",
+      "seoDescription": "Pelindo siapkan platform logistik ADHARA dari first mile hingga last mile. Arus peti kemas 2025 capai 19,8 juta TEUs. Dampaknya bagi rantai pasok 2027.",
+      "publishAt": "2026-11-30T09:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Pelindo Prepares ADHARA Platform as 2025 Container Throughput Hits 19.8 Million TEUs: Digitalising 122 Ports Ahead of 2027",
+        "dek": "Pelindo is developing ADHARA, a digital platform designed to connect the entire distribution chain from cargo owners to end customers. Meanwhile, container throughput rose about 5% to 19.8 million TEUs in 2025, making data integration between parties key to keeping the 2027 cargo surge from getting stuck at ports.",
+        "summaryHtml": "<ul><li>Pelindo's Director of Business Development, Prasetyo, said Pelindo is preparing ADHARA to integrate the national logistics supply chain, from consolidators or cargo owners through first mile, transport and mid mile to last mile. He described ADHARA as a platform that can accommodate the entire logistics distribution business process. The platform is being developed first for the port ecosystem and will later expand to the maritime ecosystem (CNN Indonesia, 26 November 2026).</li><li>The remarks were made at the Global Marine Spatial Planning Conference &amp; Expo 2026 in Nusa Dua, Bali. Pelindo, formed by merging four Pelindo entities in October 2021, manages more than 122 ports and terminals using hub-and-spoke and paired-port concepts (CNN Indonesia).</li><li>According to Pelindo's Director of Operations, Prasetyadi, container throughput in 2025 reached 19.8 million TEUs, up about 5% from 18.8 million TEUs the year before. Pelindo's network covers 122 ports in 32 provinces (Akurat).</li><li>Digitalisation is being extended to terminal operations, vessel services and port administration. Projects cited include Belawan New Container Terminal, Kuala Tanjung, Kijing Terminal, Makassar New Port, New Priok Container Terminal 2 and New Priok Eastern Access. Prasetyadi said Pelindo's role has grown from port operator to comprehensive service provider (Akurat).</li><li>Tommy Andana, Director General of Foreign Trade at the Ministry of Trade, said the government is strengthening supply chain efficiency through deregulation, digitalisation and trade system integration to support export expansion in 2027 (Akurat).</li></ul>",
+        "analysisHtml": "<h3>From port operator to supply chain data owner</h3><p>ADHARA matters not because Pelindo is building a new app, but because its scope extends beyond the port gate. If the platform truly connects first mile to last mile, Pelindo will hold data on cargo movements outside the terminal, territory so far dominated by forwarders, trucking companies and transport management system providers. This fits the Director of Operations' statement that Pelindo is becoming a comprehensive service provider. For cargo owners, the opportunity is end-to-end visibility. For private logistics players, it is worth watching whether ADHARA becomes an open platform or a direct competitor.</p><h3>What has not been explained</h3><p>The available sources do not mention a launch schedule, investment value, business model, data standards, or how ADHARA will connect with businesses' own systems and existing government platforms. CNN Indonesia also notes the platform is still in development. Without open interface standards, a new platform risks adding yet another portal to fill in rather than reducing administrative work.</p><h3>5% growth and 2027 capacity pressure</h3><p>The rise in container throughput from 18.8 million to 19.8 million TEUs means about 1 million additional TEUs in a year. Pelindo says it is preparing additional capacity so the 2027 cargo surge does not get stuck at key hubs, without giving figures. New berths and terminals do add physical capacity, but waiting and handling times are also determined by the speed of document exchange and scheduling between ports, vessels and land transport. This is where digitalisation of terminal operations and vessel services is likely to have a faster impact than construction projects.</p><h3>A note on the figures and statements</h3><p>The statements on ADHARA and on 2025 performance came from two different directors at two different events: a conference in Bali and an outlook seminar in Jakarta. The stated aims of cutting waiting times and logistics costs are still expectations, not accompanied by measurable figures. Readers should wait for technical and commercial details before drawing up integration plans.</p>",
+        "actionHtml": "<h3>For Supply Chain Directors and Operations Heads</h3><ol><li>Map the missing data points in your shipping chain (vessel status, unloading schedules, truck positions) to assess ADHARA's real benefit when details are announced.</li><li>Prepare 2027 shipping capacity plans that factor in new terminal projects such as New Priok Container Terminal 2 and Makassar New Port.</li></ol><h3>For CIOs</h3><ol><li>Ensure TMS, WMS and ERP systems support API-based data exchange so they are ready to connect to port platforms.</li><li>Seek clarity on ownership and use of shipment data before joining any third-party platform.</li></ol><h3>For logistics technology vendors</h3><ol><li>Explore positioning as an ADHARA integration partner, for example in first mile or last mile, rather than competing head-on in functions the platform will cover.</li></ol>",
+        "faqHtml": "<h3>What is Pelindo's ADHARA platform?</h3><p>A digital platform Pelindo is developing to integrate the logistics distribution chain, from cargo owners, first mile, transport and mid mile to last mile. The first stage covers the port ecosystem, followed by the maritime ecosystem.</p><h3>What was Pelindo's container throughput in 2025?</h3><p>19.8 million TEUs, up about 5% from 18.8 million TEUs the year before, according to Pelindo's Director of Operations.</p><h3>How many ports does Pelindo manage?</h3><p>122 ports in 32 provinces; CNN Indonesia cites more than 122 ports and terminals.</p>",
+        "dataFigure": "19.8 million",
+        "dataLabel": "TEUs of Pelindo container throughput in 2025, up about 5%",
+        "dataSource": "Pelindo via Akurat, 27 November 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "2024",
+              "value": 18.8,
+              "display": "18.8M"
+            },
+            {
+              "label": "2025",
+              "value": 19.8,
+              "display": "19.8M"
+            }
+          ]
+        },
+        "seoTitle": "Pelindo's ADHARA Platform and Digitalising 122 Ports",
+        "seoDescription": "Pelindo prepares the ADHARA logistics platform from first mile to last mile. 2025 container throughput hit 19.8 million TEUs. What it means for 2027.",
+        "audience": [
+          "Supply Chain Director",
+          "Operations Head",
+          "CIO",
+          "Logistics tech vendors"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pelindo-siapkan-platform-adhara-digitalisasi-122-pelabuhan-19-8-juta-teus-en.png"
+      },
+      "ja": {
+        "title": "Pelindo、物流基盤「ADHARA」を準備　2025年のコンテナ取扱量は1980万TEU、122港のデジタル化進める",
+        "dek": "インドネシア港湾公社Pelindoは、荷主から最終顧客まで流通網全体をつなぐデジタル基盤「ADHARA」を開発している。2025年のコンテナ取扱量は約5%増の1980万TEUとなり、2027年の貨物急増を港で滞らせないためには関係者間のデータ連携が鍵となる。",
+        "summaryHtml": "<ul><li>Pelindoのプラセティヨ事業開発担当取締役は、混載業者・荷主からファーストマイル、輸送、ミドルマイル、ラストマイルまで国内物流のサプライチェーンを統合するADHARAを準備していると述べた。同氏はADHARAを物流流通の全業務プロセスに対応できる基盤と説明した。まず港湾エコシステム向けに開発し、その後海事エコシステムへ拡大する（CNN Indonesia、2026年11月26日）。</li><li>発言はバリ島ヌサドゥアで開かれた「Global Marine Spatial Planning Conference &amp; Expo 2026」でのもの。2021年10月に4つのPelindoを統合して発足した同社は、ハブ・アンド・スポークと「ペア港湾」の考え方の下、122を超える港湾・ターミナルを運営している（CNN Indonesia）。</li><li>Pelindoのプラセティヤディ業務担当取締役によると、2025年のコンテナ取扱量は1980万TEUで、前年の1880万TEUから約5%増えた。同社の港湾網は32州の122港に及ぶ（Akurat）。</li><li>デジタル化はターミナル運営、船舶サービス、港湾管理業務に拡大している。主な事業としてBelawan New Container Terminal、Kuala Tanjung、Kijingターミナル、Makassar New Port、New Priok Container Terminal 2、New Priok Eastern Accessが挙げられた。プラセティヤディ氏は、Pelindoの役割は港湾運営者から総合サービス提供者へと広がったと述べた（Akurat）。</li><li>商業省のトミー・アンダナ外国貿易総局長は、2027年の輸出拡大を支えるため、規制緩和、デジタル化、貿易システムの統合でサプライチェーンの効率化を進めていると述べた（Akurat）。</li></ul>",
+        "analysisHtml": "<h3>港湾運営者からサプライチェーンのデータ保有者へ</h3><p>ADHARAが重要なのは、Pelindoが新しいアプリを作るからではなく、その対象が港の外にまで及ぶからだ。ファーストマイルからラストマイルまで本当につながれば、Pelindoはこれまでフォワーダー、トラック事業者、輸送管理システム事業者が握ってきたターミナル外の貨物移動データを持つことになる。総合サービス提供者になるという業務担当取締役の発言とも一致する。荷主にとってはエンドツーエンドの可視化が期待できる。民間物流事業者にとっては、ADHARAが開かれた基盤になるのか、直接の競合になるのかが注視点だ。</p><h3>説明されていない点</h3><p>入手できた報道は、提供開始時期、投資額、ビジネスモデル、データ標準、民間企業のシステムや既存の政府プラットフォームとの接続方法に触れていない。CNN Indonesiaも、基盤はまだ開発段階にあると伝えている。開かれたインターフェース標準がなければ、新基盤は事務作業を減らすどころか、入力すべきポータルを1つ増やすだけになりかねない。</p><h3>5%成長と2027年の能力圧力</h3><p>コンテナ取扱量が1880万TEUから1980万TEUに増えたことは、1年で約100万TEUの上積みを意味する。Pelindoは2027年の貨物急増が主要拠点で滞らないよう追加能力を準備しているとするが、数値は示していない。岸壁やターミナルの新設は物理的な能力を高めるが、待ち時間や荷役時間は、港・船・陸上輸送の間の書類交換や日程調整の速さにも左右される。ターミナル運営と船舶サービスのデジタル化は、建設事業より早く効果を生む可能性がある。</p><h3>数値と発言に関する注記</h3><p>ADHARAに関する発言と2025年実績に関する発言は、バリの会議とジャカルタの見通しセミナーという別々の場で、別々の取締役が行ったものだ。待ち時間や物流コストの削減も期待として語られており、測定可能な数値は示されていない。統合計画を立てる前に、技術面・商業面の詳細を待つのが賢明だ。</p>",
+        "actionHtml": "<h3>サプライチェーン・オペレーション責任者へ</h3><ol><li>自社の配送網で欠けているデータ（船舶の状況、荷役予定、トラックの位置）を洗い出し、詳細発表時にADHARAの実際の効果を評価できるようにする。</li><li>New Priok Container Terminal 2やMakassar New Portなど新ターミナル事業を織り込んで、2027年の輸送能力計画を準備する。</li></ol><h3>CIOへ</h3><ol><li>TMS、WMS、ERPがAPIによるデータ交換に対応し、港湾プラットフォームと接続できる状態にあるか確認する。</li><li>第三者のプラットフォームに参加する前に、出荷データの所有権と利用範囲を明確にする。</li></ol><h3>物流テックベンダーへ</h3><ol><li>基盤が担う機能で正面から競うのではなく、ファーストマイルやラストマイルなどでADHARAの連携パートナーとなる道を探る。</li></ol>",
+        "faqHtml": "<h3>PelindoのADHARAとは？</h3><p>荷主、ファーストマイル、輸送、ミドルマイルからラストマイルまで物流流通網を統合するため、Pelindoが開発中のデジタル基盤だ。第1段階は港湾エコシステム、その後海事エコシステムに広げる。</p><h3>2025年のPelindoのコンテナ取扱量は？</h3><p>業務担当取締役によると1980万TEUで、前年の1880万TEUから約5%増えた。</p><h3>Pelindoが運営する港湾の数は？</h3><p>32州の122港。CNN Indonesiaは122を超える港湾・ターミナルとしている。</p>",
+        "dataFigure": "1980万TEU",
+        "dataLabel": "2025年のPelindoのコンテナ取扱量（約5%増）",
+        "dataSource": "Pelindo（Akurat）、2026年11月27日",
+        "chart": {
+          "bars": [
+            {
+              "label": "2024年",
+              "value": 18.8,
+              "display": "1880万"
+            },
+            {
+              "label": "2025年",
+              "value": 19.8,
+              "display": "1980万"
+            }
+          ]
+        },
+        "seoTitle": "Pelindo、物流基盤ADHARAと122港のデジタル化",
+        "seoDescription": "Pelindoがファーストマイルからラストマイルまでをつなぐ物流基盤ADHARAを準備。2025年のコンテナ取扱量は1980万TEU。2027年に向けた影響を解説。",
+        "audience": [
+          "サプライチェーン責任者",
+          "オペレーション責任者",
+          "CIO",
+          "物流テックベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pelindo-siapkan-platform-adhara-digitalisasi-122-pelabuhan-19-8-juta-teus-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pelindo-siapkan-platform-adhara-digitalisasi-122-pelabuhan-19-8-juta-teus.png"
+    },
+    {
+      "slug": "alibaba-cloud-gandeng-cbn-vidio-cik-inferensi-ai-lokal-jakarta",
+      "title": "Alibaba Cloud Gandeng CBN, Vidio, dan CIK: Inferensi AI di Region Jakarta, Tagihan Rupiah, Target Efisiensi 30–50%",
+      "category": "Cloud & IT Infrastructure",
+      "articleType": "analisis",
+      "dek": "Alibaba Cloud mengumumkan kemitraan dengan penyedia internet CBN, platform streaming Vidio milik EMTEK, dan perusahaan kopi PT Cerita Inovasi Kopi Indonesia. Pola yang muncul: AI dijual lewat mitra lokal, diproses di pusat data Jakarta, dan dipasang di atas sistem yang sudah ada, bukan menggantinya.",
+      "summaryHtml": "<ul><li>Dalam Qwen Conference Indonesia, Alibaba Cloud mengumumkan kemitraan dengan CBN, Vidio (EMTEK Group), dan PT Cerita Inovasi Kopi Indonesia (CIK). Alibaba Cloud juga memperkenalkan Qwen4-Max dengan 2,4 triliun parameter dan konteks hingga satu juta token, platform video AI WonderClip, serta solusi keamanan berbasis agen AI: Agentic SOC, Agentic EDR, dan Agentic BAS (SWA; Antara).</li><li>CBN, yang disebut memiliki lebih dari 9.000 pelanggan korporat dan 750.000 pelanggan ritel, berencana meluncurkan GanaToken, gerbang akses ke berbagai model AI, dan KoderU, pekerja digital AI untuk fungsi SDM, keuangan, pengadaan, hukum, dan pemasaran. Layanan ini menawarkan pemrosesan inferensi lokal dan penagihan dalam rupiah, dengan sasaran sektor perbankan, telekomunikasi, manufaktur, dan UMKM (Antara).</li><li>EMTEK menargetkan porsi serial dan film yang diproduksi dengan AI lebih besar pada 2027 dan memakai model video WAN 3.0. Menurut Alibaba Cloud, WAN 3.0 menekan biaya produksi video 720p/1080p sebesar 57–65% dan pekerjaan revisi kreatif 20–40%. Vidio berencana mengomersialkan VidioGen (Antara; SWA).</li><li>CIK memakai platform agen AI QwenWork untuk materi promosi dan draf laporan operasional otomatis dari data ERP yang ada, dengan target efisiensi 30–50%. Menurut SWA, CIK tidak perlu mengganti ERP; aksesnya hanya baca (read-only) di lingkungan privat terenkripsi di pusat data Alibaba Cloud Jakarta.</li><li>Managing Director Indonesia Alibaba Cloud Intelligence Vony Tjiu mengatakan, “Kami melihat semakin banyak organisasi di Indonesia mulai mengadopsi teknologi AI” (SWA). Alibaba Cloud mengoperasikan pusat data pertamanya di Indonesia sejak Maret 2018 (Antara).</li></ul>",
+      "analysisHtml": "<h3>Penyedia internet berubah menjadi distributor AI</h3><p>Langkah CBN menunjukkan arah baru bagi penyedia konektivitas: bukan hanya menjual bandwidth, tetapi juga akses model AI yang ditagih dalam rupiah dan diproses di dalam negeri. Bagi perusahaan, model ini menghapus dua hambatan praktis, yaitu pembayaran dalam valuta asing ke penyedia global dan ketidakpastian lokasi data. Dengan basis lebih dari 9.000 pelanggan korporat, CBN punya jalur distribusi yang sudah ada. Namun belum ada informasi harga, kapasitas, atau jadwal peluncuran GanaToken dan KoderU, sehingga daya saingnya belum bisa dinilai.</p><h3>AI dipasang di atas ERP, bukan menggantikannya</h3><p>Kasus CIK patut dicermati oleh CIO. AI membaca data ERP dengan akses hanya baca untuk menyusun laporan dan konten, tanpa proyek migrasi sistem. Pendekatan ini jauh lebih murah dan cepat dibanding modernisasi ERP penuh, dan risikonya lebih kecil karena AI tidak menulis ke sistem inti. Meski begitu, akses baca tetap berarti data operasional dan mungkin data pribadi mengalir ke lingkungan cloud, sehingga perjanjian pemrosesan data dan kontrol akses tetap diperlukan.</p><h3>Angka efisiensi masih target dan klaim vendor</h3><p>Efisiensi 30–50% untuk CIK adalah target, bukan hasil terukur. Penurunan biaya produksi video 57–65% dan revisi 20–40% untuk WAN 3.0 disebut berasal dari Alibaba Cloud. Kedua sumber juga tidak menyebut nilai kontrak. Pembaca sebaiknya memperlakukan angka-angka ini sebagai titik awal negosiasi dan uji coba, bukan patokan anggaran.</p><h3>Persaingan pada lapisan agregator model</h3><p>Fitur Smart Fusion, yang memilih di antara banyak model AI lewat satu API, dan Smart Studio, yang memungkinkan perusahaan membangun layanan model-as-a-service sendiri lengkap dengan penagihan, menunjukkan bahwa persaingan bergeser dari model tunggal ke platform pengelola banyak model. Kemungkinan dampaknya, perusahaan Indonesia akan lebih sering membeli AI lewat perantara lokal seperti penyedia internet atau integrator. Perlu dicermati bagaimana kontrol biaya, audit pemakaian, dan tanggung jawab atas keluaran AI dibagi antara penyedia cloud, mitra lokal, dan pengguna.</p>",
+      "actionHtml": "<h3>Untuk CIO dan CTO</h3><ol><li>Inventarisasi kebutuhan AI yang bisa dipenuhi dengan akses hanya baca ke ERP dan sistem inti, sebelum mempertimbangkan migrasi besar.</li><li>Minta kejelasan tertulis soal lokasi pemrosesan, enkripsi, dan retensi data dari setiap penyedia inferensi AI lokal.</li><li>Bandingkan biaya token dalam rupiah dari beberapa agregator, termasuk batas anggaran dan audit pemakaian per unit kerja.</li></ol><h3>Untuk CISO</h3><ol><li>Evaluasi solusi keamanan berbasis agen AI (SOC, EDR, simulasi serangan) lewat uji coba terbatas dengan metrik deteksi yang jelas, bukan klaim pemasaran.</li></ol><h3>Untuk vendor dan integrator TI</h3><ol><li>Kembangkan paket implementasi AI di atas ERP yang sudah terpasang di pelanggan, karena pola ini menurunkan hambatan adopsi.</li></ol>",
+      "faqHtml": "<h3>Apa saja kemitraan Alibaba Cloud di Indonesia yang diumumkan?</h3><p>Kemitraan dengan CBN (GanaToken dan KoderU), Vidio milik EMTEK (model video WAN 3.0 dan VidioGen), serta PT Cerita Inovasi Kopi Indonesia (QwenWork untuk konten dan laporan dari data ERP).</p><h3>Apakah data diproses di Indonesia?</h3><p>Menurut kedua sumber, pemrosesan dilakukan di lingkungan privat terenkripsi di region atau pusat data Alibaba Cloud Jakarta, dan CBN menawarkan inferensi lokal dengan tagihan rupiah.</p><h3>Apakah perlu mengganti ERP untuk memakai agen AI?</h3><p>Dalam kasus CIK tidak. Agen AI mengakses data ERP secara hanya baca untuk membuat draf laporan dan materi promosi.</p>",
+      "dataFigure": "30–50%",
+      "dataLabel": "target peningkatan efisiensi penyusunan laporan dan konten CIK dengan QwenWork",
+      "dataSource": "Alibaba Cloud via Antara dan SWA, 26–27 November 2026",
+      "audience": [
+        "CIO",
+        "CTO",
+        "CISO",
+        "Integrator TI"
+      ],
+      "tags": [
+        "Enterprise Adoption",
+        "Deals",
+        "Alibaba Cloud",
+        "CBN",
+        "Vidio",
+        "EMTEK",
+        "Qwen",
+        "Inferensi AI lokal"
+      ],
+      "sources": [
+        {
+          "name": "Antara",
+          "title": "Alibaba Cloud gandeng tiga perusahaan Indonesia untuk perluas AI",
+          "url": "https://www.antaranews.com/berita/5882699/alibaba-cloud-gandeng-tiga-perusahaan-indonesia-untuk-perluas-ai",
+          "date": "2026-11-27"
+        },
+        {
+          "name": "SWA",
+          "title": "Alibaba Cloud Perluas Adopsi AI di Indonesia, Gandeng CBN, CIK, dan Vidio",
+          "url": "https://swa.co.id/read/480087/alibaba-cloud-perluas-adopsi-ai-di-indonesia-gandeng-cbn-cik-dan-vidio",
+          "date": "2026-11-26"
+        }
+      ],
+      "seoTitle": "Alibaba Cloud Gandeng CBN dan Vidio: AI Lokal Tagihan Rupiah",
+      "seoDescription": "Alibaba Cloud gandeng CBN, Vidio, dan CIK. Inferensi AI di region Jakarta, tagihan rupiah, agen AI di atas ERP dengan target efisiensi 30–50%.",
+      "publishAt": "2026-11-30T07:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Alibaba Cloud Partners CBN, Vidio and CIK: AI Inference in Jakarta Region, Rupiah Billing, 30–50% Efficiency Target",
+        "dek": "Alibaba Cloud announced partnerships with internet provider CBN, EMTEK's streaming platform Vidio and coffee company PT Cerita Inovasi Kopi Indonesia. The emerging pattern: AI sold through local partners, processed in Jakarta data centres and layered on top of existing systems rather than replacing them.",
+        "summaryHtml": "<ul><li>At the Qwen Conference Indonesia, Alibaba Cloud announced partnerships with CBN, Vidio (EMTEK Group) and PT Cerita Inovasi Kopi Indonesia (CIK). It also introduced Qwen4-Max with 2.4 trillion parameters and a context of up to one million tokens, the AI video platform WonderClip, and AI-agent security solutions: Agentic SOC, Agentic EDR and Agentic BAS (SWA; Antara).</li><li>CBN, described as having more than 9,000 corporate and 750,000 retail customers, plans to launch GanaToken, a gateway to multiple AI models, and KoderU, AI digital workers for HR, finance, procurement, legal and marketing. The services offer local inference processing and billing in rupiah, targeting banking, telecoms, manufacturing and SMEs (Antara).</li><li>EMTEK aims for a larger share of AI-produced series and films by 2027 and uses the WAN 3.0 video model. According to Alibaba Cloud, WAN 3.0 cuts 720p/1080p video production costs by 57–65% and creative revision work by 20–40%. Vidio plans to commercialise VidioGen (Antara; SWA).</li><li>CIK uses the QwenWork AI agent platform for promotional material and automated draft operational reports from its existing ERP data, targeting a 30–50% efficiency gain. According to SWA, CIK does not need to replace its ERP; access is read-only in a private encrypted environment in Alibaba Cloud's Jakarta data centre.</li><li>Vony Tjiu, Managing Director Indonesia of Alibaba Cloud Intelligence, said the company sees more and more organisations in Indonesia starting to adopt AI technology (SWA). Alibaba Cloud has operated its first data centre in Indonesia since March 2018 (Antara).</li></ul>",
+        "analysisHtml": "<h3>Internet providers turn into AI distributors</h3><p>CBN's move points to a new direction for connectivity providers: selling not just bandwidth but access to AI models billed in rupiah and processed domestically. For companies, this removes two practical barriers: paying global providers in foreign currency and uncertainty over data location. With more than 9,000 corporate customers, CBN has an existing distribution channel. However, there is no information yet on pricing, capacity or launch dates for GanaToken and KoderU, so their competitiveness cannot yet be judged.</p><h3>AI layered on ERP, not replacing it</h3><p>The CIK case deserves CIOs' attention. AI reads ERP data with read-only access to compile reports and content, without a system migration project. This approach is far cheaper and faster than a full ERP modernisation, and the risk is lower because the AI does not write to the core system. Even so, read access still means operational and possibly personal data flows into a cloud environment, so data processing agreements and access controls remain necessary.</p><h3>Efficiency figures are still targets and vendor claims</h3><p>The 30–50% efficiency for CIK is a target, not a measured result. The 57–65% cut in video production costs and 20–40% in revisions for WAN 3.0 are attributed to Alibaba Cloud. Neither source mentions contract values. Readers should treat these numbers as a starting point for negotiation and pilots, not a budget benchmark.</p><h3>Competition at the model aggregator layer</h3><p>Smart Fusion, which selects among many AI models through a single API, and Smart Studio, which lets companies build their own model-as-a-service offerings complete with billing, show that competition is shifting from single models to platforms that manage many models. A likely consequence is that Indonesian companies will more often buy AI through local intermediaries such as internet providers or integrators. It is worth watching how cost control, usage auditing and responsibility for AI output are divided between the cloud provider, local partner and user.</p>",
+        "actionHtml": "<h3>For CIOs and CTOs</h3><ol><li>Inventory AI needs that can be met with read-only access to ERP and core systems before considering a major migration.</li><li>Ask every local AI inference provider for written clarity on processing location, encryption and data retention.</li><li>Compare rupiah token costs from several aggregators, including budget limits and usage audits per business unit.</li></ol><h3>For CISOs</h3><ol><li>Evaluate AI-agent security solutions (SOC, EDR, attack simulation) through limited pilots with clear detection metrics, not marketing claims.</li></ol><h3>For IT vendors and integrators</h3><ol><li>Develop AI implementation packages on top of ERP already installed at customers, as this pattern lowers adoption barriers.</li></ol>",
+        "faqHtml": "<h3>Which Alibaba Cloud partnerships in Indonesia were announced?</h3><p>Partnerships with CBN (GanaToken and KoderU), EMTEK's Vidio (the WAN 3.0 video model and VidioGen) and PT Cerita Inovasi Kopi Indonesia (QwenWork for content and reports from ERP data).</p><h3>Is the data processed in Indonesia?</h3><p>According to both sources, processing takes place in a private encrypted environment in Alibaba Cloud's Jakarta region or data centre, and CBN offers local inference with rupiah billing.</p><h3>Do companies need to replace their ERP to use AI agents?</h3><p>In CIK's case, no. The AI agent accesses ERP data read-only to draft reports and promotional material.</p>",
+        "dataFigure": "30–50%",
+        "dataLabel": "CIK's target efficiency gain in report and content preparation with QwenWork",
+        "dataSource": "Alibaba Cloud via Antara and SWA, 26–27 November 2026",
+        "seoTitle": "Alibaba Cloud Partners CBN, Vidio: Local AI, Rupiah Billing",
+        "seoDescription": "Alibaba Cloud partners CBN, Vidio and CIK. AI inference in the Jakarta region, rupiah billing, AI agents on top of ERP with a 30–50% efficiency target.",
+        "audience": [
+          "CIO",
+          "CTO",
+          "CISO",
+          "IT integrators"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/alibaba-cloud-gandeng-cbn-vidio-cik-inferensi-ai-lokal-jakarta-en.png"
+      },
+      "ja": {
+        "title": "Alibaba Cloud、CBN・Vidio・CIKと提携　ジャカルタでAI推論、ルピア建て課金、効率30〜50%向上目標",
+        "dek": "Alibaba Cloudは、インターネット接続事業者CBN、EMTEK傘下の動画配信Vidio、コーヒー企業PT Cerita Inovasi Kopi Indonesiaとの提携を発表した。現地パートナー経由でAIを販売し、ジャカルタのデータセンターで処理し、既存システムを置き換えずにその上に載せるという構図が見えてきた。",
+        "summaryHtml": "<ul><li>Alibaba Cloudは「Qwen Conference Indonesia」で、CBN、Vidio（EMTEK Group）、PT Cerita Inovasi Kopi Indonesia（CIK）との提携を発表した。パラメーター数2.4兆、最大100万トークンの文脈に対応するQwen4-Max、AI動画プラットフォームWonderClip、AIエージェント型セキュリティ製品（Agentic SOC、Agentic EDR、Agentic BAS）も披露した（SWA、Antara）。</li><li>法人顧客9000社超、個人顧客75万件超を抱えるとされるCBNは、複数のAIモデルへの共通窓口GanaTokenと、人事・財務・調達・法務・マーケティング向けAIデジタルワーカーKoderUを投入する計画だ。国内での推論処理とルピア建て課金を提供し、銀行、通信、製造、中小企業を主な対象とする（Antara）。</li><li>EMTEKは2027年までにAIで制作するドラマ・映画の比率を高める目標を掲げ、動画生成モデルWAN 3.0を採用した。Alibaba Cloudによると、WAN 3.0は720p/1080p動画の制作費を57〜65%、修正作業を20〜40%削減する。VidioはVidioGenの商用化を計画している（Antara、SWA）。</li><li>CIKはAIエージェント基盤QwenWorkを、販促素材の作成と既存ERPデータからの業務報告書の自動下書きに活用し、30〜50%の効率化を目指す。SWAによると、CIKはERPを置き換える必要がなく、アクセスはAlibaba Cloudジャカルタ・データセンター内の暗号化された専用環境での読み取り専用だ。</li><li>Alibaba Cloud Intelligenceインドネシア担当マネージングディレクターのVony Tjiu氏は、AIを導入するインドネシアの組織が増えていると述べた（SWA）。同社は2018年3月からインドネシアで初のデータセンターを運営している（Antara）。</li></ul>",
+        "analysisHtml": "<h3>接続事業者がAIの販売代理店に</h3><p>CBNの動きは、接続事業者が帯域だけでなく、ルピア建てで課金し国内で処理するAIモデルへのアクセスを売る方向へ転じつつあることを示す。企業にとっては、海外事業者への外貨払いとデータ所在地の不透明さという2つの実務上の障壁が取り除かれる。CBNには法人顧客9000社超という既存の販路がある。ただしGanaTokenとKoderUの価格、処理能力、提供開始時期はまだ明らかでなく、競争力を評価できる段階にはない。</p><h3>ERPを置き換えず、その上にAIを載せる</h3><p>CIOが注目すべきはCIKの事例だ。AIは読み取り専用でERPデータにアクセスし、システム移行なしに報告書やコンテンツを作成する。ERPの全面刷新よりはるかに安く速く、AIが基幹システムに書き込まないためリスクも小さい。それでも読み取りアクセスである以上、業務データや場合によっては個人データがクラウド環境に流れるため、データ処理契約とアクセス管理は欠かせない。</p><h3>効率化の数値は目標とベンダーの主張にとどまる</h3><p>CIKの30〜50%の効率化は目標であり、実測値ではない。WAN 3.0による動画制作費57〜65%減、修正作業20〜40%減はAlibaba Cloudの説明とされる。両報道とも契約金額には触れていない。これらの数値は予算の目安ではなく、交渉と試験導入の出発点として扱うべきだ。</p><h3>競争はモデル集約の層へ</h3><p>1つのAPIで多数のAIモデルから選択するSmart Fusionや、課金機能を含めて自社のモデル提供サービスを構築できるSmart Studioは、競争の軸が単一モデルから多数のモデルを管理する基盤へ移っていることを示す。インドネシア企業がAIを接続事業者やシステムインテグレーターなど現地の仲介者経由で調達する場面が増える可能性がある。コスト管理、利用監査、AI出力の責任をクラウド事業者、現地パートナー、利用企業の間でどう分担するかが注視される。</p>",
+        "actionHtml": "<h3>CIO・CTOへ</h3><ol><li>大規模な移行を検討する前に、ERPや基幹システムへの読み取り専用アクセスで満たせるAI需要を棚卸しする。</li><li>国内のAI推論事業者すべてに、処理場所、暗号化、データ保持期間を書面で明確にするよう求める。</li><li>複数の集約事業者のルピア建てトークン料金を、部門ごとの予算上限や利用監査を含めて比較する。</li></ol><h3>CISOへ</h3><ol><li>AIエージェント型セキュリティ製品（SOC、EDR、攻撃シミュレーション）は、宣伝文句ではなく明確な検知指標を設けた限定的な試験導入で評価する。</li></ol><h3>ITベンダー・インテグレーターへ</h3><ol><li>顧客が導入済みのERPの上で動くAI導入パッケージを開発する。この方式は導入の障壁を下げる。</li></ol>",
+        "faqHtml": "<h3>Alibaba Cloudが発表したインドネシアでの提携は？</h3><p>CBN（GanaTokenとKoderU）、EMTEK傘下のVidio（動画モデルWAN 3.0とVidioGen）、PT Cerita Inovasi Kopi Indonesia（ERPデータを用いたコンテンツ・報告書作成のQwenWork）との提携だ。</p><h3>データはインドネシア国内で処理されるのか？</h3><p>両報道によると、処理はAlibaba Cloudジャカルタ・リージョン（データセンター）内の暗号化された専用環境で行われ、CBNはルピア建て課金の国内推論を提供する。</p><h3>AIエージェントの利用にERPの入れ替えは必要か？</h3><p>CIKの場合は不要だ。AIエージェントは読み取り専用でERPデータにアクセスし、報告書や販促素材の下書きを作成する。</p>",
+        "dataFigure": "30〜50%",
+        "dataLabel": "QwenWork導入によるCIKの報告書・コンテンツ作成の効率化目標",
+        "dataSource": "Alibaba Cloud（Antara、SWA）、2026年11月26〜27日",
+        "seoTitle": "Alibaba Cloud、CBN・Vidioと提携　国内AI推論",
+        "seoDescription": "Alibaba CloudがCBN、Vidio、CIKと提携。ジャカルタでのAI推論、ルピア建て課金、ERP上で動くAIエージェントで効率30〜50%向上を目指す。",
+        "audience": [
+          "CIO",
+          "CTO",
+          "CISO",
+          "ITインテグレーター"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/alibaba-cloud-gandeng-cbn-vidio-cik-inferensi-ai-lokal-jakarta-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/alibaba-cloud-gandeng-cbn-vidio-cik-inferensi-ai-lokal-jakarta.png"
+    },
+    {
+      "slug": "bi-proyeksi-qris-rp4009-triliun-2027-pembayaran-digital-ptbi-2026",
+      "title": "BI Proyeksikan Nilai QRIS Rp4.009 Triliun pada 2027, Volume Hanya Naik 7,55%: Membaca Angka PTBI 2026",
+      "category": "FinTech & Financial Operations",
+      "articleType": "analisis",
+      "dek": "Dalam Pertemuan Tahunan Bank Indonesia 2026, BI memproyeksikan nilai pembayaran digital naik ke Rp111.967 triliun dan nilai QRIS ke Rp4.008,77 triliun pada 2027. Namun volume transaksi QRIS hanya diperkirakan naik 7,55%, sehingga pertumbuhan nilai akan lebih banyak datang dari transaksi yang lebih besar, bukan dari lebih banyak transaksi.",
+      "summaryHtml": "<ul><li>Pada Pertemuan Tahunan Bank Indonesia (PTBI) 2026 di Jakarta, Jumat (27/11/2026), Gubernur BI Destry Damayanti memaparkan proyeksi nilai pembayaran digital sebesar Rp94.567 triliun pada 2026 dan Rp111.967 triliun pada 2027. Nilai BI-FAST diproyeksikan naik dari Rp14.785 triliun menjadi Rp18.813 triliun (Antara).</li><li>Nilai transaksi QRIS diperkirakan Rp2.597,08 triliun pada 2026 (naik 82,81%) dan Rp4.008,77 triliun pada 2027 (naik 54,36%). Volume QRIS 2026 diperkirakan 25,10 miliar transaksi (naik 61,88%) dan 27 miliar transaksi pada 2027, atau naik 7,55% (Kontan).</li><li>BI menargetkan 80 juta pengguna dan 55 juta merchant QRIS pada 2027. Per Oktober 2026 tercatat 71,91 juta pengguna dan 51,31 juta merchant. BI juga akan mengembangkan QRIS berbasis pindai dan tempel ponsel (tap) (Kontan).</li><li>Mulai 1 Desember 2026, batas maksimum Kebijakan Insentif Likuiditas Makroprudensial (KLM) turun dari 6% menjadi 5% dari DPK. BI memproyeksikan kredit tumbuh 9–13% pada 2027, dibanding 8–12% pada 2026. Destry menyatakan “Digitalisasi sistem pembayaran akan diimbangi dengan kebijakan stabilitas dan manajemen risiko yang memadai” (Antara).</li><li>Di tingkat bank, Bank Mandiri mencatat nilai transaksi QR Rp268 triliun dalam 12 bulan hingga September 2026 (naik 71,5%), sedangkan BTN mencatat 121,4 juta transaksi QRIS hingga Oktober 2026 (naik 160%) (Kontan).</li></ul>",
+      "analysisHtml": "<h3>Proyeksi direvisi naik tajam dalam setahun</h3><p>Dalam Buku PTBI 2025 yang dikutip Kontan pada Desember 2025, BI memproyeksikan nilai pembayaran digital Rp88.310,7 triliun untuk 2026 dan Rp101.410,3 triliun untuk 2027. Angka baru di PTBI 2026 masing-masing sekitar 7% dan 10% lebih tinggi (perhitungan redaksi). Artinya, adopsi pembayaran digital sepanjang 2026 berjalan lebih cepat dari perkiraan bank sentral sendiri. BI tidak menjelaskan sumber revisi tersebut, sehingga perlu dicermati apakah kenaikan datang dari ritel, transfer antarbank, atau transaksi korporasi.</p><h3>Nilai naik 54%, volume naik 7,55%: transaksi makin besar</h3><p>Angka yang paling menarik justru selisih antara nilai dan volume QRIS. Jika nilai 2026 dibagi volume 2026, rata-rata satu transaksi QRIS sekitar Rp103 ribu. Dengan proyeksi 2027, rata-rata itu naik menjadi sekitar Rp148 ribu, atau sekitar 43% lebih besar (perhitungan redaksi dari angka BI). Kemungkinan penjelasannya adalah QRIS makin dipakai untuk belanja bernilai lebih tinggi dan pembayaran antarbisnis, bukan hanya jajan harian. Penjelasan lain adalah proyeksi volume yang konservatif. Kedua kemungkinan ini belum dikonfirmasi BI.</p><h3>QRIS masih kecil dibanding total, BI-FAST jadi tulang punggung</h3><p>Meski tumbuh cepat, nilai QRIS 2027 hanya sekitar 3,6% dari total nilai pembayaran digital yang diproyeksikan (perhitungan redaksi). Nilai BI-FAST, Rp18.813 triliun, hampir lima kali nilai QRIS. Bagi direktur keuangan, ini menegaskan bahwa transfer real-time antarbank, bukan QR, adalah jalur utama perpindahan dana bernilai besar. Pengembangan QRIS tap juga berarti merchant dan penerbit perlu menyiapkan perangkat dan aplikasi yang mendukung pembayaran tanpa pindai.</p><h3>Pertumbuhan pengguna melambat, persaingan bergeser ke nilai</h3><p>Pengguna QRIS per Oktober 2026 sudah 71,91 juta, sehingga target 80 juta pada 2027 hanya membutuhkan tambahan sekitar 8 juta pengguna. Dengan basis pengguna yang mendekati jenuh, bank dan penyedia jasa pembayaran kemungkinan akan bersaing pada frekuensi, nilai transaksi, dan layanan tambahan bagi merchant, bukan lagi pada akuisisi pengguna baru. Di sisi lain, pernyataan Destry soal manajemen risiko memberi sinyal bahwa pengawasan fraud akan berjalan seiring ekspansi.</p>",
+      "actionHtml": "<h3>Untuk CFO dan Treasury Head</h3><ol><li>Petakan porsi penerimaan dan pembayaran yang sudah lewat QRIS dan BI-FAST, lalu hitung potensi penghematan biaya transfer serta percepatan rekonsiliasi.</li><li>Uji QRIS untuk penagihan B2B bernilai menengah (misalnya distributor ke toko), mengingat rata-rata nilai transaksi QRIS diproyeksikan naik.</li><li>Pantau dampak penurunan batas KLM mulai 1 Desember 2026 pada kebijakan kredit bank mitra Anda.</li></ol><h3>Untuk CIO dan Kepala Pembayaran Digital</h3><ol><li>Siapkan dukungan QRIS tap pada aplikasi dan perangkat kasir sebelum penerapannya diumumkan rinci.</li><li>Perkuat deteksi fraud dan pemantauan transaksi real-time seiring naiknya nilai per transaksi.</li></ol><h3>Untuk vendor fintech dan POS</h3><ol><li>Fokuskan pengembangan produk pada layanan merchant bernilai tambah (rekonsiliasi otomatis, pembiayaan, analitik) karena ruang penambahan pengguna baru makin sempit.</li></ol>",
+      "faqHtml": "<h3>Berapa proyeksi transaksi QRIS 2027 menurut BI?</h3><p>BI memproyeksikan nilai QRIS Rp4.008,77 triliun (naik 54,36%) dan volume 27 miliar transaksi (naik 7,55%) pada 2027, dengan target 80 juta pengguna dan 55 juta merchant.</p><h3>Berapa proyeksi nilai pembayaran digital Indonesia 2027?</h3><p>Rp111.967 triliun, naik dari proyeksi Rp94.567 triliun pada 2026, menurut paparan Gubernur BI di PTBI 2026.</p><h3>Apa itu QRIS tap?</h3><p>Pengembangan QRIS dengan cara menempelkan ponsel ke alat pembayaran, sebagai pelengkap QRIS berbasis pindai. BI belum mengumumkan jadwal rinci penerapannya.</p>",
+      "dataFigure": "Rp4.009 T",
+      "dataLabel": "proyeksi nilai transaksi QRIS 2027, naik 54,36% dari 2026",
+      "dataSource": "Bank Indonesia, PTBI 2026 via Kontan dan Antara, 27 November 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "2026",
+            "value": 2597.08,
+            "display": "Rp2.597 T"
+          },
+          {
+            "label": "2027",
+            "value": 4008.77,
+            "display": "Rp4.009 T"
+          }
+        ]
+      },
+      "audience": [
+        "CFO",
+        "Treasury Head",
+        "CIO",
+        "Vendor fintech"
+      ],
+      "tags": [
+        "Bank Indonesia",
+        "QRIS",
+        "BI-FAST",
+        "PTBI 2026",
+        "Pembayaran digital",
+        "KLM",
+        "Destry Damayanti"
+      ],
+      "sources": [
+        {
+          "name": "Antara",
+          "title": "BI dorong kredit sektor prioritas lewat insentif likuiditas pada 2027",
+          "url": "https://www.antaranews.com/berita/5883843/bi-dorong-kredit-sektor-prioritas-lewat-insentif-likuiditas-pada-2027",
+          "date": "2026-11-27"
+        },
+        {
+          "name": "Kontan",
+          "title": "BI Perkirakan Nilai Transaksi Pembayaran lewat QRIS Tetap Tumbuh Tinggi",
+          "url": "https://keuangan.kontan.co.id/news/bi-perkirakan-nilai-transaksi-pembayaran-lewat-qris-tetap-tumbuh-tinggi",
+          "date": "2026-11-29"
+        },
+        {
+          "name": "Kontan",
+          "title": "BI Prediksi Pembayaran Digital Makin Masif hingga 2027, Begini Strateginya",
+          "url": "https://keuangan.kontan.co.id/news/bi-prediksi-pembayaran-digital-makin-masif-hingga-2027-begini-strateginya",
+          "date": "2025-12-04"
+        }
+      ],
+      "seoTitle": "Proyeksi QRIS 2027 Rp4.009 Triliun: Angka PTBI 2026",
+      "seoDescription": "BI proyeksikan nilai QRIS Rp4.008,77 triliun dan pembayaran digital Rp111.967 triliun pada 2027. Volume QRIS hanya naik 7,55%. Dampaknya bagi CFO.",
+      "publishAt": "2026-11-30T06:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "BI Projects QRIS Value at Rp4,009 Trillion in 2027 While Volume Rises Only 7.55%: Reading the PTBI 2026 Numbers",
+        "dek": "At the 2026 Bank Indonesia Annual Meeting, BI projected digital payment value rising to Rp111,967 trillion and QRIS value to Rp4,008.77 trillion in 2027. But QRIS transaction volume is forecast to grow only 7.55%, so value growth will come mostly from larger transactions rather than more of them.",
+        "summaryHtml": "<ul><li>At the Bank Indonesia Annual Meeting (PTBI) 2026 in Jakarta on Friday (27/11/2026), BI Governor Destry Damayanti presented projected digital payment value of Rp94,567 trillion in 2026 and Rp111,967 trillion in 2027. BI-FAST value is projected to rise from Rp14,785 trillion to Rp18,813 trillion (Antara).</li><li>QRIS transaction value is forecast at Rp2,597.08 trillion in 2026 (up 82.81%) and Rp4,008.77 trillion in 2027 (up 54.36%). QRIS volume is forecast at 25.10 billion transactions in 2026 (up 61.88%) and 27 billion in 2027, an increase of 7.55% (Kontan).</li><li>BI targets 80 million QRIS users and 55 million merchants in 2027. As of October 2026 there were 71.91 million users and 51.31 million merchants. BI will also develop both scan-based and tap-to-phone QRIS (Kontan).</li><li>From 1 December 2026, the maximum Macroprudential Liquidity Incentive (KLM) falls from 6% to 5% of third-party funds. BI projects credit growth of 9–13% in 2027, versus 8–12% in 2026. Destry said payment system digitalisation will be balanced with adequate stability and risk management policies (Antara).</li><li>At bank level, Bank Mandiri recorded QR transaction value of Rp268 trillion in the 12 months to September 2026 (up 71.5%), while BTN recorded 121.4 million QRIS transactions through October 2026 (up 160%) (Kontan).</li></ul>",
+        "analysisHtml": "<h3>Projections revised sharply upward in a year</h3><p>In the PTBI 2025 book cited by Kontan in December 2025, BI projected digital payment value of Rp88,310.7 trillion for 2026 and Rp101,410.3 trillion for 2027. The new PTBI 2026 figures are about 7% and 10% higher respectively (our calculation). In other words, digital payment adoption in 2026 ran faster than the central bank's own forecast. BI did not explain the source of the revision, so it is worth watching whether the increase comes from retail, interbank transfers or corporate transactions.</p><h3>Value up 54%, volume up 7.55%: transactions are getting bigger</h3><p>The most interesting figure is the gap between QRIS value and volume. Dividing 2026 value by 2026 volume gives an average QRIS transaction of about Rp103,000. On the 2027 projection, that average rises to about Rp148,000, or roughly 43% larger (our calculation from BI's figures). One possible explanation is that QRIS is increasingly used for higher-value purchases and business-to-business payments, not just small daily spending. Another is a conservative volume projection. Neither has been confirmed by BI.</p><h3>QRIS is still small against the total; BI-FAST is the backbone</h3><p>Despite its rapid growth, 2027 QRIS value is only about 3.6% of total projected digital payment value (our calculation). BI-FAST value, at Rp18,813 trillion, is nearly five times that of QRIS. For finance directors, this confirms that real-time interbank transfer, not QR, is the main channel for large-value fund movements. The development of tap-based QRIS also means merchants and issuers need to prepare devices and apps that support payment without scanning.</p><h3>User growth slows, competition shifts to value</h3><p>QRIS users already numbered 71.91 million in October 2026, so the 80 million target for 2027 requires only about 8 million more users. With a user base nearing saturation, banks and payment providers will likely compete on frequency, transaction value and added merchant services rather than on acquiring new users. Meanwhile, Destry's remarks on risk management signal that fraud supervision will move in step with expansion.</p>",
+        "actionHtml": "<h3>For CFOs and Treasury Heads</h3><ol><li>Map the share of receipts and payments already flowing through QRIS and BI-FAST, then estimate potential savings on transfer costs and faster reconciliation.</li><li>Test QRIS for mid-value B2B collections (for example distributor to store), given that the average QRIS transaction value is projected to rise.</li><li>Monitor the impact of the lower KLM ceiling from 1 December 2026 on your partner banks' lending policies.</li></ol><h3>For CIOs and Heads of Digital Payments</h3><ol><li>Prepare support for tap-based QRIS in apps and point-of-sale devices before detailed implementation is announced.</li><li>Strengthen fraud detection and real-time transaction monitoring as value per transaction rises.</li></ol><h3>For fintech and POS vendors</h3><ol><li>Focus product development on value-added merchant services (automated reconciliation, financing, analytics), as room for adding new users narrows.</li></ol>",
+        "faqHtml": "<h3>What is BI's QRIS projection for 2027?</h3><p>BI projects QRIS value of Rp4,008.77 trillion (up 54.36%) and volume of 27 billion transactions (up 7.55%) in 2027, with targets of 80 million users and 55 million merchants.</p><h3>What is Indonesia's projected digital payment value for 2027?</h3><p>Rp111,967 trillion, up from a projected Rp94,567 trillion in 2026, according to the BI Governor's presentation at PTBI 2026.</p><h3>What is tap-based QRIS?</h3><p>A QRIS development in which users tap their phone on a payment device, complementing scan-based QRIS. BI has not announced a detailed implementation schedule.</p>",
+        "dataFigure": "Rp4,009T",
+        "dataLabel": "projected 2027 QRIS transaction value, up 54.36% from 2026",
+        "dataSource": "Bank Indonesia, PTBI 2026 via Kontan and Antara, 27 November 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "2026",
+              "value": 2597.08,
+              "display": "Rp2,597T"
+            },
+            {
+              "label": "2027",
+              "value": 4008.77,
+              "display": "Rp4,009T"
+            }
+          ]
+        },
+        "seoTitle": "BI Projects QRIS at Rp4,009 Trillion in 2027",
+        "seoDescription": "BI projects QRIS value of Rp4,008.77 trillion and digital payments of Rp111,967 trillion in 2027, while QRIS volume rises only 7.55%. Impact on CFOs.",
+        "audience": [
+          "CFO",
+          "Treasury Head",
+          "CIO",
+          "Fintech vendors"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bi-proyeksi-qris-rp4009-triliun-2027-pembayaran-digital-ptbi-2026-en.png"
+      },
+      "ja": {
+        "title": "インドネシア中銀、2027年のQRIS決済額4009兆ルピアと予測　件数は7.55%増にとどまる",
+        "dek": "インドネシア銀行（BI）は2026年の年次総会で、2027年のデジタル決済額が11京1967兆ルピア、QRIS決済額が4008兆7700億ルピアに拡大するとの見通しを示した。一方、QRISの取引件数は7.55%増にとどまる見込みで、金額の伸びは取引件数ではなく1件当たりの金額拡大によるところが大きい。",
+        "summaryHtml": "<ul><li>BIのデストリー・ダマヤンティ総裁は2026年11月27日（金）、ジャカルタで開かれたBI年次総会（PTBI 2026）で、デジタル決済額が2026年に9京4567兆ルピア、2027年に11京1967兆ルピアになるとの予測を示した。BI-FASTの決済額は1京4785兆ルピアから1京8813兆ルピアに増える見通しだ（Antara）。</li><li>QRIS決済額は2026年に2597兆800億ルピア（82.81%増）、2027年に4008兆7700億ルピア（54.36%増）と予測される。QRISの取引件数は2026年に251億件（61.88%増）、2027年に270億件で、伸び率は7.55%にとどまる（Kontan）。</li><li>BIは2027年にQRIS利用者8000万人、加盟店5500万店を目標とする。2026年10月時点の利用者は7191万人、加盟店は5131万店だった。BIはスキャン型に加え、スマートフォンをかざすタッチ型QRISも開発する（Kontan）。</li><li>2026年12月1日から、マクロプルーデンス流動性インセンティブ（KLM）の上限は預金（DPK）の6%から5%に引き下げられる。BIは2027年の貸出伸び率を9〜13%と予測し、2026年の8〜12%を上回る。総裁は決済システムのデジタル化は十分な安定化策とリスク管理と両立させると述べた（Antara）。</li><li>銀行別では、Bank Mandiriが2026年9月までの12カ月でQR決済額268兆ルピア（71.5%増）、BTNが2026年10月までにQRIS取引1億2140万件（160%増）を記録した（Kontan）。</li></ul>",
+        "analysisHtml": "<h3>1年で予測を大幅に上方修正</h3><p>Kontanが2025年12月に報じたPTBI 2025の資料では、BIはデジタル決済額を2026年8京8310兆7000億ルピア、2027年10京1410兆3000億ルピアと予測していた。PTBI 2026の新たな数値はそれぞれ約7%、約10%高い（編集部試算）。2026年のデジタル決済の普及が中銀自身の想定を上回るペースで進んだことを意味する。BIは修正の要因を説明しておらず、増加分が小売、銀行間送金、企業取引のいずれによるものかは注視する必要がある。</p><h3>金額54%増、件数7.55%増――1件当たりの大型化</h3><p>最も注目すべきはQRISの金額と件数の伸びの差だ。2026年の金額を件数で割ると、1件当たり平均は約10万3000ルピアとなる。2027年の予測では約14万8000ルピアに上昇し、約43%大きくなる（BIの数値に基づく編集部試算）。QRISが日常の少額決済だけでなく、高額の買い物や企業間決済に使われ始めている可能性がある。件数予測が保守的である可能性もある。いずれもBIは確認していない。</p><h3>QRISは全体の一部、主軸はBI-FAST</h3><p>急成長しているとはいえ、2027年のQRIS決済額はデジタル決済額全体の約3.6%にすぎない（編集部試算）。BI-FASTの1京8813兆ルピアはQRISの5倍近くに当たる。財務責任者にとって、高額資金の移動の主な経路はQRではなく銀行間即時送金であることが改めて確認された形だ。タッチ型QRISの開発により、加盟店と発行体はスキャン不要の決済に対応する端末とアプリを準備する必要がある。</p><h3>利用者の伸びは鈍化、競争は金額へ</h3><p>2026年10月時点で利用者は既に7191万人に達しており、2027年の目標8000万人まで約800万人の上積みで足りる。利用者基盤が飽和に近づくなか、銀行と決済事業者は新規獲得ではなく、利用頻度、取引額、加盟店向け付加サービスで競うことになりそうだ。一方、総裁のリスク管理に関する発言は、不正対策の監督が拡大と並行して進むことを示唆している。</p>",
+        "actionHtml": "<h3>CFO・財務責任者へ</h3><ol><li>既にQRISとBI-FASTを経由している入出金の比率を把握し、送金コストの削減と照合作業の迅速化の余地を試算する。</li><li>QRISの平均取引額の上昇が予測されることを踏まえ、中程度の金額のB2B回収（例えば卸から小売店）でQRISを試行する。</li><li>2026年12月1日からのKLM上限引き下げが取引銀行の融資方針に与える影響を注視する。</li></ol><h3>CIO・デジタル決済責任者へ</h3><ol><li>詳細な導入計画の発表前に、アプリとPOS端末でタッチ型QRISへの対応を準備する。</li><li>1件当たりの金額上昇に合わせ、不正検知とリアルタイムの取引監視を強化する。</li></ol><h3>フィンテック・POSベンダーへ</h3><ol><li>新規利用者の獲得余地が狭まるなか、自動照合、融資、分析など加盟店向け付加価値サービスに製品開発を集中させる。</li></ol>",
+        "faqHtml": "<h3>BIによる2027年のQRIS予測は？</h3><p>決済額4008兆7700億ルピア（54.36%増）、取引件数270億件（7.55%増）で、利用者8000万人、加盟店5500万店を目標としている。</p><h3>2027年のインドネシアのデジタル決済額の予測は？</h3><p>PTBI 2026での総裁説明によると11京1967兆ルピアで、2026年予測の9京4567兆ルピアから増加する。</p><h3>タッチ型QRISとは？</h3><p>スマートフォンを決済端末にかざして支払うQRISの新方式で、スキャン型を補完する。BIは詳細な導入時期を発表していない。</p>",
+        "dataFigure": "4009兆ルピア",
+        "dataLabel": "2027年のQRIS決済額予測（2026年比54.36%増）",
+        "dataSource": "インドネシア銀行、PTBI 2026（Kontan、Antara）、2026年11月27日",
+        "chart": {
+          "bars": [
+            {
+              "label": "2026年",
+              "value": 2597.08,
+              "display": "2597兆"
+            },
+            {
+              "label": "2027年",
+              "value": 4008.77,
+              "display": "4009兆"
+            }
+          ]
+        },
+        "seoTitle": "QRIS決済額、2027年に4009兆ルピア予測",
+        "seoDescription": "インドネシア銀行は2027年のQRIS決済額を4008兆7700億ルピア、デジタル決済額を11京1967兆ルピアと予測。件数は7.55%増にとどまる。財務責任者への影響を解説。",
+        "audience": [
+          "CFO",
+          "財務責任者",
+          "CIO",
+          "フィンテックベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bi-proyeksi-qris-rp4009-triliun-2027-pembayaran-digital-ptbi-2026-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bi-proyeksi-qris-rp4009-triliun-2027-pembayaran-digital-ptbi-2026.png"
+    },
     {
       "slug": "alfi-outlook-logistik-2027-dokumen-digital-fbl-51-persen-antarmoda",
       "title": "ALFI Petakan 8 Isu Logistik 2027: Adopsi FBL Digital Naik ke 51%, 90% Angkutan Masih Bertumpu pada Jalan",

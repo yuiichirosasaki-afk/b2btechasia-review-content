@@ -1,0 +1,135 @@
+{
+  "slug": "pelindo-siapkan-platform-adhara-digitalisasi-122-pelabuhan-19-8-juta-teus",
+  "title": "Pelindo Siapkan Platform ADHARA, Peti Kemas 2025 Capai 19,8 Juta TEUs: Digitalisasi 122 Pelabuhan Jelang 2027",
+  "category": "Logistics & Supply Chain Tech",
+  "articleType": "analisis",
+  "dek": "Pelindo sedang mengembangkan ADHARA, platform digital yang dirancang menghubungkan seluruh rantai distribusi dari pemilik barang hingga pelanggan akhir. Di saat yang sama, arus peti kemas 2025 naik sekitar 5% menjadi 19,8 juta TEUs, sehingga integrasi data antar pihak menjadi kunci agar lonjakan kargo 2027 tidak tertahan di pelabuhan.",
+  "summaryHtml": "<ul><li>Direktur Pengembangan Usaha Pelindo, Prasetyo, menyampaikan bahwa Pelindo menyiapkan ADHARA untuk mengintegrasikan rantai pasok logistik nasional, dari konsolidator atau pemilik barang, first mile, angkutan, mid mile, hingga last mile. Ia menyebut “ADHARA adalah platform yang dapat mengakomodasi seluruh proses bisnis distribusi logistik.” Platform dikembangkan lebih dulu untuk ekosistem pelabuhan, lalu diperluas ke ekosistem maritim (CNN Indonesia, 26 November 2026).</li><li>Pernyataan itu disampaikan dalam Global Marine Spatial Planning Conference &amp; Expo 2026 di Nusa Dua, Bali. Pelindo, hasil penggabungan empat entitas Pelindo pada Oktober 2021, mengelola lebih dari 122 pelabuhan dan terminal dengan konsep hub and spoke serta pelabuhan berpasangan (CNN Indonesia).</li><li>Menurut Direktur Operasi Pelindo Prasetyadi, arus peti kemas 2025 mencapai 19,8 juta TEUs, naik sekitar 5% dari 18,8 juta TEUs tahun sebelumnya. Jaringan Pelindo mencakup 122 pelabuhan di 32 provinsi (Akurat).</li><li>Digitalisasi diperluas ke operasional terminal, layanan kapal, dan administrasi pelabuhan. Proyek yang disebut antara lain Belawan New Container Terminal, Kuala Tanjung, Terminal Kijing, Makassar New Port, New Priok Container Terminal 2, dan New Priok Eastern Access. Prasetyadi menyebut “peran Pelindo berkembang dari operator pelabuhan menjadi penyedia layanan menyeluruh” (Akurat).</li><li>Dirjen Perdagangan Luar Negeri Kementerian Perdagangan Tommy Andana menyatakan pemerintah memperkuat efisiensi rantai pasok lewat deregulasi, digitalisasi, dan integrasi sistem perdagangan untuk mendukung ekspansi ekspor 2027 (Akurat).</li></ul>",
+  "analysisHtml": "<h3>Dari operator pelabuhan ke pemilik data rantai pasok</h3><p>ADHARA penting bukan karena Pelindo membuat aplikasi baru, tetapi karena cakupannya melampaui pagar pelabuhan. Jika platform ini benar-benar menghubungkan first mile hingga last mile, Pelindo akan memegang data pergerakan barang di luar terminal, wilayah yang selama ini dikuasai forwarder, perusahaan truk, dan penyedia sistem manajemen transportasi. Ini sejalan dengan pernyataan Direktur Operasi bahwa Pelindo bergerak menjadi penyedia layanan menyeluruh. Bagi pemilik barang, peluangnya adalah visibilitas ujung ke ujung. Bagi pelaku logistik swasta, perlu dicermati apakah ADHARA menjadi platform terbuka atau pesaing langsung.</p><h3>Yang belum dijelaskan</h3><p>Sumber-sumber yang ada tidak menyebut jadwal peluncuran, nilai investasi, model bisnis, standar data, maupun cara ADHARA terhubung dengan sistem milik pelaku usaha dan platform pemerintah yang sudah berjalan. CNN Indonesia juga mencatat platform ini masih tahap pengembangan. Tanpa standar antarmuka yang terbuka, platform baru berisiko menambah satu lagi portal yang harus diisi, bukan mengurangi pekerjaan administrasi.</p><h3>Pertumbuhan 5% dan tekanan kapasitas 2027</h3><p>Kenaikan arus peti kemas dari 18,8 juta menjadi 19,8 juta TEUs berarti tambahan sekitar 1 juta TEUs dalam setahun. Pelindo menyatakan menyiapkan kapasitas tambahan agar lonjakan kargo 2027 tidak tertahan di simpul utama, tanpa merinci angka. Penambahan dermaga dan terminal baru memang menambah kapasitas fisik, tetapi waktu tunggu dan bongkar muat juga ditentukan oleh kecepatan pertukaran dokumen dan jadwal antara pelabuhan, kapal, dan angkutan darat. Di sinilah digitalisasi operasional terminal dan layanan kapal kemungkinan memberi dampak lebih cepat dibanding proyek konstruksi.</p><h3>Catatan atas angka dan pernyataan</h3><p>Pernyataan tentang ADHARA dan pernyataan tentang kinerja 2025 datang dari dua direktur berbeda di dua acara berbeda, yaitu konferensi di Bali dan seminar outlook di Jakarta. Target penurunan waktu tunggu dan biaya logistik yang disampaikan masih berupa harapan, belum disertai angka terukur. Pembaca sebaiknya menunggu rincian teknis dan komersial sebelum menyusun rencana integrasi.</p>",
+  "actionHtml": "<h3>Untuk Supply Chain Director dan Operations Head</h3><ol><li>Petakan titik data yang hilang dalam rantai pengiriman Anda (status kapal, jadwal bongkar, posisi truk) untuk menilai manfaat nyata ADHARA saat rinciannya diumumkan.</li><li>Siapkan rencana kapasitas pengiriman 2027 dengan memperhitungkan proyek terminal baru seperti New Priok Container Terminal 2 dan Makassar New Port.</li></ol><h3>Untuk CIO</h3><ol><li>Pastikan sistem TMS, WMS, dan ERP mendukung pertukaran data berbasis API agar siap terhubung ke platform pelabuhan.</li><li>Minta kejelasan soal kepemilikan dan penggunaan data pengiriman sebelum bergabung ke platform pihak ketiga mana pun.</li></ol><h3>Untuk vendor teknologi logistik</h3><ol><li>Jajaki posisi sebagai mitra integrasi ADHARA, misalnya untuk first mile atau last mile, alih-alih bersaing langsung di fungsi yang akan dicakup platform.</li></ol>",
+  "faqHtml": "<h3>Apa itu platform ADHARA Pelindo?</h3><p>Platform digital yang sedang dikembangkan Pelindo untuk mengintegrasikan rantai distribusi logistik, dari pemilik barang, first mile, angkutan, mid mile, hingga last mile. Tahap awal untuk ekosistem pelabuhan, kemudian ekosistem maritim.</p><h3>Berapa arus peti kemas Pelindo pada 2025?</h3><p>19,8 juta TEUs, naik sekitar 5% dari 18,8 juta TEUs pada tahun sebelumnya, menurut Direktur Operasi Pelindo.</p><h3>Berapa pelabuhan yang dikelola Pelindo?</h3><p>Sebanyak 122 pelabuhan di 32 provinsi; CNN Indonesia menyebut lebih dari 122 pelabuhan dan terminal.</p>",
+  "dataFigure": "19,8 juta",
+  "dataLabel": "TEUs arus peti kemas Pelindo pada 2025, naik sekitar 5%",
+  "dataSource": "Pelindo via Akurat, 27 November 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "2024",
+        "value": 18.8,
+        "display": "18,8 jt"
+      },
+      {
+        "label": "2025",
+        "value": 19.8,
+        "display": "19,8 jt"
+      }
+    ]
+  },
+  "audience": [
+    "Supply Chain Director",
+    "Operations Head",
+    "CIO",
+    "Vendor teknologi logistik"
+  ],
+  "tags": [
+    "Pelindo",
+    "ADHARA",
+    "Pelabuhan",
+    "Digitalisasi pelabuhan",
+    "Peti kemas",
+    "Kementerian Perdagangan"
+  ],
+  "sources": [
+    {
+      "name": "CNN Indonesia",
+      "title": "Pelindo Siapkan Platform ADHARA untuk Integrasikan Logistik Nasional",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261126121949-92-1431763/pelindo-siapkan-platform-adhara-untuk-integrasikan-logistik-nasional",
+      "date": "2026-11-26"
+    },
+    {
+      "name": "Akurat",
+      "title": "Pelindo Perkuat 122 Pelabuhan, Bidik Peluang Bisnis Logistik 2027",
+      "url": "https://www.akurat.co/riil/910281/pelindo-perkuat-122-pelabuhan-bidik-peluang-bisnis-logistik-2027",
+      "date": "2026-11-27"
+    },
+    {
+      "name": "BeritaSela",
+      "title": "Pelindo Genjot Digitalisasi 122 Pelabuhan, Bidik Lonjakan Perdagangan 2027",
+      "url": "https://beritasela.id/detail/598788/pelindo-genjot-digitalisasi-122-pelabuhan-bidik-lonjakan-perdagangan-2027",
+      "date": "2026-11-27"
+    }
+  ],
+  "seoTitle": "Platform ADHARA Pelindo dan Digitalisasi 122 Pelabuhan",
+  "seoDescription": "Pelindo siapkan platform logistik ADHARA dari first mile hingga last mile. Arus peti kemas 2025 capai 19,8 juta TEUs. Dampaknya bagi rantai pasok 2027.",
+  "publishAt": "2026-11-30T09:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Pelindo Prepares ADHARA Platform as 2025 Container Throughput Hits 19.8 Million TEUs: Digitalising 122 Ports Ahead of 2027",
+    "dek": "Pelindo is developing ADHARA, a digital platform designed to connect the entire distribution chain from cargo owners to end customers. Meanwhile, container throughput rose about 5% to 19.8 million TEUs in 2025, making data integration between parties key to keeping the 2027 cargo surge from getting stuck at ports.",
+    "summaryHtml": "<ul><li>Pelindo's Director of Business Development, Prasetyo, said Pelindo is preparing ADHARA to integrate the national logistics supply chain, from consolidators or cargo owners through first mile, transport and mid mile to last mile. He described ADHARA as a platform that can accommodate the entire logistics distribution business process. The platform is being developed first for the port ecosystem and will later expand to the maritime ecosystem (CNN Indonesia, 26 November 2026).</li><li>The remarks were made at the Global Marine Spatial Planning Conference &amp; Expo 2026 in Nusa Dua, Bali. Pelindo, formed by merging four Pelindo entities in October 2021, manages more than 122 ports and terminals using hub-and-spoke and paired-port concepts (CNN Indonesia).</li><li>According to Pelindo's Director of Operations, Prasetyadi, container throughput in 2025 reached 19.8 million TEUs, up about 5% from 18.8 million TEUs the year before. Pelindo's network covers 122 ports in 32 provinces (Akurat).</li><li>Digitalisation is being extended to terminal operations, vessel services and port administration. Projects cited include Belawan New Container Terminal, Kuala Tanjung, Kijing Terminal, Makassar New Port, New Priok Container Terminal 2 and New Priok Eastern Access. Prasetyadi said Pelindo's role has grown from port operator to comprehensive service provider (Akurat).</li><li>Tommy Andana, Director General of Foreign Trade at the Ministry of Trade, said the government is strengthening supply chain efficiency through deregulation, digitalisation and trade system integration to support export expansion in 2027 (Akurat).</li></ul>",
+    "analysisHtml": "<h3>From port operator to supply chain data owner</h3><p>ADHARA matters not because Pelindo is building a new app, but because its scope extends beyond the port gate. If the platform truly connects first mile to last mile, Pelindo will hold data on cargo movements outside the terminal, territory so far dominated by forwarders, trucking companies and transport management system providers. This fits the Director of Operations' statement that Pelindo is becoming a comprehensive service provider. For cargo owners, the opportunity is end-to-end visibility. For private logistics players, it is worth watching whether ADHARA becomes an open platform or a direct competitor.</p><h3>What has not been explained</h3><p>The available sources do not mention a launch schedule, investment value, business model, data standards, or how ADHARA will connect with businesses' own systems and existing government platforms. CNN Indonesia also notes the platform is still in development. Without open interface standards, a new platform risks adding yet another portal to fill in rather than reducing administrative work.</p><h3>5% growth and 2027 capacity pressure</h3><p>The rise in container throughput from 18.8 million to 19.8 million TEUs means about 1 million additional TEUs in a year. Pelindo says it is preparing additional capacity so the 2027 cargo surge does not get stuck at key hubs, without giving figures. New berths and terminals do add physical capacity, but waiting and handling times are also determined by the speed of document exchange and scheduling between ports, vessels and land transport. This is where digitalisation of terminal operations and vessel services is likely to have a faster impact than construction projects.</p><h3>A note on the figures and statements</h3><p>The statements on ADHARA and on 2025 performance came from two different directors at two different events: a conference in Bali and an outlook seminar in Jakarta. The stated aims of cutting waiting times and logistics costs are still expectations, not accompanied by measurable figures. Readers should wait for technical and commercial details before drawing up integration plans.</p>",
+    "actionHtml": "<h3>For Supply Chain Directors and Operations Heads</h3><ol><li>Map the missing data points in your shipping chain (vessel status, unloading schedules, truck positions) to assess ADHARA's real benefit when details are announced.</li><li>Prepare 2027 shipping capacity plans that factor in new terminal projects such as New Priok Container Terminal 2 and Makassar New Port.</li></ol><h3>For CIOs</h3><ol><li>Ensure TMS, WMS and ERP systems support API-based data exchange so they are ready to connect to port platforms.</li><li>Seek clarity on ownership and use of shipment data before joining any third-party platform.</li></ol><h3>For logistics technology vendors</h3><ol><li>Explore positioning as an ADHARA integration partner, for example in first mile or last mile, rather than competing head-on in functions the platform will cover.</li></ol>",
+    "faqHtml": "<h3>What is Pelindo's ADHARA platform?</h3><p>A digital platform Pelindo is developing to integrate the logistics distribution chain, from cargo owners, first mile, transport and mid mile to last mile. The first stage covers the port ecosystem, followed by the maritime ecosystem.</p><h3>What was Pelindo's container throughput in 2025?</h3><p>19.8 million TEUs, up about 5% from 18.8 million TEUs the year before, according to Pelindo's Director of Operations.</p><h3>How many ports does Pelindo manage?</h3><p>122 ports in 32 provinces; CNN Indonesia cites more than 122 ports and terminals.</p>",
+    "dataFigure": "19.8 million",
+    "dataLabel": "TEUs of Pelindo container throughput in 2025, up about 5%",
+    "dataSource": "Pelindo via Akurat, 27 November 2026",
+    "chart": {
+      "bars": [
+        {
+          "label": "2024",
+          "value": 18.8,
+          "display": "18.8M"
+        },
+        {
+          "label": "2025",
+          "value": 19.8,
+          "display": "19.8M"
+        }
+      ]
+    },
+    "seoTitle": "Pelindo's ADHARA Platform and Digitalising 122 Ports",
+    "seoDescription": "Pelindo prepares the ADHARA logistics platform from first mile to last mile. 2025 container throughput hit 19.8 million TEUs. What it means for 2027.",
+    "audience": [
+      "Supply Chain Director",
+      "Operations Head",
+      "CIO",
+      "Logistics tech vendors"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pelindo-siapkan-platform-adhara-digitalisasi-122-pelabuhan-19-8-juta-teus-en.png"
+  },
+  "ja": {
+    "title": "Pelindo、物流基盤「ADHARA」を準備　2025年のコンテナ取扱量は1980万TEU、122港のデジタル化進める",
+    "dek": "インドネシア港湾公社Pelindoは、荷主から最終顧客まで流通網全体をつなぐデジタル基盤「ADHARA」を開発している。2025年のコンテナ取扱量は約5%増の1980万TEUとなり、2027年の貨物急増を港で滞らせないためには関係者間のデータ連携が鍵となる。",
+    "summaryHtml": "<ul><li>Pelindoのプラセティヨ事業開発担当取締役は、混載業者・荷主からファーストマイル、輸送、ミドルマイル、ラストマイルまで国内物流のサプライチェーンを統合するADHARAを準備していると述べた。同氏はADHARAを物流流通の全業務プロセスに対応できる基盤と説明した。まず港湾エコシステム向けに開発し、その後海事エコシステムへ拡大する（CNN Indonesia、2026年11月26日）。</li><li>発言はバリ島ヌサドゥアで開かれた「Global Marine Spatial Planning Conference &amp; Expo 2026」でのもの。2021年10月に4つのPelindoを統合して発足した同社は、ハブ・アンド・スポークと「ペア港湾」の考え方の下、122を超える港湾・ターミナルを運営している（CNN Indonesia）。</li><li>Pelindoのプラセティヤディ業務担当取締役によると、2025年のコンテナ取扱量は1980万TEUで、前年の1880万TEUから約5%増えた。同社の港湾網は32州の122港に及ぶ（Akurat）。</li><li>デジタル化はターミナル運営、船舶サービス、港湾管理業務に拡大している。主な事業としてBelawan New Container Terminal、Kuala Tanjung、Kijingターミナル、Makassar New Port、New Priok Container Terminal 2、New Priok Eastern Accessが挙げられた。プラセティヤディ氏は、Pelindoの役割は港湾運営者から総合サービス提供者へと広がったと述べた（Akurat）。</li><li>商業省のトミー・アンダナ外国貿易総局長は、2027年の輸出拡大を支えるため、規制緩和、デジタル化、貿易システムの統合でサプライチェーンの効率化を進めていると述べた（Akurat）。</li></ul>",
+    "analysisHtml": "<h3>港湾運営者からサプライチェーンのデータ保有者へ</h3><p>ADHARAが重要なのは、Pelindoが新しいアプリを作るからではなく、その対象が港の外にまで及ぶからだ。ファーストマイルからラストマイルまで本当につながれば、Pelindoはこれまでフォワーダー、トラック事業者、輸送管理システム事業者が握ってきたターミナル外の貨物移動データを持つことになる。総合サービス提供者になるという業務担当取締役の発言とも一致する。荷主にとってはエンドツーエンドの可視化が期待できる。民間物流事業者にとっては、ADHARAが開かれた基盤になるのか、直接の競合になるのかが注視点だ。</p><h3>説明されていない点</h3><p>入手できた報道は、提供開始時期、投資額、ビジネスモデル、データ標準、民間企業のシステムや既存の政府プラットフォームとの接続方法に触れていない。CNN Indonesiaも、基盤はまだ開発段階にあると伝えている。開かれたインターフェース標準がなければ、新基盤は事務作業を減らすどころか、入力すべきポータルを1つ増やすだけになりかねない。</p><h3>5%成長と2027年の能力圧力</h3><p>コンテナ取扱量が1880万TEUから1980万TEUに増えたことは、1年で約100万TEUの上積みを意味する。Pelindoは2027年の貨物急増が主要拠点で滞らないよう追加能力を準備しているとするが、数値は示していない。岸壁やターミナルの新設は物理的な能力を高めるが、待ち時間や荷役時間は、港・船・陸上輸送の間の書類交換や日程調整の速さにも左右される。ターミナル運営と船舶サービスのデジタル化は、建設事業より早く効果を生む可能性がある。</p><h3>数値と発言に関する注記</h3><p>ADHARAに関する発言と2025年実績に関する発言は、バリの会議とジャカルタの見通しセミナーという別々の場で、別々の取締役が行ったものだ。待ち時間や物流コストの削減も期待として語られており、測定可能な数値は示されていない。統合計画を立てる前に、技術面・商業面の詳細を待つのが賢明だ。</p>",
+    "actionHtml": "<h3>サプライチェーン・オペレーション責任者へ</h3><ol><li>自社の配送網で欠けているデータ（船舶の状況、荷役予定、トラックの位置）を洗い出し、詳細発表時にADHARAの実際の効果を評価できるようにする。</li><li>New Priok Container Terminal 2やMakassar New Portなど新ターミナル事業を織り込んで、2027年の輸送能力計画を準備する。</li></ol><h3>CIOへ</h3><ol><li>TMS、WMS、ERPがAPIによるデータ交換に対応し、港湾プラットフォームと接続できる状態にあるか確認する。</li><li>第三者のプラットフォームに参加する前に、出荷データの所有権と利用範囲を明確にする。</li></ol><h3>物流テックベンダーへ</h3><ol><li>基盤が担う機能で正面から競うのではなく、ファーストマイルやラストマイルなどでADHARAの連携パートナーとなる道を探る。</li></ol>",
+    "faqHtml": "<h3>PelindoのADHARAとは？</h3><p>荷主、ファーストマイル、輸送、ミドルマイルからラストマイルまで物流流通網を統合するため、Pelindoが開発中のデジタル基盤だ。第1段階は港湾エコシステム、その後海事エコシステムに広げる。</p><h3>2025年のPelindoのコンテナ取扱量は？</h3><p>業務担当取締役によると1980万TEUで、前年の1880万TEUから約5%増えた。</p><h3>Pelindoが運営する港湾の数は？</h3><p>32州の122港。CNN Indonesiaは122を超える港湾・ターミナルとしている。</p>",
+    "dataFigure": "1980万TEU",
+    "dataLabel": "2025年のPelindoのコンテナ取扱量（約5%増）",
+    "dataSource": "Pelindo（Akurat）、2026年11月27日",
+    "chart": {
+      "bars": [
+        {
+          "label": "2024年",
+          "value": 18.8,
+          "display": "1880万"
+        },
+        {
+          "label": "2025年",
+          "value": 19.8,
+          "display": "1980万"
+        }
+      ]
+    },
+    "seoTitle": "Pelindo、物流基盤ADHARAと122港のデジタル化",
+    "seoDescription": "Pelindoがファーストマイルからラストマイルまでをつなぐ物流基盤ADHARAを準備。2025年のコンテナ取扱量は1980万TEU。2027年に向けた影響を解説。",
+    "audience": [
+      "サプライチェーン責任者",
+      "オペレーション責任者",
+      "CIO",
+      "物流テックベンダー"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pelindo-siapkan-platform-adhara-digitalisasi-122-pelabuhan-19-8-juta-teus-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pelindo-siapkan-platform-adhara-digitalisasi-122-pelabuhan-19-8-juta-teus.png"
+}

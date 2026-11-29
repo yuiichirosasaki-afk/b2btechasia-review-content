@@ -1,0 +1,89 @@
+{
+  "slug": "alibaba-cloud-gandeng-cbn-vidio-cik-inferensi-ai-lokal-jakarta",
+  "title": "Alibaba Cloud Gandeng CBN, Vidio, dan CIK: Inferensi AI di Region Jakarta, Tagihan Rupiah, Target Efisiensi 30–50%",
+  "category": "Cloud & IT Infrastructure",
+  "articleType": "analisis",
+  "dek": "Alibaba Cloud mengumumkan kemitraan dengan penyedia internet CBN, platform streaming Vidio milik EMTEK, dan perusahaan kopi PT Cerita Inovasi Kopi Indonesia. Pola yang muncul: AI dijual lewat mitra lokal, diproses di pusat data Jakarta, dan dipasang di atas sistem yang sudah ada, bukan menggantinya.",
+  "summaryHtml": "<ul><li>Dalam Qwen Conference Indonesia, Alibaba Cloud mengumumkan kemitraan dengan CBN, Vidio (EMTEK Group), dan PT Cerita Inovasi Kopi Indonesia (CIK). Alibaba Cloud juga memperkenalkan Qwen4-Max dengan 2,4 triliun parameter dan konteks hingga satu juta token, platform video AI WonderClip, serta solusi keamanan berbasis agen AI: Agentic SOC, Agentic EDR, dan Agentic BAS (SWA; Antara).</li><li>CBN, yang disebut memiliki lebih dari 9.000 pelanggan korporat dan 750.000 pelanggan ritel, berencana meluncurkan GanaToken, gerbang akses ke berbagai model AI, dan KoderU, pekerja digital AI untuk fungsi SDM, keuangan, pengadaan, hukum, dan pemasaran. Layanan ini menawarkan pemrosesan inferensi lokal dan penagihan dalam rupiah, dengan sasaran sektor perbankan, telekomunikasi, manufaktur, dan UMKM (Antara).</li><li>EMTEK menargetkan porsi serial dan film yang diproduksi dengan AI lebih besar pada 2027 dan memakai model video WAN 3.0. Menurut Alibaba Cloud, WAN 3.0 menekan biaya produksi video 720p/1080p sebesar 57–65% dan pekerjaan revisi kreatif 20–40%. Vidio berencana mengomersialkan VidioGen (Antara; SWA).</li><li>CIK memakai platform agen AI QwenWork untuk materi promosi dan draf laporan operasional otomatis dari data ERP yang ada, dengan target efisiensi 30–50%. Menurut SWA, CIK tidak perlu mengganti ERP; aksesnya hanya baca (read-only) di lingkungan privat terenkripsi di pusat data Alibaba Cloud Jakarta.</li><li>Managing Director Indonesia Alibaba Cloud Intelligence Vony Tjiu mengatakan, “Kami melihat semakin banyak organisasi di Indonesia mulai mengadopsi teknologi AI” (SWA). Alibaba Cloud mengoperasikan pusat data pertamanya di Indonesia sejak Maret 2018 (Antara).</li></ul>",
+  "analysisHtml": "<h3>Penyedia internet berubah menjadi distributor AI</h3><p>Langkah CBN menunjukkan arah baru bagi penyedia konektivitas: bukan hanya menjual bandwidth, tetapi juga akses model AI yang ditagih dalam rupiah dan diproses di dalam negeri. Bagi perusahaan, model ini menghapus dua hambatan praktis, yaitu pembayaran dalam valuta asing ke penyedia global dan ketidakpastian lokasi data. Dengan basis lebih dari 9.000 pelanggan korporat, CBN punya jalur distribusi yang sudah ada. Namun belum ada informasi harga, kapasitas, atau jadwal peluncuran GanaToken dan KoderU, sehingga daya saingnya belum bisa dinilai.</p><h3>AI dipasang di atas ERP, bukan menggantikannya</h3><p>Kasus CIK patut dicermati oleh CIO. AI membaca data ERP dengan akses hanya baca untuk menyusun laporan dan konten, tanpa proyek migrasi sistem. Pendekatan ini jauh lebih murah dan cepat dibanding modernisasi ERP penuh, dan risikonya lebih kecil karena AI tidak menulis ke sistem inti. Meski begitu, akses baca tetap berarti data operasional dan mungkin data pribadi mengalir ke lingkungan cloud, sehingga perjanjian pemrosesan data dan kontrol akses tetap diperlukan.</p><h3>Angka efisiensi masih target dan klaim vendor</h3><p>Efisiensi 30–50% untuk CIK adalah target, bukan hasil terukur. Penurunan biaya produksi video 57–65% dan revisi 20–40% untuk WAN 3.0 disebut berasal dari Alibaba Cloud. Kedua sumber juga tidak menyebut nilai kontrak. Pembaca sebaiknya memperlakukan angka-angka ini sebagai titik awal negosiasi dan uji coba, bukan patokan anggaran.</p><h3>Persaingan pada lapisan agregator model</h3><p>Fitur Smart Fusion, yang memilih di antara banyak model AI lewat satu API, dan Smart Studio, yang memungkinkan perusahaan membangun layanan model-as-a-service sendiri lengkap dengan penagihan, menunjukkan bahwa persaingan bergeser dari model tunggal ke platform pengelola banyak model. Kemungkinan dampaknya, perusahaan Indonesia akan lebih sering membeli AI lewat perantara lokal seperti penyedia internet atau integrator. Perlu dicermati bagaimana kontrol biaya, audit pemakaian, dan tanggung jawab atas keluaran AI dibagi antara penyedia cloud, mitra lokal, dan pengguna.</p>",
+  "actionHtml": "<h3>Untuk CIO dan CTO</h3><ol><li>Inventarisasi kebutuhan AI yang bisa dipenuhi dengan akses hanya baca ke ERP dan sistem inti, sebelum mempertimbangkan migrasi besar.</li><li>Minta kejelasan tertulis soal lokasi pemrosesan, enkripsi, dan retensi data dari setiap penyedia inferensi AI lokal.</li><li>Bandingkan biaya token dalam rupiah dari beberapa agregator, termasuk batas anggaran dan audit pemakaian per unit kerja.</li></ol><h3>Untuk CISO</h3><ol><li>Evaluasi solusi keamanan berbasis agen AI (SOC, EDR, simulasi serangan) lewat uji coba terbatas dengan metrik deteksi yang jelas, bukan klaim pemasaran.</li></ol><h3>Untuk vendor dan integrator TI</h3><ol><li>Kembangkan paket implementasi AI di atas ERP yang sudah terpasang di pelanggan, karena pola ini menurunkan hambatan adopsi.</li></ol>",
+  "faqHtml": "<h3>Apa saja kemitraan Alibaba Cloud di Indonesia yang diumumkan?</h3><p>Kemitraan dengan CBN (GanaToken dan KoderU), Vidio milik EMTEK (model video WAN 3.0 dan VidioGen), serta PT Cerita Inovasi Kopi Indonesia (QwenWork untuk konten dan laporan dari data ERP).</p><h3>Apakah data diproses di Indonesia?</h3><p>Menurut kedua sumber, pemrosesan dilakukan di lingkungan privat terenkripsi di region atau pusat data Alibaba Cloud Jakarta, dan CBN menawarkan inferensi lokal dengan tagihan rupiah.</p><h3>Apakah perlu mengganti ERP untuk memakai agen AI?</h3><p>Dalam kasus CIK tidak. Agen AI mengakses data ERP secara hanya baca untuk membuat draf laporan dan materi promosi.</p>",
+  "dataFigure": "30–50%",
+  "dataLabel": "target peningkatan efisiensi penyusunan laporan dan konten CIK dengan QwenWork",
+  "dataSource": "Alibaba Cloud via Antara dan SWA, 26–27 November 2026",
+  "audience": [
+    "CIO",
+    "CTO",
+    "CISO",
+    "Integrator TI"
+  ],
+  "tags": [
+    "Enterprise Adoption",
+    "Deals",
+    "Alibaba Cloud",
+    "CBN",
+    "Vidio",
+    "EMTEK",
+    "Qwen",
+    "Inferensi AI lokal"
+  ],
+  "sources": [
+    {
+      "name": "Antara",
+      "title": "Alibaba Cloud gandeng tiga perusahaan Indonesia untuk perluas AI",
+      "url": "https://www.antaranews.com/berita/5882699/alibaba-cloud-gandeng-tiga-perusahaan-indonesia-untuk-perluas-ai",
+      "date": "2026-11-27"
+    },
+    {
+      "name": "SWA",
+      "title": "Alibaba Cloud Perluas Adopsi AI di Indonesia, Gandeng CBN, CIK, dan Vidio",
+      "url": "https://swa.co.id/read/480087/alibaba-cloud-perluas-adopsi-ai-di-indonesia-gandeng-cbn-cik-dan-vidio",
+      "date": "2026-11-26"
+    }
+  ],
+  "seoTitle": "Alibaba Cloud Gandeng CBN dan Vidio: AI Lokal Tagihan Rupiah",
+  "seoDescription": "Alibaba Cloud gandeng CBN, Vidio, dan CIK. Inferensi AI di region Jakarta, tagihan rupiah, agen AI di atas ERP dengan target efisiensi 30–50%.",
+  "publishAt": "2026-11-30T07:30:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Alibaba Cloud Partners CBN, Vidio and CIK: AI Inference in Jakarta Region, Rupiah Billing, 30–50% Efficiency Target",
+    "dek": "Alibaba Cloud announced partnerships with internet provider CBN, EMTEK's streaming platform Vidio and coffee company PT Cerita Inovasi Kopi Indonesia. The emerging pattern: AI sold through local partners, processed in Jakarta data centres and layered on top of existing systems rather than replacing them.",
+    "summaryHtml": "<ul><li>At the Qwen Conference Indonesia, Alibaba Cloud announced partnerships with CBN, Vidio (EMTEK Group) and PT Cerita Inovasi Kopi Indonesia (CIK). It also introduced Qwen4-Max with 2.4 trillion parameters and a context of up to one million tokens, the AI video platform WonderClip, and AI-agent security solutions: Agentic SOC, Agentic EDR and Agentic BAS (SWA; Antara).</li><li>CBN, described as having more than 9,000 corporate and 750,000 retail customers, plans to launch GanaToken, a gateway to multiple AI models, and KoderU, AI digital workers for HR, finance, procurement, legal and marketing. The services offer local inference processing and billing in rupiah, targeting banking, telecoms, manufacturing and SMEs (Antara).</li><li>EMTEK aims for a larger share of AI-produced series and films by 2027 and uses the WAN 3.0 video model. According to Alibaba Cloud, WAN 3.0 cuts 720p/1080p video production costs by 57–65% and creative revision work by 20–40%. Vidio plans to commercialise VidioGen (Antara; SWA).</li><li>CIK uses the QwenWork AI agent platform for promotional material and automated draft operational reports from its existing ERP data, targeting a 30–50% efficiency gain. According to SWA, CIK does not need to replace its ERP; access is read-only in a private encrypted environment in Alibaba Cloud's Jakarta data centre.</li><li>Vony Tjiu, Managing Director Indonesia of Alibaba Cloud Intelligence, said the company sees more and more organisations in Indonesia starting to adopt AI technology (SWA). Alibaba Cloud has operated its first data centre in Indonesia since March 2018 (Antara).</li></ul>",
+    "analysisHtml": "<h3>Internet providers turn into AI distributors</h3><p>CBN's move points to a new direction for connectivity providers: selling not just bandwidth but access to AI models billed in rupiah and processed domestically. For companies, this removes two practical barriers: paying global providers in foreign currency and uncertainty over data location. With more than 9,000 corporate customers, CBN has an existing distribution channel. However, there is no information yet on pricing, capacity or launch dates for GanaToken and KoderU, so their competitiveness cannot yet be judged.</p><h3>AI layered on ERP, not replacing it</h3><p>The CIK case deserves CIOs' attention. AI reads ERP data with read-only access to compile reports and content, without a system migration project. This approach is far cheaper and faster than a full ERP modernisation, and the risk is lower because the AI does not write to the core system. Even so, read access still means operational and possibly personal data flows into a cloud environment, so data processing agreements and access controls remain necessary.</p><h3>Efficiency figures are still targets and vendor claims</h3><p>The 30–50% efficiency for CIK is a target, not a measured result. The 57–65% cut in video production costs and 20–40% in revisions for WAN 3.0 are attributed to Alibaba Cloud. Neither source mentions contract values. Readers should treat these numbers as a starting point for negotiation and pilots, not a budget benchmark.</p><h3>Competition at the model aggregator layer</h3><p>Smart Fusion, which selects among many AI models through a single API, and Smart Studio, which lets companies build their own model-as-a-service offerings complete with billing, show that competition is shifting from single models to platforms that manage many models. A likely consequence is that Indonesian companies will more often buy AI through local intermediaries such as internet providers or integrators. It is worth watching how cost control, usage auditing and responsibility for AI output are divided between the cloud provider, local partner and user.</p>",
+    "actionHtml": "<h3>For CIOs and CTOs</h3><ol><li>Inventory AI needs that can be met with read-only access to ERP and core systems before considering a major migration.</li><li>Ask every local AI inference provider for written clarity on processing location, encryption and data retention.</li><li>Compare rupiah token costs from several aggregators, including budget limits and usage audits per business unit.</li></ol><h3>For CISOs</h3><ol><li>Evaluate AI-agent security solutions (SOC, EDR, attack simulation) through limited pilots with clear detection metrics, not marketing claims.</li></ol><h3>For IT vendors and integrators</h3><ol><li>Develop AI implementation packages on top of ERP already installed at customers, as this pattern lowers adoption barriers.</li></ol>",
+    "faqHtml": "<h3>Which Alibaba Cloud partnerships in Indonesia were announced?</h3><p>Partnerships with CBN (GanaToken and KoderU), EMTEK's Vidio (the WAN 3.0 video model and VidioGen) and PT Cerita Inovasi Kopi Indonesia (QwenWork for content and reports from ERP data).</p><h3>Is the data processed in Indonesia?</h3><p>According to both sources, processing takes place in a private encrypted environment in Alibaba Cloud's Jakarta region or data centre, and CBN offers local inference with rupiah billing.</p><h3>Do companies need to replace their ERP to use AI agents?</h3><p>In CIK's case, no. The AI agent accesses ERP data read-only to draft reports and promotional material.</p>",
+    "dataFigure": "30–50%",
+    "dataLabel": "CIK's target efficiency gain in report and content preparation with QwenWork",
+    "dataSource": "Alibaba Cloud via Antara and SWA, 26–27 November 2026",
+    "seoTitle": "Alibaba Cloud Partners CBN, Vidio: Local AI, Rupiah Billing",
+    "seoDescription": "Alibaba Cloud partners CBN, Vidio and CIK. AI inference in the Jakarta region, rupiah billing, AI agents on top of ERP with a 30–50% efficiency target.",
+    "audience": [
+      "CIO",
+      "CTO",
+      "CISO",
+      "IT integrators"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/alibaba-cloud-gandeng-cbn-vidio-cik-inferensi-ai-lokal-jakarta-en.png"
+  },
+  "ja": {
+    "title": "Alibaba Cloud、CBN・Vidio・CIKと提携　ジャカルタでAI推論、ルピア建て課金、効率30〜50%向上目標",
+    "dek": "Alibaba Cloudは、インターネット接続事業者CBN、EMTEK傘下の動画配信Vidio、コーヒー企業PT Cerita Inovasi Kopi Indonesiaとの提携を発表した。現地パートナー経由でAIを販売し、ジャカルタのデータセンターで処理し、既存システムを置き換えずにその上に載せるという構図が見えてきた。",
+    "summaryHtml": "<ul><li>Alibaba Cloudは「Qwen Conference Indonesia」で、CBN、Vidio（EMTEK Group）、PT Cerita Inovasi Kopi Indonesia（CIK）との提携を発表した。パラメーター数2.4兆、最大100万トークンの文脈に対応するQwen4-Max、AI動画プラットフォームWonderClip、AIエージェント型セキュリティ製品（Agentic SOC、Agentic EDR、Agentic BAS）も披露した（SWA、Antara）。</li><li>法人顧客9000社超、個人顧客75万件超を抱えるとされるCBNは、複数のAIモデルへの共通窓口GanaTokenと、人事・財務・調達・法務・マーケティング向けAIデジタルワーカーKoderUを投入する計画だ。国内での推論処理とルピア建て課金を提供し、銀行、通信、製造、中小企業を主な対象とする（Antara）。</li><li>EMTEKは2027年までにAIで制作するドラマ・映画の比率を高める目標を掲げ、動画生成モデルWAN 3.0を採用した。Alibaba Cloudによると、WAN 3.0は720p/1080p動画の制作費を57〜65%、修正作業を20〜40%削減する。VidioはVidioGenの商用化を計画している（Antara、SWA）。</li><li>CIKはAIエージェント基盤QwenWorkを、販促素材の作成と既存ERPデータからの業務報告書の自動下書きに活用し、30〜50%の効率化を目指す。SWAによると、CIKはERPを置き換える必要がなく、アクセスはAlibaba Cloudジャカルタ・データセンター内の暗号化された専用環境での読み取り専用だ。</li><li>Alibaba Cloud Intelligenceインドネシア担当マネージングディレクターのVony Tjiu氏は、AIを導入するインドネシアの組織が増えていると述べた（SWA）。同社は2018年3月からインドネシアで初のデータセンターを運営している（Antara）。</li></ul>",
+    "analysisHtml": "<h3>接続事業者がAIの販売代理店に</h3><p>CBNの動きは、接続事業者が帯域だけでなく、ルピア建てで課金し国内で処理するAIモデルへのアクセスを売る方向へ転じつつあることを示す。企業にとっては、海外事業者への外貨払いとデータ所在地の不透明さという2つの実務上の障壁が取り除かれる。CBNには法人顧客9000社超という既存の販路がある。ただしGanaTokenとKoderUの価格、処理能力、提供開始時期はまだ明らかでなく、競争力を評価できる段階にはない。</p><h3>ERPを置き換えず、その上にAIを載せる</h3><p>CIOが注目すべきはCIKの事例だ。AIは読み取り専用でERPデータにアクセスし、システム移行なしに報告書やコンテンツを作成する。ERPの全面刷新よりはるかに安く速く、AIが基幹システムに書き込まないためリスクも小さい。それでも読み取りアクセスである以上、業務データや場合によっては個人データがクラウド環境に流れるため、データ処理契約とアクセス管理は欠かせない。</p><h3>効率化の数値は目標とベンダーの主張にとどまる</h3><p>CIKの30〜50%の効率化は目標であり、実測値ではない。WAN 3.0による動画制作費57〜65%減、修正作業20〜40%減はAlibaba Cloudの説明とされる。両報道とも契約金額には触れていない。これらの数値は予算の目安ではなく、交渉と試験導入の出発点として扱うべきだ。</p><h3>競争はモデル集約の層へ</h3><p>1つのAPIで多数のAIモデルから選択するSmart Fusionや、課金機能を含めて自社のモデル提供サービスを構築できるSmart Studioは、競争の軸が単一モデルから多数のモデルを管理する基盤へ移っていることを示す。インドネシア企業がAIを接続事業者やシステムインテグレーターなど現地の仲介者経由で調達する場面が増える可能性がある。コスト管理、利用監査、AI出力の責任をクラウド事業者、現地パートナー、利用企業の間でどう分担するかが注視される。</p>",
+    "actionHtml": "<h3>CIO・CTOへ</h3><ol><li>大規模な移行を検討する前に、ERPや基幹システムへの読み取り専用アクセスで満たせるAI需要を棚卸しする。</li><li>国内のAI推論事業者すべてに、処理場所、暗号化、データ保持期間を書面で明確にするよう求める。</li><li>複数の集約事業者のルピア建てトークン料金を、部門ごとの予算上限や利用監査を含めて比較する。</li></ol><h3>CISOへ</h3><ol><li>AIエージェント型セキュリティ製品（SOC、EDR、攻撃シミュレーション）は、宣伝文句ではなく明確な検知指標を設けた限定的な試験導入で評価する。</li></ol><h3>ITベンダー・インテグレーターへ</h3><ol><li>顧客が導入済みのERPの上で動くAI導入パッケージを開発する。この方式は導入の障壁を下げる。</li></ol>",
+    "faqHtml": "<h3>Alibaba Cloudが発表したインドネシアでの提携は？</h3><p>CBN（GanaTokenとKoderU）、EMTEK傘下のVidio（動画モデルWAN 3.0とVidioGen）、PT Cerita Inovasi Kopi Indonesia（ERPデータを用いたコンテンツ・報告書作成のQwenWork）との提携だ。</p><h3>データはインドネシア国内で処理されるのか？</h3><p>両報道によると、処理はAlibaba Cloudジャカルタ・リージョン（データセンター）内の暗号化された専用環境で行われ、CBNはルピア建て課金の国内推論を提供する。</p><h3>AIエージェントの利用にERPの入れ替えは必要か？</h3><p>CIKの場合は不要だ。AIエージェントは読み取り専用でERPデータにアクセスし、報告書や販促素材の下書きを作成する。</p>",
+    "dataFigure": "30〜50%",
+    "dataLabel": "QwenWork導入によるCIKの報告書・コンテンツ作成の効率化目標",
+    "dataSource": "Alibaba Cloud（Antara、SWA）、2026年11月26〜27日",
+    "seoTitle": "Alibaba Cloud、CBN・Vidioと提携　国内AI推論",
+    "seoDescription": "Alibaba CloudがCBN、Vidio、CIKと提携。ジャカルタでのAI推論、ルピア建て課金、ERP上で動くAIエージェントで効率30〜50%向上を目指す。",
+    "audience": [
+      "CIO",
+      "CTO",
+      "CISO",
+      "ITインテグレーター"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/alibaba-cloud-gandeng-cbn-vidio-cik-inferensi-ai-lokal-jakarta-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/alibaba-cloud-gandeng-cbn-vidio-cik-inferensi-ai-lokal-jakarta.png"
+}
