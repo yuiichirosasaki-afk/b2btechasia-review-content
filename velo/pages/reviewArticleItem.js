@@ -27,21 +27,21 @@ const TXT = {
     summary: 'RINGKASAN BERITA', summaryNote: 'Disusun dari laporan media. Kutipan langsung ditandai dan sumber dicantumkan.',
     behind: 'DI BALIK BERITA', explainer: 'PENJELASAN', action: 'APA ARTINYA BAGI ANDA', faq: 'PERTANYAAN YANG SERING DIAJUKAN', sources: 'SUMBER',
     rights: 'Kutipan digunakan secara terbatas dengan menyebut sumber. Hak cipta kutipan tetap milik media masing-masing. Analisis adalah pandangan redaksi VRI B2B Tech Asia Review.',
-    moreIn: (c) => 'Lainnya di ' + c, related: 'Berita Terkait', author: 'Redaksi VRI B2B Tech Asia Review',
+    moreIn: (c) => 'Lainnya di ' + c, related: 'Berita Terkait', author: 'Redaksi VRI B2B Tech Asia Review', newest: 'BERITA TERBARU',
   },
   en: {
     news: 'News', byline: 'VRI B2B Tech Asia Review editors', minRead: 'min read', graphic: 'Graphic: VRI B2B Tech Asia Review. Data:',
     summary: 'NEWS IN BRIEF', summaryNote: 'Compiled from media reports. Direct quotes are marked and sources are listed.',
     behind: 'BEHIND THE NEWS', explainer: 'EXPLAINER', action: 'WHAT IT MEANS FOR YOU', faq: 'FREQUENTLY ASKED QUESTIONS', sources: 'SOURCES',
     rights: 'Quotations are used sparingly and credited to their source. Copyright in quoted material remains with each publisher. Analysis reflects the view of the VRI B2B Tech Asia Review editors.',
-    moreIn: (c) => 'More in ' + c, related: 'Related', author: 'VRI B2B Tech Asia Review editors',
+    moreIn: (c) => 'More in ' + c, related: 'Related', author: 'VRI B2B Tech Asia Review editors', newest: 'LATEST NEWS',
   },
   ja: {
     news: 'ニュース', byline: 'VRI B2B Tech Asia Review 編集部', minRead: '分で読めます', graphic: '図表：VRI B2B Tech Asia Review　データ：',
     summary: 'ニュースの要点', summaryNote: '報道をもとに編集部が要約。直接の引用は明示し、出典を記載しています。',
     behind: 'ニュースの背景', explainer: '解説', action: 'あなたにとっての意味', faq: 'よくある質問', sources: '出典',
     rights: '引用は必要な範囲にとどめ、出典を明記しています。引用部分の著作権は各媒体に帰属します。分析はVRI B2B Tech Asia Review編集部の見解です。',
-    moreIn: (c) => c + 'の記事', related: '関連記事', author: 'VRI B2B Tech Asia Review 編集部',
+    moreIn: (c) => c + 'の記事', related: '関連記事', author: 'VRI B2B Tech Asia Review 編集部', newest: '最新記事',
   },
 };
 const SITE = 'https://www.b2btechasia.com';
@@ -155,6 +155,13 @@ $w.onReady(async function () {
   const latest = related.length ? related : (sameHub.length ? sameHub : await wixData.query('ReviewArticles')
     .ne('slug', item.slug).le('publishAt', new Date()).descending('publishAt').limit(3).find().then((r) => r.items).catch(() => []));
 
+  // Latest articles not already in the related block: plain links in the server-rendered body,
+  // so crawlers reach new articles from every article page without running the custom element.
+  const shown = new Set(latest.map((r) => r.slug));
+  const newest = await wixData.query('ReviewArticles')
+    .ne('slug', item.slug).le('publishAt', new Date()).descending('publishAt').limit(10).find()
+    .then((r) => r.items.filter((x) => !shown.has(x.slug)).slice(0, 5)).catch(() => []);
+
   const chrome = { base, siteBase: isJa ? '' : base, lang: isJa ? 'ja' : (isEn ? 'en' : 'id'), path: '/review/' + item.slug, narrow: true, now: new Date().toISOString(), active: catSlug };
   const top = $w('#customElement1');
   const bottom = $w('#customElement2');
@@ -211,6 +218,11 @@ $w.onReady(async function () {
   b.push(kicker(t.sources));
   b.push(body(item.sourcesHtml, { sans: true, size: S(16, 14) }));
   b.push(`<p style="font-size:13px; line-height:1.6"><span style="${SANS}; color:${SUB}">${t.rights}</span></p>`);
+  if (newest.length) {
+    b.push(gap(24));
+    b.push(kicker(t.newest));
+    newest.map((r) => localize(r, lang)).forEach((r) => b.push(`<p style="font-size:${S(17, 15)}px; line-height:1.55; margin-left:18px; text-indent:-18px"><span style="${SANS}; color:${BODY}">›&nbsp;&nbsp;<a href="${base}/review/${esc(r.slug)}"><span style="color:${NAVY}">${esc(r.title)}</span></a></span></p>`));
+  }
   $w('#text748').html = b.join('');
 
   const description = item.seoDescription || item.dek;
