@@ -1,0 +1,87 @@
+{
+  "slug": "aturan-kemitraan-ojol-kementerian-umkm-uji-publik-permen-desember-2026",
+  "title": "Aturan Kemitraan Ojol Masuk Uji Publik, Permen UMKM Ditargetkan Terbit Desember Sebelum Tenggat 31 Desember 2026",
+  "category": "HR Tech & Workforce Management",
+  "articleType": "analisis",
+  "dek": "Kementerian UMKM akan menguji publik rancangan aturan kemitraan antara pengemudi ojol dan perusahaan aplikasi, turunan Perpres 27/2026, dan menargetkan peraturan menteri terbit pada pekan kedua atau ketiga Desember. Bagi perusahaan yang bergantung pada tenaga kerja mitra, aturan ini akan menjadi rujukan pertama tentang batas hubungan kemitraan di platform digital.",
+  "summaryHtml": "<ul><li>Perpres Nomor 27 Tahun 2026 tentang Pelindungan Ekosistem Transportasi Berbasis Platform Digital, yang disahkan awal Oktober 2026, memiliki tiga aturan turunan yang dibagi ke tiga kementerian (Katadata).</li><li>Kementerian UMKM mengatur kemitraan pengemudi dan aplikator, Komdigi mengatur layanan antar barang dan makanan, dan Kemenhub mengatur tarif angkutan penumpang, termasuk potongan aplikator paling tinggi 8% untuk layanan penumpang (Katadata, Warta Finansial).</li><li>Deputi Bidang Usaha Kecil Kementerian UMKM Temmy Satya Permana mengatakan, “Kami sedang proses, mungkin minggu depan kami akan melakukan uji publik”; peraturan menteri ditargetkan disahkan pada pekan kedua atau ketiga Desember 2026. Seluruh aturan turunan wajib terbit paling lambat 31 Desember 2026.</li><li>Aturan Kementerian UMKM juga akan membuka akses Kredit Usaha Rakyat (KUR) bagi pengemudi. Menteri UMKM Maman Abdurrahman menegaskan, “Jadi tetap melalui penyalur bank,” dan kementerian akan memakai basis data mitra pengemudi dari platform.</li><li>Menurut Wakil Ketua DPR Sufmi Dasco Ahmad, tiga kementerian membentuk forum bersama untuk menyelaraskan aturan; DPR mengingatkan risiko tumpang tindih kewenangan (Katadata, Warta Finansial).</li></ul>",
+  "analysisHtml": "<h3>Kemitraan didefinisikan oleh kementerian UMKM, bukan ketenagakerjaan</h3><p>Pilihan kelembagaan ini penting. Dengan menempatkan aturan kemitraan di Kementerian UMKM, pemerintah memperlakukan pengemudi sebagai pelaku usaha mikro yang bermitra dengan aplikator, bukan sebagai pekerja. Akses KUR lewat bank mempertegas kerangka itu: pengemudi diposisikan sebagai debitur usaha, bukan penerima upah. Bagi direktur HR, ini berarti batas antara mitra dan karyawan akan semakin ditentukan oleh dokumen kemitraan dan praktik operasional, sehingga isi rancangan saat uji publik perlu dibaca baris per baris.</p><h3>Tiga regulator, satu ekosistem: risiko celah dan tumpang tindih</h3><p>Satu perusahaan aplikasi yang melayani penumpang, makanan, dan barang akan tunduk pada tiga aturan dari tiga kementerian yang terbit dalam jendela waktu sempit sebelum 31 Desember. Peringatan DPR soal tumpang tindih menunjukkan bahwa sinkronisasi belum selesai. Perlu dicermati apakah definisi mitra, kewajiban pelaporan, dan mekanisme sengketa di aturan UMKM selaras dengan aturan antar barang dan makanan dari Komdigi dan batas potongan 8% di Kemenhub. Jika tidak, tim kepatuhan aplikator kemungkinan harus mengelola tiga rezim pelaporan berbeda untuk mitra yang sama.</p><h3>Data mitra menjadi aset kebijakan</h3><p>Rencana kementerian memakai basis data mitra pengemudi dari platform menandai pergeseran: data operasional yang selama ini internal akan menjadi masukan kebijakan, setidaknya untuk penyaluran KUR. Sumber belum menjelaskan format, frekuensi, dan dasar hukum berbagi data tersebut, termasuk perlindungan data pribadi pengemudi. Ini titik yang paling mungkin memunculkan beban teknis baru bagi aplikator dan penyedia sistem manajemen armada.</p><h3>Yang belum diketahui</h3><p>Rancangan aturan belum dipublikasikan, sehingga isi pembagian pendapatan, standar perjanjian kemitraan, dan sanksi belum dapat dinilai. Jadwalnya juga ketat: uji publik pada awal Desember dan pengesahan pada pertengahan bulan menyisakan sedikit waktu untuk menampung masukan. Perusahaan yang ingin memengaruhi isi aturan sebaiknya menyiapkan posisi tertulis sebelum uji publik dibuka.</p>",
+  "actionHtml": "<h3>Untuk Direktur HR dan Legal</h3><ol><li>Inventarisasi seluruh hubungan kerja berbasis kemitraan (pengemudi, kurir, tenaga lapangan) dan tandai klausul yang bergantung pada definisi kemitraan.</li><li>Pantau pengumuman uji publik Kementerian UMKM dan siapkan masukan tertulis, terutama soal standar perjanjian dan mekanisme sengketa.</li><li>Siapkan skenario jika aturan menuntut perubahan kontrak kemitraan mulai 2027.</li></ol><h3>Untuk CIO dan tim data aplikator</h3><ol><li>Petakan data mitra yang kemungkinan diminta pemerintah dan dasar pemrosesannya menurut perlindungan data pribadi.</li><li>Rancang mekanisme berbagi data yang bisa diaudit, bukan ekspor manual.</li></ol><h3>Untuk Direktur Operasional pengguna jasa ojol dan kurir</h3><ol><li>Tanyakan kepada mitra platform bagaimana aturan baru akan memengaruhi tarif dan ketersediaan armada pada kuartal I 2027.</li></ol>",
+  "faqHtml": "<h3>Kapan aturan kemitraan ojol terbit?</h3><p>Kementerian UMKM menargetkan peraturan menteri disahkan pada pekan kedua atau ketiga Desember 2026, setelah uji publik. Semua aturan turunan Perpres 27/2026 wajib terbit paling lambat 31 Desember 2026.</p><h3>Kementerian mana yang mengatur apa dalam Perpres ojol?</h3><p>Kementerian UMKM mengatur kemitraan pengemudi dan aplikator, Komdigi mengatur antar barang dan makanan, dan Kemenhub mengatur tarif penumpang termasuk potongan aplikator maksimal 8%.</p><h3>Apakah pengemudi ojol bisa mendapat KUR?</h3><p>Rancangan aturan Kementerian UMKM akan membuka akses KUR bagi pengemudi, dengan penyaluran tetap melalui bank.</p>",
+  "dataFigure": "31 Des",
+  "dataLabel": "batas akhir penerbitan tiga aturan turunan Perpres 27/2026 tentang ojol",
+  "dataSource": "Katadata dan Warta Finansial, 30 November 2026",
+  "audience": [
+    "Direktur HR",
+    "Legal dan Kepatuhan",
+    "Direktur Operasional",
+    "CIO"
+  ],
+  "tags": [
+    "Perpres 27/2026",
+    "Kementerian UMKM",
+    "Ojol",
+    "Pekerja platform",
+    "Kemitraan",
+    "KUR"
+  ],
+  "sources": [
+    {
+      "name": "Katadata",
+      "title": "Aturan Kemitraan Ojol dan Aplikator Segera Terbit, Ini Bocorannya",
+      "url": "https://katadata.co.id/digital/startup/6b0d5ae143c79/aturan-kemitraan-ojol-dan-aplikator-segera-terbit-ini-bocorannya",
+      "date": "2026-11-30"
+    },
+    {
+      "name": "Warta Finansial",
+      "title": "Kementerian UMKM Uji Publik Aturan Kemitraan Ojol Pekan Depan, Permen Ditargetkan Terbit Desember",
+      "url": "https://wartafinansial.com/detail/805806/kementerian-umkm-uji-publik-aturan-kemitraan-ojol-pekan-depan-permen-ditargetkan-terbit-desember",
+      "date": "2026-11-30"
+    }
+  ],
+  "seoTitle": "Aturan Kemitraan Ojol Diuji Publik, Permen Terbit Desember",
+  "seoDescription": "Kementerian UMKM uji publik aturan kemitraan ojol turunan Perpres 27/2026. Permen ditargetkan terbit Desember, tenggat 31 Desember 2026. Dampak bagi HR.",
+  "publishAt": "2026-12-01T06:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Ride-Hailing Partnership Rule Goes to Public Consultation; MSME Ministry Targets December Issuance Ahead of 31 December Deadline",
+    "dek": "The Ministry of MSMEs will hold a public consultation on draft rules governing partnerships between ride-hailing drivers and platform companies, derived from Presidential Regulation 27/2026, and aims to issue a ministerial regulation in the second or third week of December. For companies that rely on partner-based labour, it will be the first reference point on the limits of partnership on digital platforms.",
+    "summaryHtml": "<ul><li>Presidential Regulation (Perpres) No. 27 of 2026 on the Protection of the Digital Platform-Based Transport Ecosystem, enacted in early October 2026, has three implementing rules split across three ministries (Katadata).</li><li>The Ministry of MSMEs regulates driver–platform partnerships, the Ministry of Communication and Digital (Komdigi) regulates goods and food delivery, and the Ministry of Transportation regulates passenger fares, including a platform cut of at most 8% for passenger services (Katadata, Warta Finansial).</li><li>Temmy Satya Permana, Deputy for Small Business at the Ministry of MSMEs, said the ministry is still working on it and may hold the public consultation next week; the ministerial regulation is targeted for approval in the second or third week of December 2026. All implementing rules must be issued by 31 December 2026.</li><li>The Ministry of MSMEs rule will also open access to People's Business Credit (KUR) for drivers. MSME Minister Maman Abdurrahman stressed that disbursement will still go through banks, and ministries will use platforms' driver databases.</li><li>According to House Deputy Speaker Sufmi Dasco Ahmad, the three ministries formed a joint forum to align the rules; the House warned of overlapping authority (Katadata, Warta Finansial).</li></ul>",
+    "analysisHtml": "<h3>Partnership defined by the MSME ministry, not the manpower ministry</h3><p>This institutional choice matters. By placing partnership rules under the Ministry of MSMEs, the government treats drivers as micro-entrepreneurs partnering with platforms, not as employees. KUR access through banks reinforces that framing: drivers are positioned as business borrowers, not wage earners. For HR directors, the line between partner and employee will increasingly be set by partnership documents and operating practice, so the draft should be read line by line during consultation.</p><h3>Three regulators, one ecosystem: risk of gaps and overlap</h3><p>A single platform serving passengers, food and goods will be subject to three rules from three ministries issued in a narrow window before 31 December. The House warning on overlap suggests alignment is not finished. It is worth watching whether the definition of partners, reporting duties and dispute mechanisms in the MSME rule match Komdigi's rules on goods and food delivery and the 8% cap at the Ministry of Transportation. If not, platform compliance teams will likely have to run three reporting regimes for the same partners.</p><h3>Partner data becomes a policy asset</h3><p>The plan to use platforms' driver databases marks a shift: operating data that was internal will become a policy input, at least for KUR disbursement. The sources do not explain the format, frequency or legal basis for that data sharing, including protection of drivers' personal data. This is the point most likely to create new technical burdens for platforms and fleet management system providers.</p><h3>What is not yet known</h3><p>The draft has not been published, so revenue sharing, standard partnership agreements and sanctions cannot be assessed. The timetable is also tight: consultation in early December and approval mid-month leaves little time to absorb input. Companies that want to influence the rule should prepare written positions before the consultation opens.</p>",
+    "actionHtml": "<h3>For HR and Legal Directors</h3><ol><li>Inventory all partnership-based work relationships (drivers, couriers, field staff) and flag clauses that depend on the definition of partnership.</li><li>Watch for the Ministry of MSMEs consultation notice and prepare written input, especially on standard agreements and dispute mechanisms.</li><li>Prepare scenarios in case the rule requires changes to partnership contracts from 2027.</li></ol><h3>For CIOs and platform data teams</h3><ol><li>Map partner data the government is likely to request and its processing basis under personal data protection rules.</li><li>Design an auditable data-sharing mechanism rather than manual exports.</li></ol><h3>For Operations Directors using ride-hailing and courier services</h3><ol><li>Ask platform partners how the new rules will affect rates and fleet availability in Q1 2027.</li></ol>",
+    "faqHtml": "<h3>When will the ride-hailing partnership rule be issued?</h3><p>The Ministry of MSMEs targets approval of the ministerial regulation in the second or third week of December 2026, after public consultation. All implementing rules of Perpres 27/2026 must be issued by 31 December 2026.</p><h3>Which ministry regulates what under the ride-hailing regulation?</h3><p>The Ministry of MSMEs covers driver–platform partnerships, Komdigi covers goods and food delivery, and the Ministry of Transportation covers passenger fares, including a maximum 8% platform cut.</p><h3>Can ride-hailing drivers get KUR loans?</h3><p>The Ministry of MSMEs draft will open KUR access for drivers, with disbursement still through banks.</p>",
+    "dataFigure": "Dec 31",
+    "dataLabel": "deadline for the three implementing rules of Perpres 27/2026 on ride-hailing",
+    "dataSource": "Katadata and Warta Finansial, 30 November 2026",
+    "seoTitle": "Indonesia Ride-Hailing Partnership Rule Due in December",
+    "seoDescription": "Indonesia's MSME ministry opens consultation on ride-hailing partnership rules under Perpres 27/2026; issuance targeted for December, deadline 31 Dec 2026.",
+    "audience": [
+      "HR Director",
+      "Legal and Compliance",
+      "Operations Director",
+      "CIO"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/aturan-kemitraan-ojol-kementerian-umkm-uji-publik-permen-desember-2026-en.png"
+  },
+  "ja": {
+    "title": "配車アプリのパートナー規則、パブリックコメントへ　中小企業省令は12月発出目標、期限は12月31日",
+    "dek": "インドネシア中小零細企業（UMKM）省は、大統領令2026年第27号の下位規則として、配車アプリ運転手とプラットフォーム企業のパートナーシップ規則案をパブリックコメントにかけ、12月第2〜3週の省令発出を目指す。パートナー型の労働力に依存する企業にとって、デジタルプラットフォーム上のパートナー関係の線引きを示す初の基準となる。",
+    "summaryHtml": "<ul><li>2026年10月初めに制定された「デジタルプラットフォーム型輸送エコシステム保護に関する大統領令2026年第27号」には、3つの省に分担された下位規則がある（Katadata）。</li><li>UMKM省が運転手とアプリ事業者のパートナーシップを、通信デジタル省（Komdigi）が物品・食品の配送を、運輸省が旅客運賃を所管する。旅客サービスでのアプリ事業者の手数料上限は8%とされる（Katadata、Warta Finansial）。</li><li>UMKM省のTemmy Satya Permana小規模事業担当次官補は、作業を進めており来週にもパブリックコメントを実施する可能性があると述べた。省令は2026年12月第2〜3週の承認を目指す。すべての下位規則は2026年12月31日までに発出しなければならない。</li><li>UMKM省の規則は運転手に庶民事業融資（KUR）への道も開く。Maman Abdurrahman UMKM相は、融資は引き続き銀行を通じて行うと強調した。各省はプラットフォームの運転手データベースを活用する。</li><li>Sufmi Dasco Ahmad国会副議長によると、3省は規則調整のための合同フォーラムを設けた。国会は権限の重複に注意を促している（Katadata、Warta Finansial）。</li></ul>",
+    "analysisHtml": "<h3>パートナーを定義するのは労働省ではなくUMKM省</h3><p>この所管の選択は重要だ。パートナーシップ規則をUMKM省に置くことで、政府は運転手を労働者ではなく、アプリ事業者と提携する零細事業者として扱っている。銀行経由のKURへのアクセスもこの枠組みを強める。運転手は賃金労働者ではなく事業借り手と位置付けられる。人事責任者にとって、パートナーと従業員の境界は今後ますますパートナー契約書と運用実態で決まることになり、パブリックコメント段階で規則案を一行ずつ読む必要がある。</p><h3>3つの規制当局、1つのエコシステム：空白と重複のリスク</h3><p>旅客、食品、物流を手がける1つのアプリ事業者が、12月31日までの短期間に3省が出す3つの規則に従うことになる。国会が重複を警告したことは、調整が終わっていないことを示す。UMKM省規則のパートナーの定義、報告義務、紛争処理が、Komdigiの物品・食品配送規則や運輸省の8%上限と整合するかを注視すべきだ。整合しなければ、アプリ事業者のコンプライアンス部門は同じパートナーについて3つの報告制度を運用せざるを得なくなる可能性がある。</p><h3>パートナーデータが政策資産に</h3><p>プラットフォームの運転手データベースを活用する計画は転換点を示す。これまで社内にとどまっていた運用データが、少なくともKUR融資については政策の入力となる。情報源は、データ共有の形式、頻度、法的根拠、運転手の個人データ保護について説明していない。アプリ事業者や車両管理システム事業者に新たな技術的負担が生じる可能性が最も高い点だ。</p><h3>まだ分からないこと</h3><p>規則案は未公表で、収入配分、標準パートナー契約、制裁の内容はまだ評価できない。日程も厳しい。12月初めのパブリックコメントと月半ばの承認では、意見を反映する時間は限られる。内容に影響を与えたい企業は、パブリックコメント開始前に書面で意見を準備すべきだ。</p>",
+    "actionHtml": "<h3>人事・法務責任者</h3><ol><li>運転手、配達員、現場要員などパートナー型の就業関係をすべて棚卸しし、パートナーシップの定義に依存する条項を洗い出す。</li><li>UMKM省のパブリックコメント告知を注視し、特に標準契約と紛争処理について書面意見を準備する。</li><li>2027年からパートナー契約の変更が必要になる場合のシナリオを用意する。</li></ol><h3>CIO・アプリ事業者のデータ部門</h3><ol><li>政府から求められる可能性のあるパートナーデータと、個人データ保護上の処理根拠を整理する。</li><li>手作業のエクスポートではなく、監査可能なデータ共有の仕組みを設計する。</li></ol><h3>配車・配送サービスを利用する事業部門責任者</h3><ol><li>新規則が2027年第1四半期の料金と車両確保にどう影響するか、提携プラットフォームに確認する。</li></ol>",
+    "faqHtml": "<h3>配車アプリのパートナー規則はいつ出るのか</h3><p>UMKM省はパブリックコメントを経て、2026年12月第2〜3週の省令承認を目指している。大統領令2026年第27号の下位規則はすべて2026年12月31日までに発出が必要だ。</p><h3>各省の分担はどうなっているか</h3><p>UMKM省が運転手とアプリ事業者の提携、Komdigiが物品・食品配送、運輸省が旅客運賃（アプリ手数料上限8%を含む）を所管する。</p><h3>運転手はKURを利用できるのか</h3><p>UMKM省の規則案は運転手にKURへのアクセスを開く。融資は引き続き銀行経由となる。</p>",
+    "dataFigure": "12月31日",
+    "dataLabel": "配車アプリに関する大統領令2026年第27号の下位規則3本の発出期限",
+    "dataSource": "Katadata、Warta Finansial、2026年11月30日",
+    "seoTitle": "配車アプリ提携規則、12月発出へ　インドネシア",
+    "seoDescription": "インドネシアUMKM省が大統領令27/2026に基づく配車アプリ運転手の提携規則案をパブコメへ。12月発出目標、期限は12月31日。人事への影響を解説。",
+    "audience": [
+      "人事責任者",
+      "法務・コンプライアンス",
+      "事業部門責任者",
+      "CIO"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/aturan-kemitraan-ojol-kementerian-umkm-uji-publik-permen-desember-2026-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/aturan-kemitraan-ojol-kementerian-umkm-uji-publik-permen-desember-2026.png"
+}

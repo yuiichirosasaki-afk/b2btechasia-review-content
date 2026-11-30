@@ -1,0 +1,93 @@
+{
+  "slug": "bssn-koordinasi-insiden-siber-mekari-jurnal-laporan-forensik",
+  "title": "BSSN Terima Laporan Resmi Insiden Siber Mekari Jurnal 27 November, Mekari Janji Serahkan Hasil Forensik",
+  "category": "Cybersecurity & Data Protection",
+  "articleType": "berita",
+  "dek": "Badan Siber dan Sandi Negara (BSSN) menyatakan menerima pemberitahuan resmi insiden keamanan siber dari pengelola Mekari Jurnal pada 27 November 2026 dan kini berkoordinasi menangani kasus itu. Ini perkembangan baru setelah Mekari menyatakan sistemnya diserang pihak eksternal: insiden SaaS keuangan dan HR kini masuk jalur regulator, sementara status data pelanggan belum dijelaskan.",
+  "summaryHtml": "<ul><li>Juru Bicara BSSN Dr. Prabaswari menyatakan BSSN menerima laporan insiden keamanan siber dari pengelola Mekari Jurnal melalui email pada Jumat, 27 November 2026. Surat itu memuat kronologi awal, penonaktifan layanan sebagai langkah pencegahan untuk melindungi data pelanggan, dan investigasi yang masih dijalankan tim teknis dan keamanan internal Mekari (Antara).</li><li>Menurut BSSN, Mekari akan menyampaikan informasi lanjutan dan laporan setelah pemulihan layanan dan investigasi forensik selesai. Prabaswari mengatakan, “BSSN menindaklanjuti informasi tersebut sesuai dengan tugas dan kewenangannya” (Antara, VIVA).</li><li>Sebelumnya, lewat Instagram pada 25 November, Mekari menyebut aktivitas tidak biasa yang terdeteksi sebagai serangan siber eksternal dan menonaktifkan sementara sebagian besar layanannya. Sejumlah perusahaan tidak dapat menyelesaikan penggajian tepat waktu (Antara).</li><li>BSSN meminta penyedia layanan digital membangun Tim Tanggap Insiden Siber (TTIS), melakukan audit dan pengujian keamanan berkala, menerapkan sistem manajemen keamanan informasi, serta menyiapkan deteksi dini, cadangan data, dan pemulihan (Antara, VIVA).</li><li>Kepada pengguna, BSSN menyarankan autentikasi dua faktor, kata sandi unik, pemeriksaan sesi login yang tidak dikenal, dan tidak membagikan OTP. “Pada akhirnya, keamanan siber juga merupakan tanggung jawab bersama,” kata Prabaswari (Antara).</li></ul>",
+  "analysisHtml": "<h3>Dari pengumuman media sosial ke jalur regulator</h3><p>Perkembangan ini menggeser kasus dari ranah komunikasi perusahaan ke ranah pengawasan. Sejak <a href=\"https://www.b2btechasia.com/id/review/mekari-serangan-siber-5-layanan-dibatasi-talenta-pembayaran-gaji\">laporan awal kami</a>, informasi publik hanya berasal dari unggahan dan surat terbuka Mekari. Kini ada catatan resmi bahwa pemberitahuan formal masuk ke BSSN dua hari setelah gangguan terdeteksi, dan bahwa laporan forensik dijanjikan setelah pemulihan. Bagi pelanggan korporat, ini berarti akan ada dokumen yang bisa dirujuk saat menilai risiko, meskipun waktunya belum pasti.</p><h3>Yang belum terjawab: data pelanggan</h3><p>Baik Mekari maupun BSSN, dalam sumber yang tersedia, belum menyatakan apakah ada data pelanggan yang terdampak atau keluar dari sistem. Penonaktifan layanan disebut sebagai pencegahan untuk melindungi data, bukan konfirmasi kebocoran. Pembaca sebaiknya tidak menarik kesimpulan ke arah mana pun sebelum hasil forensik disampaikan. Judul sebagian media menyebut BSSN melakukan investigasi, tetapi isi pernyataan BSSN menggambarkan koordinasi dan tindak lanjut, sementara investigasi teknis dijalankan tim internal Mekari.</p><h3>Pelajaran bagi pembeli SaaS keuangan dan HR</h3><p>Insiden ini menunjukkan bahwa risiko vendor SaaS tidak berhenti pada pertanyaan apakah data aman. Penonaktifan layanan sebagai langkah pencegahan, yang wajar dari sisi keamanan, langsung berdampak pada proses gaji pelanggan. Artinya, rencana kelangsungan bisnis perusahaan pengguna perlu mengasumsikan bahwa vendor bisa sengaja mematikan layanan dalam hitungan jam, bukan hanya mengalami gangguan teknis.</p><h3>Yang perlu dicermati berikutnya</h3><p>Isi laporan forensik, termasuk vektor serangan dan cakupan sistem yang terdampak, akan menentukan apakah insiden ini menjadi kasus tata kelola vendor yang lebih luas. Perlu juga dicermati apakah ada pernyataan resmi soal data pribadi, yang akan menentukan kewajiban lanjutan bagi Mekari maupun pelanggannya sebagai pengendali data.</p>",
+  "actionHtml": "<h3>Untuk CISO</h3><ol><li>Minta salinan atau ringkasan laporan forensik dari setiap vendor SaaS yang mengalami insiden, dan tetapkan hak itu dalam kontrak.</li><li>Rotasi kredensial dan token integrasi yang menghubungkan sistem internal dengan layanan SaaS yang terdampak.</li><li>Waspadai pesan yang mengatasnamakan vendor terdampak; BSSN mengingatkan agar OTP dan kata sandi tidak dibagikan.</li></ol><h3>Untuk CIO dan CFO</h3><ol><li>Uji prosedur penggajian dan penagihan manual jika platform SaaS dinonaktifkan selama beberapa hari.</li><li>Simpan ekspor data penggajian dan akuntansi berkala di luar platform vendor.</li></ol><h3>Untuk Vendor SaaS</h3><ol><li>Siapkan TTIS dan alur pemberitahuan ke BSSN serta pelanggan sebelum insiden terjadi, termasuk templat komunikasi status layanan.</li></ol>",
+  "faqHtml": "<h3>Apakah BSSN menyelidiki insiden Mekari?</h3><p>BSSN menyatakan menerima pemberitahuan resmi pada 27 November 2026 dan berkoordinasi serta menindaklanjuti sesuai kewenangannya. Investigasi teknis dijalankan tim internal Mekari, yang akan menyerahkan laporan forensik setelah pemulihan.</p><h3>Apakah data pelanggan Mekari bocor?</h3><p>Hingga sumber terbaru, baik Mekari maupun BSSN belum menyatakan ada data pelanggan yang bocor. Mekari menyebut penonaktifan layanan sebagai langkah pencegahan untuk melindungi data.</p><h3>Apa yang disarankan BSSN kepada pengguna platform digital?</h3><p>Mengaktifkan autentikasi dua faktor, memakai kata sandi unik, memeriksa sesi login yang tidak dikenal, dan tidak membagikan kata sandi atau OTP.</p>",
+  "dataFigure": "27 Nov",
+  "dataLabel": "tanggal BSSN menerima pemberitahuan resmi insiden siber dari pengelola Mekari Jurnal",
+  "dataSource": "BSSN via Antara, 29 November 2026",
+  "audience": [
+    "CISO",
+    "CIO",
+    "CFO",
+    "Direktur HR"
+  ],
+  "tags": [
+    "Mekari",
+    "Mekari Jurnal",
+    "BSSN",
+    "Insiden siber",
+    "SaaS",
+    "Risiko vendor"
+  ],
+  "sources": [
+    {
+      "name": "Antara",
+      "title": "BSSN koordinasikan penanganan insiden keamanan siber Mekari",
+      "url": "https://www.antaranews.com/berita/5886175/bssn-koordinasikan-penanganan-insiden-keamanan-siber-mekari",
+      "date": "2026-11-29"
+    },
+    {
+      "name": "VIVA",
+      "title": "BSSN Turun Tangan Investigasi Insiden Keamanan Siber Mekari Jurnal",
+      "url": "https://gadget.viva.co.id/tech/53807-bssn-turun-tangan-investigasi-insiden-keamanan-siber-mekari-jurnal",
+      "date": "2026-11-30"
+    },
+    {
+      "name": "Antara",
+      "title": "BSSN imbau pengguna platform digital terapkan praktik keamanan siber",
+      "url": "https://www.antaranews.com/berita/5886379/bssn-imbau-pengguna-platform-digital-terapkan-praktik-keamanan-siber",
+      "date": "2026-11-29"
+    }
+  ],
+  "seoTitle": "BSSN Terima Laporan Insiden Siber Mekari Jurnal 27 November",
+  "seoDescription": "BSSN terima laporan resmi insiden siber Mekari Jurnal pada 27 November 2026 dan berkoordinasi. Mekari janji serahkan laporan forensik. Pelajaran SaaS.",
+  "publishAt": "2026-12-01T09:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "BSSN Received Formal Notice of Mekari Jurnal Cyber Incident on 27 November; Mekari Pledges Forensic Findings",
+    "dek": "Indonesia's National Cyber and Crypto Agency (BSSN) says it received a formal cybersecurity incident notice from the operator of Mekari Jurnal on 27 November 2026 and is coordinating the response. It is a new development after Mekari said its systems were attacked by an external party: the finance and HR SaaS incident has now entered the regulator's channel, while the status of customer data has not been explained.",
+    "summaryHtml": "<ul><li>BSSN spokesperson Dr. Prabaswari said BSSN received an incident report from the operator of Mekari Jurnal by email on Friday, 27 November 2026. The letter covered an initial chronology, service deactivation as a precaution to protect customer data, and an investigation still being run by Mekari's internal technical and security teams (Antara).</li><li>According to BSSN, Mekari will share further information and a report after service recovery and the forensic investigation are complete. Prabaswari said BSSN is following up on the information in line with its duties and authority (Antara, VIVA).</li><li>Earlier, on Instagram on 25 November, Mekari described the unusual activity it detected as an external cyberattack and temporarily disabled most of its services. Several companies could not complete payroll on time (Antara).</li><li>BSSN urged digital service providers to build a Cyber Incident Response Team (TTIS), run periodic security audits and tests, apply an information security management system, and prepare early detection, backup and recovery (Antara, VIVA).</li><li>For users, BSSN advised two-factor authentication, unique passwords, checking unknown login sessions and not sharing OTPs. Prabaswari said cybersecurity is ultimately a shared responsibility (Antara).</li></ul>",
+    "analysisHtml": "<h3>From a social media notice to the regulator's channel</h3><p>This development moves the case from corporate communications to oversight. Since <a href=\"https://www.b2btechasia.com/review/mekari-serangan-siber-5-layanan-dibatasi-talenta-pembayaran-gaji\">our first report</a>, public information came only from Mekari's posts and open letter. There is now an official record that a formal notice reached BSSN two days after the disruption was detected, and that a forensic report has been promised after recovery. For corporate customers, this means there will be a document to refer to when assessing risk, although the timing is not yet certain.</p><h3>Still unanswered: customer data</h3><p>In the available sources, neither Mekari nor BSSN has said whether any customer data was affected or left the system. The service shutdown is described as a precaution to protect data, not as confirmation of a leak. Readers should not draw conclusions either way before the forensic results are shared. Some headlines say BSSN is investigating, but BSSN's statement describes coordination and follow-up, while the technical investigation is run by Mekari's internal team.</p><h3>Lessons for buyers of finance and HR SaaS</h3><p>The incident shows that SaaS vendor risk does not stop at whether data is safe. A precautionary shutdown, reasonable from a security standpoint, immediately hit customers' payroll. Customer business continuity plans therefore need to assume that a vendor may deliberately switch off services within hours, not only suffer technical outages.</p><h3>What to watch next</h3><p>The content of the forensic report, including the attack vector and the scope of affected systems, will determine whether this becomes a broader vendor governance case. It is also worth watching for any official statement on personal data, which would determine further obligations for Mekari and for its customers as data controllers.</p>",
+    "actionHtml": "<h3>For CISOs</h3><ol><li>Request a copy or summary of the forensic report from any SaaS vendor that suffers an incident, and make that a contractual right.</li><li>Rotate credentials and integration tokens connecting internal systems with affected SaaS services.</li><li>Be alert to messages impersonating the affected vendor; BSSN warns users not to share OTPs or passwords.</li></ol><h3>For CIOs and CFOs</h3><ol><li>Test manual payroll and billing procedures in case a SaaS platform is disabled for several days.</li><li>Keep regular exports of payroll and accounting data outside the vendor's platform.</li></ol><h3>For SaaS Vendors</h3><ol><li>Set up a TTIS and a notification path to BSSN and customers before an incident occurs, including service-status communication templates.</li></ol>",
+    "faqHtml": "<h3>Is BSSN investigating the Mekari incident?</h3><p>BSSN says it received a formal notice on 27 November 2026 and is coordinating and following up within its authority. The technical investigation is run by Mekari's internal team, which will submit a forensic report after recovery.</p><h3>Was Mekari customer data leaked?</h3><p>As of the latest sources, neither Mekari nor BSSN has said that customer data was leaked. Mekari describes the service shutdown as a precaution to protect data.</p><h3>What does BSSN advise digital platform users?</h3><p>Enable two-factor authentication, use unique passwords, check unknown login sessions, and never share passwords or OTPs.</p>",
+    "dataFigure": "Nov 27",
+    "dataLabel": "date BSSN received a formal cyber incident notice from the operator of Mekari Jurnal",
+    "dataSource": "BSSN via Antara, 29 November 2026",
+    "seoTitle": "BSSN Gets Formal Notice of Mekari Jurnal Cyber Incident",
+    "seoDescription": "Indonesia's BSSN received a formal Mekari Jurnal cyber incident notice on 27 Nov 2026 and is coordinating; Mekari pledges forensic findings. SaaS lessons.",
+    "audience": [
+      "CISO",
+      "CIO",
+      "CFO",
+      "HR Director"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bssn-koordinasi-insiden-siber-mekari-jurnal-laporan-forensik-en.png"
+  },
+  "ja": {
+    "title": "BSSN、Mekari Jurnalのサイバー事案で11月27日に正式報告受理　Mekariはフォレンジック結果の提出を約束",
+    "dek": "インドネシア国家サイバー暗号庁（BSSN）は、会計SaaS「Mekari Jurnal」の運営会社から2026年11月27日にサイバーセキュリティ事案の正式通知を受け、対応を調整していると明らかにした。Mekariが外部からの攻撃を公表した後の新たな展開で、財務・人事SaaSの事案が規制当局の経路に入った一方、顧客データの状況はまだ説明されていない。",
+    "summaryHtml": "<ul><li>BSSNのPrabaswari報道官によると、BSSNは2026年11月27日（金）、Mekari Jurnalの運営会社から電子メールで事案報告を受けた。報告には初期の経緯、顧客データ保護のための予防的なサービス停止、Mekari社内の技術・セキュリティチームが進める調査が含まれていた（Antara）。</li><li>BSSNによると、Mekariはサービス復旧とフォレンジック調査の完了後に追加情報と報告書を提出する。Prabaswari報道官は、BSSNは職務と権限に沿ってこの情報に対応すると述べた（Antara、VIVA）。</li><li>Mekariはこれに先立つ11月25日、Instagramで、検知した不審な動きは外部からのサイバー攻撃だとし、サービスの大半を一時停止した。複数の企業で給与処理が期日どおりに完了できなかった（Antara）。</li><li>BSSNはデジタルサービス事業者に対し、サイバーインシデント対応チーム（TTIS）の設置、定期的なセキュリティ監査と検査、情報セキュリティマネジメントシステムの導入、早期検知・バックアップ・復旧体制の整備を求めた（Antara、VIVA）。</li><li>利用者には、二要素認証、固有のパスワード、不明なログインセッションの確認、ワンタイムパスワード（OTP）を共有しないことを勧めた。Prabaswari報道官は、サイバーセキュリティは結局のところ共同の責任だと述べた（Antara）。</li></ul>",
+    "analysisHtml": "<h3>SNSでの告知から規制当局の経路へ</h3><p>今回の展開で、事案は企業広報の領域から監督の領域へ移った。<a href=\"https://www.b2btechasia.com/jp/review/mekari-serangan-siber-5-layanan-dibatasi-talenta-pembayaran-gaji\">当初の報道</a>以降、公開情報はMekariの投稿と公開書簡に限られていた。今は、障害検知から2日後にBSSNへ正式通知が届き、復旧後にフォレンジック報告が約束されたという公式の記録がある。法人顧客にとっては、時期は未定ながら、リスク評価の際に参照できる文書が出てくることを意味する。</p><h3>未回答の論点：顧客データ</h3><p>入手可能な情報源では、MekariもBSSNも、顧客データが影響を受けたか、外部に流出したかを明らかにしていない。サービス停止はデータ保護のための予防措置とされ、漏洩の確認ではない。フォレンジック結果が示されるまで、どちらの方向にも結論を急ぐべきではない。一部メディアの見出しはBSSNが調査しているとするが、BSSNの説明は調整と対応のフォローであり、技術的な調査はMekari社内チームが行っている。</p><h3>財務・人事SaaSの利用企業への教訓</h3><p>この事案は、SaaSベンダーのリスクがデータの安全性だけにとどまらないことを示す。セキュリティ上は妥当な予防的停止が、顧客の給与処理に即座に影響した。利用企業の事業継続計画は、技術的障害だけでなく、ベンダーが数時間のうちに意図的にサービスを止める可能性も前提にする必要がある。</p><h3>今後の注目点</h3><p>攻撃経路や影響を受けたシステムの範囲を含むフォレンジック報告の内容が、より広いベンダーガバナンスの問題に発展するかを左右する。個人データに関する公式説明が出るかどうかも注目点で、Mekariとデータ管理者である顧客双方の今後の義務を決めることになる。</p>",
+    "actionHtml": "<h3>CISO</h3><ol><li>事案が起きたSaaSベンダーにはフォレンジック報告の写しか要約を求め、その権利を契約に明記する。</li><li>社内システムと影響を受けたSaaSを結ぶ認証情報と連携トークンを更新する。</li><li>当該ベンダーを装うメッセージに警戒する。BSSNはOTPやパスワードを共有しないよう呼びかけている。</li></ol><h3>CIO・CFO</h3><ol><li>SaaSが数日間停止した場合に備え、給与と請求の手作業手順を検証する。</li><li>給与・会計データを定期的にエクスポートし、ベンダーの基盤外に保管する。</li></ol><h3>SaaSベンダー</h3><ol><li>事案発生前にTTISと、BSSNおよび顧客への通知経路を整え、サービス状況を伝える定型文も用意する。</li></ol>",
+    "faqHtml": "<h3>BSSNはMekariの事案を調査しているのか</h3><p>BSSNは2026年11月27日に正式通知を受け、権限の範囲で調整と対応を行っているとしている。技術的調査はMekari社内チームが担い、復旧後にフォレンジック報告を提出する。</p><h3>Mekariの顧客データは漏洩したのか</h3><p>最新の情報源の時点で、MekariもBSSNも顧客データの漏洩を明らかにしていない。Mekariはサービス停止をデータ保護のための予防措置と説明している。</p><h3>BSSNは利用者に何を勧めているか</h3><p>二要素認証の有効化、固有のパスワードの使用、不明なログインセッションの確認、パスワードやOTPを共有しないことだ。</p>",
+    "dataFigure": "11月27日",
+    "dataLabel": "BSSNがMekari Jurnal運営会社からサイバー事案の正式通知を受けた日",
+    "dataSource": "BSSN（Antara経由）、2026年11月29日",
+    "seoTitle": "BSSN、Mekari Jurnal事案の正式報告を受理",
+    "seoDescription": "インドネシアBSSNは11月27日にMekari Jurnalのサイバー事案の正式通知を受け対応を調整。Mekariはフォレンジック結果提出を約束。SaaS利用企業への教訓。",
+    "audience": [
+      "CISO",
+      "CIO",
+      "CFO",
+      "人事責任者"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bssn-koordinasi-insiden-siber-mekari-jurnal-laporan-forensik-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bssn-koordinasi-insiden-siber-mekari-jurnal-laporan-forensik.png"
+}

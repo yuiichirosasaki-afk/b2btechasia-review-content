@@ -1,7 +1,488 @@
 {
-  "generatedAt": "2026-11-30T02:57:26+07:00",
+  "generatedAt": "2026-12-01T02:57:41+07:00",
   "site": "B2B Tech Asia Review",
   "articles": [
+    {
+      "slug": "grabacademy-openai-latih-merchant-chatgpt-adopsi-ai-bisnis-26-persen",
+      "title": "GrabAcademy Gandeng OpenAI Latih Merchant Kuliner Pakai ChatGPT, Saat Baru 26% Bisnis Indonesia Terapkan AI",
+      "category": "Marketing Technology",
+      "articleType": "analisis",
+      "dek": "Grab Indonesia dan OpenAI memulai pelatihan AI bagi 50 merchant kuliner di Jakarta dengan akses ChatGPT Plus gratis tiga bulan, bagian dari target regional 30.000 merchant dan pengemudi di Asia Tenggara. Program ini menyasar celah antara keyakinan dan penerapan AI, dan memperlihatkan bagaimana platform mulai menjadi penyedia alat pemasaran bagi mitranya.",
+      "summaryHtml": "<ul><li>GrabAcademy, unit pengembangan keterampilan Grab, bekerja sama dengan OpenAI melatih mitra merchant memakai AI. Peluncuran digelar di Jakarta pada Senin, 30 November 2026, melibatkan 50 perwakilan mitra GrabMerchant kuliner terpilih (Katadata, Koran Jakarta).</li><li>Merchant yang menyelesaikan pelatihan tahap awal mendapat ChatGPT Plus gratis selama tiga bulan. Materi berbasis kurikulum OpenAI Academy yang disesuaikan untuk usaha kuliner: ide menu, memahami pelanggan, strategi pemasaran, konten media sosial, dan respons ulasan pelanggan (Katadata, Koran Jakarta, Suara).</li><li>Mich Goh dari OpenAI menyebut target pelatihan 30.000 merchant dan pengemudi di Asia Tenggara; Indonesia negara ketiga setelah Singapura dan Thailand (Katadata).</li><li>CEO Grab Indonesia Neneng Goenadi mengatakan, “Satu dari empat merchant sudah menggunakan Merchant AI.” Menurutnya, pengguna fitur itu mencatat kenaikan laba 15% (Katadata). Koran Jakarta menyebut fitur asisten AI di aplikasi GrabMerchant, tersedia sejak 2025, dipakai lebih dari 400.000 mitra merchant.</li><li>Mengutip SEA Mid-Market AI Adoption Index 2026 dari Pertama Partners, 93% bisnis Indonesia meyakini manfaat AI, tetapi baru 26% yang menerapkannya. Deputi Kementerian UMKM Temmy Satya Permana mengatakan, “Salah satu kunci untuk mendorong UMKM naik kelas adalah meningkatkan produktivitas” (Koran Jakarta).</li></ul>",
+      "analysisHtml": "<h3>Platform menjadi penyedia alat pemasaran</h3><p>Fitur asisten AI Grab sudah membantu merchant menganalisis data toko, mengelola menu, dan menyusun strategi promosi. Pelatihan ChatGPT menambah lapisan kedua: konten, deskripsi menu, dan balasan ulasan dibuat dengan alat umum. Bagi pemasar, artinya banyak usaha kecil kini memperoleh kemampuan pembuatan konten dan analisis yang dulu membutuhkan agensi atau perangkat lunak berbayar, dengan biaya yang ditanggung platform dan mitra teknologinya.</p><h3>Membaca angka 15% dengan hati-hati</h3><p>Klaim kenaikan laba 15% berasal dari Grab dan tidak disertai metodologi. Merchant yang lebih dulu mengadopsi alat baru biasanya juga lebih aktif dan lebih besar, sehingga sebagian selisih kemungkinan mencerminkan profil penggunanya, bukan semata efek AI. Ada pula perbedaan cara penyajian: satu dari empat merchant menurut Katadata, lebih dari 400.000 merchant menurut Koran Jakarta. Kedua angka belum tentu bertentangan, tetapi tidak bisa dibandingkan tanpa jumlah total merchant.</p><h3>Celah 93% versus 26% adalah soal keterampilan</h3><p>Kesenjangan antara keyakinan dan penerapan menunjukkan hambatan utama bukan kesadaran, melainkan kemampuan memakai alat untuk pekerjaan sehari-hari. Itu sebabnya program memilih pendekatan praktik langsung dan pelatihan melalui pelatih. Skalanya masih kecil, 50 merchant pada tahap awal, sehingga dampaknya terhadap ekosistem baru akan terlihat jika modul daring yang dijanjikan benar-benar diperluas.</p><h3>Yang perlu dicermati</h3><p>Perlu dicermati apa yang terjadi setelah tiga bulan akses gratis berakhir, dan apakah merchant akan bergantung pada alat yang biayanya kelak ditanggung sendiri. Pesan pemerintah agar merchant tetap menjadi pengendali dan kritis terhadap jawaban AI juga relevan: konten yang dihasilkan massal dengan alat yang sama berisiko membuat menu dan promosi antarmerchant makin seragam.</p>",
+      "actionHtml": "<h3>Untuk CMO dan Brand Manager</h3><ol><li>Asumsikan mitra ritel dan merchant di platform mulai memakai AI untuk konten; siapkan pedoman merek, deskripsi produk, dan aset resmi yang mudah dipakai ulang agar tidak terdistorsi.</li><li>Pantau kualitas ulasan dan balasan di platform pengantaran sebagai bagian dari pengukuran reputasi.</li></ol><h3>Untuk Kepala Penjualan dan Kemitraan</h3><ol><li>Pertimbangkan program pelatihan AI serupa bagi distributor atau mitra kecil Anda, dengan metrik hasil yang jelas, bukan hanya jumlah peserta.</li></ol><h3>Untuk Vendor Martech</h3><ol><li>Bersiaplah bersaing dengan alat umum yang dibundel platform; diferensiasi kemungkinan ada pada integrasi data penjualan dan pengukuran dampak, bukan pada pembuatan teks.</li></ol>",
+      "faqHtml": "<h3>Apa program GrabAcademy dan OpenAI?</h3><p>Pelatihan AI bagi mitra merchant Grab, dimulai dengan 50 merchant kuliner di Jakarta pada 30 November 2026. Peserta yang menyelesaikan pelatihan mendapat ChatGPT Plus gratis tiga bulan.</p><h3>Berapa tingkat adopsi AI bisnis di Indonesia?</h3><p>Menurut SEA Mid-Market AI Adoption Index 2026 dari Pertama Partners, 93% bisnis Indonesia meyakini manfaat AI, tetapi baru 26% yang menerapkannya.</p><h3>Berapa target program Grab dan OpenAI di Asia Tenggara?</h3><p>Melatih 30.000 merchant dan pengemudi; Indonesia menjadi negara ketiga setelah Singapura dan Thailand.</p>",
+      "dataFigure": "26%",
+      "dataLabel": "bisnis Indonesia yang sudah menerapkan AI, padahal 93% meyakini manfaatnya",
+      "dataSource": "Pertama Partners, SEA Mid-Market AI Adoption Index 2026, via Koran Jakarta dan Suara, 30 November 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Yakin AI",
+            "value": 93,
+            "display": "93%"
+          },
+          {
+            "label": "Sudah pakai",
+            "value": 26,
+            "display": "26%"
+          }
+        ]
+      },
+      "audience": [
+        "CMO",
+        "Brand Manager",
+        "Kepala Kemitraan",
+        "Vendor Martech"
+      ],
+      "tags": [
+        "Deals",
+        "Grab",
+        "GrabAcademy",
+        "OpenAI",
+        "ChatGPT",
+        "UMKM",
+        "Pemasaran AI"
+      ],
+      "sources": [
+        {
+          "name": "Katadata",
+          "title": "GrabAcademy Gandeng OpenAI Dorong Merchant Gunakan Kecerdasan Buatan",
+          "url": "https://katadata.co.id/digital/teknologi/6b0d7134e67ff/grabacademy-gandeng-openai-dorong-merchant-gunakan-kecerdasan-buatan",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "Koran Jakarta",
+          "title": "GrabAcademy dan OpenAI Latih UMKM Kuliner Manfaatkan AI untuk Kembangkan Bisnis",
+          "url": "https://koran-jakarta.com/2026-11-30/grabacademy-dan-openai-latih-umkm-kuliner-manfaatkan-ai-untuk-mengembangkan-bisnis",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "Suara",
+          "title": "Bagaimana ChatGPT Bisa Membantu Warung Kecil Bersaing di Era Digital?",
+          "url": "https://www.suara.com/tekno/2026/11/30/203047/bagaimana-chatgpt-bisa-membantu-warung-kecil-bersaing-di-era-digital",
+          "date": "2026-11-30"
+        }
+      ],
+      "seoTitle": "GrabAcademy dan OpenAI Latih Merchant ChatGPT, Adopsi AI 26%",
+      "seoDescription": "GrabAcademy dan OpenAI latih 50 merchant kuliner pakai ChatGPT, target 30.000 di Asia Tenggara. Baru 26% bisnis Indonesia terapkan AI. Dampak bagi pemasar.",
+      "publishAt": "2026-12-01T10:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "GrabAcademy and OpenAI Train Food Merchants on ChatGPT as Only 26% of Indonesian Businesses Apply AI",
+        "dek": "Grab Indonesia and OpenAI began AI training for 50 food merchants in Jakarta with three months of free ChatGPT Plus, part of a regional target of 30,000 merchants and drivers in Southeast Asia. The programme targets the gap between belief in AI and its use, and shows how platforms are becoming marketing tool providers for their partners.",
+        "summaryHtml": "<ul><li>GrabAcademy, Grab's skills unit, is working with OpenAI to train merchant partners to use AI. The launch took place in Jakarta on Monday, 30 November 2026, with 50 selected GrabMerchant food partners (Katadata, Koran Jakarta).</li><li>Merchants who complete the first-stage training receive three months of free ChatGPT Plus. The material is based on the OpenAI Academy curriculum adapted for food businesses: menu ideas, understanding customers, marketing strategy, social media content and responding to customer reviews (Katadata, Koran Jakarta, Suara).</li><li>Mich Goh of OpenAI said the target is to train 30,000 merchants and drivers in Southeast Asia; Indonesia is the third country after Singapore and Thailand (Katadata).</li><li>Grab Indonesia CEO Neneng Goenadi said one in four merchants already uses Merchant AI, and that users of the feature recorded a 15% rise in profit (Katadata). Koran Jakarta says the AI assistant in the GrabMerchant app, available since 2025, is used by more than 400,000 merchant partners.</li><li>Citing Pertama Partners' SEA Mid-Market AI Adoption Index 2026, 93% of Indonesian businesses believe in AI's benefits, but only 26% have applied it. Temmy Satya Permana, Deputy at the Ministry of MSMEs, said raising productivity is one key to helping small businesses scale up (Koran Jakarta).</li></ul>",
+        "analysisHtml": "<h3>The platform becomes a marketing tool provider</h3><p>Grab's AI assistant already helps merchants analyse store data, manage menus and draft promotion strategies. The ChatGPT training adds a second layer: content, menu descriptions and review replies produced with a general-purpose tool. For marketers, this means many small businesses are gaining content and analysis capabilities that once required an agency or paid software, with the cost carried by the platform and its technology partner.</p><h3>Reading the 15% figure with care</h3><p>The 15% profit claim comes from Grab and is not accompanied by a methodology. Merchants who adopt new tools early are often more active and larger, so part of the gap likely reflects the profile of users, not the AI effect alone. The figures are also presented differently: one in four merchants according to Katadata, more than 400,000 merchants according to Koran Jakarta. They do not necessarily conflict, but cannot be compared without the total number of merchants.</p><h3>The 93% versus 26% gap is about skills</h3><p>The gap between belief and adoption suggests the main barrier is not awareness but the ability to use tools for daily work. That is why the programme chose hands-on practice and train-the-trainer delivery. Its scale is still small, 50 merchants in the first stage, so ecosystem impact will only show if the promised online modules are actually expanded.</p><h3>What to watch</h3><p>It is worth watching what happens after the three months of free access end, and whether merchants will depend on tools whose cost they will eventually bear. The government's message that merchants should stay in control and critical of AI answers is also relevant: content mass-produced with the same tool risks making menus and promotions across merchants more uniform.</p>",
+        "actionHtml": "<h3>For CMOs and Brand Managers</h3><ol><li>Assume retail partners and merchants on platforms are starting to use AI for content; prepare brand guidelines, product descriptions and official assets that are easy to reuse so they are not distorted.</li><li>Monitor the quality of reviews and replies on delivery platforms as part of reputation measurement.</li></ol><h3>For Heads of Sales and Partnerships</h3><ol><li>Consider similar AI training for your distributors or small partners, with clear outcome metrics, not only participant counts.</li></ol><h3>For Martech Vendors</h3><ol><li>Prepare to compete with general-purpose tools bundled by platforms; differentiation will likely lie in sales data integration and impact measurement, not text generation.</li></ol>",
+        "faqHtml": "<h3>What is the GrabAcademy and OpenAI programme?</h3><p>AI training for Grab merchant partners, starting with 50 food merchants in Jakarta on 30 November 2026. Participants who complete the training receive three months of free ChatGPT Plus.</p><h3>What is the AI adoption rate among Indonesian businesses?</h3><p>According to Pertama Partners' SEA Mid-Market AI Adoption Index 2026, 93% of Indonesian businesses believe in AI's benefits, but only 26% have applied it.</p><h3>What is the Grab and OpenAI target in Southeast Asia?</h3><p>To train 30,000 merchants and drivers; Indonesia is the third country after Singapore and Thailand.</p>",
+        "dataFigure": "26%",
+        "dataLabel": "Indonesian businesses that have applied AI, although 93% believe in its benefits",
+        "dataSource": "Pertama Partners, SEA Mid-Market AI Adoption Index 2026, via Koran Jakarta and Suara, 30 November 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "Believe",
+              "value": 93,
+              "display": "93%"
+            },
+            {
+              "label": "Applied",
+              "value": 26,
+              "display": "26%"
+            }
+          ]
+        },
+        "seoTitle": "GrabAcademy, OpenAI Train Merchants; 26% Use AI in Indonesia",
+        "seoDescription": "GrabAcademy and OpenAI train 50 Jakarta food merchants on ChatGPT, targeting 30,000 in SEA. Only 26% of Indonesian businesses apply AI. What it means.",
+        "audience": [
+          "CMO",
+          "Brand Manager",
+          "Head of Partnerships",
+          "Martech Vendor"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/grabacademy-openai-latih-merchant-chatgpt-adopsi-ai-bisnis-26-persen-en.png"
+      },
+      "ja": {
+        "title": "GrabAcademyとOpenAI、飲食加盟店にChatGPT研修　AIを導入済みのインドネシア企業は26%",
+        "dek": "Grab IndonesiaとOpenAIは、ジャカルタの飲食加盟店50店を対象に、ChatGPT Plusを3カ月無償提供するAI研修を始めた。東南アジアで加盟店と運転手計3万人を育成する地域目標の一環だ。AIへの期待と実際の導入の差を埋める取り組みで、プラットフォームが提携先へのマーケティングツール提供者になりつつあることも示している。",
+        "summaryHtml": "<ul><li>Grabの人材育成部門GrabAcademyはOpenAIと組み、加盟店にAI活用を教える。発足式は2026年11月30日（月）にジャカルタで開かれ、選抜されたGrabMerchantの飲食加盟店50店が参加した（Katadata、Koran Jakarta）。</li><li>初期段階の研修を修了した加盟店は、ChatGPT Plusを3カ月間無料で使える。教材はOpenAI Academyのカリキュラムを飲食業向けに調整したもので、メニュー開発、顧客理解、マーケティング戦略、SNSコンテンツ、顧客レビューへの返信を扱う（Katadata、Koran Jakarta、Suara）。</li><li>OpenAIのMich Goh氏は、東南アジアで加盟店と運転手計3万人の研修を目標とし、インドネシアはシンガポール、タイに続く3カ国目だと述べた（Katadata）。</li><li>Grab IndonesiaのNeneng Goenadi CEOは、加盟店の4店に1店がすでにMerchant AIを使っており、利用店の利益は15%増えたと述べた（Katadata）。Koran Jakartaによると、2025年から提供されているGrabMerchantアプリのAIアシスタントは40万店超の加盟店が利用している。</li><li>Pertama Partnersの「SEA Mid-Market AI Adoption Index 2026」によると、インドネシア企業の93%がAIの効果を信じているが、導入済みは26%にとどまる。UMKM省のTemmy Satya Permana次官補は、生産性向上が中小零細企業の成長の鍵の一つだと述べた（Koran Jakarta）。</li></ul>",
+        "analysisHtml": "<h3>プラットフォームがマーケティングツールの提供者に</h3><p>GrabのAIアシスタントは、すでに加盟店の店舗データ分析、メニュー管理、販促戦略の立案を支援している。ChatGPT研修はそこに第2の層を加える。コンテンツ、メニュー説明、レビューへの返信を汎用ツールで作るものだ。マーケターにとっては、かつて広告代理店や有料ソフトが必要だったコンテンツ制作と分析の能力を、多数の小規模事業者がプラットフォームとその技術パートナーの負担で手に入れつつあることを意味する。</p><h3>「15%」の数字は慎重に読む</h3><p>利益15%増はGrabの主張で、算出方法は示されていない。新しいツールを早く導入する加盟店は、もともと活動的で規模も大きい傾向があり、差の一部はAIの効果ではなく利用者の属性を反映している可能性がある。数字の示し方も異なる。Katadataでは加盟店の4店に1店、Koran Jakartaでは40万店超だ。両者は必ずしも矛盾しないが、加盟店の総数が分からなければ比較できない。</p><h3>93%と26%の差はスキルの問題</h3><p>期待と導入の差は、主な障壁が認知ではなく、日常業務でツールを使いこなす能力にあることを示す。研修が実践形式と講師育成型を選んだのはそのためだ。ただし初期段階は50店と規模が小さく、エコシステムへの影響は約束されたオンライン教材が実際に拡大されて初めて見えてくる。</p><h3>注目点</h3><p>3カ月の無料期間終了後にどうなるか、加盟店がいずれ自己負担となるツールに依存するようになるかは注視が必要だ。加盟店はAIの回答に批判的であり主導権を保つべきだという政府のメッセージも重要だ。同じツールで大量に作られたコンテンツは、加盟店間のメニューや販促を画一化させる恐れがある。</p>",
+        "actionHtml": "<h3>CMO・ブランドマネジャー</h3><ol><li>小売パートナーやプラットフォーム上の加盟店がコンテンツ作成にAIを使い始めていると想定し、歪められないよう再利用しやすいブランドガイドライン、商品説明、公式素材を整える。</li><li>デリバリープラットフォーム上のレビューと返信の質を、評判管理の指標として監視する。</li></ol><h3>営業・パートナー責任者</h3><ol><li>代理店や小規模パートナー向けに同様のAI研修を検討し、参加者数だけでなく明確な成果指標を設ける。</li></ol><h3>マーテックベンダー</h3><ol><li>プラットフォームが無償で組み込む汎用ツールとの競争に備える。差別化は文章生成ではなく、販売データとの連携と効果測定にある可能性が高い。</li></ol>",
+        "faqHtml": "<h3>GrabAcademyとOpenAIの取り組みとは</h3><p>Grab加盟店向けのAI研修で、2026年11月30日にジャカルタの飲食加盟店50店から始まった。修了者はChatGPT Plusを3カ月無料で利用できる。</p><h3>インドネシア企業のAI導入率は</h3><p>Pertama Partnersの「SEA Mid-Market AI Adoption Index 2026」によると、93%がAIの効果を信じているが、導入済みは26%にとどまる。</p><h3>東南アジアでの目標規模は</h3><p>加盟店と運転手計3万人の研修で、インドネシアはシンガポール、タイに続く3カ国目となる。</p>",
+        "dataFigure": "26%",
+        "dataLabel": "AIを導入済みのインドネシア企業の割合（効果を信じる企業は93%）",
+        "dataSource": "Pertama Partners「SEA Mid-Market AI Adoption Index 2026」（Koran Jakarta、Suara経由、2026年11月30日）",
+        "chart": {
+          "bars": [
+            {
+              "label": "効果を信じる",
+              "value": 93,
+              "display": "93%"
+            },
+            {
+              "label": "導入済み",
+              "value": 26,
+              "display": "26%"
+            }
+          ]
+        },
+        "seoTitle": "Grab×OpenAI加盟店AI研修、導入率26%",
+        "seoDescription": "GrabAcademyとOpenAIがジャカルタの飲食加盟店50店にChatGPT研修、東南アジアで3万人目標。インドネシア企業のAI導入は26%。マーケターへの影響を解説。",
+        "audience": [
+          "CMO",
+          "ブランドマネジャー",
+          "パートナー責任者",
+          "マーテックベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/grabacademy-openai-latih-merchant-chatgpt-adopsi-ai-bisnis-26-persen-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/grabacademy-openai-latih-merchant-chatgpt-adopsi-ai-bisnis-26-persen.png"
+    },
+    {
+      "slug": "bssn-koordinasi-insiden-siber-mekari-jurnal-laporan-forensik",
+      "title": "BSSN Terima Laporan Resmi Insiden Siber Mekari Jurnal 27 November, Mekari Janji Serahkan Hasil Forensik",
+      "category": "Cybersecurity & Data Protection",
+      "articleType": "berita",
+      "dek": "Badan Siber dan Sandi Negara (BSSN) menyatakan menerima pemberitahuan resmi insiden keamanan siber dari pengelola Mekari Jurnal pada 27 November 2026 dan kini berkoordinasi menangani kasus itu. Ini perkembangan baru setelah Mekari menyatakan sistemnya diserang pihak eksternal: insiden SaaS keuangan dan HR kini masuk jalur regulator, sementara status data pelanggan belum dijelaskan.",
+      "summaryHtml": "<ul><li>Juru Bicara BSSN Dr. Prabaswari menyatakan BSSN menerima laporan insiden keamanan siber dari pengelola Mekari Jurnal melalui email pada Jumat, 27 November 2026. Surat itu memuat kronologi awal, penonaktifan layanan sebagai langkah pencegahan untuk melindungi data pelanggan, dan investigasi yang masih dijalankan tim teknis dan keamanan internal Mekari (Antara).</li><li>Menurut BSSN, Mekari akan menyampaikan informasi lanjutan dan laporan setelah pemulihan layanan dan investigasi forensik selesai. Prabaswari mengatakan, “BSSN menindaklanjuti informasi tersebut sesuai dengan tugas dan kewenangannya” (Antara, VIVA).</li><li>Sebelumnya, lewat Instagram pada 25 November, Mekari menyebut aktivitas tidak biasa yang terdeteksi sebagai serangan siber eksternal dan menonaktifkan sementara sebagian besar layanannya. Sejumlah perusahaan tidak dapat menyelesaikan penggajian tepat waktu (Antara).</li><li>BSSN meminta penyedia layanan digital membangun Tim Tanggap Insiden Siber (TTIS), melakukan audit dan pengujian keamanan berkala, menerapkan sistem manajemen keamanan informasi, serta menyiapkan deteksi dini, cadangan data, dan pemulihan (Antara, VIVA).</li><li>Kepada pengguna, BSSN menyarankan autentikasi dua faktor, kata sandi unik, pemeriksaan sesi login yang tidak dikenal, dan tidak membagikan OTP. “Pada akhirnya, keamanan siber juga merupakan tanggung jawab bersama,” kata Prabaswari (Antara).</li></ul>",
+      "analysisHtml": "<h3>Dari pengumuman media sosial ke jalur regulator</h3><p>Perkembangan ini menggeser kasus dari ranah komunikasi perusahaan ke ranah pengawasan. Sejak <a href=\"https://www.b2btechasia.com/id/review/mekari-serangan-siber-5-layanan-dibatasi-talenta-pembayaran-gaji\">laporan awal kami</a>, informasi publik hanya berasal dari unggahan dan surat terbuka Mekari. Kini ada catatan resmi bahwa pemberitahuan formal masuk ke BSSN dua hari setelah gangguan terdeteksi, dan bahwa laporan forensik dijanjikan setelah pemulihan. Bagi pelanggan korporat, ini berarti akan ada dokumen yang bisa dirujuk saat menilai risiko, meskipun waktunya belum pasti.</p><h3>Yang belum terjawab: data pelanggan</h3><p>Baik Mekari maupun BSSN, dalam sumber yang tersedia, belum menyatakan apakah ada data pelanggan yang terdampak atau keluar dari sistem. Penonaktifan layanan disebut sebagai pencegahan untuk melindungi data, bukan konfirmasi kebocoran. Pembaca sebaiknya tidak menarik kesimpulan ke arah mana pun sebelum hasil forensik disampaikan. Judul sebagian media menyebut BSSN melakukan investigasi, tetapi isi pernyataan BSSN menggambarkan koordinasi dan tindak lanjut, sementara investigasi teknis dijalankan tim internal Mekari.</p><h3>Pelajaran bagi pembeli SaaS keuangan dan HR</h3><p>Insiden ini menunjukkan bahwa risiko vendor SaaS tidak berhenti pada pertanyaan apakah data aman. Penonaktifan layanan sebagai langkah pencegahan, yang wajar dari sisi keamanan, langsung berdampak pada proses gaji pelanggan. Artinya, rencana kelangsungan bisnis perusahaan pengguna perlu mengasumsikan bahwa vendor bisa sengaja mematikan layanan dalam hitungan jam, bukan hanya mengalami gangguan teknis.</p><h3>Yang perlu dicermati berikutnya</h3><p>Isi laporan forensik, termasuk vektor serangan dan cakupan sistem yang terdampak, akan menentukan apakah insiden ini menjadi kasus tata kelola vendor yang lebih luas. Perlu juga dicermati apakah ada pernyataan resmi soal data pribadi, yang akan menentukan kewajiban lanjutan bagi Mekari maupun pelanggannya sebagai pengendali data.</p>",
+      "actionHtml": "<h3>Untuk CISO</h3><ol><li>Minta salinan atau ringkasan laporan forensik dari setiap vendor SaaS yang mengalami insiden, dan tetapkan hak itu dalam kontrak.</li><li>Rotasi kredensial dan token integrasi yang menghubungkan sistem internal dengan layanan SaaS yang terdampak.</li><li>Waspadai pesan yang mengatasnamakan vendor terdampak; BSSN mengingatkan agar OTP dan kata sandi tidak dibagikan.</li></ol><h3>Untuk CIO dan CFO</h3><ol><li>Uji prosedur penggajian dan penagihan manual jika platform SaaS dinonaktifkan selama beberapa hari.</li><li>Simpan ekspor data penggajian dan akuntansi berkala di luar platform vendor.</li></ol><h3>Untuk Vendor SaaS</h3><ol><li>Siapkan TTIS dan alur pemberitahuan ke BSSN serta pelanggan sebelum insiden terjadi, termasuk templat komunikasi status layanan.</li></ol>",
+      "faqHtml": "<h3>Apakah BSSN menyelidiki insiden Mekari?</h3><p>BSSN menyatakan menerima pemberitahuan resmi pada 27 November 2026 dan berkoordinasi serta menindaklanjuti sesuai kewenangannya. Investigasi teknis dijalankan tim internal Mekari, yang akan menyerahkan laporan forensik setelah pemulihan.</p><h3>Apakah data pelanggan Mekari bocor?</h3><p>Hingga sumber terbaru, baik Mekari maupun BSSN belum menyatakan ada data pelanggan yang bocor. Mekari menyebut penonaktifan layanan sebagai langkah pencegahan untuk melindungi data.</p><h3>Apa yang disarankan BSSN kepada pengguna platform digital?</h3><p>Mengaktifkan autentikasi dua faktor, memakai kata sandi unik, memeriksa sesi login yang tidak dikenal, dan tidak membagikan kata sandi atau OTP.</p>",
+      "dataFigure": "27 Nov",
+      "dataLabel": "tanggal BSSN menerima pemberitahuan resmi insiden siber dari pengelola Mekari Jurnal",
+      "dataSource": "BSSN via Antara, 29 November 2026",
+      "audience": [
+        "CISO",
+        "CIO",
+        "CFO",
+        "Direktur HR"
+      ],
+      "tags": [
+        "Mekari",
+        "Mekari Jurnal",
+        "BSSN",
+        "Insiden siber",
+        "SaaS",
+        "Risiko vendor"
+      ],
+      "sources": [
+        {
+          "name": "Antara",
+          "title": "BSSN koordinasikan penanganan insiden keamanan siber Mekari",
+          "url": "https://www.antaranews.com/berita/5886175/bssn-koordinasikan-penanganan-insiden-keamanan-siber-mekari",
+          "date": "2026-11-29"
+        },
+        {
+          "name": "VIVA",
+          "title": "BSSN Turun Tangan Investigasi Insiden Keamanan Siber Mekari Jurnal",
+          "url": "https://gadget.viva.co.id/tech/53807-bssn-turun-tangan-investigasi-insiden-keamanan-siber-mekari-jurnal",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "Antara",
+          "title": "BSSN imbau pengguna platform digital terapkan praktik keamanan siber",
+          "url": "https://www.antaranews.com/berita/5886379/bssn-imbau-pengguna-platform-digital-terapkan-praktik-keamanan-siber",
+          "date": "2026-11-29"
+        }
+      ],
+      "seoTitle": "BSSN Terima Laporan Insiden Siber Mekari Jurnal 27 November",
+      "seoDescription": "BSSN terima laporan resmi insiden siber Mekari Jurnal pada 27 November 2026 dan berkoordinasi. Mekari janji serahkan laporan forensik. Pelajaran SaaS.",
+      "publishAt": "2026-12-01T09:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "BSSN Received Formal Notice of Mekari Jurnal Cyber Incident on 27 November; Mekari Pledges Forensic Findings",
+        "dek": "Indonesia's National Cyber and Crypto Agency (BSSN) says it received a formal cybersecurity incident notice from the operator of Mekari Jurnal on 27 November 2026 and is coordinating the response. It is a new development after Mekari said its systems were attacked by an external party: the finance and HR SaaS incident has now entered the regulator's channel, while the status of customer data has not been explained.",
+        "summaryHtml": "<ul><li>BSSN spokesperson Dr. Prabaswari said BSSN received an incident report from the operator of Mekari Jurnal by email on Friday, 27 November 2026. The letter covered an initial chronology, service deactivation as a precaution to protect customer data, and an investigation still being run by Mekari's internal technical and security teams (Antara).</li><li>According to BSSN, Mekari will share further information and a report after service recovery and the forensic investigation are complete. Prabaswari said BSSN is following up on the information in line with its duties and authority (Antara, VIVA).</li><li>Earlier, on Instagram on 25 November, Mekari described the unusual activity it detected as an external cyberattack and temporarily disabled most of its services. Several companies could not complete payroll on time (Antara).</li><li>BSSN urged digital service providers to build a Cyber Incident Response Team (TTIS), run periodic security audits and tests, apply an information security management system, and prepare early detection, backup and recovery (Antara, VIVA).</li><li>For users, BSSN advised two-factor authentication, unique passwords, checking unknown login sessions and not sharing OTPs. Prabaswari said cybersecurity is ultimately a shared responsibility (Antara).</li></ul>",
+        "analysisHtml": "<h3>From a social media notice to the regulator's channel</h3><p>This development moves the case from corporate communications to oversight. Since <a href=\"https://www.b2btechasia.com/review/mekari-serangan-siber-5-layanan-dibatasi-talenta-pembayaran-gaji\">our first report</a>, public information came only from Mekari's posts and open letter. There is now an official record that a formal notice reached BSSN two days after the disruption was detected, and that a forensic report has been promised after recovery. For corporate customers, this means there will be a document to refer to when assessing risk, although the timing is not yet certain.</p><h3>Still unanswered: customer data</h3><p>In the available sources, neither Mekari nor BSSN has said whether any customer data was affected or left the system. The service shutdown is described as a precaution to protect data, not as confirmation of a leak. Readers should not draw conclusions either way before the forensic results are shared. Some headlines say BSSN is investigating, but BSSN's statement describes coordination and follow-up, while the technical investigation is run by Mekari's internal team.</p><h3>Lessons for buyers of finance and HR SaaS</h3><p>The incident shows that SaaS vendor risk does not stop at whether data is safe. A precautionary shutdown, reasonable from a security standpoint, immediately hit customers' payroll. Customer business continuity plans therefore need to assume that a vendor may deliberately switch off services within hours, not only suffer technical outages.</p><h3>What to watch next</h3><p>The content of the forensic report, including the attack vector and the scope of affected systems, will determine whether this becomes a broader vendor governance case. It is also worth watching for any official statement on personal data, which would determine further obligations for Mekari and for its customers as data controllers.</p>",
+        "actionHtml": "<h3>For CISOs</h3><ol><li>Request a copy or summary of the forensic report from any SaaS vendor that suffers an incident, and make that a contractual right.</li><li>Rotate credentials and integration tokens connecting internal systems with affected SaaS services.</li><li>Be alert to messages impersonating the affected vendor; BSSN warns users not to share OTPs or passwords.</li></ol><h3>For CIOs and CFOs</h3><ol><li>Test manual payroll and billing procedures in case a SaaS platform is disabled for several days.</li><li>Keep regular exports of payroll and accounting data outside the vendor's platform.</li></ol><h3>For SaaS Vendors</h3><ol><li>Set up a TTIS and a notification path to BSSN and customers before an incident occurs, including service-status communication templates.</li></ol>",
+        "faqHtml": "<h3>Is BSSN investigating the Mekari incident?</h3><p>BSSN says it received a formal notice on 27 November 2026 and is coordinating and following up within its authority. The technical investigation is run by Mekari's internal team, which will submit a forensic report after recovery.</p><h3>Was Mekari customer data leaked?</h3><p>As of the latest sources, neither Mekari nor BSSN has said that customer data was leaked. Mekari describes the service shutdown as a precaution to protect data.</p><h3>What does BSSN advise digital platform users?</h3><p>Enable two-factor authentication, use unique passwords, check unknown login sessions, and never share passwords or OTPs.</p>",
+        "dataFigure": "Nov 27",
+        "dataLabel": "date BSSN received a formal cyber incident notice from the operator of Mekari Jurnal",
+        "dataSource": "BSSN via Antara, 29 November 2026",
+        "seoTitle": "BSSN Gets Formal Notice of Mekari Jurnal Cyber Incident",
+        "seoDescription": "Indonesia's BSSN received a formal Mekari Jurnal cyber incident notice on 27 Nov 2026 and is coordinating; Mekari pledges forensic findings. SaaS lessons.",
+        "audience": [
+          "CISO",
+          "CIO",
+          "CFO",
+          "HR Director"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bssn-koordinasi-insiden-siber-mekari-jurnal-laporan-forensik-en.png"
+      },
+      "ja": {
+        "title": "BSSN、Mekari Jurnalのサイバー事案で11月27日に正式報告受理　Mekariはフォレンジック結果の提出を約束",
+        "dek": "インドネシア国家サイバー暗号庁（BSSN）は、会計SaaS「Mekari Jurnal」の運営会社から2026年11月27日にサイバーセキュリティ事案の正式通知を受け、対応を調整していると明らかにした。Mekariが外部からの攻撃を公表した後の新たな展開で、財務・人事SaaSの事案が規制当局の経路に入った一方、顧客データの状況はまだ説明されていない。",
+        "summaryHtml": "<ul><li>BSSNのPrabaswari報道官によると、BSSNは2026年11月27日（金）、Mekari Jurnalの運営会社から電子メールで事案報告を受けた。報告には初期の経緯、顧客データ保護のための予防的なサービス停止、Mekari社内の技術・セキュリティチームが進める調査が含まれていた（Antara）。</li><li>BSSNによると、Mekariはサービス復旧とフォレンジック調査の完了後に追加情報と報告書を提出する。Prabaswari報道官は、BSSNは職務と権限に沿ってこの情報に対応すると述べた（Antara、VIVA）。</li><li>Mekariはこれに先立つ11月25日、Instagramで、検知した不審な動きは外部からのサイバー攻撃だとし、サービスの大半を一時停止した。複数の企業で給与処理が期日どおりに完了できなかった（Antara）。</li><li>BSSNはデジタルサービス事業者に対し、サイバーインシデント対応チーム（TTIS）の設置、定期的なセキュリティ監査と検査、情報セキュリティマネジメントシステムの導入、早期検知・バックアップ・復旧体制の整備を求めた（Antara、VIVA）。</li><li>利用者には、二要素認証、固有のパスワード、不明なログインセッションの確認、ワンタイムパスワード（OTP）を共有しないことを勧めた。Prabaswari報道官は、サイバーセキュリティは結局のところ共同の責任だと述べた（Antara）。</li></ul>",
+        "analysisHtml": "<h3>SNSでの告知から規制当局の経路へ</h3><p>今回の展開で、事案は企業広報の領域から監督の領域へ移った。<a href=\"https://www.b2btechasia.com/jp/review/mekari-serangan-siber-5-layanan-dibatasi-talenta-pembayaran-gaji\">当初の報道</a>以降、公開情報はMekariの投稿と公開書簡に限られていた。今は、障害検知から2日後にBSSNへ正式通知が届き、復旧後にフォレンジック報告が約束されたという公式の記録がある。法人顧客にとっては、時期は未定ながら、リスク評価の際に参照できる文書が出てくることを意味する。</p><h3>未回答の論点：顧客データ</h3><p>入手可能な情報源では、MekariもBSSNも、顧客データが影響を受けたか、外部に流出したかを明らかにしていない。サービス停止はデータ保護のための予防措置とされ、漏洩の確認ではない。フォレンジック結果が示されるまで、どちらの方向にも結論を急ぐべきではない。一部メディアの見出しはBSSNが調査しているとするが、BSSNの説明は調整と対応のフォローであり、技術的な調査はMekari社内チームが行っている。</p><h3>財務・人事SaaSの利用企業への教訓</h3><p>この事案は、SaaSベンダーのリスクがデータの安全性だけにとどまらないことを示す。セキュリティ上は妥当な予防的停止が、顧客の給与処理に即座に影響した。利用企業の事業継続計画は、技術的障害だけでなく、ベンダーが数時間のうちに意図的にサービスを止める可能性も前提にする必要がある。</p><h3>今後の注目点</h3><p>攻撃経路や影響を受けたシステムの範囲を含むフォレンジック報告の内容が、より広いベンダーガバナンスの問題に発展するかを左右する。個人データに関する公式説明が出るかどうかも注目点で、Mekariとデータ管理者である顧客双方の今後の義務を決めることになる。</p>",
+        "actionHtml": "<h3>CISO</h3><ol><li>事案が起きたSaaSベンダーにはフォレンジック報告の写しか要約を求め、その権利を契約に明記する。</li><li>社内システムと影響を受けたSaaSを結ぶ認証情報と連携トークンを更新する。</li><li>当該ベンダーを装うメッセージに警戒する。BSSNはOTPやパスワードを共有しないよう呼びかけている。</li></ol><h3>CIO・CFO</h3><ol><li>SaaSが数日間停止した場合に備え、給与と請求の手作業手順を検証する。</li><li>給与・会計データを定期的にエクスポートし、ベンダーの基盤外に保管する。</li></ol><h3>SaaSベンダー</h3><ol><li>事案発生前にTTISと、BSSNおよび顧客への通知経路を整え、サービス状況を伝える定型文も用意する。</li></ol>",
+        "faqHtml": "<h3>BSSNはMekariの事案を調査しているのか</h3><p>BSSNは2026年11月27日に正式通知を受け、権限の範囲で調整と対応を行っているとしている。技術的調査はMekari社内チームが担い、復旧後にフォレンジック報告を提出する。</p><h3>Mekariの顧客データは漏洩したのか</h3><p>最新の情報源の時点で、MekariもBSSNも顧客データの漏洩を明らかにしていない。Mekariはサービス停止をデータ保護のための予防措置と説明している。</p><h3>BSSNは利用者に何を勧めているか</h3><p>二要素認証の有効化、固有のパスワードの使用、不明なログインセッションの確認、パスワードやOTPを共有しないことだ。</p>",
+        "dataFigure": "11月27日",
+        "dataLabel": "BSSNがMekari Jurnal運営会社からサイバー事案の正式通知を受けた日",
+        "dataSource": "BSSN（Antara経由）、2026年11月29日",
+        "seoTitle": "BSSN、Mekari Jurnal事案の正式報告を受理",
+        "seoDescription": "インドネシアBSSNは11月27日にMekari Jurnalのサイバー事案の正式通知を受け対応を調整。Mekariはフォレンジック結果提出を約束。SaaS利用企業への教訓。",
+        "audience": [
+          "CISO",
+          "CIO",
+          "CFO",
+          "人事責任者"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bssn-koordinasi-insiden-siber-mekari-jurnal-laporan-forensik-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bssn-koordinasi-insiden-siber-mekari-jurnal-laporan-forensik.png"
+    },
+    {
+      "slug": "harbolnas-2026-target-rp37-39-triliun-volume-jnt-naik-30-persen",
+      "title": "Target Harbolnas 2026 Disebut Rp37–39 Triliun, Volume Kiriman J&T Naik Lebih dari 30% Menjelang 10–16 Desember",
+      "category": "E-Commerce & Retail Tech",
+      "articleType": "analisis",
+      "dek": "Dalam konferensi pers 27 November, pemerintah menyebut target transaksi Harbolnas 2026 Rp37–39 triliun, lebih rendah dari angka Rp40 triliun yang diumumkan Oktober. Di sisi logistik, satu perusahaan kurir besar mencatat volume kiriman di Indonesia naik lebih dari 30% pada awal November, sementara asosiasi kurir menyebut lonjakan kini tersebar sepanjang tahun.",
+      "summaryHtml": "<ul><li>Harbolnas 2026 digelar 10–16 Desember 2026. Dalam konferensi pers di Kantor Kemenko Perekonomian pada 27 November 2026, target transaksi disebut Rp37–39 triliun dengan hingga 2.000 pelaku usaha, termasuk UMKM dan merek lokal (Republika). Menteri Perdagangan Budi Santoso menyebut tujuannya, “Bagaimana kita meningkatkan daya beli masyarakat”.</li><li>Pada 19 Oktober, Katadata melaporkan target Rp40 triliun, 10% di atas realisasi Harbolnas 2025 sebesar Rp36,4 triliun. Realisasi 2025 itu naik 17% dari Rp31,2 triliun pada 2024. Kontan pada 30 November memuat kedua angka.</li><li>Cakupan Harbolnas diperluas dari e-commerce ke agen perjalanan daring, ojol, dan social commerce. Transaksi produk lokal pada 2025 mencapai Rp16,6 triliun atau 45,6% dari total (Katadata).</li><li>J&T Express mencatat volume kiriman di Indonesia tumbuh lebih dari 30% secara tahunan pada 1–12 November 2026, menambah 36.000 m² area operasional di pusat sortir, dan memasang enam mesin sortir otomatis (Kontan).</li><li>Ketua Umum Asperindo Budiyanto mengatakan, “Kami melihat pola lonjakan pengiriman saat ini semakin terdistribusi sepanjang tahun”, seiring promo tanggal kembar dan musim Ramadan-Lebaran (Kontan).</li></ul>",
+      "analysisHtml": "<h3>Angka target yang bergeser memberi sinyal pertumbuhan lebih pelan</h3><p>Perbedaan Rp40 triliun dan Rp37–39 triliun tidak sepele. Dihitung dari realisasi 2025 sebesar Rp36,4 triliun, target Oktober berarti pertumbuhan sekitar 10%, sedangkan rentang terbaru hanya sekitar 1,6% hingga 7,1%. Bandingkan dengan lompatan 17% dari 2024 ke 2025. Sumber tidak menjelaskan apakah rentang baru adalah revisi resmi atau sekadar cara penyampaian yang berbeda, dan Kontan memuat kedua angka sekaligus. Yang bisa dibaca dengan aman: pemerintah memasang ekspektasi yang lebih hati-hati, sejalan dengan penekanan Menteri Perdagangan pada daya beli.</p><h3>Cakupan lebih luas, perbandingan lebih sulit</h3><p>Harbolnas kini mencakup agen perjalanan daring, ojol, dan social commerce. Artinya, sebagian pertumbuhan angka transaksi bisa datang dari perluasan definisi, bukan dari kenaikan belanja di e-commerce inti. Bagi pengecer, angka agregat Harbolnas karenanya kurang berguna sebagai tolok ukur; data kategori dan kanal sendiri lebih relevan.</p><h3>Logistik siap, tetapi puncak tidak lagi satu hari</h3><p>Data J&T menunjukkan volume sudah tumbuh lebih dari 30% sebelum Harbolnas dimulai, dan perusahaan menambah kapasitas fisik serta otomatisasi sortir. Pernyataan Asperindo bahwa lonjakan kini tersebar sepanjang tahun berarti kapasitas yang dibangun untuk satu musim puncak kemungkinan terpakai lebih merata. Perlu dicermati bahwa pertumbuhan volume J&T jauh di atas rentang target transaksi Harbolnas; kemungkinan penjelasannya adalah nilai per paket yang lebih kecil atau pengiriman di luar program Harbolnas, tetapi sumber tidak merinci hal ini.</p><h3>Yang tidak dikatakan</h3><p>Belum ada rincian target per platform, porsi produk lokal untuk 2026, atau mekanisme verifikasi realisasi transaksi. Tanpa itu, angka akhir Harbolnas sulit dibandingkan antartahun secara apel-ke-apel.</p>",
+      "actionHtml": "<h3>Untuk Kepala E-Commerce dan Ritel</h3><ol><li>Tetapkan target internal dari data kanal sendiri, bukan dari target nasional Harbolnas yang cakupannya berubah.</li><li>Uji kesiapan stok dan promosi untuk periode 10–16 Desember dengan skenario pertumbuhan rendah dan tinggi.</li><li>Jika menjual lewat social commerce, pastikan pelacakan transaksi terpisah agar kontribusinya terukur.</li></ol><h3>Untuk Direktur Operasional dan Rantai Pasok</h3><ol><li>Konfirmasi kapasitas dan batas waktu penjemputan dengan mitra kurir sebelum 10 Desember.</li><li>Rencanakan kapasitas gudang untuk lonjakan berulang sepanjang tahun, bukan hanya musim akhir tahun.</li></ol><h3>Untuk Vendor Teknologi Ritel</h3><ol><li>Tawarkan analitik yang memisahkan dampak promo tanggal kembar dan Harbolnas, karena pola puncak kini lebih tersebar.</li></ol>",
+      "faqHtml": "<h3>Kapan Harbolnas 2026 berlangsung?</h3><p>Harbolnas 2026 digelar 10–16 Desember 2026.</p><h3>Berapa target transaksi Harbolnas 2026?</h3><p>Konferensi pers 27 November menyebut Rp37–39 triliun, sedangkan pengumuman Oktober menyebut Rp40 triliun. Realisasi Harbolnas 2025 adalah Rp36,4 triliun.</p><h3>Apakah logistik siap menghadapi Harbolnas 2026?</h3><p>Asperindo menyatakan anggotanya telah menyiapkan kapasitas operasional, SDM, armada, dan infrastruktur. J&T menambah 36.000 m² area sortir dan enam mesin sortir otomatis.</p>",
+      "dataFigure": "Rp37–39 T",
+      "dataLabel": "target transaksi Harbolnas 2026 menurut konferensi pers 27 November",
+      "dataSource": "Republika, Kontan, Katadata; 19 Oktober–30 November 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "2024",
+            "value": 31.2,
+            "display": "Rp31,2 T"
+          },
+          {
+            "label": "2025",
+            "value": 36.4,
+            "display": "Rp36,4 T"
+          },
+          {
+            "label": "Target Okt",
+            "value": 40,
+            "display": "Rp40 T"
+          },
+          {
+            "label": "Target Nov",
+            "value": 39,
+            "display": "Rp37–39 T"
+          }
+        ]
+      },
+      "audience": [
+        "Kepala E-Commerce",
+        "Direktur Ritel",
+        "Direktur Rantai Pasok",
+        "CMO"
+      ],
+      "tags": [
+        "Harbolnas 2026",
+        "E-commerce",
+        "J&T Express",
+        "Asperindo",
+        "Kemenko Perekonomian",
+        "Logistik"
+      ],
+      "sources": [
+        {
+          "name": "Republika",
+          "title": "Transaksi Harbolnas 2026 Ditargetkan Rp 37–39 Triliun, Libatkan 2.000 Pelaku Usaha",
+          "url": "https://ekonomi.republika.co.id/berita/tp70o9370/transaksi-harbolnas-2026-ditargetkan-rp-3739-triliun-libatkan-2000-pelaku-usaha",
+          "date": "2026-11-28"
+        },
+        {
+          "name": "Kontan",
+          "title": "Harbolnas 2026 Bidik Transaksi Rp 40 Triliun, Industri Logistik Siapkan Kapasitas",
+          "url": "https://industri.kontan.co.id/news/harbolnas-2026-bidik-transaksi-rp-40-triliun-industri-logistik-siapkan-kapasitas",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "Katadata",
+          "title": "Pemerintah Target Belanja Online Akhir Tahun Harbolnas Capai Rp 40 Triliun",
+          "url": "https://katadata.co.id/digital/e-commerce/6ad5753368c8c/pemerintah-target-belanja-online-akhir-tahun-harbolnas-capai-rp-40-triliun",
+          "date": "2026-10-19"
+        }
+      ],
+      "seoTitle": "Target Harbolnas 2026 Rp37–39 Triliun, Volume J&T Naik 30%",
+      "seoDescription": "Target Harbolnas 2026 disebut Rp37–39 triliun, di bawah angka Rp40 triliun pada Oktober. Volume J&T naik lebih dari 30%. Dampaknya bagi pengecer.",
+      "publishAt": "2026-12-01T07:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Harbolnas 2026 Target Put at Rp37–39 Trillion as J&T Shipment Volume Rises More Than 30% Ahead of 10–16 December",
+        "dek": "At a 27 November press conference, the government put the Harbolnas 2026 transaction target at Rp37–39 trillion, below the Rp40 trillion announced in October. On the logistics side, J&T Express recorded Indonesian shipment volume up more than 30% in early November, while the courier association says peaks are now spread through the year.",
+        "summaryHtml": "<ul><li>Harbolnas (National Online Shopping Day) 2026 runs 10–16 December 2026. At a press conference at the Coordinating Ministry for Economic Affairs on 27 November 2026, the transaction target was put at Rp37–39 trillion with up to 2,000 businesses, including MSMEs and local brands (Republika). Trade Minister Budi Santoso said the aim is to raise people's purchasing power.</li><li>On 19 October, Katadata reported a Rp40 trillion target, 10% above the Harbolnas 2025 result of Rp36.4 trillion. That 2025 result was up 17% from Rp31.2 trillion in 2024. Kontan on 30 November carried both figures.</li><li>Harbolnas has widened from e-commerce to online travel agents, ride-hailing and social commerce. Local-product transactions in 2025 reached Rp16.6 trillion, or 45.6% of the total (Katadata).</li><li>J&T Express recorded Indonesian shipment volume up more than 30% year on year on 1–12 November 2026, added 36,000 m² of operating area at sorting centres and installed six automatic sorting machines (Kontan).</li><li>Asperindo chairman Budiyanto said shipment surges are now increasingly distributed across the year, driven by double-date promotions and the Ramadan–Lebaran season (Kontan).</li></ul>",
+        "analysisHtml": "<h3>A shifting target signals slower growth</h3><p>The gap between Rp40 trillion and Rp37–39 trillion is not trivial. Against the 2025 result of Rp36.4 trillion, the October target implied growth of about 10%, while the latest range implies only about 1.6% to 7.1%. Compare that with the 17% jump from 2024 to 2025. The sources do not say whether the new range is a formal revision or simply a different way of stating it, and Kontan carries both numbers. What can be read safely: the government is setting more cautious expectations, in line with the Trade Minister's emphasis on purchasing power.</p><h3>Wider scope, harder comparison</h3><p>Harbolnas now covers online travel agents, ride-hailing and social commerce. Part of any growth in the transaction figure may therefore come from a broader definition rather than higher spending in core e-commerce. For retailers, the aggregate Harbolnas figure is less useful as a benchmark; their own category and channel data is more relevant.</p><h3>Logistics is ready, but the peak is no longer a single day</h3><p>J&T's data shows volume already growing more than 30% before Harbolnas begins, and the company has added physical capacity and sorting automation. Asperindo's view that surges are now spread through the year means capacity built for one peak season is likely to be used more evenly. Note that J&T's volume growth is far above the Harbolnas target range; possible explanations include smaller value per parcel or shipments outside the Harbolnas programme, but the sources do not detail this.</p><h3>What is not said</h3><p>There is no breakdown of targets by platform, no 2026 local-product share and no mechanism for verifying actual transactions. Without these, the final Harbolnas figure is hard to compare like for like across years.</p>",
+        "actionHtml": "<h3>For Heads of E-Commerce and Retail</h3><ol><li>Set internal targets from your own channel data, not the national Harbolnas target whose scope has changed.</li><li>Test stock and promotion readiness for 10–16 December under low- and high-growth scenarios.</li><li>If selling via social commerce, track those transactions separately so their contribution is measurable.</li></ol><h3>For Operations and Supply Chain Directors</h3><ol><li>Confirm capacity and pickup cut-off times with courier partners before 10 December.</li><li>Plan warehouse capacity for recurring surges throughout the year, not only the year-end season.</li></ol><h3>For Retail Technology Vendors</h3><ol><li>Offer analytics that separate the impact of double-date promotions from Harbolnas, as peaks are now more spread out.</li></ol>",
+        "faqHtml": "<h3>When is Harbolnas 2026?</h3><p>Harbolnas 2026 runs 10–16 December 2026.</p><h3>What is the Harbolnas 2026 transaction target?</h3><p>The 27 November press conference cited Rp37–39 trillion, while the October announcement cited Rp40 trillion. Harbolnas 2025 recorded Rp36.4 trillion.</p><h3>Is logistics ready for Harbolnas 2026?</h3><p>Asperindo says members have prepared operating capacity, staff, fleets and infrastructure. J&T added 36,000 m² of sorting area and six automatic sorting machines.</p>",
+        "dataFigure": "Rp37–39T",
+        "dataLabel": "Harbolnas 2026 transaction target cited at the 27 November press conference",
+        "dataSource": "Republika, Kontan, Katadata; 19 October–30 November 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "2024",
+              "value": 31.2,
+              "display": "Rp31.2T"
+            },
+            {
+              "label": "2025",
+              "value": 36.4,
+              "display": "Rp36.4T"
+            },
+            {
+              "label": "Oct target",
+              "value": 40,
+              "display": "Rp40T"
+            },
+            {
+              "label": "Nov target",
+              "value": 39,
+              "display": "Rp37–39T"
+            }
+          ]
+        },
+        "seoTitle": "Harbolnas 2026 Target Rp37–39 Trillion; J&T Volume Up 30%",
+        "seoDescription": "Indonesia's Harbolnas 2026 target is cited at Rp37–39 trillion, below October's Rp40 trillion. J&T volume up over 30%. What it means for retailers.",
+        "audience": [
+          "Head of E-Commerce",
+          "Retail Director",
+          "Supply Chain Director",
+          "CMO"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/harbolnas-2026-target-rp37-39-triliun-volume-jnt-naik-30-persen-en.png"
+      },
+      "ja": {
+        "title": "ハルボルナス2026の目標は37〜39兆ルピア、J&Tの配送量は30%超増　12月10〜16日開催",
+        "dek": "政府は11月27日の記者会見で、ネット通販セール「ハルボルナス（Harbolnas）2026」の取引目標を37〜39兆ルピアとした。10月に発表した40兆ルピアを下回る。物流面では、J&T Expressのインドネシアでの配送量が11月上旬に30%超増え、宅配業者団体は需要の山が年間を通じて分散していると指摘する。",
+        "summaryHtml": "<ul><li>ハルボルナス2026は2026年12月10〜16日に開催される。2026年11月27日に経済担当調整省で開かれた記者会見で、取引目標は37〜39兆ルピア、参加事業者は中小零細企業や地場ブランドを含め最大2000社とされた（Republika）。Budi Santoso商業相は、国民の購買力を高めることが目的だと述べた。</li><li>Katadataは10月19日、目標を40兆ルピアと報じた。2025年実績の36兆4000億ルピアを10%上回る水準だ。2025年実績は2024年の31兆2000億ルピアから17%増えた。Kontanは11月30日、両方の数字を掲載した。</li><li>対象はEC（電子商取引）からオンライン旅行代理店、配車アプリ、ソーシャルコマースに広がった。2025年の国産品の取引額は16兆6000億ルピアで全体の45.6%を占めた（Katadata）。</li><li>J&T Expressは、2026年11月1〜12日のインドネシアでの配送量が前年同期比30%超増えたとし、仕分けセンターの作業面積を3万6000平方メートル拡張し、自動仕分け機6台を導入した（Kontan）。</li><li>宅配業者協会（Asperindo）のBudiyanto会長は、ゾロ目日のセールやラマダン・レバラン期を背景に、配送の急増が年間を通じて分散しつつあると述べた（Kontan）。</li></ul>",
+        "analysisHtml": "<h3>目標の揺れは成長鈍化のシグナル</h3><p>40兆ルピアと37〜39兆ルピアの差は小さくない。2025年実績の36兆4000億ルピアを基準にすると、10月の目標は約10%の伸びを意味したが、最新のレンジは約1.6〜7.1%にとどまる。2024年から2025年の17%増と比べれば違いは明らかだ。新たなレンジが正式な下方修正なのか、単なる表現の違いなのかは情報源からは分からず、Kontanは両方の数字を併記している。確実に言えるのは、商業相が購買力を強調したことと符合して、政府がより慎重な期待値を示している点である。</p><h3>対象拡大で比較は難しく</h3><p>ハルボルナスはオンライン旅行代理店、配車アプリ、ソーシャルコマースも含むようになった。取引額の伸びの一部は、中核のEC消費の増加ではなく定義の拡大による可能性がある。小売企業にとって、全体の数字はベンチマークとしての有用性が下がり、自社のカテゴリー別・チャネル別データの方が重要になる。</p><h3>物流は準備済み、ただしピークはもはや1日ではない</h3><p>J&Tのデータは、ハルボルナス開始前から配送量が30%超伸びていることを示し、同社は物理的な能力と仕分けの自動化を増強した。需要の山が年間に分散しているというAsperindoの見方は、1つの繁忙期向けに整えた能力がより平準的に使われる可能性を示す。なお、J&Tの配送量の伸びはハルボルナスの目標レンジを大きく上回る。1件あたりの単価低下やハルボルナス対象外の配送などが考えられるが、情報源は詳細を示していない。</p><h3>語られていないこと</h3><p>プラットフォーム別の目標、2026年の国産品比率、実績の検証方法はまだ示されていない。これらがなければ、最終実績を年ごとに同じ基準で比較することは難しい。</p>",
+        "actionHtml": "<h3>EC・小売事業責任者</h3><ol><li>対象範囲が変わった国の目標ではなく、自社チャネルのデータから社内目標を設定する。</li><li>12月10〜16日に向け、低成長と高成長の両シナリオで在庫と販促の準備を点検する。</li><li>ソーシャルコマースで販売する場合は、貢献度を測れるよう取引を分けて追跡する。</li></ol><h3>オペレーション・サプライチェーン責任者</h3><ol><li>12月10日までに宅配パートナーと処理能力と集荷締め切り時刻を確認する。</li><li>年末だけでなく年間を通じて繰り返す需要増を前提に倉庫能力を計画する。</li></ol><h3>小売テクノロジーベンダー</h3><ol><li>ピークが分散している以上、ゾロ目日セールとハルボルナスの効果を切り分ける分析を提案する。</li></ol>",
+        "faqHtml": "<h3>ハルボルナス2026はいつ開催されるか</h3><p>2026年12月10〜16日に開催される。</p><h3>ハルボルナス2026の取引目標はいくらか</h3><p>11月27日の記者会見では37〜39兆ルピア、10月の発表では40兆ルピアとされた。2025年の実績は36兆4000億ルピアだった。</p><h3>物流の準備は整っているか</h3><p>Asperindoは会員各社が処理能力、人員、車両、インフラを準備したとしている。J&Tは仕分け面積を3万6000平方メートル拡張し、自動仕分け機6台を導入した。</p>",
+        "dataFigure": "37〜39兆",
+        "dataLabel": "11月27日の記者会見で示されたハルボルナス2026の取引目標（ルピア）",
+        "dataSource": "Republika、Kontan、Katadata（2026年10月19日〜11月30日）",
+        "chart": {
+          "bars": [
+            {
+              "label": "2024年",
+              "value": 31.2,
+              "display": "31.2兆"
+            },
+            {
+              "label": "2025年",
+              "value": 36.4,
+              "display": "36.4兆"
+            },
+            {
+              "label": "10月目標",
+              "value": 40,
+              "display": "40兆"
+            },
+            {
+              "label": "11月目標",
+              "value": 39,
+              "display": "37〜39兆"
+            }
+          ]
+        },
+        "seoTitle": "ハルボルナス2026目標37〜39兆ルピア",
+        "seoDescription": "インドネシアのネット通販セール「ハルボルナス2026」の目標は37〜39兆ルピアと10月の40兆を下回る。J&Tの配送量は30%超増。小売への影響を解説。",
+        "audience": [
+          "EC事業責任者",
+          "小売事業責任者",
+          "サプライチェーン責任者",
+          "CMO"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/harbolnas-2026-target-rp37-39-triliun-volume-jnt-naik-30-persen-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/harbolnas-2026-target-rp37-39-triliun-volume-jnt-naik-30-persen.png"
+    },
+    {
+      "slug": "aturan-kemitraan-ojol-kementerian-umkm-uji-publik-permen-desember-2026",
+      "title": "Aturan Kemitraan Ojol Masuk Uji Publik, Permen UMKM Ditargetkan Terbit Desember Sebelum Tenggat 31 Desember 2026",
+      "category": "HR Tech & Workforce Management",
+      "articleType": "analisis",
+      "dek": "Kementerian UMKM akan menguji publik rancangan aturan kemitraan antara pengemudi ojol dan perusahaan aplikasi, turunan Perpres 27/2026, dan menargetkan peraturan menteri terbit pada pekan kedua atau ketiga Desember. Bagi perusahaan yang bergantung pada tenaga kerja mitra, aturan ini akan menjadi rujukan pertama tentang batas hubungan kemitraan di platform digital.",
+      "summaryHtml": "<ul><li>Perpres Nomor 27 Tahun 2026 tentang Pelindungan Ekosistem Transportasi Berbasis Platform Digital, yang disahkan awal Oktober 2026, memiliki tiga aturan turunan yang dibagi ke tiga kementerian (Katadata).</li><li>Kementerian UMKM mengatur kemitraan pengemudi dan aplikator, Komdigi mengatur layanan antar barang dan makanan, dan Kemenhub mengatur tarif angkutan penumpang, termasuk potongan aplikator paling tinggi 8% untuk layanan penumpang (Katadata, Warta Finansial).</li><li>Deputi Bidang Usaha Kecil Kementerian UMKM Temmy Satya Permana mengatakan, “Kami sedang proses, mungkin minggu depan kami akan melakukan uji publik”; peraturan menteri ditargetkan disahkan pada pekan kedua atau ketiga Desember 2026. Seluruh aturan turunan wajib terbit paling lambat 31 Desember 2026.</li><li>Aturan Kementerian UMKM juga akan membuka akses Kredit Usaha Rakyat (KUR) bagi pengemudi. Menteri UMKM Maman Abdurrahman menegaskan, “Jadi tetap melalui penyalur bank,” dan kementerian akan memakai basis data mitra pengemudi dari platform.</li><li>Menurut Wakil Ketua DPR Sufmi Dasco Ahmad, tiga kementerian membentuk forum bersama untuk menyelaraskan aturan; DPR mengingatkan risiko tumpang tindih kewenangan (Katadata, Warta Finansial).</li></ul>",
+      "analysisHtml": "<h3>Kemitraan didefinisikan oleh kementerian UMKM, bukan ketenagakerjaan</h3><p>Pilihan kelembagaan ini penting. Dengan menempatkan aturan kemitraan di Kementerian UMKM, pemerintah memperlakukan pengemudi sebagai pelaku usaha mikro yang bermitra dengan aplikator, bukan sebagai pekerja. Akses KUR lewat bank mempertegas kerangka itu: pengemudi diposisikan sebagai debitur usaha, bukan penerima upah. Bagi direktur HR, ini berarti batas antara mitra dan karyawan akan semakin ditentukan oleh dokumen kemitraan dan praktik operasional, sehingga isi rancangan saat uji publik perlu dibaca baris per baris.</p><h3>Tiga regulator, satu ekosistem: risiko celah dan tumpang tindih</h3><p>Satu perusahaan aplikasi yang melayani penumpang, makanan, dan barang akan tunduk pada tiga aturan dari tiga kementerian yang terbit dalam jendela waktu sempit sebelum 31 Desember. Peringatan DPR soal tumpang tindih menunjukkan bahwa sinkronisasi belum selesai. Perlu dicermati apakah definisi mitra, kewajiban pelaporan, dan mekanisme sengketa di aturan UMKM selaras dengan aturan antar barang dan makanan dari Komdigi dan batas potongan 8% di Kemenhub. Jika tidak, tim kepatuhan aplikator kemungkinan harus mengelola tiga rezim pelaporan berbeda untuk mitra yang sama.</p><h3>Data mitra menjadi aset kebijakan</h3><p>Rencana kementerian memakai basis data mitra pengemudi dari platform menandai pergeseran: data operasional yang selama ini internal akan menjadi masukan kebijakan, setidaknya untuk penyaluran KUR. Sumber belum menjelaskan format, frekuensi, dan dasar hukum berbagi data tersebut, termasuk perlindungan data pribadi pengemudi. Ini titik yang paling mungkin memunculkan beban teknis baru bagi aplikator dan penyedia sistem manajemen armada.</p><h3>Yang belum diketahui</h3><p>Rancangan aturan belum dipublikasikan, sehingga isi pembagian pendapatan, standar perjanjian kemitraan, dan sanksi belum dapat dinilai. Jadwalnya juga ketat: uji publik pada awal Desember dan pengesahan pada pertengahan bulan menyisakan sedikit waktu untuk menampung masukan. Perusahaan yang ingin memengaruhi isi aturan sebaiknya menyiapkan posisi tertulis sebelum uji publik dibuka.</p>",
+      "actionHtml": "<h3>Untuk Direktur HR dan Legal</h3><ol><li>Inventarisasi seluruh hubungan kerja berbasis kemitraan (pengemudi, kurir, tenaga lapangan) dan tandai klausul yang bergantung pada definisi kemitraan.</li><li>Pantau pengumuman uji publik Kementerian UMKM dan siapkan masukan tertulis, terutama soal standar perjanjian dan mekanisme sengketa.</li><li>Siapkan skenario jika aturan menuntut perubahan kontrak kemitraan mulai 2027.</li></ol><h3>Untuk CIO dan tim data aplikator</h3><ol><li>Petakan data mitra yang kemungkinan diminta pemerintah dan dasar pemrosesannya menurut perlindungan data pribadi.</li><li>Rancang mekanisme berbagi data yang bisa diaudit, bukan ekspor manual.</li></ol><h3>Untuk Direktur Operasional pengguna jasa ojol dan kurir</h3><ol><li>Tanyakan kepada mitra platform bagaimana aturan baru akan memengaruhi tarif dan ketersediaan armada pada kuartal I 2027.</li></ol>",
+      "faqHtml": "<h3>Kapan aturan kemitraan ojol terbit?</h3><p>Kementerian UMKM menargetkan peraturan menteri disahkan pada pekan kedua atau ketiga Desember 2026, setelah uji publik. Semua aturan turunan Perpres 27/2026 wajib terbit paling lambat 31 Desember 2026.</p><h3>Kementerian mana yang mengatur apa dalam Perpres ojol?</h3><p>Kementerian UMKM mengatur kemitraan pengemudi dan aplikator, Komdigi mengatur antar barang dan makanan, dan Kemenhub mengatur tarif penumpang termasuk potongan aplikator maksimal 8%.</p><h3>Apakah pengemudi ojol bisa mendapat KUR?</h3><p>Rancangan aturan Kementerian UMKM akan membuka akses KUR bagi pengemudi, dengan penyaluran tetap melalui bank.</p>",
+      "dataFigure": "31 Des",
+      "dataLabel": "batas akhir penerbitan tiga aturan turunan Perpres 27/2026 tentang ojol",
+      "dataSource": "Katadata dan Warta Finansial, 30 November 2026",
+      "audience": [
+        "Direktur HR",
+        "Legal dan Kepatuhan",
+        "Direktur Operasional",
+        "CIO"
+      ],
+      "tags": [
+        "Perpres 27/2026",
+        "Kementerian UMKM",
+        "Ojol",
+        "Pekerja platform",
+        "Kemitraan",
+        "KUR"
+      ],
+      "sources": [
+        {
+          "name": "Katadata",
+          "title": "Aturan Kemitraan Ojol dan Aplikator Segera Terbit, Ini Bocorannya",
+          "url": "https://katadata.co.id/digital/startup/6b0d5ae143c79/aturan-kemitraan-ojol-dan-aplikator-segera-terbit-ini-bocorannya",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "Warta Finansial",
+          "title": "Kementerian UMKM Uji Publik Aturan Kemitraan Ojol Pekan Depan, Permen Ditargetkan Terbit Desember",
+          "url": "https://wartafinansial.com/detail/805806/kementerian-umkm-uji-publik-aturan-kemitraan-ojol-pekan-depan-permen-ditargetkan-terbit-desember",
+          "date": "2026-11-30"
+        }
+      ],
+      "seoTitle": "Aturan Kemitraan Ojol Diuji Publik, Permen Terbit Desember",
+      "seoDescription": "Kementerian UMKM uji publik aturan kemitraan ojol turunan Perpres 27/2026. Permen ditargetkan terbit Desember, tenggat 31 Desember 2026. Dampak bagi HR.",
+      "publishAt": "2026-12-01T06:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Ride-Hailing Partnership Rule Goes to Public Consultation; MSME Ministry Targets December Issuance Ahead of 31 December Deadline",
+        "dek": "The Ministry of MSMEs will hold a public consultation on draft rules governing partnerships between ride-hailing drivers and platform companies, derived from Presidential Regulation 27/2026, and aims to issue a ministerial regulation in the second or third week of December. For companies that rely on partner-based labour, it will be the first reference point on the limits of partnership on digital platforms.",
+        "summaryHtml": "<ul><li>Presidential Regulation (Perpres) No. 27 of 2026 on the Protection of the Digital Platform-Based Transport Ecosystem, enacted in early October 2026, has three implementing rules split across three ministries (Katadata).</li><li>The Ministry of MSMEs regulates driver–platform partnerships, the Ministry of Communication and Digital (Komdigi) regulates goods and food delivery, and the Ministry of Transportation regulates passenger fares, including a platform cut of at most 8% for passenger services (Katadata, Warta Finansial).</li><li>Temmy Satya Permana, Deputy for Small Business at the Ministry of MSMEs, said the ministry is still working on it and may hold the public consultation next week; the ministerial regulation is targeted for approval in the second or third week of December 2026. All implementing rules must be issued by 31 December 2026.</li><li>The Ministry of MSMEs rule will also open access to People's Business Credit (KUR) for drivers. MSME Minister Maman Abdurrahman stressed that disbursement will still go through banks, and ministries will use platforms' driver databases.</li><li>According to House Deputy Speaker Sufmi Dasco Ahmad, the three ministries formed a joint forum to align the rules; the House warned of overlapping authority (Katadata, Warta Finansial).</li></ul>",
+        "analysisHtml": "<h3>Partnership defined by the MSME ministry, not the manpower ministry</h3><p>This institutional choice matters. By placing partnership rules under the Ministry of MSMEs, the government treats drivers as micro-entrepreneurs partnering with platforms, not as employees. KUR access through banks reinforces that framing: drivers are positioned as business borrowers, not wage earners. For HR directors, the line between partner and employee will increasingly be set by partnership documents and operating practice, so the draft should be read line by line during consultation.</p><h3>Three regulators, one ecosystem: risk of gaps and overlap</h3><p>A single platform serving passengers, food and goods will be subject to three rules from three ministries issued in a narrow window before 31 December. The House warning on overlap suggests alignment is not finished. It is worth watching whether the definition of partners, reporting duties and dispute mechanisms in the MSME rule match Komdigi's rules on goods and food delivery and the 8% cap at the Ministry of Transportation. If not, platform compliance teams will likely have to run three reporting regimes for the same partners.</p><h3>Partner data becomes a policy asset</h3><p>The plan to use platforms' driver databases marks a shift: operating data that was internal will become a policy input, at least for KUR disbursement. The sources do not explain the format, frequency or legal basis for that data sharing, including protection of drivers' personal data. This is the point most likely to create new technical burdens for platforms and fleet management system providers.</p><h3>What is not yet known</h3><p>The draft has not been published, so revenue sharing, standard partnership agreements and sanctions cannot be assessed. The timetable is also tight: consultation in early December and approval mid-month leaves little time to absorb input. Companies that want to influence the rule should prepare written positions before the consultation opens.</p>",
+        "actionHtml": "<h3>For HR and Legal Directors</h3><ol><li>Inventory all partnership-based work relationships (drivers, couriers, field staff) and flag clauses that depend on the definition of partnership.</li><li>Watch for the Ministry of MSMEs consultation notice and prepare written input, especially on standard agreements and dispute mechanisms.</li><li>Prepare scenarios in case the rule requires changes to partnership contracts from 2027.</li></ol><h3>For CIOs and platform data teams</h3><ol><li>Map partner data the government is likely to request and its processing basis under personal data protection rules.</li><li>Design an auditable data-sharing mechanism rather than manual exports.</li></ol><h3>For Operations Directors using ride-hailing and courier services</h3><ol><li>Ask platform partners how the new rules will affect rates and fleet availability in Q1 2027.</li></ol>",
+        "faqHtml": "<h3>When will the ride-hailing partnership rule be issued?</h3><p>The Ministry of MSMEs targets approval of the ministerial regulation in the second or third week of December 2026, after public consultation. All implementing rules of Perpres 27/2026 must be issued by 31 December 2026.</p><h3>Which ministry regulates what under the ride-hailing regulation?</h3><p>The Ministry of MSMEs covers driver–platform partnerships, Komdigi covers goods and food delivery, and the Ministry of Transportation covers passenger fares, including a maximum 8% platform cut.</p><h3>Can ride-hailing drivers get KUR loans?</h3><p>The Ministry of MSMEs draft will open KUR access for drivers, with disbursement still through banks.</p>",
+        "dataFigure": "Dec 31",
+        "dataLabel": "deadline for the three implementing rules of Perpres 27/2026 on ride-hailing",
+        "dataSource": "Katadata and Warta Finansial, 30 November 2026",
+        "seoTitle": "Indonesia Ride-Hailing Partnership Rule Due in December",
+        "seoDescription": "Indonesia's MSME ministry opens consultation on ride-hailing partnership rules under Perpres 27/2026; issuance targeted for December, deadline 31 Dec 2026.",
+        "audience": [
+          "HR Director",
+          "Legal and Compliance",
+          "Operations Director",
+          "CIO"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/aturan-kemitraan-ojol-kementerian-umkm-uji-publik-permen-desember-2026-en.png"
+      },
+      "ja": {
+        "title": "配車アプリのパートナー規則、パブリックコメントへ　中小企業省令は12月発出目標、期限は12月31日",
+        "dek": "インドネシア中小零細企業（UMKM）省は、大統領令2026年第27号の下位規則として、配車アプリ運転手とプラットフォーム企業のパートナーシップ規則案をパブリックコメントにかけ、12月第2〜3週の省令発出を目指す。パートナー型の労働力に依存する企業にとって、デジタルプラットフォーム上のパートナー関係の線引きを示す初の基準となる。",
+        "summaryHtml": "<ul><li>2026年10月初めに制定された「デジタルプラットフォーム型輸送エコシステム保護に関する大統領令2026年第27号」には、3つの省に分担された下位規則がある（Katadata）。</li><li>UMKM省が運転手とアプリ事業者のパートナーシップを、通信デジタル省（Komdigi）が物品・食品の配送を、運輸省が旅客運賃を所管する。旅客サービスでのアプリ事業者の手数料上限は8%とされる（Katadata、Warta Finansial）。</li><li>UMKM省のTemmy Satya Permana小規模事業担当次官補は、作業を進めており来週にもパブリックコメントを実施する可能性があると述べた。省令は2026年12月第2〜3週の承認を目指す。すべての下位規則は2026年12月31日までに発出しなければならない。</li><li>UMKM省の規則は運転手に庶民事業融資（KUR）への道も開く。Maman Abdurrahman UMKM相は、融資は引き続き銀行を通じて行うと強調した。各省はプラットフォームの運転手データベースを活用する。</li><li>Sufmi Dasco Ahmad国会副議長によると、3省は規則調整のための合同フォーラムを設けた。国会は権限の重複に注意を促している（Katadata、Warta Finansial）。</li></ul>",
+        "analysisHtml": "<h3>パートナーを定義するのは労働省ではなくUMKM省</h3><p>この所管の選択は重要だ。パートナーシップ規則をUMKM省に置くことで、政府は運転手を労働者ではなく、アプリ事業者と提携する零細事業者として扱っている。銀行経由のKURへのアクセスもこの枠組みを強める。運転手は賃金労働者ではなく事業借り手と位置付けられる。人事責任者にとって、パートナーと従業員の境界は今後ますますパートナー契約書と運用実態で決まることになり、パブリックコメント段階で規則案を一行ずつ読む必要がある。</p><h3>3つの規制当局、1つのエコシステム：空白と重複のリスク</h3><p>旅客、食品、物流を手がける1つのアプリ事業者が、12月31日までの短期間に3省が出す3つの規則に従うことになる。国会が重複を警告したことは、調整が終わっていないことを示す。UMKM省規則のパートナーの定義、報告義務、紛争処理が、Komdigiの物品・食品配送規則や運輸省の8%上限と整合するかを注視すべきだ。整合しなければ、アプリ事業者のコンプライアンス部門は同じパートナーについて3つの報告制度を運用せざるを得なくなる可能性がある。</p><h3>パートナーデータが政策資産に</h3><p>プラットフォームの運転手データベースを活用する計画は転換点を示す。これまで社内にとどまっていた運用データが、少なくともKUR融資については政策の入力となる。情報源は、データ共有の形式、頻度、法的根拠、運転手の個人データ保護について説明していない。アプリ事業者や車両管理システム事業者に新たな技術的負担が生じる可能性が最も高い点だ。</p><h3>まだ分からないこと</h3><p>規則案は未公表で、収入配分、標準パートナー契約、制裁の内容はまだ評価できない。日程も厳しい。12月初めのパブリックコメントと月半ばの承認では、意見を反映する時間は限られる。内容に影響を与えたい企業は、パブリックコメント開始前に書面で意見を準備すべきだ。</p>",
+        "actionHtml": "<h3>人事・法務責任者</h3><ol><li>運転手、配達員、現場要員などパートナー型の就業関係をすべて棚卸しし、パートナーシップの定義に依存する条項を洗い出す。</li><li>UMKM省のパブリックコメント告知を注視し、特に標準契約と紛争処理について書面意見を準備する。</li><li>2027年からパートナー契約の変更が必要になる場合のシナリオを用意する。</li></ol><h3>CIO・アプリ事業者のデータ部門</h3><ol><li>政府から求められる可能性のあるパートナーデータと、個人データ保護上の処理根拠を整理する。</li><li>手作業のエクスポートではなく、監査可能なデータ共有の仕組みを設計する。</li></ol><h3>配車・配送サービスを利用する事業部門責任者</h3><ol><li>新規則が2027年第1四半期の料金と車両確保にどう影響するか、提携プラットフォームに確認する。</li></ol>",
+        "faqHtml": "<h3>配車アプリのパートナー規則はいつ出るのか</h3><p>UMKM省はパブリックコメントを経て、2026年12月第2〜3週の省令承認を目指している。大統領令2026年第27号の下位規則はすべて2026年12月31日までに発出が必要だ。</p><h3>各省の分担はどうなっているか</h3><p>UMKM省が運転手とアプリ事業者の提携、Komdigiが物品・食品配送、運輸省が旅客運賃（アプリ手数料上限8%を含む）を所管する。</p><h3>運転手はKURを利用できるのか</h3><p>UMKM省の規則案は運転手にKURへのアクセスを開く。融資は引き続き銀行経由となる。</p>",
+        "dataFigure": "12月31日",
+        "dataLabel": "配車アプリに関する大統領令2026年第27号の下位規則3本の発出期限",
+        "dataSource": "Katadata、Warta Finansial、2026年11月30日",
+        "seoTitle": "配車アプリ提携規則、12月発出へ　インドネシア",
+        "seoDescription": "インドネシアUMKM省が大統領令27/2026に基づく配車アプリ運転手の提携規則案をパブコメへ。12月発出目標、期限は12月31日。人事への影響を解説。",
+        "audience": [
+          "人事責任者",
+          "法務・コンプライアンス",
+          "事業部門責任者",
+          "CIO"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/aturan-kemitraan-ojol-kementerian-umkm-uji-publik-permen-desember-2026-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/aturan-kemitraan-ojol-kementerian-umkm-uji-publik-permen-desember-2026.png"
+    },
     {
       "slug": "pelindo-siapkan-platform-adhara-digitalisasi-122-pelabuhan-19-8-juta-teus",
       "title": "Pelindo Siapkan Platform ADHARA, Peti Kemas 2025 Capai 19,8 Juta TEUs: Digitalisasi 122 Pelabuhan Jelang 2027",
