@@ -1,0 +1,156 @@
+{
+  "slug": "coursera-indonesia-peringkat-29-kredensial-mikro-ai-naik-361-persen",
+  "title": "Coursera: Pendaftaran Kredensial Mikro AI di Indonesia Naik 361%, Kursus Keamanan AI 569%, Peringkat 29 dari 98 Negara",
+  "category": "HR Tech & Workforce Management",
+  "articleType": "analisis",
+  "dek": "Laporan Global Skills Report 2026 Coursera menempatkan Indonesia di peringkat 29 dari 98 negara dalam indeks sinergi keterampilan AI dan keterampilan manusia. Minat belajar AI melonjak, terutama keamanan AI, tetapi angka pertumbuhan tanpa angka dasar belum menjawab pertanyaan utama bagi HR: berapa banyak talenta yang benar-benar siap.",
+  "summaryHtml": "<ul><li>Dalam AI-Human Skills Synergy Index, yang diluncurkan bersama Global Skills Report 2026 dan mencakup 98 negara, Indonesia berada di peringkat 29 dunia dan 8 di Asia Pasifik. Indeks ini memakai sebagian data dari lebih dari 300 juta pengguna Coursera dan Udemy (Coursera Blog, Fortune Indonesia).</li><li>Jerman dan Prancis memimpin indeks; Jepang di peringkat 3, Korea 4, Singapura 10, Malaysia 36, dan India 40 (Coursera Blog).</li><li>Pendaftaran kredensial mikro AI di Indonesia naik 361% secara tahunan, dibandingkan 122% secara global dan 197% di Asia Pasifik. Pendaftaran kursus AI secara keseluruhan naik 27% (Fortune Indonesia, Hybrid).</li><li>Per kategori, kursus keamanan AI naik 569%, AI generatif 290%, dan alur kerja agentik 238%. Menurut Katadata, pertumbuhan kursus keamanan AI di Thailand mencapai 8.140% dan Vietnam 1.007%, sementara rata-rata global 665% (Fortune Indonesia, Katadata).</li><li>Ashutosh Gupta, Managing Director Asia Pacific Coursera, menyatakan “investasi pada pengembangan talenta perlu berjalan seiring dengan investasi teknologi” (Fortune Indonesia).</li></ul>",
+  "analysisHtml": "<h3>Persentase besar dari basis yang tidak diketahui</h3><p>Angka 569% atau 361% terdengar mengesankan, tetapi tidak satu pun sumber menyebut jumlah absolut peserta di Indonesia. Pertumbuhan tinggi bisa berasal dari basis kecil. Hal ini terlihat dari perbandingan kursus keamanan AI: Indonesia 569% berada di bawah rata-rata global 665% dan jauh di bawah Thailand, yang kemungkinan juga mencerminkan basis awal yang berbeda. Bagi direktur HR, data ini lebih tepat dibaca sebagai petunjuk arah minat daripada ukuran kesiapan tenaga kerja.</p><h3>Keamanan AI tumbuh paling cepat, dan itu masuk akal</h3><p>Pertumbuhan tercepat ada di keamanan AI, bukan di AI generatif dasar. Ini konsisten dengan kekhawatiran perusahaan atas risiko data dan penipuan berbasis AI yang banyak diberitakan sepanjang tahun ini. Kenaikan alur kerja agentik sebesar 238% juga menunjukkan minat yang bergeser dari memakai chatbot ke membangun otomatisasi. Namun, kursus daring adalah pintu masuk, bukan bukti kompetensi; perusahaan tetap perlu menguji kemampuan di pekerjaan nyata.</p><h3>Kredensial mikro sebagai sinyal rekrutmen</h3><p>Kenaikan kredensial mikro AI yang hampir tiga kali rata-rata global menandakan banyak pekerja ingin bukti keterampilan yang bisa ditunjukkan ke pemberi kerja. Ini peluang bagi HR untuk memakai kredensial semacam itu dalam penyaringan dan promosi internal, tetapi juga risiko jika kredensial diterima tanpa verifikasi kemampuan. Peringkat 29 menempatkan Indonesia di atas Malaysia dan India, tetapi di bawah Singapura dan negara Asia Timur yang menjadi pesaing investasi.</p><h3>Yang perlu dicermati</h3><p>Fortune Indonesia dan Hybrid bersumber dari rilis yang sama, sehingga bukan konfirmasi independen. Metodologi indeks, yang menurut media lokal digabungkan dengan Government AI Readiness Index dari Oxford Insights, tidak dijelaskan rinci dalam blog Coursera. Perlu dicermati juga bagaimana data ini dipakai dalam Peta Jalan Nasional AI 2026–2029 yang menurut Katadata sedang disusun pemerintah.</p>",
+  "actionHtml": "<h3>Untuk Direktur HR dan Chief Learning Officer</h3><ol><li>Ukur keterampilan AI karyawan dengan penilaian berbasis tugas, bukan hanya jumlah kursus yang diselesaikan.</li><li>Masukkan keamanan AI dan tata kelola data ke kurikulum wajib bagi tim yang memakai AI generatif, bukan hanya tim TI.</li><li>Tetapkan kebijakan pengakuan kredensial mikro: mana yang diterima untuk rekrutmen dan promosi, dan bagaimana diverifikasi.</li></ol><h3>Untuk CIO dan CTO</h3><ol><li>Hubungkan program pelatihan alur kerja agentik dengan kasus penggunaan yang sudah disetujui, agar keterampilan langsung dipakai.</li><li>Libatkan tim keamanan dalam desain pelatihan AI untuk mencegah penggunaan alat yang tidak sah.</li></ol><h3>Untuk Vendor Pelatihan dan HR Tech</h3><ol><li>Tawarkan data hasil belajar yang bisa diverifikasi pemberi kerja, bukan sekadar sertifikat penyelesaian.</li></ol>",
+  "faqHtml": "<h3>Peringkat berapa Indonesia dalam AI-Human Skills Synergy Index Coursera?</h3><p>Indonesia berada di peringkat 29 dari 98 negara dan peringkat 8 di Asia Pasifik dalam indeks Coursera 2026.</p><h3>Kursus AI apa yang paling diminati di Indonesia?</h3><p>Pertumbuhan tertinggi ada di kursus keamanan AI (569%), disusul AI generatif (290%) dan alur kerja agentik (238%).</p><h3>Apa itu kredensial mikro AI?</h3><p>Sertifikasi singkat untuk keterampilan AI tertentu. Pendaftarannya di Indonesia naik 361% secara tahunan, di atas rata-rata global 122%.</p>",
+  "dataFigure": "361%",
+  "dataLabel": "kenaikan tahunan pendaftaran kredensial mikro AI di Indonesia, dibandingkan 122% global",
+  "dataSource": "Coursera Global Skills Report 2026, via Fortune Indonesia, 30 November 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "Global",
+        "value": 122,
+        "display": "122%"
+      },
+      {
+        "label": "Asia Pasifik",
+        "value": 197,
+        "display": "197%"
+      },
+      {
+        "label": "Indonesia",
+        "value": 361,
+        "display": "361%"
+      }
+    ]
+  },
+  "audience": [
+    "Direktur HR",
+    "Chief Learning Officer",
+    "CIO",
+    "Vendor HR Tech"
+  ],
+  "tags": [
+    "Coursera",
+    "Global Skills Report 2026",
+    "Talenta AI",
+    "Kredensial mikro",
+    "Keamanan AI",
+    "Pelatihan"
+  ],
+  "sources": [
+    {
+      "name": "Fortune Indonesia",
+      "title": "Indonesia Masuk 30 Besar Dunia dalam Penguasaan Keterampilan AI",
+      "url": "https://www.fortuneidn.com/tech/indonesia-masuk-30-besar-dunia-dalam-penguasaan-keterampilan-ai-00-4vfn9-wkmflp",
+      "date": "2026-11-30"
+    },
+    {
+      "name": "Hybrid.co.id",
+      "title": "Laporan Coursera 2026: Indonesia Peringkat ke-29 Dunia dalam Sinergi AI dan Human Skills, Kursus Keamanan AI Naik 569 Persen",
+      "url": "https://hybrid.co.id/post/laporan-coursera-2026-indonesia-peringkat-ke-29-dunia-dalam-sinergi-ai-dan-human-skills-kursus-keamanan-ai-naik-569-persen/",
+      "date": "2026-11-30"
+    },
+    {
+      "name": "Katadata",
+      "title": "Peminat Kursus Keamanan AI di Indonesia Melonjak 569%, tapi Kalah dari Thailand",
+      "url": "https://katadata.co.id/digital/teknologi/6b0e5af571283/peminat-kursus-keamanan-ai-di-indonesia-melonjak-569-tapi-kalah-dari-thailand",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "Coursera Blog",
+      "title": "Presenting Coursera's Global Skills Report 2026, and our new AI-Human Skills Synergy Index",
+      "url": "https://blog.coursera.org/global-skills-report-2026/",
+      "date": "2026-09-28"
+    }
+  ],
+  "seoTitle": "Coursera 2026: Indonesia Peringkat 29, Keamanan AI Naik 569%",
+  "seoDescription": "Coursera Global Skills Report 2026: Indonesia peringkat 29 dari 98 negara, kredensial mikro AI naik 361%, kursus keamanan AI 569%. Arti bagi HR.",
+  "publishAt": "2026-12-02T10:30:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Coursera: AI Micro-Credential Enrolments in Indonesia Up 361%, AI Security Courses 569%, Ranked 29th of 98 Countries",
+    "dek": "Coursera's Global Skills Report 2026 ranks Indonesia 29th of 98 countries in an index of AI and human skills synergy. Interest in learning AI has surged, especially AI security, but growth rates without base numbers do not answer HR's main question: how much talent is actually ready.",
+    "summaryHtml": "<ul><li>In the AI-Human Skills Synergy Index, launched with the Global Skills Report 2026 and covering 98 countries, Indonesia ranks 29th globally and 8th in Asia Pacific. The index uses a subset of data from more than 300 million Coursera and Udemy learners (Coursera Blog, Fortune Indonesia).</li><li>Germany and France lead the index; Japan ranks 3rd, Korea 4th, Singapore 10th, Malaysia 36th and India 40th (Coursera Blog).</li><li>AI micro-credential enrolments in Indonesia rose 361% year on year, compared with 122% globally and 197% in Asia Pacific. Overall AI course enrolments rose 27% (Fortune Indonesia, Hybrid).</li><li>By category, AI security courses rose 569%, generative AI 290% and agentic workflows 238%. According to Katadata, AI security course growth reached 8,140% in Thailand and 1,007% in Vietnam, against a global average of 665% (Fortune Indonesia, Katadata).</li><li>Ashutosh Gupta, Managing Director Asia Pacific at Coursera, said investment in talent development needs to go hand in hand with investment in technology (Fortune Indonesia).</li></ul>",
+    "analysisHtml": "<h3>Large percentages from an unknown base</h3><p>Figures of 569% or 361% sound impressive, but none of the sources gives the absolute number of learners in Indonesia. High growth can come from a small base. This shows in the AI security comparison: Indonesia's 569% is below the 665% global average and far below Thailand, which likely also reflects different starting bases. For HR directors, the data is better read as a signal of where interest is heading than as a measure of workforce readiness.</p><h3>AI security grew fastest, and that makes sense</h3><p>The fastest growth is in AI security, not basic generative AI. This is consistent with corporate concern over data risk and AI-enabled fraud, widely reported this year. The 238% rise in agentic workflows also suggests interest shifting from using chatbots to building automation. Still, online courses are an entry point, not proof of competence; companies still need to test skills on real work.</p><h3>Micro-credentials as a hiring signal</h3><p>Growth in AI micro-credentials at nearly three times the global average signals that many workers want proof of skills they can show employers. This is an opportunity for HR to use such credentials in screening and internal promotion, but also a risk if credentials are accepted without verifying ability. Rank 29 places Indonesia above Malaysia and India, but below Singapore and the East Asian countries that compete for investment.</p><h3>What to watch</h3><p>Fortune Indonesia and Hybrid draw on the same release, so they are not independent confirmation. The index methodology, which local media say is combined with Oxford Insights' Government AI Readiness Index, is not explained in detail on Coursera's blog. Also watch how this data is used in the National AI Roadmap 2026–2029, which Katadata says the government is preparing.</p>",
+    "actionHtml": "<h3>For HR Directors and Chief Learning Officers</h3><ol><li>Measure employees' AI skills with task-based assessments, not just the number of courses completed.</li><li>Put AI security and data governance into mandatory curricula for teams using generative AI, not only IT teams.</li><li>Set a policy on recognising micro-credentials: which are accepted for hiring and promotion, and how they are verified.</li></ol><h3>For CIOs and CTOs</h3><ol><li>Link agentic workflow training to approved use cases so skills are put to work immediately.</li><li>Involve the security team in AI training design to prevent the use of unauthorised tools.</li></ol><h3>For Training and HR Tech Vendors</h3><ol><li>Offer learning-outcome data that employers can verify, not just completion certificates.</li></ol>",
+    "faqHtml": "<h3>Where does Indonesia rank in Coursera's AI-Human Skills Synergy Index?</h3><p>Indonesia ranks 29th of 98 countries and 8th in Asia Pacific in Coursera's 2026 index.</p><h3>Which AI courses are most popular in Indonesia?</h3><p>The highest growth is in AI security courses (569%), followed by generative AI (290%) and agentic workflows (238%).</p><h3>What is an AI micro-credential?</h3><p>A short certification for a specific AI skill. Enrolments in Indonesia rose 361% year on year, above the 122% global average.</p>",
+    "dataFigure": "361%",
+    "dataLabel": "year-on-year rise in AI micro-credential enrolments in Indonesia, versus 122% globally",
+    "dataSource": "Coursera Global Skills Report 2026, via Fortune Indonesia, 30 November 2026",
+    "seoTitle": "Coursera 2026: Indonesia 29th, AI Security Courses Up 569%",
+    "seoDescription": "Coursera Global Skills Report 2026: Indonesia ranks 29th of 98 countries, AI micro-credentials up 361%, AI security courses up 569%. What it means for HR.",
+    "audience": [
+      "HR Director",
+      "Chief Learning Officer",
+      "CIO",
+      "HR tech vendors"
+    ],
+    "chart": {
+      "bars": [
+        {
+          "label": "Global",
+          "value": 122,
+          "display": "122%"
+        },
+        {
+          "label": "Asia Pacific",
+          "value": 197,
+          "display": "197%"
+        },
+        {
+          "label": "Indonesia",
+          "value": 361,
+          "display": "361%"
+        }
+      ]
+    },
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/coursera-indonesia-peringkat-29-kredensial-mikro-ai-naik-361-persen-en.png"
+  },
+  "ja": {
+    "title": "Coursera：インドネシアのAIマイクロクレデンシャル登録361%増、AIセキュリティ講座569%増　98カ国中29位",
+    "dek": "Courseraの「Global Skills Report 2026」は、AIスキルと人間的スキルの相乗効果を測る指数でインドネシアを98カ国中29位とした。AI学習、とりわけAIセキュリティへの関心は急増しているが、母数の示されない伸び率では、人事部門の核心的な問い、すなわち実際に即戦力となる人材がどれだけいるかには答えられない。",
+    "summaryHtml": "<ul><li>Global Skills Report 2026と同時に公表され98カ国を対象とする「AI-Human Skills Synergy Index」で、インドネシアは世界29位、アジア太平洋8位だった。指数はCourseraとUdemyの3億人超の学習者データの一部を用いる（Coursera Blog、Fortune Indonesia）。</li><li>首位はドイツとフランスで、日本は3位、韓国4位、シンガポール10位、マレーシア36位、インド40位だった（Coursera Blog）。</li><li>インドネシアのAIマイクロクレデンシャル登録は前年比361%増で、世界平均の122%、アジア太平洋の197%を上回った。AI講座全体の登録は27%増だった（Fortune Indonesia、Hybrid）。</li><li>分野別では、AIセキュリティ講座が569%、生成AIが290%、エージェント型ワークフローが238%増えた。Katadataによると、AIセキュリティ講座の伸びはタイで8140%、ベトナムで1007%、世界平均は665%だった（Fortune Indonesia、Katadata）。</li><li>CourseraのAshutosh Guptaアジア太平洋担当マネージングディレクターは、人材育成への投資は技術投資と並行して進める必要があると述べた（Fortune Indonesia）。</li></ul>",
+    "analysisHtml": "<h3>母数不明の大きな伸び率</h3><p>569%や361%という数字は目を引くが、インドネシアの受講者の実数を示した情報源はない。高い伸び率は小さな母数から生じ得る。AIセキュリティ講座の比較にもそれが表れており、インドネシアの569%は世界平均の665%を下回り、タイを大きく下回る。これは出発点の違いも反映している可能性が高い。人事責任者にとって、このデータは労働力の準備度の尺度というより、関心の向かう方向を示す手掛かりと読むのが適切だ。</p><h3>AIセキュリティの伸びが最大なのは合理的</h3><p>最も伸びたのは基礎的な生成AIではなくAIセキュリティである。今年広く報じられたデータリスクやAIを使った詐欺への企業の懸念と整合的だ。エージェント型ワークフローの238%増は、関心がチャットボットの利用から自動化の構築へ移りつつあることも示す。ただし、オンライン講座は入り口であって能力の証明ではなく、企業は実務で能力を確かめる必要がある。</p><h3>採用シグナルとしてのマイクロクレデンシャル</h3><p>AIマイクロクレデンシャルが世界平均の約3倍の伸びを示したことは、雇用主に示せるスキルの証明を求める働き手が多いことを示す。人事部門にとっては選考や社内昇進に活用する好機だが、能力の検証なしに資格を受け入れればリスクにもなる。29位という順位はマレーシアやインドを上回るが、投資誘致で競合するシンガポールや東アジア諸国を下回る。</p><h3>注目点</h3><p>Fortune IndonesiaとHybridは同じ発表資料に基づいており、相互に独立した裏付けではない。現地メディアによればOxford Insightsの「Government AI Readiness Index」と組み合わせたという指数の手法は、Courseraのブログでは詳しく説明されていない。Katadataによると政府が策定中の「国家AIロードマップ2026〜2029」に、このデータがどう生かされるかも注目される。</p>",
+    "actionHtml": "<h3>人事責任者・最高人材育成責任者</h3><ol><li>従業員のAIスキルは、修了講座数ではなく業務課題に基づく評価で測る。</li><li>AIセキュリティとデータガバナンスを、IT部門だけでなく生成AIを使うチームの必修カリキュラムに組み込む。</li><li>マイクロクレデンシャルの認定方針を定め、採用・昇進で認める資格と検証方法を明確にする。</li></ol><h3>CIO・CTO</h3><ol><li>エージェント型ワークフローの研修を承認済みのユースケースと結び付け、習得したスキルをすぐに使えるようにする。</li><li>未承認ツールの利用を防ぐため、AI研修の設計にセキュリティチームを関与させる。</li></ol><h3>研修・HRテック事業者</h3><ol><li>修了証だけでなく、雇用主が検証できる学習成果データを提供する。</li></ol>",
+    "faqHtml": "<h3>CourseraのAI-Human Skills Synergy Indexでインドネシアは何位か</h3><p>2026年版の指数で、インドネシアは98カ国中29位、アジア太平洋で8位である。</p><h3>インドネシアで人気のAI講座は</h3><p>伸びが最も大きいのはAIセキュリティ講座（569%）で、生成AI（290%）、エージェント型ワークフロー（238%）が続く。</p><h3>AIマイクロクレデンシャルとは</h3><p>特定のAIスキルに関する短期の認定資格である。インドネシアでの登録は前年比361%増と、世界平均の122%を上回った。</p>",
+    "dataFigure": "361%",
+    "dataLabel": "インドネシアのAIマイクロクレデンシャル登録の前年比伸び率（世界平均は122%）",
+    "dataSource": "Coursera Global Skills Report 2026、Fortune Indonesia経由、2026年11月30日",
+    "seoTitle": "Coursera：インドネシア29位、AI安全講座569%増",
+    "seoDescription": "CourseraのGlobal Skills Report 2026でインドネシアは98カ国中29位。AIマイクロクレデンシャル361%増、AIセキュリティ講座569%増。人事への示唆。",
+    "audience": [
+      "人事責任者",
+      "最高人材育成責任者",
+      "CIO",
+      "HRテック事業者"
+    ],
+    "chart": {
+      "bars": [
+        {
+          "label": "世界",
+          "value": 122,
+          "display": "122%"
+        },
+        {
+          "label": "アジア太平洋",
+          "value": 197,
+          "display": "197%"
+        },
+        {
+          "label": "インドネシア",
+          "value": 361,
+          "display": "361%"
+        }
+      ]
+    },
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/coursera-indonesia-peringkat-29-kredensial-mikro-ai-naik-361-persen-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/coursera-indonesia-peringkat-29-kredensial-mikro-ai-naik-361-persen.png"
+}

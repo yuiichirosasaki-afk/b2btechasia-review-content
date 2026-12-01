@@ -1,0 +1,99 @@
+{
+  "slug": "pp-33-2026-pelindungan-data-pribadi-berlaku-16-januari-2027-persiapan",
+  "title": "PP 33/2026 Pelindungan Data Pribadi Berlaku 16 Januari 2027: 225 Pasal dan Yang Perlu Disiapkan dalam 45 Hari",
+  "category": "Legal, Compliance & Governance Tech",
+  "articleType": "penjelasan",
+  "dek": "Peraturan Pemerintah Nomor 33 Tahun 2026, aturan pelaksana UU Pelindungan Data Pribadi, mulai berlaku 16 Januari 2027 atau 45 hari dari sekarang. Penjelasan ini merangkum apa yang sudah pasti, di mana para ahli hukum berbeda tafsir, dan langkah yang realistis sebelum tenggat.",
+  "summaryHtml": "<ul><li>PP 33/2026 diundangkan pada 16 Juli 2026 dan berlaku enam bulan kemudian, 16 Januari 2027, sesuai Pasal 225. Aturan ini terdiri atas 12 bab dan 225 pasal (SIP Law Firm, Cybersecurity.or.id).</li><li>Pasal 14 mewajibkan penunjukan prosesor data pribadi berdasarkan perjanjian tertulis dengan isi minimum yang dirinci; Pasal 15 mensyaratkan persetujuan tertulis sebelum prosesor melibatkan subprosesor (SIP Law Firm).</li><li>PP ini juga mengatur, antara lain, keberatan atas keputusan otomatis (Pasal 93–94), pelindungan data dalam aksi korporasi (Pasal 131–134), dan tanggung jawab prosesor (Pasal 139–140) (SIP Law Firm).</li><li>Kewajiban pemberitahuan kegagalan pelindungan data dalam 3 x 24 jam dan denda administratif paling tinggi 2% dari pendapatan tahunan bersumber dari UU 27/2022 tentang PDP, yang masa transisinya berakhir Oktober 2024 (Cybersecurity.or.id).</li><li>Menurut kolom opini Hukumonline, peta jalan pelindungan data baru akan bekerja penuh setelah Lembaga PDP beroperasi (Hukumonline).</li></ul>",
+  "analysisHtml": "<h3>Apa yang berubah pada 16 Januari 2027</h3><p>UU PDP sudah berlaku penuh sejak masa transisinya berakhir pada Oktober 2024. Yang selama ini kurang adalah rincian teknis: bagaimana kontrak dengan prosesor harus disusun, bagaimana subprosesor dikendalikan, dan bagaimana hak subjek data dijalankan. PP 33/2026 mengisi celah itu. Dengan 225 pasal, aturan ini jauh lebih rinci daripada undang-undangnya, sehingga perusahaan yang selama ini berpegang pada kebijakan privasi umum kemungkinan perlu meninjau ulang kontrak dan proses internal, bukan hanya dokumen di situs web.</p><h3>Titik paling berat: rantai vendor</h3><p>Bagi perusahaan menengah dan besar, kewajiban yang paling banyak memakan waktu kemungkinan adalah Pasal 14 dan 15. Hampir setiap perusahaan memakai puluhan vendor yang memproses data pribadi: penyedia cloud, SaaS penggajian, CRM, pusat kontak, hingga agensi pemasaran. Masing-masing memerlukan perjanjian tertulis dengan isi minimum, dan setiap subprosesor yang mereka pakai memerlukan persetujuan tertulis. Renegosiasi kontrak dengan vendor global yang memakai templat standar bisa memakan waktu lebih lama dari 45 hari yang tersisa.</p><h3>Di mana tafsir berbeda</h3><p>Sumber yang kami baca tidak seragam. Kolom opini di Hukumonline menilai prosedur teknis masih menunggu berlakunya PP dan beroperasinya Lembaga PDP. Cybersecurity.or.id berpendapat kewajiban dalam UU PDP sudah mengikat sejak 2024, sehingga enam bulan ini bukan masa tenggang. Kedua tafsir ini berimplikasi berbeda bagi penilaian risiko, dan perusahaan sebaiknya meminta pendapat penasihat hukumnya sendiri. Perlu dicatat juga bahwa sebagian ulasan yang beredar adalah materi firma hukum dan konsultan, bukan teks resmi.</p><h3>Yang belum jelas</h3><p>Sumber yang tersedia tidak merinci kapan Lembaga PDP mulai beroperasi, siapa yang akan menegakkan sanksi sebelum lembaga itu ada, atau bagaimana PP mengatur detail transfer data lintas negara. Perlu dicermati apakah pemerintah menerbitkan aturan teknis tambahan atau panduan sebelum 16 Januari 2027.</p>",
+  "actionHtml": "<h3>Untuk General Counsel dan Compliance Officer</h3><ol><li>Baca teks resmi PP 33/2026, khususnya Pasal 14–15, 93–94, 131–134, dan 139–140, dan petakan ke kontrak serta proses yang ada.</li><li>Buat daftar seluruh prosesor dan subprosesor; prioritaskan vendor yang memproses data karyawan, pelanggan, dan data spesifik.</li><li>Siapkan addendum perjanjian pemrosesan data yang memenuhi isi minimum Pasal 14.</li></ol><h3>Untuk CIO dan CISO</h3><ol><li>Uji prosedur pemberitahuan kegagalan pelindungan data 3 x 24 jam secara menyeluruh, termasuk alur dari vendor ke perusahaan.</li><li>Inventarisasi keputusan otomatis yang berdampak pada individu, misalnya penilaian kredit atau penyaringan pelamar, dan siapkan mekanisme keberatan.</li></ol><h3>Untuk Direktur HR</h3><ol><li>Tinjau kontrak dengan penyedia SaaS penggajian dan HR, karena data karyawan termasuk data pribadi yang dilindungi.</li></ol><h3>Untuk Vendor SaaS dan Cloud</h3><ol><li>Siapkan templat perjanjian pemrosesan dan daftar subprosesor sesuai PP 33/2026 sebelum pelanggan memintanya.</li></ol>",
+  "faqHtml": "<h3>Kapan PP 33 Tahun 2026 berlaku?</h3><p>PP 33/2026 diundangkan pada 16 Juli 2026 dan mulai berlaku 16 Januari 2027, enam bulan setelah diundangkan.</p><h3>Apa isi utama PP 33/2026 bagi perusahaan?</h3><p>Antara lain kewajiban perjanjian tertulis dengan prosesor data, persetujuan tertulis untuk subprosesor, hak keberatan atas keputusan otomatis, dan pelindungan data dalam aksi korporasi.</p><h3>Berapa denda pelanggaran pelindungan data pribadi?</h3><p>UU 27/2022 tentang PDP mengatur denda administratif paling tinggi 2% dari pendapatan tahunan. PP 33/2026 merupakan aturan pelaksananya.</p>",
+  "dataFigure": "45 hari",
+  "dataLabel": "tersisa hingga PP 33/2026 tentang Pelindungan Data Pribadi berlaku pada 16 Januari 2027",
+  "dataSource": "Pasal 225 PP 33/2026, via SIP Law Firm dan Cybersecurity.or.id",
+  "audience": [
+    "General Counsel",
+    "Compliance Officer",
+    "CISO",
+    "Direktur HR"
+  ],
+  "tags": [
+    "PP 33/2026",
+    "UU PDP",
+    "Pelindungan data pribadi",
+    "Prosesor data",
+    "Lembaga PDP",
+    "Kepatuhan"
+  ],
+  "sources": [
+    {
+      "name": "SIP Law Firm",
+      "title": "PP 33 Tahun 2026: Kewajiban Pelindungan Data Pribadi bagi Korporasi",
+      "url": "https://siplawfirm.id/resources/pp-33-2026-pelindungan-data-pribadi-kewajiban-korporasi",
+      "date": "2026-11-27"
+    },
+    {
+      "name": "Cybersecurity.or.id",
+      "title": "Pelindungan Data Pribadi Berlaku 16 Januari 2027",
+      "url": "https://www.cybersecurity.or.id/2026/10/pelindungan-data-pribadi-berlaku-16.html",
+      "date": "2026-10-26"
+    },
+    {
+      "name": "Hukumonline",
+      "title": "Pelindungan Data Pribadi dalam Penegakan Hukum dan Konfigurasi Beracara di Bawah PP 33/2026",
+      "url": "https://www.hukumonline.com/berita/a/pelindungan-data-pribadi-dalam-penegakan-hukum-dan-konfigurasi-beracara-di-bawah-pp-33-2026-lt6ac4acd9db1bd/",
+      "date": "2026-10-06"
+    },
+    {
+      "name": "SW Indonesia",
+      "title": "PP No. 33 Tahun 2026 tentang Pelindungan Data Pribadi Segera Berlaku",
+      "url": "https://sw-indonesia.com/wawasan/hukum/pp-no-33-tahun-2026-tentang-pelindungan-data-pribadi-segera-berlaku-dari-kepatuhan-menjadi-keunggulan-bisnis/",
+      "date": "2026-11-05"
+    }
+  ],
+  "seoTitle": "PP 33/2026 PDP Berlaku 16 Januari 2027: Yang Perlu Disiapkan",
+  "seoDescription": "PP 33/2026 Pelindungan Data Pribadi berlaku 16 Januari 2027. Kewajiban kontrak prosesor, subprosesor, keputusan otomatis, dan langkah 45 hari.",
+  "publishAt": "2026-12-02T09:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Personal Data Protection Regulation PP 33/2026 Takes Effect 16 January 2027: 225 Articles and What to Prepare in 45 Days",
+    "dek": "Government Regulation No. 33 of 2026, the implementing regulation of the Personal Data Protection (PDP) Law, takes effect on 16 January 2027, 45 days from now. This explainer sets out what is settled, where legal commentators differ, and realistic steps before the deadline.",
+    "summaryHtml": "<ul><li>PP 33/2026 was promulgated on 16 July 2026 and takes effect six months later, on 16 January 2027, under Article 225. It has 12 chapters and 225 articles (SIP Law Firm, Cybersecurity.or.id).</li><li>Article 14 requires personal data processors to be appointed under a written agreement with specified minimum content; Article 15 requires written consent before a processor engages sub-processors (SIP Law Firm).</li><li>The regulation also covers, among other things, objections to automated decisions (Articles 93–94), data protection in corporate actions (Articles 131–134) and processor responsibility (Articles 139–140) (SIP Law Firm).</li><li>The 3 x 24-hour duty to notify data protection failures and administrative fines of up to 2% of annual revenue come from Law 27/2022 on PDP, whose transition period ended in October 2024 (Cybersecurity.or.id).</li><li>According to an opinion column in Hukumonline, the data protection roadmap will only work fully once the PDP Agency is operating (Hukumonline).</li></ul>",
+    "analysisHtml": "<h3>What changes on 16 January 2027</h3><p>The PDP Law has applied in full since its transition period ended in October 2024. What has been missing is technical detail: how processor contracts must be drafted, how sub-processors are controlled, and how data subject rights are exercised. PP 33/2026 fills that gap. With 225 articles, it is far more detailed than the law itself, so companies that have relied on a general privacy policy will likely need to review contracts and internal processes, not just website documents.</p><h3>The heaviest point: the vendor chain</h3><p>For medium and large companies, the most time-consuming obligations are likely Articles 14 and 15. Almost every company uses dozens of vendors that process personal data: cloud providers, payroll SaaS, CRM, contact centers and marketing agencies. Each needs a written agreement with minimum content, and each sub-processor they use needs written consent. Renegotiating contracts with global vendors that use standard templates may take longer than the 45 days left.</p><h3>Where interpretations differ</h3><p>The sources we read are not uniform. The Hukumonline opinion column holds that technical procedures still await the regulation's entry into force and the PDP Agency's operation. Cybersecurity.or.id argues that obligations under the PDP Law have been binding since 2024, so these six months are not a grace period. The two readings have different implications for risk assessment, and companies should seek their own legal advice. Note also that much of the commentary in circulation is material from law firms and consultants, not the official text.</p><h3>What is not yet clear</h3><p>The available sources do not say when the PDP Agency will start operating, who will enforce sanctions before it exists, or how the regulation details cross-border data transfers. Watch whether the government issues additional technical rules or guidance before 16 January 2027.</p>",
+    "actionHtml": "<h3>For General Counsel and Compliance Officers</h3><ol><li>Read the official text of PP 33/2026, especially Articles 14–15, 93–94, 131–134 and 139–140, and map them to existing contracts and processes.</li><li>List all processors and sub-processors; prioritise vendors that process employee, customer and specific (sensitive) data.</li><li>Prepare data processing agreement addenda that meet the minimum content of Article 14.</li></ol><h3>For CIOs and CISOs</h3><ol><li>Test the 3 x 24-hour data protection failure notification procedure end to end, including the flow from vendors to the company.</li><li>Inventory automated decisions that affect individuals, such as credit scoring or applicant screening, and prepare an objection mechanism.</li></ol><h3>For HR Directors</h3><ol><li>Review contracts with payroll and HR SaaS providers, as employee data is protected personal data.</li></ol><h3>For SaaS and Cloud Vendors</h3><ol><li>Prepare processing agreement templates and sub-processor lists in line with PP 33/2026 before customers ask.</li></ol>",
+    "faqHtml": "<h3>When does PP 33 of 2026 take effect?</h3><p>PP 33/2026 was promulgated on 16 July 2026 and takes effect on 16 January 2027, six months after promulgation.</p><h3>What are the main points of PP 33/2026 for companies?</h3><p>Among others, written agreements with data processors, written consent for sub-processors, the right to object to automated decisions, and data protection in corporate actions.</p><h3>What are the fines for personal data protection violations?</h3><p>Law 27/2022 on PDP sets administrative fines of up to 2% of annual revenue. PP 33/2026 is its implementing regulation.</p>",
+    "dataFigure": "45 days",
+    "dataLabel": "left until PP 33/2026 on Personal Data Protection takes effect on 16 January 2027",
+    "dataSource": "Article 225 of PP 33/2026, via SIP Law Firm and Cybersecurity.or.id",
+    "seoTitle": "PP 33/2026 Data Protection Rule Takes Effect 16 January 2027",
+    "seoDescription": "Indonesia's PP 33/2026 on personal data protection takes effect 16 January 2027. Processor contracts, sub-processors, automated decisions: 45-day steps.",
+    "audience": [
+      "General Counsel",
+      "Compliance Officer",
+      "CISO",
+      "HR Director"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pp-33-2026-pelindungan-data-pribadi-berlaku-16-januari-2027-persiapan-en.png"
+  },
+  "ja": {
+    "title": "個人データ保護政令PP 33/2026、2027年1月16日施行　全225条と45日で備えるべきこと",
+    "dek": "個人データ保護（PDP）法の施行令である2026年政令第33号（PP 33/2026）が、45日後の2027年1月16日に施行される。確定している点、法律専門家の解釈が分かれる点、期限までに現実的に取るべき措置を整理する。",
+    "summaryHtml": "<ul><li>PP 33/2026は2026年7月16日に公布され、第225条に基づき6カ月後の2027年1月16日に施行される。全12章225条で構成される（SIP Law Firm、Cybersecurity.or.id）。</li><li>第14条は、個人データ処理者の選任を最低限の記載事項を定めた書面契約に基づいて行うよう義務付ける。第15条は、処理者が再処理者を使う前に書面による同意を求める（SIP Law Firm）。</li><li>同政令は、自動化された決定への異議（第93〜94条）、企業再編などのコーポレートアクションにおけるデータ保護（第131〜134条）、処理者の責任（第139〜140条）なども定める（SIP Law Firm）。</li><li>データ保護の失敗を3×24時間以内に通知する義務と、年間売上高の最大2%の行政制裁金は、2024年10月に経過期間が終了した個人データ保護法（2022年法律第27号）に由来する（Cybersecurity.or.id）。</li><li>Hukumonlineの論説によると、データ保護の工程表はPDP監督機関が稼働して初めて完全に機能する（Hukumonline）。</li></ul>",
+    "analysisHtml": "<h3>2027年1月16日に何が変わるか</h3><p>PDP法は2024年10月の経過期間終了で全面適用となっている。不足していたのは技術的な細則、すなわち処理者との契約の作り方、再処理者の管理、データ主体の権利行使の方法である。PP 33/2026はその空白を埋める。225条という分量は法律本体よりはるかに詳細で、一般的なプライバシーポリシーに頼ってきた企業は、ウェブサイト上の文書だけでなく契約と社内プロセスの見直しが必要になる可能性が高い。</p><h3>最も負担が重い点：ベンダーの連鎖</h3><p>中堅・大企業にとって最も時間がかかるのは、おそらく第14条と第15条である。ほぼすべての企業が、クラウド、給与SaaS、CRM、コンタクトセンター、マーケティング代理店など、個人データを扱う数十のベンダーを使っている。それぞれに最低限の記載事項を備えた書面契約が必要で、各ベンダーが使う再処理者にも書面同意が要る。標準ひな型を使うグローバルベンダーとの契約再交渉は、残り45日では終わらない可能性がある。</p><h3>解釈が分かれる点</h3><p>本紙が読んだ情報源の見解は一様ではない。Hukumonlineの論説は、技術的手続きは政令の施行とPDP監督機関の稼働を待つ段階だとみる。Cybersecurity.or.idは、PDP法上の義務は2024年から拘束力を持っており、この6カ月は猶予期間ではないと論じる。両者の解釈はリスク評価に異なる含意を持つため、企業は自社の法律顧問の意見を求めるべきだ。流通している解説の多くは法律事務所やコンサルタントの資料であり、公式の条文ではない点にも注意が要る。</p><h3>まだ明らかでない点</h3><p>入手可能な情報源は、PDP監督機関の稼働時期、同機関の発足前に誰が制裁を執行するのか、越境データ移転の細目を政令がどう定めているのかを示していない。2027年1月16日までに政府が追加の技術規則や指針を出すかが注目される。</p>",
+    "actionHtml": "<h3>法務責任者・コンプライアンス責任者</h3><ol><li>PP 33/2026の公式条文、特に第14〜15条、第93〜94条、第131〜134条、第139〜140条を読み、既存の契約とプロセスに対応付ける。</li><li>すべての処理者と再処理者を一覧化し、従業員、顧客、機微データを扱うベンダーを優先する。</li><li>第14条の最低記載事項を満たすデータ処理契約の補遺を準備する。</li></ol><h3>CIO・CISO</h3><ol><li>ベンダーから自社への連絡経路を含め、3×24時間のデータ保護失敗通知手続きを一貫して検証する。</li><li>与信審査や応募者選考など個人に影響する自動化された決定を棚卸しし、異議申し立ての仕組みを用意する。</li></ol><h3>人事責任者</h3><ol><li>従業員データも保護対象の個人データであるため、給与・人事SaaS事業者との契約を見直す。</li></ol><h3>SaaS・クラウド事業者</h3><ol><li>顧客から求められる前に、PP 33/2026に沿ったデータ処理契約のひな型と再処理者一覧を用意する。</li></ol>",
+    "faqHtml": "<h3>2026年政令第33号はいつ施行されるか</h3><p>PP 33/2026は2026年7月16日に公布され、6カ月後の2027年1月16日に施行される。</p><h3>PP 33/2026の企業向けの主な内容は</h3><p>データ処理者との書面契約、再処理者の利用に対する書面同意、自動化された決定への異議申し立て権、コーポレートアクションにおけるデータ保護などである。</p><h3>個人データ保護違反の制裁金はいくらか</h3><p>2022年法律第27号（PDP法）は、年間売上高の最大2%の行政制裁金を定めている。PP 33/2026はその施行令である。</p>",
+    "dataFigure": "45日",
+    "dataLabel": "個人データ保護政令PP 33/2026の施行（2027年1月16日）までの残り日数",
+    "dataSource": "PP 33/2026第225条、SIP Law Firm・Cybersecurity.or.id経由",
+    "seoTitle": "インドネシア個人データ保護政令、1月16日施行",
+    "seoDescription": "インドネシアの個人データ保護政令PP 33/2026は2027年1月16日施行。処理者契約、再処理者、自動化決定など45日で備えるべき点を解説。",
+    "audience": [
+      "法務責任者",
+      "コンプライアンス責任者",
+      "CISO",
+      "人事責任者"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pp-33-2026-pelindungan-data-pribadi-berlaku-16-januari-2027-persiapan-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pp-33-2026-pelindungan-data-pribadi-berlaku-16-januari-2027-persiapan.png"
+}

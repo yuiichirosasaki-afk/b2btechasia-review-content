@@ -1,0 +1,150 @@
+{
+  "slug": "cyble-56-serangan-ransomware-indonesia-2026-pemerintah-keuangan-sasaran",
+  "title": "Cyble Catat 56 Serangan Ransomware di Indonesia hingga 23 November 2026, Hampir Dua Kali Lipat Setahun Penuh 2025",
+  "category": "Cybersecurity & Data Protection",
+  "articleType": "analisis",
+  "dek": "Perusahaan intelijen ancaman Cyble mencatat 56 serangan ransomware terhadap organisasi di Indonesia sepanjang 1 Januari sampai 23 November 2026, dibandingkan 30 serangan pada 2025. Pemerintah, sektor keuangan, dan energi menjadi sasaran utama, sementara AI membuat penipuan dan pengintaian lebih cepat dan murah.",
+  "summaryHtml": "<ul><li>Cyble Research and Intelligence Labs (CRIL) mencatat 56 serangan ransomware terhadap organisasi di Indonesia dari 1 Januari hingga 23 November 2026, naik dari 30 serangan sepanjang 2025 dan 16 pada 2024 (InvestorTrust, Tek.id, Bloomberg Technoz).</li><li>Sasaran terbanyak: pemerintah dan penegak hukum 9 serangan, perbankan, jasa keuangan, dan asuransi 6, serta energi dan utilitas 5, atau lebih dari sepertiga total (InvestorTrust, Bloomberg Technoz).</li><li>Kelompok RALord/Nova melancarkan 8 serangan, 5 di antaranya terhadap lembaga pemerintah. Menurut Cyble, kelompok RansomHouse berfokus pada energi, termasuk dua serangan terhadap sebuah BUMN migas yang tidak disebutkan namanya. Serangan hacktivis berupa defacement, DoS, dan kebocoran data menyasar lebih dari 1.900 domain Indonesia (InvestorTrust, Tek.id).</li><li>Menurut James Wong, Senior Vice President Asia Cyble, AI tidak menciptakan jenis serangan baru, tetapi membuat phishing berbahasa Indonesia lebih meyakinkan, memungkinkan peniruan suara eksekutif, dan mempercepat pengintaian. Kasus pemerasan hanya dengan data naik dari 2% menjadi 22% kasus penanganan insiden (InvestorTrust, Tek.id).</li><li>Wong mengingatkan risiko reputasi bagi bank: “Sistem bank mungkin tidak dibobol, tetapi bank tetap menanggung kerugian reputasi” (InvestorTrust).</li></ul>",
+  "analysisHtml": "<h3>Perbandingan yang belum setara, dan artinya</h3><p>Angka 56 mencakup periode 1 Januari sampai 23 November 2026, sedangkan pembandingnya, 30 serangan, adalah total setahun penuh 2025. Tek.id menghitung kenaikan 86,7%. Karena data 2026 belum mencakup lima pekan terakhir tahun ini, total setahun penuh kemungkinan lebih tinggi. Perlu dicatat pula bahwa angka ini berasal dari pemantauan satu vendor intelijen ancaman, yang umumnya bersandar pada klaim kelompok peretas di situs kebocoran mereka. Serangan yang dibayar diam-diam atau tidak diklaim tidak tercermin, sehingga angka sebenarnya bisa berbeda.</p><h3>Pergeseran ke pemerasan tanpa enkripsi</h3><p>Data yang paling relevan bagi CISO adalah kenaikan pemerasan hanya dengan data, dari 2% ke 22% kasus penanganan insiden. Model ini tidak mengunci sistem; penyerang cukup mencuri data lalu mengancam membocorkannya. Artinya, cadangan data yang baik tidak lagi cukup sebagai jaring pengaman: perusahaan bisa pulih secara operasional tetapi tetap menghadapi tekanan pemerasan, kewajiban pemberitahuan pelanggaran data pribadi, dan risiko reputasi, seperti yang ditekankan Wong untuk perbankan.</p><h3>AI menurunkan biaya serangan, bukan mengubah jenisnya</h3><p>Penilaian Cyble bahwa AI mempercepat serangan lama, bukan menciptakan jenis baru, punya konsekuensi praktis. Kontrol dasar seperti MFA, penambalan kerentanan yang terekspos internet, dan verifikasi berlapis tetap efektif. Yang berubah adalah kecepatan: menurut InvestorTrust, Cyble menyebut pengintaian yang dulu butuh berhari-hari kini cukup berjam-jam. Ini menekan waktu respons tim keamanan, terutama di organisasi yang penambalannya masih bulanan.</p><h3>Yang tidak dikatakan data ini</h3><p>Sumber tidak menyebut nama korban, nilai tebusan, atau dampak operasional per sektor. Klaim terhadap BUMN migas berasal dari pemantauan Cyble atas klaim kelompok peretas dan tidak disertai konfirmasi korban atau regulator. Laporan ini juga tidak memisahkan serangan terhadap perusahaan swasta non-keuangan, sehingga risiko di manufaktur atau ritel tidak terlihat jelas dari angka ini.</p>",
+  "actionHtml": "<h3>Untuk CISO</h3><ol><li>Uji skenario pemerasan tanpa enkripsi dalam latihan insiden: siapa yang memutuskan, kapan regulator dan pemilik data diberi tahu, dan bagaimana komunikasi publiknya.</li><li>Prioritaskan penambalan kerentanan pada sistem yang terekspos internet dan sedang dieksploitasi aktif, sesuai rekomendasi Cyble.</li><li>Pantau kebocoran kredensial karyawan di dark web dan wajibkan MFA untuk semua akses jarak jauh.</li></ol><h3>Untuk CFO dan Direktur Operasional</h3><ol><li>Wajibkan verifikasi lewat saluran terpisah untuk permintaan pembayaran dan reset kata sandi, termasuk yang datang lewat telepon atau rapat video yang tampak meyakinkan.</li><li>Terapkan persetujuan pihak kedua untuk transaksi bernilai besar.</li></ol><h3>Untuk CIO</h3><ol><li>Simpan cadangan yang tidak dapat diubah (immutable) dan uji pemulihannya secara berkala.</li><li>Beri setiap agen AI identitas sendiri dengan akses terbatas dan log aktivitas.</li></ol>",
+  "faqHtml": "<h3>Berapa jumlah serangan ransomware di Indonesia pada 2026?</h3><p>Cyble mencatat 56 serangan terhadap organisasi di Indonesia dari 1 Januari hingga 23 November 2026, dibandingkan 30 serangan sepanjang 2025 dan 16 pada 2024.</p><h3>Sektor apa yang paling banyak diserang ransomware di Indonesia?</h3><p>Pemerintah dan penegak hukum (9 serangan), perbankan, jasa keuangan, dan asuransi (6), serta energi dan utilitas (5).</p><h3>Bagaimana AI mengubah serangan ransomware?</h3><p>Menurut Cyble, AI tidak menciptakan jenis serangan baru, tetapi membuat phishing berbahasa Indonesia, peniruan suara eksekutif, dan pengintaian sasaran menjadi lebih cepat dan murah.</p>",
+  "dataFigure": "56",
+  "dataLabel": "serangan ransomware terhadap organisasi di Indonesia, 1 Januari–23 November 2026",
+  "dataSource": "Cyble (CRIL), via InvestorTrust dan Tek.id, November 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "2024",
+        "value": 16,
+        "display": "16"
+      },
+      {
+        "label": "2025",
+        "value": 30,
+        "display": "30"
+      },
+      {
+        "label": "2026*",
+        "value": 56,
+        "display": "56"
+      }
+    ]
+  },
+  "audience": [
+    "CISO",
+    "CIO",
+    "CFO",
+    "Direktur Operasional"
+  ],
+  "tags": [
+    "Cyble",
+    "Ransomware",
+    "RALord",
+    "RansomHouse",
+    "Perbankan",
+    "Pemerasan data"
+  ],
+  "sources": [
+    {
+      "name": "InvestorTrust",
+      "title": "Cyble Catat 56 Serangan Ransomware di Indonesia Sepanjang 2026, Pemerintahan dan Keuangan Jadi Target",
+      "url": "https://investortrust.id/national/123939/cyble-catat-56-serangan-ransomware-di-indonesia-sepanjang-2026-pemerintahan-dan-keuangan-jadi-target",
+      "date": "2026-11-28"
+    },
+    {
+      "name": "Tek.id",
+      "title": "Cyble Ungkap 56 Serangan Ransomware di Indonesia pada 2026",
+      "url": "https://www.tek.id/insight/cyble-ungkap-56-serangan-ransomware-di-indonesia-pada-2026-b2qeF9ukr",
+      "date": "2026-11-29"
+    },
+    {
+      "name": "Bloomberg Technoz",
+      "title": "Kejahatan Siber Ransomware di RI Melonjak, Target Serangan Diacak",
+      "url": "https://www.bloombergtechnoz.com/detail-news/129196/kejahatan-siber-ransomware-di-ri-melonjak-target-serangan-diacak",
+      "date": "2026-11-29"
+    }
+  ],
+  "seoTitle": "Cyble: 56 Serangan Ransomware di Indonesia hingga Nov 2026",
+  "seoDescription": "Cyble catat 56 serangan ransomware di Indonesia per 23 November 2026, naik dari 30 pada 2025. Pemerintah, keuangan, dan energi jadi sasaran utama.",
+  "publishAt": "2026-12-02T07:30:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Cyble Counts 56 Ransomware Attacks in Indonesia to 23 November 2026, Nearly Double the Full-Year 2025 Total",
+    "dek": "Threat intelligence firm Cyble recorded 56 ransomware attacks on organisations in Indonesia from 1 January to 23 November 2026, compared with 30 in 2025. Government, finance and energy were the main targets, while AI is making fraud and reconnaissance faster and cheaper.",
+    "summaryHtml": "<ul><li>Cyble Research and Intelligence Labs (CRIL) recorded 56 ransomware attacks on organisations in Indonesia from 1 January to 23 November 2026, up from 30 attacks in all of 2025 and 16 in 2024 (InvestorTrust, Tek.id, Bloomberg Technoz).</li><li>Most targeted: government and law enforcement with 9 attacks, banking, financial services and insurance with 6, and energy and utilities with 5, together more than a third of the total (InvestorTrust, Bloomberg Technoz).</li><li>The RALord/Nova group carried out 8 attacks, 5 of them against government bodies. According to Cyble, the RansomHouse group focused on energy, including two attacks on an unnamed state-owned oil and gas company. Hacktivist defacement, DoS and data leaks hit more than 1,900 Indonesian domains (InvestorTrust, Tek.id).</li><li>According to James Wong, Senior Vice President Asia at Cyble, AI does not create new types of attack but makes Indonesian-language phishing more convincing, enables impersonation of executives' voices and speeds up reconnaissance. Data-only extortion rose from 2% to 22% of incident-response cases (InvestorTrust, Tek.id).</li><li>Wong warned of reputational risk for banks, saying a bank's systems may not be breached, yet the bank still bears reputational damage (InvestorTrust).</li></ul>",
+    "analysisHtml": "<h3>An uneven comparison, and what it means</h3><p>The figure of 56 covers 1 January to 23 November 2026, while the comparison figure of 30 is the full-year 2025 total. Tek.id calculates an 86.7% increase. Because the 2026 data does not yet include the last five weeks of the year, the full-year total is likely higher. Note also that the figure comes from one threat intelligence vendor's monitoring, which generally relies on hacker groups' claims on their leak sites. Attacks paid quietly or never claimed are not reflected, so the true number may differ.</p><h3>The shift to extortion without encryption</h3><p>The most relevant data point for CISOs is the rise of data-only extortion, from 2% to 22% of incident-response cases. This model does not lock systems; attackers simply steal data and threaten to leak it. Good backups are therefore no longer a sufficient safety net: a company can recover operationally and still face extortion pressure, personal data breach notification duties and reputational risk, as Wong stressed for banks.</p><h3>AI lowers the cost of attacks rather than changing their type</h3><p>Cyble's view that AI speeds up old attacks rather than creating new types has practical consequences. Basic controls such as MFA, patching internet-exposed vulnerabilities and layered verification remain effective. What changes is speed: according to InvestorTrust, Cyble said reconnaissance that once took days now takes hours. This compresses security teams' response time, especially in organisations that still patch monthly.</p><h3>What the data does not say</h3><p>The sources name no victims, ransom amounts or operational impact by sector. The claim about the state-owned oil and gas company comes from Cyble's monitoring of hacker group claims and is not accompanied by confirmation from the victim or a regulator. The report also does not separate attacks on non-financial private companies, so the risk in manufacturing or retail is not clear from these figures.</p>",
+    "actionHtml": "<h3>For CISOs</h3><ol><li>Test a no-encryption extortion scenario in incident exercises: who decides, when regulators and data owners are notified, and how public communication is handled.</li><li>Prioritise patching vulnerabilities on internet-exposed systems that are being actively exploited, as Cyble recommends.</li><li>Monitor employee credential leaks on the dark web and require MFA for all remote access.</li></ol><h3>For CFOs and Operations Directors</h3><ol><li>Require verification through a separate channel for payment requests and password resets, including those arriving by convincing phone calls or video meetings.</li><li>Apply second-party approval for large transactions.</li></ol><h3>For CIOs</h3><ol><li>Keep immutable backups and test restoration regularly.</li><li>Give each AI agent its own identity with restricted access and activity logging.</li></ol>",
+    "faqHtml": "<h3>How many ransomware attacks hit Indonesia in 2026?</h3><p>Cyble recorded 56 attacks on organisations in Indonesia from 1 January to 23 November 2026, compared with 30 in all of 2025 and 16 in 2024.</p><h3>Which sectors are most targeted by ransomware in Indonesia?</h3><p>Government and law enforcement (9 attacks), banking, financial services and insurance (6), and energy and utilities (5).</p><h3>How is AI changing ransomware attacks?</h3><p>According to Cyble, AI does not create new types of attack, but makes Indonesian-language phishing, executive voice impersonation and target reconnaissance faster and cheaper.</p>",
+    "dataFigure": "56",
+    "dataLabel": "ransomware attacks on organisations in Indonesia, 1 January–23 November 2026",
+    "dataSource": "Cyble (CRIL), via InvestorTrust and Tek.id, November 2026",
+    "seoTitle": "Cyble: 56 Ransomware Attacks in Indonesia to November 2026",
+    "seoDescription": "Cyble recorded 56 ransomware attacks in Indonesia to 23 November 2026, up from 30 in 2025. Government, finance and energy were the main targets.",
+    "audience": [
+      "CISO",
+      "CIO",
+      "CFO",
+      "Operations Director"
+    ],
+    "chart": {
+      "bars": [
+        {
+          "label": "2024",
+          "value": 16,
+          "display": "16"
+        },
+        {
+          "label": "2025",
+          "value": 30,
+          "display": "30"
+        },
+        {
+          "label": "2026*",
+          "value": 56,
+          "display": "56"
+        }
+      ]
+    },
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cyble-56-serangan-ransomware-indonesia-2026-pemerintah-keuangan-sasaran-en.png"
+  },
+  "ja": {
+    "title": "Cyble、インドネシアのランサムウェア攻撃を2026年11月23日までに56件と集計　2025年通年のほぼ2倍",
+    "dek": "脅威インテリジェンス企業Cybleは、2026年1月1日から11月23日までにインドネシアの組織を狙ったランサムウェア攻撃を56件確認した。2025年は30件だった。政府、金融、エネルギーが主な標的となり、AIが詐欺や偵察を速く安価にしている。",
+    "summaryHtml": "<ul><li>Cyble Research and Intelligence Labs（CRIL）は、2026年1月1日から11月23日までにインドネシアの組織に対するランサムウェア攻撃を56件記録した。2025年通年は30件、2024年は16件だった（InvestorTrust、Tek.id、Bloomberg Technoz）。</li><li>標的の上位は、政府・法執行機関が9件、銀行・金融サービス・保険が6件、エネルギー・公益が5件で、合計で全体の3分の1超を占めた（InvestorTrust、Bloomberg Technoz）。</li><li>RALord/Novaグループは8件の攻撃を行い、うち5件は政府機関が対象だった。Cybleによると、RansomHouseグループはエネルギー分野に集中し、社名非公表の国営石油・ガス企業への2件の攻撃を含む。ハクティビストによる改ざん、DoS、データ流出は1900超のインドネシアのドメインに及んだ（InvestorTrust、Tek.id）。</li><li>CybleのJames Wongアジア担当上級副社長によると、AIは新種の攻撃を生むのではなく、インドネシア語のフィッシングをより巧妙にし、経営幹部の声のなりすましを可能にし、偵察を速めている。データ窃取のみによる恐喝は、インシデント対応案件の2%から22%に増えた（InvestorTrust、Tek.id）。</li><li>Wong氏は銀行の評判リスクについて、銀行のシステムが侵害されなくても、銀行は評判上の損失を負うと述べた（InvestorTrust）。</li></ul>",
+    "analysisHtml": "<h3>不揃いな比較とその意味</h3><p>56件は2026年1月1日から11月23日までの数字で、比較対象の30件は2025年通年の合計である。Tek.idは増加率を86.7%と算出している。2026年のデータは年末の5週間を含まないため、通年では一段と増える可能性が高い。また、この数字は1社の脅威インテリジェンス企業の監視に基づき、一般にハッカー集団がリークサイトで行う犯行声明に依拠している。ひそかに身代金が支払われた攻撃や声明のない攻撃は反映されず、実数は異なり得る。</p><h3>暗号化を伴わない恐喝への移行</h3><p>CISOにとって最も重要なのは、データ窃取のみによる恐喝が対応案件の2%から22%に増えた点である。この手口はシステムを暗号化せず、データを盗んで公開をちらつかせるだけだ。したがって、良好なバックアップだけではもはや安全網として十分ではない。業務面で復旧しても、恐喝の圧力、個人データ侵害の通知義務、そしてWong氏が銀行について強調した評判リスクに直面し得る。</p><h3>AIは攻撃の種類ではなくコストを下げる</h3><p>AIは新種の攻撃を生むのではなく既存の攻撃を加速させるというCybleの見方には、実務上の意味がある。多要素認証（MFA）、インターネットに露出した脆弱性の修正、多層的な確認といった基本的対策は引き続き有効だ。変わるのは速度で、InvestorTrustによれば、Cybleは数日かかった偵察が数時間で済むようになったとしている。月次でパッチを当てている組織ほど、セキュリティチームの対応時間は圧縮される。</p><h3>このデータが語らないこと</h3><p>情報源は被害者名、身代金額、業種別の業務影響を示していない。国営石油・ガス企業に関する主張は、ハッカー集団の声明をCybleが監視したもので、被害企業や規制当局による確認は伴っていない。また、金融以外の民間企業への攻撃は区別されておらず、製造業や小売業のリスクはこの数字からは明確でない。</p>",
+    "actionHtml": "<h3>CISO</h3><ol><li>インシデント演習に暗号化を伴わない恐喝のシナリオを加え、誰が判断し、いつ規制当局とデータ主体に通知し、対外発信をどう行うかを検証する。</li><li>Cybleの推奨に沿い、インターネットに露出し実際に悪用されている脆弱性の修正を優先する。</li><li>ダークウェブ上の従業員認証情報の流出を監視し、すべてのリモートアクセスにMFAを義務付ける。</li></ol><h3>CFO・業務執行責任者</h3><ol><li>支払い依頼やパスワード再設定は、説得力のある電話やビデオ会議経由であっても、別経路での確認を必須とする。</li><li>高額取引には第二者承認を適用する。</li></ol><h3>CIO</h3><ol><li>改変不能（イミュータブル）なバックアップを保持し、復旧テストを定期的に行う。</li><li>AIエージェントごとに個別のIDを付与し、アクセスを制限して活動ログを取る。</li></ol>",
+    "faqHtml": "<h3>2026年のインドネシアのランサムウェア攻撃件数は</h3><p>Cybleは2026年1月1日から11月23日までに、インドネシアの組織への攻撃を56件記録した。2025年通年は30件、2024年は16件だった。</p><h3>インドネシアでランサムウェアの標的になりやすい業種は</h3><p>政府・法執行機関（9件）、銀行・金融サービス・保険（6件）、エネルギー・公益（5件）である。</p><h3>AIはランサムウェア攻撃をどう変えているか</h3><p>Cybleによると、AIは新種の攻撃を生むのではなく、インドネシア語のフィッシング、経営幹部の声のなりすまし、標的の偵察を速く安価にしている。</p>",
+    "dataFigure": "56件",
+    "dataLabel": "インドネシアの組織へのランサムウェア攻撃件数（2026年1月1日〜11月23日）",
+    "dataSource": "Cyble（CRIL）、InvestorTrust・Tek.id経由、2026年11月",
+    "seoTitle": "Cyble：インドネシアのランサム攻撃56件",
+    "seoDescription": "Cybleは2026年11月23日までにインドネシアでランサムウェア攻撃56件を確認。2025年の30件から増加し、政府・金融・エネルギーが主な標的。",
+    "audience": [
+      "CISO",
+      "CIO",
+      "CFO",
+      "業務執行責任者"
+    ],
+    "chart": {
+      "bars": [
+        {
+          "label": "2024年",
+          "value": 16,
+          "display": "16件"
+        },
+        {
+          "label": "2025年",
+          "value": 30,
+          "display": "30件"
+        },
+        {
+          "label": "2026年*",
+          "value": 56,
+          "display": "56件"
+        }
+      ]
+    },
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cyble-56-serangan-ransomware-indonesia-2026-pemerintah-keuangan-sasaran-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cyble-56-serangan-ransomware-indonesia-2026-pemerintah-keuangan-sasaran.png"
+}

@@ -1,7 +1,583 @@
 {
-  "generatedAt": "2026-12-01T02:57:41+07:00",
+  "generatedAt": "2026-12-02T03:03:07+07:00",
   "site": "B2B Tech Asia Review",
   "articles": [
+    {
+      "slug": "coursera-indonesia-peringkat-29-kredensial-mikro-ai-naik-361-persen",
+      "title": "Coursera: Pendaftaran Kredensial Mikro AI di Indonesia Naik 361%, Kursus Keamanan AI 569%, Peringkat 29 dari 98 Negara",
+      "category": "HR Tech & Workforce Management",
+      "articleType": "analisis",
+      "dek": "Laporan Global Skills Report 2026 Coursera menempatkan Indonesia di peringkat 29 dari 98 negara dalam indeks sinergi keterampilan AI dan keterampilan manusia. Minat belajar AI melonjak, terutama keamanan AI, tetapi angka pertumbuhan tanpa angka dasar belum menjawab pertanyaan utama bagi HR: berapa banyak talenta yang benar-benar siap.",
+      "summaryHtml": "<ul><li>Dalam AI-Human Skills Synergy Index, yang diluncurkan bersama Global Skills Report 2026 dan mencakup 98 negara, Indonesia berada di peringkat 29 dunia dan 8 di Asia Pasifik. Indeks ini memakai sebagian data dari lebih dari 300 juta pengguna Coursera dan Udemy (Coursera Blog, Fortune Indonesia).</li><li>Jerman dan Prancis memimpin indeks; Jepang di peringkat 3, Korea 4, Singapura 10, Malaysia 36, dan India 40 (Coursera Blog).</li><li>Pendaftaran kredensial mikro AI di Indonesia naik 361% secara tahunan, dibandingkan 122% secara global dan 197% di Asia Pasifik. Pendaftaran kursus AI secara keseluruhan naik 27% (Fortune Indonesia, Hybrid).</li><li>Per kategori, kursus keamanan AI naik 569%, AI generatif 290%, dan alur kerja agentik 238%. Menurut Katadata, pertumbuhan kursus keamanan AI di Thailand mencapai 8.140% dan Vietnam 1.007%, sementara rata-rata global 665% (Fortune Indonesia, Katadata).</li><li>Ashutosh Gupta, Managing Director Asia Pacific Coursera, menyatakan “investasi pada pengembangan talenta perlu berjalan seiring dengan investasi teknologi” (Fortune Indonesia).</li></ul>",
+      "analysisHtml": "<h3>Persentase besar dari basis yang tidak diketahui</h3><p>Angka 569% atau 361% terdengar mengesankan, tetapi tidak satu pun sumber menyebut jumlah absolut peserta di Indonesia. Pertumbuhan tinggi bisa berasal dari basis kecil. Hal ini terlihat dari perbandingan kursus keamanan AI: Indonesia 569% berada di bawah rata-rata global 665% dan jauh di bawah Thailand, yang kemungkinan juga mencerminkan basis awal yang berbeda. Bagi direktur HR, data ini lebih tepat dibaca sebagai petunjuk arah minat daripada ukuran kesiapan tenaga kerja.</p><h3>Keamanan AI tumbuh paling cepat, dan itu masuk akal</h3><p>Pertumbuhan tercepat ada di keamanan AI, bukan di AI generatif dasar. Ini konsisten dengan kekhawatiran perusahaan atas risiko data dan penipuan berbasis AI yang banyak diberitakan sepanjang tahun ini. Kenaikan alur kerja agentik sebesar 238% juga menunjukkan minat yang bergeser dari memakai chatbot ke membangun otomatisasi. Namun, kursus daring adalah pintu masuk, bukan bukti kompetensi; perusahaan tetap perlu menguji kemampuan di pekerjaan nyata.</p><h3>Kredensial mikro sebagai sinyal rekrutmen</h3><p>Kenaikan kredensial mikro AI yang hampir tiga kali rata-rata global menandakan banyak pekerja ingin bukti keterampilan yang bisa ditunjukkan ke pemberi kerja. Ini peluang bagi HR untuk memakai kredensial semacam itu dalam penyaringan dan promosi internal, tetapi juga risiko jika kredensial diterima tanpa verifikasi kemampuan. Peringkat 29 menempatkan Indonesia di atas Malaysia dan India, tetapi di bawah Singapura dan negara Asia Timur yang menjadi pesaing investasi.</p><h3>Yang perlu dicermati</h3><p>Fortune Indonesia dan Hybrid bersumber dari rilis yang sama, sehingga bukan konfirmasi independen. Metodologi indeks, yang menurut media lokal digabungkan dengan Government AI Readiness Index dari Oxford Insights, tidak dijelaskan rinci dalam blog Coursera. Perlu dicermati juga bagaimana data ini dipakai dalam Peta Jalan Nasional AI 2026–2029 yang menurut Katadata sedang disusun pemerintah.</p>",
+      "actionHtml": "<h3>Untuk Direktur HR dan Chief Learning Officer</h3><ol><li>Ukur keterampilan AI karyawan dengan penilaian berbasis tugas, bukan hanya jumlah kursus yang diselesaikan.</li><li>Masukkan keamanan AI dan tata kelola data ke kurikulum wajib bagi tim yang memakai AI generatif, bukan hanya tim TI.</li><li>Tetapkan kebijakan pengakuan kredensial mikro: mana yang diterima untuk rekrutmen dan promosi, dan bagaimana diverifikasi.</li></ol><h3>Untuk CIO dan CTO</h3><ol><li>Hubungkan program pelatihan alur kerja agentik dengan kasus penggunaan yang sudah disetujui, agar keterampilan langsung dipakai.</li><li>Libatkan tim keamanan dalam desain pelatihan AI untuk mencegah penggunaan alat yang tidak sah.</li></ol><h3>Untuk Vendor Pelatihan dan HR Tech</h3><ol><li>Tawarkan data hasil belajar yang bisa diverifikasi pemberi kerja, bukan sekadar sertifikat penyelesaian.</li></ol>",
+      "faqHtml": "<h3>Peringkat berapa Indonesia dalam AI-Human Skills Synergy Index Coursera?</h3><p>Indonesia berada di peringkat 29 dari 98 negara dan peringkat 8 di Asia Pasifik dalam indeks Coursera 2026.</p><h3>Kursus AI apa yang paling diminati di Indonesia?</h3><p>Pertumbuhan tertinggi ada di kursus keamanan AI (569%), disusul AI generatif (290%) dan alur kerja agentik (238%).</p><h3>Apa itu kredensial mikro AI?</h3><p>Sertifikasi singkat untuk keterampilan AI tertentu. Pendaftarannya di Indonesia naik 361% secara tahunan, di atas rata-rata global 122%.</p>",
+      "dataFigure": "361%",
+      "dataLabel": "kenaikan tahunan pendaftaran kredensial mikro AI di Indonesia, dibandingkan 122% global",
+      "dataSource": "Coursera Global Skills Report 2026, via Fortune Indonesia, 30 November 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Global",
+            "value": 122,
+            "display": "122%"
+          },
+          {
+            "label": "Asia Pasifik",
+            "value": 197,
+            "display": "197%"
+          },
+          {
+            "label": "Indonesia",
+            "value": 361,
+            "display": "361%"
+          }
+        ]
+      },
+      "audience": [
+        "Direktur HR",
+        "Chief Learning Officer",
+        "CIO",
+        "Vendor HR Tech"
+      ],
+      "tags": [
+        "Coursera",
+        "Global Skills Report 2026",
+        "Talenta AI",
+        "Kredensial mikro",
+        "Keamanan AI",
+        "Pelatihan"
+      ],
+      "sources": [
+        {
+          "name": "Fortune Indonesia",
+          "title": "Indonesia Masuk 30 Besar Dunia dalam Penguasaan Keterampilan AI",
+          "url": "https://www.fortuneidn.com/tech/indonesia-masuk-30-besar-dunia-dalam-penguasaan-keterampilan-ai-00-4vfn9-wkmflp",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "Hybrid.co.id",
+          "title": "Laporan Coursera 2026: Indonesia Peringkat ke-29 Dunia dalam Sinergi AI dan Human Skills, Kursus Keamanan AI Naik 569 Persen",
+          "url": "https://hybrid.co.id/post/laporan-coursera-2026-indonesia-peringkat-ke-29-dunia-dalam-sinergi-ai-dan-human-skills-kursus-keamanan-ai-naik-569-persen/",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "Katadata",
+          "title": "Peminat Kursus Keamanan AI di Indonesia Melonjak 569%, tapi Kalah dari Thailand",
+          "url": "https://katadata.co.id/digital/teknologi/6b0e5af571283/peminat-kursus-keamanan-ai-di-indonesia-melonjak-569-tapi-kalah-dari-thailand",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "Coursera Blog",
+          "title": "Presenting Coursera's Global Skills Report 2026, and our new AI-Human Skills Synergy Index",
+          "url": "https://blog.coursera.org/global-skills-report-2026/",
+          "date": "2026-09-28"
+        }
+      ],
+      "seoTitle": "Coursera 2026: Indonesia Peringkat 29, Keamanan AI Naik 569%",
+      "seoDescription": "Coursera Global Skills Report 2026: Indonesia peringkat 29 dari 98 negara, kredensial mikro AI naik 361%, kursus keamanan AI 569%. Arti bagi HR.",
+      "publishAt": "2026-12-02T10:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Coursera: AI Micro-Credential Enrolments in Indonesia Up 361%, AI Security Courses 569%, Ranked 29th of 98 Countries",
+        "dek": "Coursera's Global Skills Report 2026 ranks Indonesia 29th of 98 countries in an index of AI and human skills synergy. Interest in learning AI has surged, especially AI security, but growth rates without base numbers do not answer HR's main question: how much talent is actually ready.",
+        "summaryHtml": "<ul><li>In the AI-Human Skills Synergy Index, launched with the Global Skills Report 2026 and covering 98 countries, Indonesia ranks 29th globally and 8th in Asia Pacific. The index uses a subset of data from more than 300 million Coursera and Udemy learners (Coursera Blog, Fortune Indonesia).</li><li>Germany and France lead the index; Japan ranks 3rd, Korea 4th, Singapore 10th, Malaysia 36th and India 40th (Coursera Blog).</li><li>AI micro-credential enrolments in Indonesia rose 361% year on year, compared with 122% globally and 197% in Asia Pacific. Overall AI course enrolments rose 27% (Fortune Indonesia, Hybrid).</li><li>By category, AI security courses rose 569%, generative AI 290% and agentic workflows 238%. According to Katadata, AI security course growth reached 8,140% in Thailand and 1,007% in Vietnam, against a global average of 665% (Fortune Indonesia, Katadata).</li><li>Ashutosh Gupta, Managing Director Asia Pacific at Coursera, said investment in talent development needs to go hand in hand with investment in technology (Fortune Indonesia).</li></ul>",
+        "analysisHtml": "<h3>Large percentages from an unknown base</h3><p>Figures of 569% or 361% sound impressive, but none of the sources gives the absolute number of learners in Indonesia. High growth can come from a small base. This shows in the AI security comparison: Indonesia's 569% is below the 665% global average and far below Thailand, which likely also reflects different starting bases. For HR directors, the data is better read as a signal of where interest is heading than as a measure of workforce readiness.</p><h3>AI security grew fastest, and that makes sense</h3><p>The fastest growth is in AI security, not basic generative AI. This is consistent with corporate concern over data risk and AI-enabled fraud, widely reported this year. The 238% rise in agentic workflows also suggests interest shifting from using chatbots to building automation. Still, online courses are an entry point, not proof of competence; companies still need to test skills on real work.</p><h3>Micro-credentials as a hiring signal</h3><p>Growth in AI micro-credentials at nearly three times the global average signals that many workers want proof of skills they can show employers. This is an opportunity for HR to use such credentials in screening and internal promotion, but also a risk if credentials are accepted without verifying ability. Rank 29 places Indonesia above Malaysia and India, but below Singapore and the East Asian countries that compete for investment.</p><h3>What to watch</h3><p>Fortune Indonesia and Hybrid draw on the same release, so they are not independent confirmation. The index methodology, which local media say is combined with Oxford Insights' Government AI Readiness Index, is not explained in detail on Coursera's blog. Also watch how this data is used in the National AI Roadmap 2026–2029, which Katadata says the government is preparing.</p>",
+        "actionHtml": "<h3>For HR Directors and Chief Learning Officers</h3><ol><li>Measure employees' AI skills with task-based assessments, not just the number of courses completed.</li><li>Put AI security and data governance into mandatory curricula for teams using generative AI, not only IT teams.</li><li>Set a policy on recognising micro-credentials: which are accepted for hiring and promotion, and how they are verified.</li></ol><h3>For CIOs and CTOs</h3><ol><li>Link agentic workflow training to approved use cases so skills are put to work immediately.</li><li>Involve the security team in AI training design to prevent the use of unauthorised tools.</li></ol><h3>For Training and HR Tech Vendors</h3><ol><li>Offer learning-outcome data that employers can verify, not just completion certificates.</li></ol>",
+        "faqHtml": "<h3>Where does Indonesia rank in Coursera's AI-Human Skills Synergy Index?</h3><p>Indonesia ranks 29th of 98 countries and 8th in Asia Pacific in Coursera's 2026 index.</p><h3>Which AI courses are most popular in Indonesia?</h3><p>The highest growth is in AI security courses (569%), followed by generative AI (290%) and agentic workflows (238%).</p><h3>What is an AI micro-credential?</h3><p>A short certification for a specific AI skill. Enrolments in Indonesia rose 361% year on year, above the 122% global average.</p>",
+        "dataFigure": "361%",
+        "dataLabel": "year-on-year rise in AI micro-credential enrolments in Indonesia, versus 122% globally",
+        "dataSource": "Coursera Global Skills Report 2026, via Fortune Indonesia, 30 November 2026",
+        "seoTitle": "Coursera 2026: Indonesia 29th, AI Security Courses Up 569%",
+        "seoDescription": "Coursera Global Skills Report 2026: Indonesia ranks 29th of 98 countries, AI micro-credentials up 361%, AI security courses up 569%. What it means for HR.",
+        "audience": [
+          "HR Director",
+          "Chief Learning Officer",
+          "CIO",
+          "HR tech vendors"
+        ],
+        "chart": {
+          "bars": [
+            {
+              "label": "Global",
+              "value": 122,
+              "display": "122%"
+            },
+            {
+              "label": "Asia Pacific",
+              "value": 197,
+              "display": "197%"
+            },
+            {
+              "label": "Indonesia",
+              "value": 361,
+              "display": "361%"
+            }
+          ]
+        },
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/coursera-indonesia-peringkat-29-kredensial-mikro-ai-naik-361-persen-en.png"
+      },
+      "ja": {
+        "title": "Coursera：インドネシアのAIマイクロクレデンシャル登録361%増、AIセキュリティ講座569%増　98カ国中29位",
+        "dek": "Courseraの「Global Skills Report 2026」は、AIスキルと人間的スキルの相乗効果を測る指数でインドネシアを98カ国中29位とした。AI学習、とりわけAIセキュリティへの関心は急増しているが、母数の示されない伸び率では、人事部門の核心的な問い、すなわち実際に即戦力となる人材がどれだけいるかには答えられない。",
+        "summaryHtml": "<ul><li>Global Skills Report 2026と同時に公表され98カ国を対象とする「AI-Human Skills Synergy Index」で、インドネシアは世界29位、アジア太平洋8位だった。指数はCourseraとUdemyの3億人超の学習者データの一部を用いる（Coursera Blog、Fortune Indonesia）。</li><li>首位はドイツとフランスで、日本は3位、韓国4位、シンガポール10位、マレーシア36位、インド40位だった（Coursera Blog）。</li><li>インドネシアのAIマイクロクレデンシャル登録は前年比361%増で、世界平均の122%、アジア太平洋の197%を上回った。AI講座全体の登録は27%増だった（Fortune Indonesia、Hybrid）。</li><li>分野別では、AIセキュリティ講座が569%、生成AIが290%、エージェント型ワークフローが238%増えた。Katadataによると、AIセキュリティ講座の伸びはタイで8140%、ベトナムで1007%、世界平均は665%だった（Fortune Indonesia、Katadata）。</li><li>CourseraのAshutosh Guptaアジア太平洋担当マネージングディレクターは、人材育成への投資は技術投資と並行して進める必要があると述べた（Fortune Indonesia）。</li></ul>",
+        "analysisHtml": "<h3>母数不明の大きな伸び率</h3><p>569%や361%という数字は目を引くが、インドネシアの受講者の実数を示した情報源はない。高い伸び率は小さな母数から生じ得る。AIセキュリティ講座の比較にもそれが表れており、インドネシアの569%は世界平均の665%を下回り、タイを大きく下回る。これは出発点の違いも反映している可能性が高い。人事責任者にとって、このデータは労働力の準備度の尺度というより、関心の向かう方向を示す手掛かりと読むのが適切だ。</p><h3>AIセキュリティの伸びが最大なのは合理的</h3><p>最も伸びたのは基礎的な生成AIではなくAIセキュリティである。今年広く報じられたデータリスクやAIを使った詐欺への企業の懸念と整合的だ。エージェント型ワークフローの238%増は、関心がチャットボットの利用から自動化の構築へ移りつつあることも示す。ただし、オンライン講座は入り口であって能力の証明ではなく、企業は実務で能力を確かめる必要がある。</p><h3>採用シグナルとしてのマイクロクレデンシャル</h3><p>AIマイクロクレデンシャルが世界平均の約3倍の伸びを示したことは、雇用主に示せるスキルの証明を求める働き手が多いことを示す。人事部門にとっては選考や社内昇進に活用する好機だが、能力の検証なしに資格を受け入れればリスクにもなる。29位という順位はマレーシアやインドを上回るが、投資誘致で競合するシンガポールや東アジア諸国を下回る。</p><h3>注目点</h3><p>Fortune IndonesiaとHybridは同じ発表資料に基づいており、相互に独立した裏付けではない。現地メディアによればOxford Insightsの「Government AI Readiness Index」と組み合わせたという指数の手法は、Courseraのブログでは詳しく説明されていない。Katadataによると政府が策定中の「国家AIロードマップ2026〜2029」に、このデータがどう生かされるかも注目される。</p>",
+        "actionHtml": "<h3>人事責任者・最高人材育成責任者</h3><ol><li>従業員のAIスキルは、修了講座数ではなく業務課題に基づく評価で測る。</li><li>AIセキュリティとデータガバナンスを、IT部門だけでなく生成AIを使うチームの必修カリキュラムに組み込む。</li><li>マイクロクレデンシャルの認定方針を定め、採用・昇進で認める資格と検証方法を明確にする。</li></ol><h3>CIO・CTO</h3><ol><li>エージェント型ワークフローの研修を承認済みのユースケースと結び付け、習得したスキルをすぐに使えるようにする。</li><li>未承認ツールの利用を防ぐため、AI研修の設計にセキュリティチームを関与させる。</li></ol><h3>研修・HRテック事業者</h3><ol><li>修了証だけでなく、雇用主が検証できる学習成果データを提供する。</li></ol>",
+        "faqHtml": "<h3>CourseraのAI-Human Skills Synergy Indexでインドネシアは何位か</h3><p>2026年版の指数で、インドネシアは98カ国中29位、アジア太平洋で8位である。</p><h3>インドネシアで人気のAI講座は</h3><p>伸びが最も大きいのはAIセキュリティ講座（569%）で、生成AI（290%）、エージェント型ワークフロー（238%）が続く。</p><h3>AIマイクロクレデンシャルとは</h3><p>特定のAIスキルに関する短期の認定資格である。インドネシアでの登録は前年比361%増と、世界平均の122%を上回った。</p>",
+        "dataFigure": "361%",
+        "dataLabel": "インドネシアのAIマイクロクレデンシャル登録の前年比伸び率（世界平均は122%）",
+        "dataSource": "Coursera Global Skills Report 2026、Fortune Indonesia経由、2026年11月30日",
+        "seoTitle": "Coursera：インドネシア29位、AI安全講座569%増",
+        "seoDescription": "CourseraのGlobal Skills Report 2026でインドネシアは98カ国中29位。AIマイクロクレデンシャル361%増、AIセキュリティ講座569%増。人事への示唆。",
+        "audience": [
+          "人事責任者",
+          "最高人材育成責任者",
+          "CIO",
+          "HRテック事業者"
+        ],
+        "chart": {
+          "bars": [
+            {
+              "label": "世界",
+              "value": 122,
+              "display": "122%"
+            },
+            {
+              "label": "アジア太平洋",
+              "value": 197,
+              "display": "197%"
+            },
+            {
+              "label": "インドネシア",
+              "value": 361,
+              "display": "361%"
+            }
+          ]
+        },
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/coursera-indonesia-peringkat-29-kredensial-mikro-ai-naik-361-persen-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/coursera-indonesia-peringkat-29-kredensial-mikro-ai-naik-361-persen.png"
+    },
+    {
+      "slug": "pp-33-2026-pelindungan-data-pribadi-berlaku-16-januari-2027-persiapan",
+      "title": "PP 33/2026 Pelindungan Data Pribadi Berlaku 16 Januari 2027: 225 Pasal dan Yang Perlu Disiapkan dalam 45 Hari",
+      "category": "Legal, Compliance & Governance Tech",
+      "articleType": "penjelasan",
+      "dek": "Peraturan Pemerintah Nomor 33 Tahun 2026, aturan pelaksana UU Pelindungan Data Pribadi, mulai berlaku 16 Januari 2027 atau 45 hari dari sekarang. Penjelasan ini merangkum apa yang sudah pasti, di mana para ahli hukum berbeda tafsir, dan langkah yang realistis sebelum tenggat.",
+      "summaryHtml": "<ul><li>PP 33/2026 diundangkan pada 16 Juli 2026 dan berlaku enam bulan kemudian, 16 Januari 2027, sesuai Pasal 225. Aturan ini terdiri atas 12 bab dan 225 pasal (SIP Law Firm, Cybersecurity.or.id).</li><li>Pasal 14 mewajibkan penunjukan prosesor data pribadi berdasarkan perjanjian tertulis dengan isi minimum yang dirinci; Pasal 15 mensyaratkan persetujuan tertulis sebelum prosesor melibatkan subprosesor (SIP Law Firm).</li><li>PP ini juga mengatur, antara lain, keberatan atas keputusan otomatis (Pasal 93–94), pelindungan data dalam aksi korporasi (Pasal 131–134), dan tanggung jawab prosesor (Pasal 139–140) (SIP Law Firm).</li><li>Kewajiban pemberitahuan kegagalan pelindungan data dalam 3 x 24 jam dan denda administratif paling tinggi 2% dari pendapatan tahunan bersumber dari UU 27/2022 tentang PDP, yang masa transisinya berakhir Oktober 2024 (Cybersecurity.or.id).</li><li>Menurut kolom opini Hukumonline, peta jalan pelindungan data baru akan bekerja penuh setelah Lembaga PDP beroperasi (Hukumonline).</li></ul>",
+      "analysisHtml": "<h3>Apa yang berubah pada 16 Januari 2027</h3><p>UU PDP sudah berlaku penuh sejak masa transisinya berakhir pada Oktober 2024. Yang selama ini kurang adalah rincian teknis: bagaimana kontrak dengan prosesor harus disusun, bagaimana subprosesor dikendalikan, dan bagaimana hak subjek data dijalankan. PP 33/2026 mengisi celah itu. Dengan 225 pasal, aturan ini jauh lebih rinci daripada undang-undangnya, sehingga perusahaan yang selama ini berpegang pada kebijakan privasi umum kemungkinan perlu meninjau ulang kontrak dan proses internal, bukan hanya dokumen di situs web.</p><h3>Titik paling berat: rantai vendor</h3><p>Bagi perusahaan menengah dan besar, kewajiban yang paling banyak memakan waktu kemungkinan adalah Pasal 14 dan 15. Hampir setiap perusahaan memakai puluhan vendor yang memproses data pribadi: penyedia cloud, SaaS penggajian, CRM, pusat kontak, hingga agensi pemasaran. Masing-masing memerlukan perjanjian tertulis dengan isi minimum, dan setiap subprosesor yang mereka pakai memerlukan persetujuan tertulis. Renegosiasi kontrak dengan vendor global yang memakai templat standar bisa memakan waktu lebih lama dari 45 hari yang tersisa.</p><h3>Di mana tafsir berbeda</h3><p>Sumber yang kami baca tidak seragam. Kolom opini di Hukumonline menilai prosedur teknis masih menunggu berlakunya PP dan beroperasinya Lembaga PDP. Cybersecurity.or.id berpendapat kewajiban dalam UU PDP sudah mengikat sejak 2024, sehingga enam bulan ini bukan masa tenggang. Kedua tafsir ini berimplikasi berbeda bagi penilaian risiko, dan perusahaan sebaiknya meminta pendapat penasihat hukumnya sendiri. Perlu dicatat juga bahwa sebagian ulasan yang beredar adalah materi firma hukum dan konsultan, bukan teks resmi.</p><h3>Yang belum jelas</h3><p>Sumber yang tersedia tidak merinci kapan Lembaga PDP mulai beroperasi, siapa yang akan menegakkan sanksi sebelum lembaga itu ada, atau bagaimana PP mengatur detail transfer data lintas negara. Perlu dicermati apakah pemerintah menerbitkan aturan teknis tambahan atau panduan sebelum 16 Januari 2027.</p>",
+      "actionHtml": "<h3>Untuk General Counsel dan Compliance Officer</h3><ol><li>Baca teks resmi PP 33/2026, khususnya Pasal 14–15, 93–94, 131–134, dan 139–140, dan petakan ke kontrak serta proses yang ada.</li><li>Buat daftar seluruh prosesor dan subprosesor; prioritaskan vendor yang memproses data karyawan, pelanggan, dan data spesifik.</li><li>Siapkan addendum perjanjian pemrosesan data yang memenuhi isi minimum Pasal 14.</li></ol><h3>Untuk CIO dan CISO</h3><ol><li>Uji prosedur pemberitahuan kegagalan pelindungan data 3 x 24 jam secara menyeluruh, termasuk alur dari vendor ke perusahaan.</li><li>Inventarisasi keputusan otomatis yang berdampak pada individu, misalnya penilaian kredit atau penyaringan pelamar, dan siapkan mekanisme keberatan.</li></ol><h3>Untuk Direktur HR</h3><ol><li>Tinjau kontrak dengan penyedia SaaS penggajian dan HR, karena data karyawan termasuk data pribadi yang dilindungi.</li></ol><h3>Untuk Vendor SaaS dan Cloud</h3><ol><li>Siapkan templat perjanjian pemrosesan dan daftar subprosesor sesuai PP 33/2026 sebelum pelanggan memintanya.</li></ol>",
+      "faqHtml": "<h3>Kapan PP 33 Tahun 2026 berlaku?</h3><p>PP 33/2026 diundangkan pada 16 Juli 2026 dan mulai berlaku 16 Januari 2027, enam bulan setelah diundangkan.</p><h3>Apa isi utama PP 33/2026 bagi perusahaan?</h3><p>Antara lain kewajiban perjanjian tertulis dengan prosesor data, persetujuan tertulis untuk subprosesor, hak keberatan atas keputusan otomatis, dan pelindungan data dalam aksi korporasi.</p><h3>Berapa denda pelanggaran pelindungan data pribadi?</h3><p>UU 27/2022 tentang PDP mengatur denda administratif paling tinggi 2% dari pendapatan tahunan. PP 33/2026 merupakan aturan pelaksananya.</p>",
+      "dataFigure": "45 hari",
+      "dataLabel": "tersisa hingga PP 33/2026 tentang Pelindungan Data Pribadi berlaku pada 16 Januari 2027",
+      "dataSource": "Pasal 225 PP 33/2026, via SIP Law Firm dan Cybersecurity.or.id",
+      "audience": [
+        "General Counsel",
+        "Compliance Officer",
+        "CISO",
+        "Direktur HR"
+      ],
+      "tags": [
+        "PP 33/2026",
+        "UU PDP",
+        "Pelindungan data pribadi",
+        "Prosesor data",
+        "Lembaga PDP",
+        "Kepatuhan"
+      ],
+      "sources": [
+        {
+          "name": "SIP Law Firm",
+          "title": "PP 33 Tahun 2026: Kewajiban Pelindungan Data Pribadi bagi Korporasi",
+          "url": "https://siplawfirm.id/resources/pp-33-2026-pelindungan-data-pribadi-kewajiban-korporasi",
+          "date": "2026-11-27"
+        },
+        {
+          "name": "Cybersecurity.or.id",
+          "title": "Pelindungan Data Pribadi Berlaku 16 Januari 2027",
+          "url": "https://www.cybersecurity.or.id/2026/10/pelindungan-data-pribadi-berlaku-16.html",
+          "date": "2026-10-26"
+        },
+        {
+          "name": "Hukumonline",
+          "title": "Pelindungan Data Pribadi dalam Penegakan Hukum dan Konfigurasi Beracara di Bawah PP 33/2026",
+          "url": "https://www.hukumonline.com/berita/a/pelindungan-data-pribadi-dalam-penegakan-hukum-dan-konfigurasi-beracara-di-bawah-pp-33-2026-lt6ac4acd9db1bd/",
+          "date": "2026-10-06"
+        },
+        {
+          "name": "SW Indonesia",
+          "title": "PP No. 33 Tahun 2026 tentang Pelindungan Data Pribadi Segera Berlaku",
+          "url": "https://sw-indonesia.com/wawasan/hukum/pp-no-33-tahun-2026-tentang-pelindungan-data-pribadi-segera-berlaku-dari-kepatuhan-menjadi-keunggulan-bisnis/",
+          "date": "2026-11-05"
+        }
+      ],
+      "seoTitle": "PP 33/2026 PDP Berlaku 16 Januari 2027: Yang Perlu Disiapkan",
+      "seoDescription": "PP 33/2026 Pelindungan Data Pribadi berlaku 16 Januari 2027. Kewajiban kontrak prosesor, subprosesor, keputusan otomatis, dan langkah 45 hari.",
+      "publishAt": "2026-12-02T09:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Personal Data Protection Regulation PP 33/2026 Takes Effect 16 January 2027: 225 Articles and What to Prepare in 45 Days",
+        "dek": "Government Regulation No. 33 of 2026, the implementing regulation of the Personal Data Protection (PDP) Law, takes effect on 16 January 2027, 45 days from now. This explainer sets out what is settled, where legal commentators differ, and realistic steps before the deadline.",
+        "summaryHtml": "<ul><li>PP 33/2026 was promulgated on 16 July 2026 and takes effect six months later, on 16 January 2027, under Article 225. It has 12 chapters and 225 articles (SIP Law Firm, Cybersecurity.or.id).</li><li>Article 14 requires personal data processors to be appointed under a written agreement with specified minimum content; Article 15 requires written consent before a processor engages sub-processors (SIP Law Firm).</li><li>The regulation also covers, among other things, objections to automated decisions (Articles 93–94), data protection in corporate actions (Articles 131–134) and processor responsibility (Articles 139–140) (SIP Law Firm).</li><li>The 3 x 24-hour duty to notify data protection failures and administrative fines of up to 2% of annual revenue come from Law 27/2022 on PDP, whose transition period ended in October 2024 (Cybersecurity.or.id).</li><li>According to an opinion column in Hukumonline, the data protection roadmap will only work fully once the PDP Agency is operating (Hukumonline).</li></ul>",
+        "analysisHtml": "<h3>What changes on 16 January 2027</h3><p>The PDP Law has applied in full since its transition period ended in October 2024. What has been missing is technical detail: how processor contracts must be drafted, how sub-processors are controlled, and how data subject rights are exercised. PP 33/2026 fills that gap. With 225 articles, it is far more detailed than the law itself, so companies that have relied on a general privacy policy will likely need to review contracts and internal processes, not just website documents.</p><h3>The heaviest point: the vendor chain</h3><p>For medium and large companies, the most time-consuming obligations are likely Articles 14 and 15. Almost every company uses dozens of vendors that process personal data: cloud providers, payroll SaaS, CRM, contact centers and marketing agencies. Each needs a written agreement with minimum content, and each sub-processor they use needs written consent. Renegotiating contracts with global vendors that use standard templates may take longer than the 45 days left.</p><h3>Where interpretations differ</h3><p>The sources we read are not uniform. The Hukumonline opinion column holds that technical procedures still await the regulation's entry into force and the PDP Agency's operation. Cybersecurity.or.id argues that obligations under the PDP Law have been binding since 2024, so these six months are not a grace period. The two readings have different implications for risk assessment, and companies should seek their own legal advice. Note also that much of the commentary in circulation is material from law firms and consultants, not the official text.</p><h3>What is not yet clear</h3><p>The available sources do not say when the PDP Agency will start operating, who will enforce sanctions before it exists, or how the regulation details cross-border data transfers. Watch whether the government issues additional technical rules or guidance before 16 January 2027.</p>",
+        "actionHtml": "<h3>For General Counsel and Compliance Officers</h3><ol><li>Read the official text of PP 33/2026, especially Articles 14–15, 93–94, 131–134 and 139–140, and map them to existing contracts and processes.</li><li>List all processors and sub-processors; prioritise vendors that process employee, customer and specific (sensitive) data.</li><li>Prepare data processing agreement addenda that meet the minimum content of Article 14.</li></ol><h3>For CIOs and CISOs</h3><ol><li>Test the 3 x 24-hour data protection failure notification procedure end to end, including the flow from vendors to the company.</li><li>Inventory automated decisions that affect individuals, such as credit scoring or applicant screening, and prepare an objection mechanism.</li></ol><h3>For HR Directors</h3><ol><li>Review contracts with payroll and HR SaaS providers, as employee data is protected personal data.</li></ol><h3>For SaaS and Cloud Vendors</h3><ol><li>Prepare processing agreement templates and sub-processor lists in line with PP 33/2026 before customers ask.</li></ol>",
+        "faqHtml": "<h3>When does PP 33 of 2026 take effect?</h3><p>PP 33/2026 was promulgated on 16 July 2026 and takes effect on 16 January 2027, six months after promulgation.</p><h3>What are the main points of PP 33/2026 for companies?</h3><p>Among others, written agreements with data processors, written consent for sub-processors, the right to object to automated decisions, and data protection in corporate actions.</p><h3>What are the fines for personal data protection violations?</h3><p>Law 27/2022 on PDP sets administrative fines of up to 2% of annual revenue. PP 33/2026 is its implementing regulation.</p>",
+        "dataFigure": "45 days",
+        "dataLabel": "left until PP 33/2026 on Personal Data Protection takes effect on 16 January 2027",
+        "dataSource": "Article 225 of PP 33/2026, via SIP Law Firm and Cybersecurity.or.id",
+        "seoTitle": "PP 33/2026 Data Protection Rule Takes Effect 16 January 2027",
+        "seoDescription": "Indonesia's PP 33/2026 on personal data protection takes effect 16 January 2027. Processor contracts, sub-processors, automated decisions: 45-day steps.",
+        "audience": [
+          "General Counsel",
+          "Compliance Officer",
+          "CISO",
+          "HR Director"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pp-33-2026-pelindungan-data-pribadi-berlaku-16-januari-2027-persiapan-en.png"
+      },
+      "ja": {
+        "title": "個人データ保護政令PP 33/2026、2027年1月16日施行　全225条と45日で備えるべきこと",
+        "dek": "個人データ保護（PDP）法の施行令である2026年政令第33号（PP 33/2026）が、45日後の2027年1月16日に施行される。確定している点、法律専門家の解釈が分かれる点、期限までに現実的に取るべき措置を整理する。",
+        "summaryHtml": "<ul><li>PP 33/2026は2026年7月16日に公布され、第225条に基づき6カ月後の2027年1月16日に施行される。全12章225条で構成される（SIP Law Firm、Cybersecurity.or.id）。</li><li>第14条は、個人データ処理者の選任を最低限の記載事項を定めた書面契約に基づいて行うよう義務付ける。第15条は、処理者が再処理者を使う前に書面による同意を求める（SIP Law Firm）。</li><li>同政令は、自動化された決定への異議（第93〜94条）、企業再編などのコーポレートアクションにおけるデータ保護（第131〜134条）、処理者の責任（第139〜140条）なども定める（SIP Law Firm）。</li><li>データ保護の失敗を3×24時間以内に通知する義務と、年間売上高の最大2%の行政制裁金は、2024年10月に経過期間が終了した個人データ保護法（2022年法律第27号）に由来する（Cybersecurity.or.id）。</li><li>Hukumonlineの論説によると、データ保護の工程表はPDP監督機関が稼働して初めて完全に機能する（Hukumonline）。</li></ul>",
+        "analysisHtml": "<h3>2027年1月16日に何が変わるか</h3><p>PDP法は2024年10月の経過期間終了で全面適用となっている。不足していたのは技術的な細則、すなわち処理者との契約の作り方、再処理者の管理、データ主体の権利行使の方法である。PP 33/2026はその空白を埋める。225条という分量は法律本体よりはるかに詳細で、一般的なプライバシーポリシーに頼ってきた企業は、ウェブサイト上の文書だけでなく契約と社内プロセスの見直しが必要になる可能性が高い。</p><h3>最も負担が重い点：ベンダーの連鎖</h3><p>中堅・大企業にとって最も時間がかかるのは、おそらく第14条と第15条である。ほぼすべての企業が、クラウド、給与SaaS、CRM、コンタクトセンター、マーケティング代理店など、個人データを扱う数十のベンダーを使っている。それぞれに最低限の記載事項を備えた書面契約が必要で、各ベンダーが使う再処理者にも書面同意が要る。標準ひな型を使うグローバルベンダーとの契約再交渉は、残り45日では終わらない可能性がある。</p><h3>解釈が分かれる点</h3><p>本紙が読んだ情報源の見解は一様ではない。Hukumonlineの論説は、技術的手続きは政令の施行とPDP監督機関の稼働を待つ段階だとみる。Cybersecurity.or.idは、PDP法上の義務は2024年から拘束力を持っており、この6カ月は猶予期間ではないと論じる。両者の解釈はリスク評価に異なる含意を持つため、企業は自社の法律顧問の意見を求めるべきだ。流通している解説の多くは法律事務所やコンサルタントの資料であり、公式の条文ではない点にも注意が要る。</p><h3>まだ明らかでない点</h3><p>入手可能な情報源は、PDP監督機関の稼働時期、同機関の発足前に誰が制裁を執行するのか、越境データ移転の細目を政令がどう定めているのかを示していない。2027年1月16日までに政府が追加の技術規則や指針を出すかが注目される。</p>",
+        "actionHtml": "<h3>法務責任者・コンプライアンス責任者</h3><ol><li>PP 33/2026の公式条文、特に第14〜15条、第93〜94条、第131〜134条、第139〜140条を読み、既存の契約とプロセスに対応付ける。</li><li>すべての処理者と再処理者を一覧化し、従業員、顧客、機微データを扱うベンダーを優先する。</li><li>第14条の最低記載事項を満たすデータ処理契約の補遺を準備する。</li></ol><h3>CIO・CISO</h3><ol><li>ベンダーから自社への連絡経路を含め、3×24時間のデータ保護失敗通知手続きを一貫して検証する。</li><li>与信審査や応募者選考など個人に影響する自動化された決定を棚卸しし、異議申し立ての仕組みを用意する。</li></ol><h3>人事責任者</h3><ol><li>従業員データも保護対象の個人データであるため、給与・人事SaaS事業者との契約を見直す。</li></ol><h3>SaaS・クラウド事業者</h3><ol><li>顧客から求められる前に、PP 33/2026に沿ったデータ処理契約のひな型と再処理者一覧を用意する。</li></ol>",
+        "faqHtml": "<h3>2026年政令第33号はいつ施行されるか</h3><p>PP 33/2026は2026年7月16日に公布され、6カ月後の2027年1月16日に施行される。</p><h3>PP 33/2026の企業向けの主な内容は</h3><p>データ処理者との書面契約、再処理者の利用に対する書面同意、自動化された決定への異議申し立て権、コーポレートアクションにおけるデータ保護などである。</p><h3>個人データ保護違反の制裁金はいくらか</h3><p>2022年法律第27号（PDP法）は、年間売上高の最大2%の行政制裁金を定めている。PP 33/2026はその施行令である。</p>",
+        "dataFigure": "45日",
+        "dataLabel": "個人データ保護政令PP 33/2026の施行（2027年1月16日）までの残り日数",
+        "dataSource": "PP 33/2026第225条、SIP Law Firm・Cybersecurity.or.id経由",
+        "seoTitle": "インドネシア個人データ保護政令、1月16日施行",
+        "seoDescription": "インドネシアの個人データ保護政令PP 33/2026は2027年1月16日施行。処理者契約、再処理者、自動化決定など45日で備えるべき点を解説。",
+        "audience": [
+          "法務責任者",
+          "コンプライアンス責任者",
+          "CISO",
+          "人事責任者"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pp-33-2026-pelindungan-data-pribadi-berlaku-16-januari-2027-persiapan-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pp-33-2026-pelindungan-data-pribadi-berlaku-16-januari-2027-persiapan.png"
+    },
+    {
+      "slug": "cyble-56-serangan-ransomware-indonesia-2026-pemerintah-keuangan-sasaran",
+      "title": "Cyble Catat 56 Serangan Ransomware di Indonesia hingga 23 November 2026, Hampir Dua Kali Lipat Setahun Penuh 2025",
+      "category": "Cybersecurity & Data Protection",
+      "articleType": "analisis",
+      "dek": "Perusahaan intelijen ancaman Cyble mencatat 56 serangan ransomware terhadap organisasi di Indonesia sepanjang 1 Januari sampai 23 November 2026, dibandingkan 30 serangan pada 2025. Pemerintah, sektor keuangan, dan energi menjadi sasaran utama, sementara AI membuat penipuan dan pengintaian lebih cepat dan murah.",
+      "summaryHtml": "<ul><li>Cyble Research and Intelligence Labs (CRIL) mencatat 56 serangan ransomware terhadap organisasi di Indonesia dari 1 Januari hingga 23 November 2026, naik dari 30 serangan sepanjang 2025 dan 16 pada 2024 (InvestorTrust, Tek.id, Bloomberg Technoz).</li><li>Sasaran terbanyak: pemerintah dan penegak hukum 9 serangan, perbankan, jasa keuangan, dan asuransi 6, serta energi dan utilitas 5, atau lebih dari sepertiga total (InvestorTrust, Bloomberg Technoz).</li><li>Kelompok RALord/Nova melancarkan 8 serangan, 5 di antaranya terhadap lembaga pemerintah. Menurut Cyble, kelompok RansomHouse berfokus pada energi, termasuk dua serangan terhadap sebuah BUMN migas yang tidak disebutkan namanya. Serangan hacktivis berupa defacement, DoS, dan kebocoran data menyasar lebih dari 1.900 domain Indonesia (InvestorTrust, Tek.id).</li><li>Menurut James Wong, Senior Vice President Asia Cyble, AI tidak menciptakan jenis serangan baru, tetapi membuat phishing berbahasa Indonesia lebih meyakinkan, memungkinkan peniruan suara eksekutif, dan mempercepat pengintaian. Kasus pemerasan hanya dengan data naik dari 2% menjadi 22% kasus penanganan insiden (InvestorTrust, Tek.id).</li><li>Wong mengingatkan risiko reputasi bagi bank: “Sistem bank mungkin tidak dibobol, tetapi bank tetap menanggung kerugian reputasi” (InvestorTrust).</li></ul>",
+      "analysisHtml": "<h3>Perbandingan yang belum setara, dan artinya</h3><p>Angka 56 mencakup periode 1 Januari sampai 23 November 2026, sedangkan pembandingnya, 30 serangan, adalah total setahun penuh 2025. Tek.id menghitung kenaikan 86,7%. Karena data 2026 belum mencakup lima pekan terakhir tahun ini, total setahun penuh kemungkinan lebih tinggi. Perlu dicatat pula bahwa angka ini berasal dari pemantauan satu vendor intelijen ancaman, yang umumnya bersandar pada klaim kelompok peretas di situs kebocoran mereka. Serangan yang dibayar diam-diam atau tidak diklaim tidak tercermin, sehingga angka sebenarnya bisa berbeda.</p><h3>Pergeseran ke pemerasan tanpa enkripsi</h3><p>Data yang paling relevan bagi CISO adalah kenaikan pemerasan hanya dengan data, dari 2% ke 22% kasus penanganan insiden. Model ini tidak mengunci sistem; penyerang cukup mencuri data lalu mengancam membocorkannya. Artinya, cadangan data yang baik tidak lagi cukup sebagai jaring pengaman: perusahaan bisa pulih secara operasional tetapi tetap menghadapi tekanan pemerasan, kewajiban pemberitahuan pelanggaran data pribadi, dan risiko reputasi, seperti yang ditekankan Wong untuk perbankan.</p><h3>AI menurunkan biaya serangan, bukan mengubah jenisnya</h3><p>Penilaian Cyble bahwa AI mempercepat serangan lama, bukan menciptakan jenis baru, punya konsekuensi praktis. Kontrol dasar seperti MFA, penambalan kerentanan yang terekspos internet, dan verifikasi berlapis tetap efektif. Yang berubah adalah kecepatan: menurut InvestorTrust, Cyble menyebut pengintaian yang dulu butuh berhari-hari kini cukup berjam-jam. Ini menekan waktu respons tim keamanan, terutama di organisasi yang penambalannya masih bulanan.</p><h3>Yang tidak dikatakan data ini</h3><p>Sumber tidak menyebut nama korban, nilai tebusan, atau dampak operasional per sektor. Klaim terhadap BUMN migas berasal dari pemantauan Cyble atas klaim kelompok peretas dan tidak disertai konfirmasi korban atau regulator. Laporan ini juga tidak memisahkan serangan terhadap perusahaan swasta non-keuangan, sehingga risiko di manufaktur atau ritel tidak terlihat jelas dari angka ini.</p>",
+      "actionHtml": "<h3>Untuk CISO</h3><ol><li>Uji skenario pemerasan tanpa enkripsi dalam latihan insiden: siapa yang memutuskan, kapan regulator dan pemilik data diberi tahu, dan bagaimana komunikasi publiknya.</li><li>Prioritaskan penambalan kerentanan pada sistem yang terekspos internet dan sedang dieksploitasi aktif, sesuai rekomendasi Cyble.</li><li>Pantau kebocoran kredensial karyawan di dark web dan wajibkan MFA untuk semua akses jarak jauh.</li></ol><h3>Untuk CFO dan Direktur Operasional</h3><ol><li>Wajibkan verifikasi lewat saluran terpisah untuk permintaan pembayaran dan reset kata sandi, termasuk yang datang lewat telepon atau rapat video yang tampak meyakinkan.</li><li>Terapkan persetujuan pihak kedua untuk transaksi bernilai besar.</li></ol><h3>Untuk CIO</h3><ol><li>Simpan cadangan yang tidak dapat diubah (immutable) dan uji pemulihannya secara berkala.</li><li>Beri setiap agen AI identitas sendiri dengan akses terbatas dan log aktivitas.</li></ol>",
+      "faqHtml": "<h3>Berapa jumlah serangan ransomware di Indonesia pada 2026?</h3><p>Cyble mencatat 56 serangan terhadap organisasi di Indonesia dari 1 Januari hingga 23 November 2026, dibandingkan 30 serangan sepanjang 2025 dan 16 pada 2024.</p><h3>Sektor apa yang paling banyak diserang ransomware di Indonesia?</h3><p>Pemerintah dan penegak hukum (9 serangan), perbankan, jasa keuangan, dan asuransi (6), serta energi dan utilitas (5).</p><h3>Bagaimana AI mengubah serangan ransomware?</h3><p>Menurut Cyble, AI tidak menciptakan jenis serangan baru, tetapi membuat phishing berbahasa Indonesia, peniruan suara eksekutif, dan pengintaian sasaran menjadi lebih cepat dan murah.</p>",
+      "dataFigure": "56",
+      "dataLabel": "serangan ransomware terhadap organisasi di Indonesia, 1 Januari–23 November 2026",
+      "dataSource": "Cyble (CRIL), via InvestorTrust dan Tek.id, November 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "2024",
+            "value": 16,
+            "display": "16"
+          },
+          {
+            "label": "2025",
+            "value": 30,
+            "display": "30"
+          },
+          {
+            "label": "2026*",
+            "value": 56,
+            "display": "56"
+          }
+        ]
+      },
+      "audience": [
+        "CISO",
+        "CIO",
+        "CFO",
+        "Direktur Operasional"
+      ],
+      "tags": [
+        "Cyble",
+        "Ransomware",
+        "RALord",
+        "RansomHouse",
+        "Perbankan",
+        "Pemerasan data"
+      ],
+      "sources": [
+        {
+          "name": "InvestorTrust",
+          "title": "Cyble Catat 56 Serangan Ransomware di Indonesia Sepanjang 2026, Pemerintahan dan Keuangan Jadi Target",
+          "url": "https://investortrust.id/national/123939/cyble-catat-56-serangan-ransomware-di-indonesia-sepanjang-2026-pemerintahan-dan-keuangan-jadi-target",
+          "date": "2026-11-28"
+        },
+        {
+          "name": "Tek.id",
+          "title": "Cyble Ungkap 56 Serangan Ransomware di Indonesia pada 2026",
+          "url": "https://www.tek.id/insight/cyble-ungkap-56-serangan-ransomware-di-indonesia-pada-2026-b2qeF9ukr",
+          "date": "2026-11-29"
+        },
+        {
+          "name": "Bloomberg Technoz",
+          "title": "Kejahatan Siber Ransomware di RI Melonjak, Target Serangan Diacak",
+          "url": "https://www.bloombergtechnoz.com/detail-news/129196/kejahatan-siber-ransomware-di-ri-melonjak-target-serangan-diacak",
+          "date": "2026-11-29"
+        }
+      ],
+      "seoTitle": "Cyble: 56 Serangan Ransomware di Indonesia hingga Nov 2026",
+      "seoDescription": "Cyble catat 56 serangan ransomware di Indonesia per 23 November 2026, naik dari 30 pada 2025. Pemerintah, keuangan, dan energi jadi sasaran utama.",
+      "publishAt": "2026-12-02T07:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Cyble Counts 56 Ransomware Attacks in Indonesia to 23 November 2026, Nearly Double the Full-Year 2025 Total",
+        "dek": "Threat intelligence firm Cyble recorded 56 ransomware attacks on organisations in Indonesia from 1 January to 23 November 2026, compared with 30 in 2025. Government, finance and energy were the main targets, while AI is making fraud and reconnaissance faster and cheaper.",
+        "summaryHtml": "<ul><li>Cyble Research and Intelligence Labs (CRIL) recorded 56 ransomware attacks on organisations in Indonesia from 1 January to 23 November 2026, up from 30 attacks in all of 2025 and 16 in 2024 (InvestorTrust, Tek.id, Bloomberg Technoz).</li><li>Most targeted: government and law enforcement with 9 attacks, banking, financial services and insurance with 6, and energy and utilities with 5, together more than a third of the total (InvestorTrust, Bloomberg Technoz).</li><li>The RALord/Nova group carried out 8 attacks, 5 of them against government bodies. According to Cyble, the RansomHouse group focused on energy, including two attacks on an unnamed state-owned oil and gas company. Hacktivist defacement, DoS and data leaks hit more than 1,900 Indonesian domains (InvestorTrust, Tek.id).</li><li>According to James Wong, Senior Vice President Asia at Cyble, AI does not create new types of attack but makes Indonesian-language phishing more convincing, enables impersonation of executives' voices and speeds up reconnaissance. Data-only extortion rose from 2% to 22% of incident-response cases (InvestorTrust, Tek.id).</li><li>Wong warned of reputational risk for banks, saying a bank's systems may not be breached, yet the bank still bears reputational damage (InvestorTrust).</li></ul>",
+        "analysisHtml": "<h3>An uneven comparison, and what it means</h3><p>The figure of 56 covers 1 January to 23 November 2026, while the comparison figure of 30 is the full-year 2025 total. Tek.id calculates an 86.7% increase. Because the 2026 data does not yet include the last five weeks of the year, the full-year total is likely higher. Note also that the figure comes from one threat intelligence vendor's monitoring, which generally relies on hacker groups' claims on their leak sites. Attacks paid quietly or never claimed are not reflected, so the true number may differ.</p><h3>The shift to extortion without encryption</h3><p>The most relevant data point for CISOs is the rise of data-only extortion, from 2% to 22% of incident-response cases. This model does not lock systems; attackers simply steal data and threaten to leak it. Good backups are therefore no longer a sufficient safety net: a company can recover operationally and still face extortion pressure, personal data breach notification duties and reputational risk, as Wong stressed for banks.</p><h3>AI lowers the cost of attacks rather than changing their type</h3><p>Cyble's view that AI speeds up old attacks rather than creating new types has practical consequences. Basic controls such as MFA, patching internet-exposed vulnerabilities and layered verification remain effective. What changes is speed: according to InvestorTrust, Cyble said reconnaissance that once took days now takes hours. This compresses security teams' response time, especially in organisations that still patch monthly.</p><h3>What the data does not say</h3><p>The sources name no victims, ransom amounts or operational impact by sector. The claim about the state-owned oil and gas company comes from Cyble's monitoring of hacker group claims and is not accompanied by confirmation from the victim or a regulator. The report also does not separate attacks on non-financial private companies, so the risk in manufacturing or retail is not clear from these figures.</p>",
+        "actionHtml": "<h3>For CISOs</h3><ol><li>Test a no-encryption extortion scenario in incident exercises: who decides, when regulators and data owners are notified, and how public communication is handled.</li><li>Prioritise patching vulnerabilities on internet-exposed systems that are being actively exploited, as Cyble recommends.</li><li>Monitor employee credential leaks on the dark web and require MFA for all remote access.</li></ol><h3>For CFOs and Operations Directors</h3><ol><li>Require verification through a separate channel for payment requests and password resets, including those arriving by convincing phone calls or video meetings.</li><li>Apply second-party approval for large transactions.</li></ol><h3>For CIOs</h3><ol><li>Keep immutable backups and test restoration regularly.</li><li>Give each AI agent its own identity with restricted access and activity logging.</li></ol>",
+        "faqHtml": "<h3>How many ransomware attacks hit Indonesia in 2026?</h3><p>Cyble recorded 56 attacks on organisations in Indonesia from 1 January to 23 November 2026, compared with 30 in all of 2025 and 16 in 2024.</p><h3>Which sectors are most targeted by ransomware in Indonesia?</h3><p>Government and law enforcement (9 attacks), banking, financial services and insurance (6), and energy and utilities (5).</p><h3>How is AI changing ransomware attacks?</h3><p>According to Cyble, AI does not create new types of attack, but makes Indonesian-language phishing, executive voice impersonation and target reconnaissance faster and cheaper.</p>",
+        "dataFigure": "56",
+        "dataLabel": "ransomware attacks on organisations in Indonesia, 1 January–23 November 2026",
+        "dataSource": "Cyble (CRIL), via InvestorTrust and Tek.id, November 2026",
+        "seoTitle": "Cyble: 56 Ransomware Attacks in Indonesia to November 2026",
+        "seoDescription": "Cyble recorded 56 ransomware attacks in Indonesia to 23 November 2026, up from 30 in 2025. Government, finance and energy were the main targets.",
+        "audience": [
+          "CISO",
+          "CIO",
+          "CFO",
+          "Operations Director"
+        ],
+        "chart": {
+          "bars": [
+            {
+              "label": "2024",
+              "value": 16,
+              "display": "16"
+            },
+            {
+              "label": "2025",
+              "value": 30,
+              "display": "30"
+            },
+            {
+              "label": "2026*",
+              "value": 56,
+              "display": "56"
+            }
+          ]
+        },
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cyble-56-serangan-ransomware-indonesia-2026-pemerintah-keuangan-sasaran-en.png"
+      },
+      "ja": {
+        "title": "Cyble、インドネシアのランサムウェア攻撃を2026年11月23日までに56件と集計　2025年通年のほぼ2倍",
+        "dek": "脅威インテリジェンス企業Cybleは、2026年1月1日から11月23日までにインドネシアの組織を狙ったランサムウェア攻撃を56件確認した。2025年は30件だった。政府、金融、エネルギーが主な標的となり、AIが詐欺や偵察を速く安価にしている。",
+        "summaryHtml": "<ul><li>Cyble Research and Intelligence Labs（CRIL）は、2026年1月1日から11月23日までにインドネシアの組織に対するランサムウェア攻撃を56件記録した。2025年通年は30件、2024年は16件だった（InvestorTrust、Tek.id、Bloomberg Technoz）。</li><li>標的の上位は、政府・法執行機関が9件、銀行・金融サービス・保険が6件、エネルギー・公益が5件で、合計で全体の3分の1超を占めた（InvestorTrust、Bloomberg Technoz）。</li><li>RALord/Novaグループは8件の攻撃を行い、うち5件は政府機関が対象だった。Cybleによると、RansomHouseグループはエネルギー分野に集中し、社名非公表の国営石油・ガス企業への2件の攻撃を含む。ハクティビストによる改ざん、DoS、データ流出は1900超のインドネシアのドメインに及んだ（InvestorTrust、Tek.id）。</li><li>CybleのJames Wongアジア担当上級副社長によると、AIは新種の攻撃を生むのではなく、インドネシア語のフィッシングをより巧妙にし、経営幹部の声のなりすましを可能にし、偵察を速めている。データ窃取のみによる恐喝は、インシデント対応案件の2%から22%に増えた（InvestorTrust、Tek.id）。</li><li>Wong氏は銀行の評判リスクについて、銀行のシステムが侵害されなくても、銀行は評判上の損失を負うと述べた（InvestorTrust）。</li></ul>",
+        "analysisHtml": "<h3>不揃いな比較とその意味</h3><p>56件は2026年1月1日から11月23日までの数字で、比較対象の30件は2025年通年の合計である。Tek.idは増加率を86.7%と算出している。2026年のデータは年末の5週間を含まないため、通年では一段と増える可能性が高い。また、この数字は1社の脅威インテリジェンス企業の監視に基づき、一般にハッカー集団がリークサイトで行う犯行声明に依拠している。ひそかに身代金が支払われた攻撃や声明のない攻撃は反映されず、実数は異なり得る。</p><h3>暗号化を伴わない恐喝への移行</h3><p>CISOにとって最も重要なのは、データ窃取のみによる恐喝が対応案件の2%から22%に増えた点である。この手口はシステムを暗号化せず、データを盗んで公開をちらつかせるだけだ。したがって、良好なバックアップだけではもはや安全網として十分ではない。業務面で復旧しても、恐喝の圧力、個人データ侵害の通知義務、そしてWong氏が銀行について強調した評判リスクに直面し得る。</p><h3>AIは攻撃の種類ではなくコストを下げる</h3><p>AIは新種の攻撃を生むのではなく既存の攻撃を加速させるというCybleの見方には、実務上の意味がある。多要素認証（MFA）、インターネットに露出した脆弱性の修正、多層的な確認といった基本的対策は引き続き有効だ。変わるのは速度で、InvestorTrustによれば、Cybleは数日かかった偵察が数時間で済むようになったとしている。月次でパッチを当てている組織ほど、セキュリティチームの対応時間は圧縮される。</p><h3>このデータが語らないこと</h3><p>情報源は被害者名、身代金額、業種別の業務影響を示していない。国営石油・ガス企業に関する主張は、ハッカー集団の声明をCybleが監視したもので、被害企業や規制当局による確認は伴っていない。また、金融以外の民間企業への攻撃は区別されておらず、製造業や小売業のリスクはこの数字からは明確でない。</p>",
+        "actionHtml": "<h3>CISO</h3><ol><li>インシデント演習に暗号化を伴わない恐喝のシナリオを加え、誰が判断し、いつ規制当局とデータ主体に通知し、対外発信をどう行うかを検証する。</li><li>Cybleの推奨に沿い、インターネットに露出し実際に悪用されている脆弱性の修正を優先する。</li><li>ダークウェブ上の従業員認証情報の流出を監視し、すべてのリモートアクセスにMFAを義務付ける。</li></ol><h3>CFO・業務執行責任者</h3><ol><li>支払い依頼やパスワード再設定は、説得力のある電話やビデオ会議経由であっても、別経路での確認を必須とする。</li><li>高額取引には第二者承認を適用する。</li></ol><h3>CIO</h3><ol><li>改変不能（イミュータブル）なバックアップを保持し、復旧テストを定期的に行う。</li><li>AIエージェントごとに個別のIDを付与し、アクセスを制限して活動ログを取る。</li></ol>",
+        "faqHtml": "<h3>2026年のインドネシアのランサムウェア攻撃件数は</h3><p>Cybleは2026年1月1日から11月23日までに、インドネシアの組織への攻撃を56件記録した。2025年通年は30件、2024年は16件だった。</p><h3>インドネシアでランサムウェアの標的になりやすい業種は</h3><p>政府・法執行機関（9件）、銀行・金融サービス・保険（6件）、エネルギー・公益（5件）である。</p><h3>AIはランサムウェア攻撃をどう変えているか</h3><p>Cybleによると、AIは新種の攻撃を生むのではなく、インドネシア語のフィッシング、経営幹部の声のなりすまし、標的の偵察を速く安価にしている。</p>",
+        "dataFigure": "56件",
+        "dataLabel": "インドネシアの組織へのランサムウェア攻撃件数（2026年1月1日〜11月23日）",
+        "dataSource": "Cyble（CRIL）、InvestorTrust・Tek.id経由、2026年11月",
+        "seoTitle": "Cyble：インドネシアのランサム攻撃56件",
+        "seoDescription": "Cybleは2026年11月23日までにインドネシアでランサムウェア攻撃56件を確認。2025年の30件から増加し、政府・金融・エネルギーが主な標的。",
+        "audience": [
+          "CISO",
+          "CIO",
+          "CFO",
+          "業務執行責任者"
+        ],
+        "chart": {
+          "bars": [
+            {
+              "label": "2024年",
+              "value": 16,
+              "display": "16件"
+            },
+            {
+              "label": "2025年",
+              "value": 30,
+              "display": "30件"
+            },
+            {
+              "label": "2026年*",
+              "value": 56,
+              "display": "56件"
+            }
+          ]
+        },
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cyble-56-serangan-ransomware-indonesia-2026-pemerintah-keuangan-sasaran-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cyble-56-serangan-ransomware-indonesia-2026-pemerintah-keuangan-sasaran.png"
+    },
+    {
+      "slug": "indointernet-edge-resmi-delisting-aset-rp15-triliun-ekspansi-pusat-data",
+      "title": "Indointernet (EDGE) Resmi Keluar dari BEI 1 Desember, Aset Melonjak ke Rp15,55 Triliun di Tengah Ekspansi Pusat Data",
+      "category": "Cloud & IT Infrastructure",
+      "articleType": "analisis",
+      "dek": "Bursa Efek Indonesia menghapus pencatatan saham PT Indointernet Tbk (EDGE), penyedia pusat data dan infrastruktur digital milik Digital Edge, mulai 1 Desember 2026. Laporan terakhirnya sebagai emiten menunjukkan aset dan utang yang membengkak dalam sembilan bulan, gambaran betapa padat modalnya perlombaan pusat data di Jakarta.",
+      "summaryHtml": "<ul><li>BEI menghapus pencatatan saham EDGE efektif Selasa, 1 Desember 2026, berdasarkan pengumuman Peng-DEL-00006/BEI.PP2/11-2026 tertanggal 30 November 2026, setelah dua surat OJK tertanggal 25 November 2026 (Emitennews, Katadata).</li><li>Penghapusan ini bagian dari rencana go private, lima tahun setelah IPO pada 8 Februari 2021. Perdagangan saham EDGE dihentikan sementara sejak 10 Februari 2026 atas permintaan perseroan (CNBC Indonesia).</li><li>Digital Edge (Hong Kong) Limited memegang 59,48% saham dan Digital Edge (HK) SPVI Limited 33%, sedangkan publik 7,52% dari 2,02 miliar saham. Digital Edge menawarkan pembelian sukarela Rp11.500 per saham untuk paling banyak 159,59 juta saham atau 7,90% (Katadata).</li><li>Per 30 September 2026, pendapatan bersih sembilan bulan naik 36,62% menjadi Rp813,07 miliar, tetapi laba periode berjalan turun dari Rp81,20 miliar menjadi Rp10,11 miliar. Total aset naik dari Rp5,46 triliun (akhir 2025) menjadi Rp15,55 triliun, liabilitas dari Rp3,63 triliun menjadi Rp13,57 triliun (Katadata).</li><li>Manajemen menyebut dua alasan: pengambilan keputusan yang lebih sederhana dan likuiditas saham yang terbatas. Pada April, perseroan menyatakan membidik kampus pusat data hyperscale di kawasan GIIC berkapasitas awal 500 MW hingga 1 GW (CNBC Indonesia, Katadata).</li></ul>",
+      "analysisHtml": "<h3>Neraca yang hampir tiga kali lipat dalam sembilan bulan</h3><p>Angka paling penting dari laporan terakhir EDGE bukan pendapatan, melainkan neraca. Aset naik sekitar Rp10 triliun dalam sembilan bulan, hampir seluruhnya diimbangi liabilitas yang naik sekitar Rp9,9 triliun. Utang bank jangka panjang saja naik dari Rp2,40 triliun menjadi Rp8,34 triliun. Pola ini konsisten dengan pembangunan kapasitas pusat data yang didanai pinjaman. Dampaknya terlihat di laba: beban pinjaman naik dari Rp76,50 miliar menjadi Rp190,12 miliar, sehingga pertumbuhan pendapatan 36,62% tidak terbawa ke laba bersih. Ini gambaran umum bisnis pusat data: modal dikeluarkan lebih dulu, pendapatan sewa datang bertahap setelah kapasitas terisi.</p><h3>Mengapa keluar dari bursa saat sedang membangun</h3><p>Alasan resmi adalah pengambilan keputusan yang lebih sederhana dan saham yang kurang likuid; porsi publik memang hanya 7,52%. Di luar alasan resmi, status perusahaan tertutup memberi ruang untuk menjalankan proyek jangka panjang tanpa sorotan laporan kuartalan atas laba yang tertekan beban bunga. Ini analisis kami, bukan pernyataan perseroan. CNBC Indonesia juga mencatat persaingan di sektor pusat data yang makin ketat, sehingga fleksibilitas strategi grup menjadi pertimbangan.</p><h3>Yang hilang bagi pasar dan pelanggan</h3><p>Setelah delisting, EDGE tidak lagi terikat kewajiban emiten. Artinya, pelanggan korporat dan calon penyewa kehilangan sumber informasi publik berkala tentang kesehatan keuangan salah satu operator pusat data di Jakarta: utang, beban bunga, dan profitabilitas. Bagi pembeli kolokasi, kesehatan neraca penyedia penting karena kontrak pusat data berjangka panjang dan biaya pindah fasilitas tinggi.</p><h3>Yang perlu dicermati berikutnya</h3><p>Perlu dicermati apakah rencana kampus GIIC 500 MW sampai 1 GW berjalan sesuai jadwal, mengingat proyek berskala ratusan megawatt sangat bergantung pada kepastian pasokan listrik. Sumber yang tersedia tidak menyebut jadwal konstruksi atau nilai investasi terbaru. Pengumuman BEI menyebut perseroan dapat kembali mencatatkan saham di kemudian hari sesuai aturan, tetapi tidak ada indikasi waktu.</p>",
+      "actionHtml": "<h3>Untuk CIO dan Infrastructure Lead</h3><ol><li>Jika memakai layanan kolokasi atau konektivitas Indonet/Digital Edge, minta informasi keuangan dan rencana kapasitas langsung melalui jalur kontrak, karena laporan publik tidak lagi tersedia.</li><li>Masukkan klausul kelangsungan layanan, perubahan kendali, dan hak keluar dalam kontrak pusat data jangka panjang.</li><li>Petakan ketergantungan pada satu kampus atau satu operator; siapkan opsi failover di fasilitas lain.</li></ol><h3>Untuk CFO dan Tim Pengadaan</h3><ol><li>Dalam penilaian vendor infrastruktur, tambahkan indikator utang dan beban bunga, bukan hanya harga per rak atau per kW.</li><li>Untuk penyedia tertutup, minta laporan keuangan teraudit sebagai syarat tender.</li></ol><h3>Untuk Vendor dan Operator Pusat Data</h3><ol><li>Transparansi keuangan dapat menjadi pembeda saat menawarkan kontrak multi-tahun ke bank, BUMN, dan perusahaan teregulasi.</li></ol>",
+      "faqHtml": "<h3>Kapan saham Indointernet (EDGE) dihapus dari BEI?</h3><p>Penghapusan pencatatan berlaku mulai 1 Desember 2026 berdasarkan pengumuman BEI tertanggal 30 November 2026. Perdagangan sahamnya sudah dihentikan sementara sejak 10 Februari 2026.</p><h3>Siapa pemilik Indointernet setelah go private?</h3><p>Menurut Katadata, Digital Edge (Hong Kong) Limited memegang 59,48% dan Digital Edge (HK) SPVI Limited 33%, dengan sisa 7,52% di tangan publik sebelum penawaran tender sukarela Rp11.500 per saham.</p><h3>Apakah layanan pusat data EDGE terdampak delisting?</h3><p>Sumber yang tersedia tidak menyebut perubahan layanan. Delisting mengubah status perusahaan dan kewajiban keterbukaannya, bukan operasional fasilitas.</p>",
+      "dataFigure": "Rp15,55 T",
+      "dataLabel": "total aset Indointernet per 30 September 2026, naik dari Rp5,46 triliun di akhir 2025",
+      "dataSource": "Katadata, 1 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Liab. Des25",
+            "value": 3.63,
+            "display": "Rp3,63 T"
+          },
+          {
+            "label": "Liab. Sep26",
+            "value": 13.57,
+            "display": "Rp13,57 T"
+          },
+          {
+            "label": "Aset Des25",
+            "value": 5.46,
+            "display": "Rp5,46 T"
+          },
+          {
+            "label": "Aset Sep26",
+            "value": 15.55,
+            "display": "Rp15,55 T"
+          }
+        ]
+      },
+      "audience": [
+        "CIO",
+        "Infrastructure Lead",
+        "CFO",
+        "Vendor pusat data"
+      ],
+      "tags": [
+        "Deals",
+        "Indointernet",
+        "Digital Edge",
+        "Delisting",
+        "Pusat data",
+        "BEI"
+      ],
+      "sources": [
+        {
+          "name": "Katadata",
+          "title": "Emiten Data Center Indointernet (EDGE) Delisting di BEI Mulai Hari Ini, Ada Apa?",
+          "url": "https://katadata.co.id/finansial/bursa/6b0e07724dd52/emiten-data-center-indointernet-edge-delisting-di-bei-mulai-hari-ini-ada-apa",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Resmi Delisting, Emiten Ini Angkat Kaki dari Bursa Besok",
+          "url": "https://www.cnbcindonesia.com/market/20261130171029-17-789826/resmi-delisting-emiten-ini-angkat-kaki-dari-bursa-besok",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "Emitennews",
+          "title": "BEI Resmi Delisting Saham Indointernet (EDGE) Mulai 1 Desember 2026",
+          "url": "https://www.emitennews.com/news/bei-resmi-delisting-saham-indointernet-edge-mulai-1-desember-2026",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "Katadata",
+          "title": "EDGE Bidik Data Center 1 GW di Tengah Rencana Delisting dari BEI",
+          "url": "https://katadata.co.id/finansial/korporasi/69e8c5399cc55/edge-bidik-data-center-1-gw-di-tengah-rencana-delisting-dari-bei",
+          "date": "2026-04-22"
+        }
+      ],
+      "seoTitle": "Indointernet (EDGE) Delisting dari BEI, Aset Rp15,55 Triliun",
+      "seoDescription": "Saham Indointernet (EDGE) dihapus dari BEI mulai 1 Desember 2026. Aset naik ke Rp15,55 triliun, utang bank melonjak. Apa artinya bagi pengguna pusat data.",
+      "publishAt": "2026-12-02T06:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Indointernet (EDGE) Leaves the Indonesia Stock Exchange on 1 December as Assets Jump to Rp15.55 Trillion Amid Data Center Build-Out",
+        "dek": "The Indonesia Stock Exchange delisted PT Indointernet Tbk (EDGE), the data center and digital infrastructure provider owned by Digital Edge, effective 1 December 2026. Its last report as a listed company shows assets and debt swelling within nine months, a picture of how capital-intensive the Jakarta data center race has become.",
+        "summaryHtml": "<ul><li>The exchange (BEI) delisted EDGE shares effective Tuesday, 1 December 2026, under announcement Peng-DEL-00006/BEI.PP2/11-2026 dated 30 November 2026, following two OJK letters dated 25 November 2026 (Emitennews, Katadata).</li><li>The delisting is part of a go-private plan, five years after the IPO on 8 February 2021. Trading in EDGE shares had been suspended since 10 February 2026 at the company's request (CNBC Indonesia).</li><li>Digital Edge (Hong Kong) Limited holds 59.48% and Digital Edge (HK) SPVI Limited 33%, with the public holding 7.52% of 2.02 billion shares. Digital Edge offered a voluntary tender at Rp11,500 per share for up to 159.59 million shares, or 7.90% (Katadata).</li><li>For the nine months to 30 September 2026, net revenue rose 36.62% to Rp813.07 billion, but profit for the period fell from Rp81.20 billion to Rp10.11 billion. Total assets rose from Rp5.46 trillion (end-2025) to Rp15.55 trillion, and liabilities from Rp3.63 trillion to Rp13.57 trillion (Katadata).</li><li>Management cited two reasons: simpler decision-making and limited share liquidity. In April, the company said it was targeting a hyperscale data center campus in the GIIC estate with initial capacity of 500 MW, rising to 1 GW (CNBC Indonesia, Katadata).</li></ul>",
+        "analysisHtml": "<h3>A balance sheet that nearly tripled in nine months</h3><p>The key numbers in EDGE's last report are on the balance sheet, not the income statement. Assets rose by about Rp10 trillion in nine months, almost entirely matched by liabilities rising about Rp9.9 trillion. Long-term bank debt alone went from Rp2.40 trillion to Rp8.34 trillion. The pattern is consistent with debt-funded data center capacity. The effect shows in earnings: borrowing costs rose from Rp76.50 billion to Rp190.12 billion, so 36.62% revenue growth did not reach net profit. This is typical of the data center business: capital goes out first, and rental revenue arrives gradually as capacity fills.</p><h3>Why leave the exchange while building</h3><p>The official reasons are simpler decision-making and illiquid shares; the public float was only 7.52%. Beyond the official reasons, private status gives room to run long-term projects without quarterly scrutiny of profits squeezed by interest costs. This is our analysis, not a company statement. CNBC Indonesia also noted that competition in the data center sector is getting tighter, making group strategy flexibility a consideration.</p><h3>What the market and customers lose</h3><p>After delisting, EDGE no longer has listed-company obligations. Corporate customers and prospective tenants lose a regular public source of information on the financial health of one of Jakarta's data center operators: debt, interest costs and profitability. For colocation buyers, a provider's balance sheet matters because data center contracts are long and moving facilities is costly.</p><h3>What to watch next</h3><p>Watch whether the 500 MW to 1 GW GIIC campus plan stays on schedule, since projects of hundreds of megawatts depend heavily on secure power supply. The available sources give no construction timeline or updated investment figure. The exchange said the company may relist later under the rules, but gave no indication of timing.</p>",
+        "actionHtml": "<h3>For CIOs and Infrastructure Leads</h3><ol><li>If you use Indonet/Digital Edge colocation or connectivity, request financial information and capacity plans directly through your contract, as public reports are no longer available.</li><li>Include service continuity, change-of-control and exit clauses in long-term data center contracts.</li><li>Map dependence on a single campus or operator, and prepare failover options at other facilities.</li></ol><h3>For CFOs and Procurement</h3><ol><li>In infrastructure vendor assessments, add debt and interest-cost indicators, not just price per rack or per kW.</li><li>For private providers, require audited financial statements as a tender condition.</li></ol><h3>For Data Center Vendors and Operators</h3><ol><li>Financial transparency can be a differentiator when offering multi-year contracts to banks, state-owned enterprises and regulated companies.</li></ol>",
+        "faqHtml": "<h3>When was Indointernet (EDGE) delisted from the Indonesia Stock Exchange?</h3><p>The delisting took effect on 1 December 2026 under an exchange announcement dated 30 November 2026. Trading had been suspended since 10 February 2026.</p><h3>Who owns Indointernet after going private?</h3><p>According to Katadata, Digital Edge (Hong Kong) Limited holds 59.48% and Digital Edge (HK) SPVI Limited 33%, with the remaining 7.52% held by the public before the voluntary tender offer at Rp11,500 per share.</p><h3>Are EDGE's data center services affected by the delisting?</h3><p>The available sources mention no change in services. Delisting changes the company's status and disclosure obligations, not facility operations.</p>",
+        "dataFigure": "Rp15.55T",
+        "dataLabel": "Indointernet total assets at 30 September 2026, up from Rp5.46 trillion at end-2025",
+        "dataSource": "Katadata, 1 December 2026",
+        "seoTitle": "Indointernet (EDGE) Delists from IDX, Assets Hit Rp15.55T",
+        "seoDescription": "Indointernet (EDGE) shares were delisted from the Indonesia Stock Exchange on 1 December 2026. Assets rose to Rp15.55 trillion as bank debt surged.",
+        "audience": [
+          "CIO",
+          "Infrastructure Lead",
+          "CFO",
+          "Data center vendors"
+        ],
+        "chart": {
+          "bars": [
+            {
+              "label": "Liab. Dec25",
+              "value": 3.63,
+              "display": "Rp3.63T"
+            },
+            {
+              "label": "Liab. Sep26",
+              "value": 13.57,
+              "display": "Rp13.57T"
+            },
+            {
+              "label": "Assets Dec25",
+              "value": 5.46,
+              "display": "Rp5.46T"
+            },
+            {
+              "label": "Assets Sep26",
+              "value": 15.55,
+              "display": "Rp15.55T"
+            }
+          ]
+        },
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/indointernet-edge-resmi-delisting-aset-rp15-triliun-ekspansi-pusat-data-en.png"
+      },
+      "ja": {
+        "title": "Indointernet（EDGE）、12月1日に上場廃止　データセンター拡張で総資産は15兆5500億ルピアに急増",
+        "dek": "インドネシア証券取引所（BEI）は、Digital Edge傘下のデータセンター・デジタルインフラ事業者PT Indointernet Tbk（EDGE）の上場を2026年12月1日付で廃止した。上場企業として最後の決算では、9カ月で資産と負債が大きく膨らんでおり、ジャカルタのデータセンター競争がいかに資本集約的かを示している。",
+        "summaryHtml": "<ul><li>BEIは2026年11月30日付の告示Peng-DEL-00006/BEI.PP2/11-2026に基づき、12月1日（火）付でEDGE株の上場を廃止した。2026年11月25日付の金融庁（OJK）の書簡2通を受けた措置である（Emitennews、Katadata）。</li><li>上場廃止は非公開化計画の一環で、2021年2月8日のIPOから5年となる。EDGE株は同社の要請により2026年2月10日から売買停止となっていた（CNBC Indonesia）。</li><li>Digital Edge (Hong Kong) Limitedが59.48%、Digital Edge (HK) SPVI Limitedが33%を保有し、一般株主は発行済み20.2億株の7.52%である。Digital Edgeは1株1万1500ルピアで最大1億5959万株（7.90%）の任意買い付けを提示した（Katadata）。</li><li>2026年9月30日までの9カ月間の純売上高は36.62%増の8130億7000万ルピアだったが、期間利益は812億ルピアから101億1000万ルピアに減少した。総資産は2025年末の5兆4600億ルピアから15兆5500億ルピアへ、負債は3兆6300億ルピアから13兆5700億ルピアへ増えた（Katadata）。</li><li>経営陣は理由として、意思決定の簡素化と株式の流動性の低さの2点を挙げた。同社は4月、GIIC工業団地で当初500MW、最大1GWのハイパースケール・データセンター拠点を目指すとしていた（CNBC Indonesia、Katadata）。</li></ul>",
+        "analysisHtml": "<h3>9カ月でほぼ3倍になったバランスシート</h3><p>EDGEの最終決算で最も重要なのは売上高ではなくバランスシートである。資産は9カ月で約10兆ルピア増え、そのほぼ全額を約9.9兆ルピアの負債増加が賄った。長期銀行借入だけで2兆4000億ルピアから8兆3400億ルピアに増えた。借入で賄うデータセンター容量の建設と整合的な姿だ。影響は利益に表れており、借入費用が765億ルピアから1901億2000万ルピアに増え、36.62%の増収は純利益に結びつかなかった。先に資本を投じ、容量が埋まるにつれ賃料収入が段階的に入るという、データセンター事業の典型的な構図である。</p><h3>建設期に上場をやめる理由</h3><p>公式の理由は意思決定の簡素化と流動性の低さで、浮動株比率は7.52%にすぎなかった。公式説明とは別に、非公開化により、金利負担で圧迫された利益が四半期ごとに注目されることなく長期案件を進める余地が生まれる。これは本紙の分析であり、同社の説明ではない。CNBC Indonesiaは、データセンター業界の競争が激しさを増しており、グループ戦略の柔軟性が判断材料になったとも伝えている。</p><h3>市場と顧客が失うもの</h3><p>上場廃止後、EDGEは上場企業としての開示義務を負わない。法人顧客や入居候補企業は、ジャカルタのデータセンター事業者の一角について、負債、金利負担、収益性といった財務の健全性を定期的に知る公開情報源を失う。データセンター契約は長期で、施設の移転コストも高いため、コロケーションの買い手にとって事業者の財務は重要である。</p><h3>今後の注目点</h3><p>数百MW規模の案件は電力供給の確保に大きく左右されるため、GIICの500MW〜1GW計画が予定どおり進むかが注目される。入手可能な情報源には建設スケジュールや最新の投資額は示されていない。BEIは同社が規則に従い将来再上場できるとしているが、時期の見通しはない。</p>",
+        "actionHtml": "<h3>CIO・インフラ責任者</h3><ol><li>Indonet/Digital Edgeのコロケーションや回線を利用している場合、公開報告がなくなるため、財務情報と容量計画を契約経路で直接求める。</li><li>長期のデータセンター契約に、サービス継続、支配権変更、解約権の条項を盛り込む。</li><li>単一拠点・単一事業者への依存を洗い出し、他施設でのフェイルオーバー策を用意する。</li></ol><h3>CFO・調達部門</h3><ol><li>インフラベンダー評価に、ラック単価やkW単価だけでなく負債と金利負担の指標を加える。</li><li>非上場事業者には、監査済み財務諸表の提出を入札条件とする。</li></ol><h3>データセンター事業者</h3><ol><li>銀行、国営企業、規制業種の企業に複数年契約を提案する際、財務の透明性は差別化要因になり得る。</li></ol>",
+        "faqHtml": "<h3>Indointernet（EDGE）はいつ上場廃止になったのか</h3><p>2026年11月30日付のBEI告示に基づき、12月1日付で上場廃止となった。株式の売買は2026年2月10日から停止されていた。</p><h3>非公開化後のIndointernetの株主は</h3><p>Katadataによると、1株1万1500ルピアの任意買い付け前の時点で、Digital Edge (Hong Kong) Limitedが59.48%、Digital Edge (HK) SPVI Limitedが33%、残る7.52%を一般株主が保有していた。</p><h3>上場廃止でEDGEのデータセンターサービスに影響はあるか</h3><p>入手可能な情報源にサービス変更への言及はない。上場廃止で変わるのは企業の地位と開示義務であり、施設の運営ではない。</p>",
+        "dataFigure": "15.55兆",
+        "dataLabel": "2026年9月30日時点のIndointernetの総資産（ルピア）。2025年末は5兆4600億ルピア",
+        "dataSource": "Katadata、2026年12月1日",
+        "seoTitle": "Indointernet上場廃止、総資産15.55兆ルピア",
+        "seoDescription": "Indointernet（EDGE）は2026年12月1日にインドネシア証券取引所で上場廃止。総資産は15.55兆ルピアに急増し、銀行借入も膨らんだ。",
+        "audience": [
+          "CIO",
+          "インフラ責任者",
+          "CFO",
+          "データセンター事業者"
+        ],
+        "chart": {
+          "bars": [
+            {
+              "label": "負債25年末",
+              "value": 3.63,
+              "display": "3.63兆"
+            },
+            {
+              "label": "負債26年9月",
+              "value": 13.57,
+              "display": "13.57兆"
+            },
+            {
+              "label": "資産25年末",
+              "value": 5.46,
+              "display": "5.46兆"
+            },
+            {
+              "label": "資産26年9月",
+              "value": 15.55,
+              "display": "15.55兆"
+            }
+          ]
+        },
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/indointernet-edge-resmi-delisting-aset-rp15-triliun-ekspansi-pusat-data-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/indointernet-edge-resmi-delisting-aset-rp15-triliun-ekspansi-pusat-data.png"
+    },
     {
       "slug": "grabacademy-openai-latih-merchant-chatgpt-adopsi-ai-bisnis-26-persen",
       "title": "GrabAcademy Gandeng OpenAI Latih Merchant Kuliner Pakai ChatGPT, Saat Baru 26% Bisnis Indonesia Terapkan AI",
