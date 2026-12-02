@@ -1,7 +1,341 @@
 {
-  "generatedAt": "2026-12-02T03:03:07+07:00",
+  "generatedAt": "2026-12-03T02:56:46+07:00",
   "site": "B2B Tech Asia Review",
   "articles": [
+    {
+      "slug": "pph-22-marketplace-rp254-miliar-oktober-pmk-37-2025-panduan-penjual",
+      "title": "PPh 22 Marketplace Rp254,66 Miliar dalam Sebulan: Cara Kerja PMK 37/2025 bagi Penjual Online",
+      "category": "E-Commerce & Retail Tech",
+      "articleType": "penjelasan",
+      "dek": "Empat marketplace kini memungut PPh Pasal 22 sebesar 0,5% dari omzet penjual, dan DJP mencatat setoran Rp254,66 miliar untuk Oktober 2026. Penjelasan ini merangkum siapa yang dipungut, siapa yang bisa dikecualikan, dan apa yang perlu disiapkan tim keuangan penjual menjelang tutup buku.",
+      "summaryHtml": "<ul><li>Berdasarkan PMK Nomor 37 Tahun 2025, empat platform ditunjuk sebagai pemungut PPh Pasal 22: PT Shopee International Indonesia, PT Tokopedia, PT Ecart Webportal Indonesia (Lazada), dan PT Global Digital Niaga Tbk (Blibli) (PajakOnline, CNBC Indonesia).</li><li>Tarifnya 0,5% dari peredaran bruto yang tercantum dalam dokumen tagihan, tidak termasuk PPN dan PPnBM (CNBC Indonesia, IKPI).</li><li>Pedagang orang pribadi dalam negeri dengan omzet sampai Rp500 juta dalam satu tahun pajak dapat dikecualikan dari pemungutan dengan menyampaikan surat pernyataan (IKPI, PajakOnline).</li><li>Direktur Penyuluhan, Pelayanan, dan Hubungan Masyarakat DJP Inge Diana Rismawanti menyatakan “total PPh Pasal 22 yang telah dipungut pada bulan Oktober tercatat sebesar Rp254,66 miliar”. DJP menyediakan kode objek pajak khusus di Coretax untuk pungutan ini (CNBC Indonesia).</li><li>Tanggal mulai berbeda antarsumber: CNBC Indonesia dan PajakOnline menyebut 1 Oktober 2026, sedangkan IKPI pada September melaporkan Dirjen Pajak Bimo Wijayanto menyatakan “Marketplace itu kan ditunda sampai 31 Oktober” dan pemungutan berlaku 1 November 2026.</li></ul>",
+      "analysisHtml": "<h3>Dari setor sendiri ke dipotong di platform</h3><p>Perubahan terpenting bukan tarifnya, melainkan mekanismenya. Sebelumnya penjual menghitung dan menyetor pajaknya sendiri; kini marketplace memotong di muka dari setiap transaksi. Bagi negara, ini menutup celah kepatuhan penjual yang tidak pernah melapor. Bagi penjual, uang tunai yang diterima dari platform berkurang 0,5% dari omzet, bukan dari laba. Untuk penjual bermargin tipis, seperti elektronik atau barang kebutuhan sehari-hari, potongan berbasis omzet ini terasa lebih berat daripada angka 0,5% yang terlihat kecil.</p><h3>Kredit pajak, bukan biaya tambahan, jika dicatat dengan benar</h3><p>Menurut PajakOnline, PPh 22 yang dipungut marketplace dapat dikreditkan dalam SPT Tahunan bagi penjual yang memakai tarif umum, dan diperhitungkan sesuai ketentuan bagi penjual dengan skema final. Artinya, pungutan ini pada dasarnya adalah pembayaran di muka. Namun, manfaat itu hanya bisa diambil jika bukti potong dari platform dicocokkan dengan catatan penjualan. Penjual yang berjualan di beberapa marketplace sekaligus akan menerima bukti potong dari beberapa pemungut, sehingga rekonsiliasi menjadi pekerjaan rutin tim keuangan, bukan urusan akhir tahun saja.</p><h3>Celah dan ketidakjelasan yang perlu dicermati</h3><p>Pengecualian omzet sampai Rp500 juta tidak otomatis: penjual harus menyampaikan surat pernyataan, dan sumber yang ada tidak merinci prosedurnya. Penjual kecil yang tidak mengurusnya kemungkinan tetap terpotong. Perbedaan tanggal mulai, 1 Oktober atau 1 November, juga belum dijelaskan sumber mana pun; adanya angka setoran Oktober dari DJP mengisyaratkan pungutan sudah berjalan di bulan itu, tetapi penjual sebaiknya memeriksa laporan masing-masing platform. Daftar pemungut juga baru empat platform, sehingga perlakuan pajak di kanal lain seperti social commerce perlu dipantau.</p><h3>Dampak bagi strategi kanal penjualan</h3><p>Kemungkinan ada penjual yang mempertimbangkan kanal di luar empat platform tersebut untuk menghindari potongan di muka. Namun kewajiban pajak atas penghasilan tetap ada di kanal mana pun; yang berbeda hanya cara pembayarannya. Data setoran yang kini terkumpul di Coretax juga memberi DJP gambaran omzet per penjual, sehingga ketidaksesuaian antara omzet di platform dan yang dilaporkan di SPT kemungkinan lebih mudah terdeteksi.</p>",
+      "actionHtml": "<h3>Untuk CFO dan Tim Pajak Penjual</h3><ol><li>Unduh bukti potong PPh 22 dari setiap marketplace setiap bulan dan cocokkan dengan laporan penjualan sebelum tutup buku 2026.</li><li>Tentukan apakah usaha memakai tarif umum atau skema final, karena perlakuan kredit pajaknya berbeda.</li><li>Masukkan potongan 0,5% dari omzet ke dalam perhitungan harga dan arus kas, terutama untuk produk bermargin tipis.</li></ol><h3>Untuk Pemilik Usaha Kecil</h3><ol><li>Jika omzet tahunan tidak lebih dari Rp500 juta, segera ajukan surat pernyataan sesuai prosedur platform agar tidak dipotong.</li></ol><h3>Untuk Vendor Software Akuntansi dan ERP</h3><ol><li>Sediakan fitur impor bukti potong dari beberapa marketplace dan rekonsiliasi otomatis dengan data penjualan.</li></ol>",
+      "faqHtml": "<h3>Berapa tarif pajak marketplace untuk penjual online?</h3><p>PPh Pasal 22 sebesar 0,5% dari peredaran bruto dalam dokumen tagihan, tidak termasuk PPN dan PPnBM, sesuai PMK 37/2025.</p><h3>Marketplace mana saja yang memungut PPh 22?</h3><p>Shopee, Tokopedia, Lazada, dan Blibli. DJP mencatat pungutan Rp254,66 miliar untuk Oktober 2026.</p><h3>Apakah penjual beromzet di bawah Rp500 juta kena pajak marketplace?</h3><p>Pedagang orang pribadi dengan omzet sampai Rp500 juta setahun dapat dikecualikan, dengan menyampaikan surat pernyataan sesuai ketentuan.</p>",
+      "dataFigure": "Rp254,6 M",
+      "dataLabel": "PPh Pasal 22 yang dipungut empat marketplace dari penjual untuk Oktober 2026",
+      "dataSource": "Direktorat Jenderal Pajak, via CNBC Indonesia, 26 November 2026",
+      "audience": [
+        "CFO",
+        "Manajer Pajak",
+        "Penjual E-Commerce",
+        "Vendor Software Akuntansi"
+      ],
+      "tags": [
+        "PPh 22",
+        "PMK 37/2025",
+        "Pajak marketplace",
+        "DJP",
+        "Coretax",
+        "Shopee",
+        "Tokopedia"
+      ],
+      "sources": [
+        {
+          "name": "CNBC Indonesia",
+          "title": "Setoran Pajak Pedagang Online di Tokopedia-Shopee Tembus Rp254,6 M",
+          "url": "https://www.cnbcindonesia.com/news/20261126175534-4-788865/setoran-pajak-pedagang-online-di-tokopedia-shopee-tembus-rp2546-m",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "PajakOnline",
+          "title": "PPh Marketplace Tembus Rp254,66 Miliar dalam Sebulan, DJP Perkuat Pengawasan Pedagang Online",
+          "url": "https://www.pajakonline.com/pph-marketplace-tembus-rp254-66-miliar-dalam-sebulan-djp-perkuat-pengawasan-pedagang-online",
+          "date": "2026-11-24"
+        },
+        {
+          "name": "IKPI",
+          "title": "Empat Marketplace Mulai Pungut Pajak Pedagang Online per 1 November 2026",
+          "url": "https://ikpi.or.id/articles/empat-marketplace-mulai-pungut-pajak-pedagang-online-per-1-november-2026",
+          "date": "2026-09-19"
+        }
+      ],
+      "seoTitle": "PPh 22 Marketplace 0,5%: Panduan PMK 37/2025 bagi Penjual",
+      "seoDescription": "Shopee, Tokopedia, Lazada, Blibli memungut PPh 22 0,5% dari omzet; setoran Oktober 2026 Rp254,66 miliar. Siapa dikecualikan dan apa yang perlu disiapkan.",
+      "publishAt": "2026-12-03T09:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Marketplace Income Tax Hits Rp254.66 Billion in a Month: How PMK 37/2025 Works for Online Sellers",
+        "dek": "Four marketplaces now collect Article 22 income tax (PPh 22) of 0.5% of sellers' turnover, and the Directorate General of Taxes (DJP) recorded Rp254.66 billion collected for October 2026. This explainer sets out who is taxed, who can be exempted, and what sellers' finance teams should prepare before year-end closing.",
+        "summaryHtml": "<ul><li>Under Finance Minister Regulation (PMK) No. 37 of 2025, four platforms are appointed as PPh 22 collectors: PT Shopee International Indonesia, PT Tokopedia, PT Ecart Webportal Indonesia (Lazada) and PT Global Digital Niaga Tbk (Blibli) (PajakOnline, CNBC Indonesia).</li><li>The rate is 0.5% of gross turnover stated in the invoice, excluding VAT (PPN) and luxury goods sales tax (PPnBM) (CNBC Indonesia, IKPI).</li><li>Domestic individual traders with turnover of up to Rp500 million in a tax year can be exempted from collection by submitting a declaration letter (IKPI, PajakOnline).</li><li>Inge Diana Rismawanti, DJP's Director of Counselling, Services and Public Relations, said total PPh 22 collected in October was Rp254.66 billion. DJP has provided a dedicated tax object code in Coretax for this collection (CNBC Indonesia).</li><li>Sources differ on the start date: CNBC Indonesia and PajakOnline say 1 October 2026, while IKPI reported in September that Director General of Taxes Bimo Wijayanto said the marketplace collection had been postponed to 31 October, with collection effective from 1 November 2026.</li></ul>",
+        "analysisHtml": "<h3>From self-payment to deduction on the platform</h3><p>The most important change is not the rate but the mechanism. Previously sellers calculated and paid their own tax; now marketplaces deduct it upfront from every transaction. For the state, this closes the compliance gap of sellers who never filed. For sellers, the cash received from the platform falls by 0.5% of turnover, not of profit. For thin-margin sellers, such as electronics or everyday goods, a turnover-based deduction weighs more than the small-looking 0.5% suggests.</p><h3>A tax credit, not an extra cost, if recorded properly</h3><p>According to PajakOnline, PPh 22 collected by marketplaces can be credited in the annual tax return by sellers on the general rate, and is treated according to the rules for sellers under the final scheme. In essence, the collection is a prepayment. But that benefit can only be claimed if the platforms' withholding slips are matched against sales records. Sellers on several marketplaces will receive slips from several collectors, so reconciliation becomes routine work for finance teams, not just a year-end task.</p><h3>Gaps and unclear points to watch</h3><p>The exemption for turnover up to Rp500 million is not automatic: sellers must submit a declaration letter, and available sources do not detail the procedure. Small sellers who do not file one are likely to be deducted anyway. The difference in start dates, 1 October or 1 November, is not explained by any source; the existence of a DJP figure for October suggests collection was already running that month, but sellers should check each platform's reports. Only four platforms are collectors so far, so the tax treatment of other channels such as social commerce needs watching.</p><h3>Impact on sales channel strategy</h3><p>Some sellers may consider channels outside the four platforms to avoid upfront deductions. But the tax obligation on income remains on any channel; only the payment method differs. Collection data now gathered in Coretax also gives DJP a view of each seller's turnover, so mismatches between platform turnover and what is reported in tax returns are likely easier to detect.</p>",
+        "actionHtml": "<h3>For Sellers' CFOs and Tax Teams</h3><ol><li>Download PPh 22 withholding slips from each marketplace every month and match them with sales reports before the 2026 year-end close.</li><li>Determine whether the business uses the general rate or the final scheme, as the tax credit treatment differs.</li><li>Build the 0.5% turnover deduction into pricing and cash flow, especially for thin-margin products.</li></ol><h3>For Small Business Owners</h3><ol><li>If annual turnover is no more than Rp500 million, submit a declaration letter promptly following the platform's procedure to avoid deduction.</li></ol><h3>For Accounting Software and ERP Vendors</h3><ol><li>Offer features to import withholding slips from several marketplaces and reconcile them automatically with sales data.</li></ol>",
+        "faqHtml": "<h3>What is the marketplace tax rate for online sellers?</h3><p>Article 22 income tax of 0.5% of gross turnover in the invoice, excluding VAT and PPnBM, under PMK 37/2025.</p><h3>Which marketplaces collect PPh 22?</h3><p>Shopee, Tokopedia, Lazada and Blibli. DJP recorded Rp254.66 billion collected for October 2026.</p><h3>Are sellers with turnover below Rp500 million taxed?</h3><p>Individual traders with turnover of up to Rp500 million a year can be exempted by submitting a declaration letter in line with the rules.</p>",
+        "dataFigure": "Rp254.7bn",
+        "dataLabel": "Article 22 income tax collected by four marketplaces from sellers for October 2026",
+        "dataSource": "Directorate General of Taxes, via CNBC Indonesia, 26 November 2026",
+        "seoTitle": "Indonesia Marketplace Tax 0.5%: PMK 37/2025 Seller Guide",
+        "seoDescription": "Shopee, Tokopedia, Lazada and Blibli collect 0.5% PPh 22 on seller turnover; Rp254.66bn for October 2026. Who is exempt and what to prepare.",
+        "audience": [
+          "CFO",
+          "Tax Managers",
+          "E-Commerce Sellers",
+          "Accounting Software Vendors"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pph-22-marketplace-rp254-miliar-oktober-pmk-37-2025-panduan-penjual-en.png"
+      },
+      "ja": {
+        "title": "EC出店者への源泉徴収、1カ月で2546億ルピア　財務相規則37号の仕組みと出店者の対応",
+        "dek": "大手マーケットプレイス4社が出店者の売上高の0.5%を所得税（PPh第22条）として徴収しており、国税総局（DJP）は2026年10月分の納付額を2546億6000万ルピアと発表した。誰が徴収対象か、誰が免除されうるか、決算を前に出店者の財務部門が何を準備すべきかを解説する。",
+        "summaryHtml": "<ul><li>財務相規則（PMK）2025年第37号に基づき、PT Shopee International Indonesia、PT Tokopedia、PT Ecart Webportal Indonesia（Lazada）、PT Global Digital Niaga Tbk（Blibli）の4社がPPh第22条の徴収義務者に指定された（PajakOnline、CNBC Indonesia）。</li><li>税率は請求書に記載された総売上高の0.5%で、付加価値税（PPN）と奢侈品販売税（PPnBM）は含まない（CNBC Indonesia、IKPI）。</li><li>1課税年度の売上高が5億ルピア以下の国内個人事業者は、申告書を提出すれば徴収の対象外となりうる（IKPI、PajakOnline）。</li><li>DJPのInge Diana Rismawanti広報・サービス局長は、10月に徴収されたPPh第22条は合計2546億6000万ルピアだったと述べた。DJPは新税務システム「Coretax」にこの徴収専用の課税対象コードを設けた（CNBC Indonesia）。</li><li>開始日は情報源により異なる。CNBC IndonesiaとPajakOnlineは2026年10月1日とするが、IKPIは9月、Bimo Wijayanto国税総局長がマーケットプレイスでの徴収を10月31日まで延期したと述べ、11月1日から適用されると報じた。</li></ul>",
+        "analysisHtml": "<h3>自主納付からプラットフォームでの天引きへ</h3><p>最も重要な変化は税率ではなく仕組みだ。これまで出店者は自ら税額を計算して納付していたが、今後はマーケットプレイスが取引ごとに前もって差し引く。国にとっては、申告してこなかった出店者の納税漏れを防ぐ効果がある。出店者にとっては、プラットフォームから受け取る資金が利益ではなく売上高の0.5%分減る。家電や日用品など利益率の薄い出店者には、一見小さい0.5%という数字以上に重くのしかかる。</p><h3>正しく記帳すれば追加費用ではなく税額控除</h3><p>PajakOnlineによると、マーケットプレイスが徴収したPPh第22条は、通常税率を適用する出店者は年次確定申告で控除でき、分離課税を選ぶ出店者は規定に従って扱われる。つまりこの徴収は実質的に前払いである。ただ、その恩恵を受けるには、プラットフォームの源泉徴収票を販売記録と突き合わせる必要がある。複数のマーケットプレイスに出店する事業者は複数の徴収義務者から票を受け取るため、照合は年末だけでなく財務部門の日常業務となる。</p><h3>注視すべき隙間と不明点</h3><p>5億ルピア以下の免除は自動適用ではない。出店者は申告書を提出する必要があり、入手できる情報源は手続きの詳細を示していない。手続きをしない小規模出店者は、引き続き天引きされる可能性が高い。開始日が10月1日か11月1日かという違いも、どの情報源も説明していない。DJPが10月分の数字を公表したことは同月から徴収が始まっていたことを示唆するが、出店者は各プラットフォームの報告を確認すべきだ。徴収義務者はまだ4社のみで、ソーシャルコマースなど他の販売経路での扱いも注視が必要である。</p><h3>販売チャネル戦略への影響</h3><p>前払いの天引きを避けるため、4社以外のチャネルを検討する出店者も出てくる可能性がある。しかし所得に対する納税義務はどのチャネルでも変わらず、異なるのは納付方法だけだ。Coretaxに蓄積される徴収データにより、DJPは出店者ごとの売上高を把握できるようになり、プラットフォーム上の売上高と申告額の食い違いは発見されやすくなるとみられる。</p>",
+        "actionHtml": "<h3>出店企業のCFO・税務担当</h3><ol><li>各マーケットプレイスからPPh第22条の源泉徴収票を毎月取得し、2026年の決算前に販売報告と照合する。</li><li>事業が通常税率か分離課税かを確認する。税額控除の扱いが異なるためだ。</li><li>売上高の0.5%の天引きを価格設定と資金繰りに織り込む。特に利益率の薄い商品で重要となる。</li></ol><h3>小規模事業者</h3><ol><li>年間売上高が5億ルピア以下であれば、天引きを避けるため、プラットフォームの手続きに従って速やかに申告書を提出する。</li></ol><h3>会計ソフト・ERPベンダー</h3><ol><li>複数のマーケットプレイスの源泉徴収票を取り込み、販売データと自動照合する機能を提供する。</li></ol>",
+        "faqHtml": "<h3>EC出店者に対するマーケットプレイス税の税率は</h3><p>財務相規則37/2025に基づき、請求書記載の総売上高の0.5%がPPh第22条として徴収される。付加価値税と奢侈品販売税は含まない。</p><h3>PPh第22条を徴収するマーケットプレイスは</h3><p>Shopee、Tokopedia、Lazada、Blibliの4社である。DJPによると、2026年10月分の徴収額は2546億6000万ルピアだった。</p><h3>売上高5億ルピア未満の出店者も課税されるのか</h3><p>年間売上高5億ルピア以下の個人事業者は、規定に沿った申告書を提出すれば対象外となりうる。</p>",
+        "dataFigure": "2547億",
+        "dataLabel": "マーケットプレイス4社が出店者から徴収した所得税（2026年10月分、ルピア）",
+        "dataSource": "インドネシア国税総局、CNBC Indonesia経由、2026年11月26日",
+        "seoTitle": "EC出店者課税0.5%　財務相規則37号の解説",
+        "seoDescription": "Shopee、Tokopedia、Lazada、Blibliが出店者売上高の0.5%を源泉徴収。2026年10月分は約2547億ルピア。免除条件と準備事項。",
+        "audience": [
+          "CFO",
+          "税務責任者",
+          "EC出店事業者",
+          "会計ソフトベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pph-22-marketplace-rp254-miliar-oktober-pmk-37-2025-panduan-penjual-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pph-22-marketplace-rp254-miliar-oktober-pmk-37-2025-panduan-penjual.png"
+    },
+    {
+      "slug": "as-siap-kerja-sama-ekspor-ai-aman-indonesia-kesepakatan-us2-miliar",
+      "title": "AS Siap Kerja Sama Ekspor AI Aman dengan Indonesia, Jajaki Kesepakatan Energi dan Komunikasi US$2 Miliar",
+      "category": "Cloud & IT Infrastructure",
+      "articleType": "analisis",
+      "dek": "Pejabat Departemen Luar Negeri AS menyatakan Washington siap membangun kerja sama ekspor teknologi AI yang aman dengan Indonesia, beberapa hari setelah Nvidia dilaporkan menghentikan pengiriman chip ke empat negara Asia Tenggara. Pesannya bagi operator pusat data dan pengguna cloud: akses ke teknologi AI AS akan bergantung pada status sebagai mitra tepercaya.",
+      "summaryHtml": "<ul><li>Jacob S. Helberg, Wakil Menteri Luar Negeri AS bidang Ekonomi, dalam taklimat media daring pada Selasa, 1 Desember 2026, menyatakan AS siap membangun kerja sama ekspor yang aman dengan Indonesia di bidang AI. Ia menyebut AS ingin terus dapat “mengekspor (teknologi) AI Superintelligence Stack asal Amerika secara aman” (Investor.id, Antara).</li><li>Menurut Helberg, hanya negara dan mitra tepercaya yang akan tetap mendapat akses ke teknologi AS, dan kebijakan kontrol ekspor didasarkan pada keamanan nasional (Antara).</li><li>Antara dan Investor.id melaporkan Nvidia memerintahkan penghentian pengiriman chip ke Indonesia, Malaysia, Singapura, dan Thailand pada 29 November 2026; belum jelas apakah penghentian ini sementara. Departemen Perdagangan AS sebelumnya memasukkan sejumlah entitas di Malaysia, Singapura, dan Thailand ke daftar kontrol ekspor.</li><li>Dalam taklimat yang sama, Helberg menyebut Indonesia dan AS menjajaki potensi kesepakatan komersial lebih dari US$2 miliar di bidang energi dan teknologi komunikasi, termasuk jaringan listrik dan komunikasi untuk mendukung industri AI. Ia telah bertemu Menteri Investasi dan Hilirisasi sekaligus CEO Danantara Rosan Roeslani serta Menkomdigi Meutya Hafid (Antara).</li><li>Pada 26 November, Menko Perekonomian Airlangga Hartarto menilai posisi Indonesia relatif aman karena memiliki perjanjian dagang resiprokal (ART) dengan AS yang memuat klausul digital, dan chip Nvidia di Indonesia “dipakai untuk data center, bukan untuk dijual keluar” (CNBC Indonesia).</li></ul>",
+      "analysisHtml": "<h3>Dari larangan ke syarat kepercayaan</h3><p>Pernyataan Helberg tidak mencabut pembatasan apa pun, tetapi menggeser kerangka pembicaraan. Pesan yang tersirat: chip dan perangkat lunak AI AS tetap tersedia, asalkan pembeli dapat membuktikan bahwa teknologi itu tidak berpindah tangan ke pihak yang dicurigai Washington. Ini sejalan dengan argumen Airlangga bahwa chip di Indonesia dipakai untuk pusat data, bukan untuk dijual kembali. Namun, dua pernyataan ini belum diterjemahkan menjadi aturan atau prosedur yang jelas. Tidak ada sumber yang menyebut jadwal, bentuk perjanjian, atau syarat teknis kerja sama ekspor yang ditawarkan, sehingga ketidakpastian bagi pembeli perangkat AI belum berakhir.</p><h3>Listrik dan jaringan masuk paket yang sama</h3><p>Angka US$2 miliar menarik karena menyangkut energi dan komunikasi, bukan chip. Helberg secara eksplisit mengaitkan peluang itu dengan infrastruktur untuk industri AI. Bagi pusat data di Indonesia, pasokan listrik yang andal sama pentingnya dengan akses GPU. Kemungkinan besar AS ingin menawarkan paket yang lebih luas, yakni teknologi AI bersama infrastruktur pendukungnya, kepada negara yang dianggap mitra. Pertemuan dengan CEO Danantara mengisyaratkan BUMN bisa menjadi pihak utama dalam kesepakatan semacam itu, tetapi belum ada nama proyek atau perusahaan yang diumumkan.</p><h3>Siapa yang diuntungkan, siapa yang menanggung risiko</h3><p>Operator pusat data yang melayani pelanggan domestik dan memiliki catatan kepatuhan yang rapi berada di posisi lebih baik untuk mendapat kepastian pasokan. Sebaliknya, fasilitas yang bergantung pada penyewa asing dengan struktur kepemilikan rumit kemungkinan menghadapi pemeriksaan lebih ketat. Perusahaan pengguna cloud juga perlu menyadari bahwa jadwal proyek AI mereka kini bergantung pada keputusan kebijakan di Washington, bukan hanya pada anggaran.</p><h3>Yang perlu dicermati</h3><p>Indonesia bukan anggota Pax Silica, koalisi pimpinan AS untuk rantai pasok semikonduktor dan mineral kritis yang beranggotakan 26 pihak, dan Helberg menyatakan pembicaraan dengan Indonesia tidak berfokus pada Pax Silica, melainkan pada peluang bilateral. Perlu dicermati apakah Indonesia akan diminta komitmen tambahan, misalnya verifikasi pengguna akhir, sebagai syarat akses. Juga perlu dipantau kapan Nvidia melanjutkan pengiriman dan dengan syarat apa.</p>",
+      "actionHtml": "<h3>Untuk CIO dan CTO</h3><ol><li>Tinjau rencana proyek AI 2027 yang membutuhkan GPU baru dan siapkan skenario jika pengiriman tertunda beberapa bulan.</li><li>Tanyakan kepada penyedia cloud dan pusat data bagaimana mereka memastikan pasokan chip dan apakah ada risiko gangguan kapasitas.</li></ol><h3>Untuk Operator Pusat Data</h3><ol><li>Dokumentasikan profil penyewa, kepemilikan akhir, dan lokasi penggunaan perangkat AI agar siap menghadapi verifikasi pengguna akhir.</li><li>Pantau tindak lanjut pembicaraan AS dan pemerintah Indonesia, termasuk Danantara, untuk peluang kerja sama infrastruktur listrik dan jaringan.</li></ol><h3>Untuk Tim Hukum dan Kepatuhan</h3><ol><li>Masukkan klausul kepatuhan kontrol ekspor dan larangan pengalihan perangkat ke dalam kontrak dengan pemasok dan penyewa.</li></ol>",
+      "faqHtml": "<h3>Apakah AS melarang ekspor chip AI ke Indonesia?</h3><p>Tidak ada larangan menyeluruh yang diumumkan. AS menyatakan akses tetap terbuka bagi mitra tepercaya, tetapi Nvidia dilaporkan menghentikan pengiriman chip ke Indonesia dan tiga negara ASEAN pada 29 November 2026.</p><h3>Apa isi kesepakatan US$2 miliar Indonesia-AS?</h3><p>Menurut Helberg, kedua negara menjajaki kesepakatan komersial lebih dari US$2 miliar di bidang energi dan teknologi komunikasi. Rincian proyek belum diumumkan.</p><h3>Apa itu AI Superintelligence Stack?</h3><p>Istilah yang dipakai Helberg untuk paket teknologi AI asal AS. Sumber yang ada tidak menjelaskan isinya secara rinci.</p>",
+      "dataFigure": "US$2 M+",
+      "dataLabel": "nilai potensi kesepakatan komersial energi dan komunikasi Indonesia-AS yang sedang dijajaki",
+      "dataSource": "Jacob S. Helberg, Departemen Luar Negeri AS, via Antara, 1 Desember 2026",
+      "audience": [
+        "CIO",
+        "CTO",
+        "Operator Pusat Data",
+        "Tim Kepatuhan"
+      ],
+      "tags": [
+        "Kontrol ekspor AS",
+        "Chip AI",
+        "Nvidia",
+        "Pusat data",
+        "Danantara",
+        "Deals"
+      ],
+      "sources": [
+        {
+          "name": "Antara",
+          "title": "US ready to build secure AI export framework with Indonesia",
+          "url": "https://en.antaranews.com/news/446643/us-ready-to-build-secure-ai-export-framework-with-indonesia",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "Investor.id",
+          "title": "AS Siap Bangun Kerja Sama Ekspor Teknologi AI yang Aman bersama Indonesia",
+          "url": "https://investor.id/international/464074/as-siap-bangun-kerja-sama-ekspor-teknologi-ai-yang-aman-bersama-indonesia",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "Antara",
+          "title": "Indonesia, US discuss US$2 billion energy, communications partnership",
+          "url": "https://en.antaranews.com/news/446635/indonesia-us-discuss-us2-billion-energy-communications-partnership",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "AS Perketat Ekspor Chip NVIDIA, Airlangga Sebut RI Relatif Aman",
+          "url": "https://www.cnbcindonesia.com/news/20261126141623-4-788751/as-perketat-ekspor-chip-nvidia-airlangga-sebut-ri-relatif-aman",
+          "date": "2026-11-26"
+        }
+      ],
+      "seoTitle": "AS Siap Kerja Sama Ekspor AI Aman dengan Indonesia",
+      "seoDescription": "AS siap membangun kerja sama ekspor AI yang aman dengan Indonesia dan menjajaki kesepakatan energi-komunikasi US$2 miliar. Dampak bagi pusat data dan CIO.",
+      "publishAt": "2026-12-03T07:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "US Offers Indonesia Secure AI Export Cooperation, Explores US$2 Billion Energy and Communications Deals",
+        "dek": "A US State Department official said Washington is ready to build secure AI technology export cooperation with Indonesia, days after Nvidia reportedly halted chip shipments to four Southeast Asian countries. The message for data centre operators and cloud users: access to US AI technology will depend on being seen as a trusted partner.",
+        "summaryHtml": "<ul><li>Jacob S. Helberg, US Under Secretary of State for Economic Affairs, told an online media briefing on Tuesday, 1 December 2026, that the US is ready to establish secure export cooperation with Indonesia in AI. He said the US looks forward to working with the region to “continue ensuring that we can securely export the American AI Superintelligence Stack” (Antara, Investor.id).</li><li>According to Helberg, only trusted states and partners will keep access to US technology, and export control policy is based on national security (Antara).</li><li>Antara and Investor.id reported that Nvidia ordered a halt to chip shipments to Indonesia, Malaysia, Singapore and Thailand on 29 November 2026; it is unclear whether the halt is temporary. The US Department of Commerce had earlier added several entities in Malaysia, Singapore and Thailand to its export control list.</li><li>At the same briefing, Helberg said Indonesia and the US are exploring potential commercial agreements worth more than US$2 billion in energy and communications technology, including power and communications networks to support AI industries. He has met Investment and Downstreaming Minister and Danantara CEO Rosan Roeslani and Communication and Digital Affairs Minister Meutya Hafid (Antara).</li><li>On 26 November, Coordinating Minister for Economic Affairs Airlangga Hartarto said Indonesia's position is relatively safe because it has an Agreement on Reciprocal Trade (ART) with the US that includes a digital clause, and that Nvidia chips in Indonesia are used for data centres, not resold abroad (CNBC Indonesia).</li></ul>",
+        "analysisHtml": "<h3>From restriction to a test of trust</h3><p>Helberg's statement lifts no restriction, but it shifts the framing. The implied message: US AI chips and software remain available, provided buyers can show the technology will not pass to parties Washington distrusts. This matches Airlangga's argument that chips in Indonesia are used for data centres, not resale. But neither statement has yet been turned into clear rules or procedures. No source gives a timeline, form of agreement or technical conditions for the export cooperation on offer, so uncertainty for buyers of AI hardware is not over.</p><h3>Power and networks in the same package</h3><p>The US$2 billion figure is notable because it concerns energy and communications, not chips. Helberg explicitly linked the opportunity to infrastructure for AI industries. For data centres in Indonesia, reliable power matters as much as GPU access. The US likely wants to offer a broader package, AI technology together with its supporting infrastructure, to countries it considers partners. The meeting with Danantara's CEO suggests state-owned enterprises could be the main counterparties in such deals, but no project or company names have been announced.</p><h3>Who gains and who carries the risk</h3><p>Data centre operators serving domestic customers with clean compliance records are better placed to secure supply. Facilities that depend on foreign tenants with complex ownership structures are likely to face tighter scrutiny. Enterprise cloud users should also recognise that their AI project timelines now depend on policy decisions in Washington, not only on budgets.</p><h3>What to watch</h3><p>Indonesia is not a member of Pax Silica, the 26-member US-led coalition on semiconductor and critical minerals supply chains, and Helberg said talks with Indonesia had focused on bilateral opportunities rather than Pax Silica. Whether Indonesia will be asked for additional commitments, such as end-user verification, as a condition of access is worth watching. So is when Nvidia resumes shipments, and on what terms.</p>",
+        "actionHtml": "<h3>For CIOs and CTOs</h3><ol><li>Review 2027 AI projects that need new GPUs and prepare scenarios for shipments delayed by several months.</li><li>Ask cloud and data centre providers how they are securing chip supply and whether capacity could be disrupted.</li></ol><h3>For Data Centre Operators</h3><ol><li>Document tenant profiles, ultimate ownership and the location of AI hardware use, to be ready for end-user verification.</li><li>Follow up on US talks with the Indonesian government, including Danantara, for opportunities in power and network infrastructure.</li></ol><h3>For Legal and Compliance Teams</h3><ol><li>Add export control compliance and anti-diversion clauses to contracts with suppliers and tenants.</li></ol>",
+        "faqHtml": "<h3>Has the US banned AI chip exports to Indonesia?</h3><p>No blanket ban has been announced. The US says access remains open to trusted partners, but Nvidia reportedly halted chip shipments to Indonesia and three other ASEAN countries on 29 November 2026.</p><h3>What is the US$2 billion Indonesia-US deal?</h3><p>According to Helberg, the two countries are exploring commercial agreements worth more than US$2 billion in energy and communications technology. Project details have not been announced.</p><h3>What is the AI Superintelligence Stack?</h3><p>The term Helberg used for the package of US AI technology. Available sources do not explain its contents in detail.</p>",
+        "dataFigure": "US$2bn+",
+        "dataLabel": "potential Indonesia-US energy and communications commercial deals under discussion",
+        "dataSource": "Jacob S. Helberg, US State Department, via Antara, 1 December 2026",
+        "seoTitle": "US Offers Indonesia Secure AI Export Cooperation",
+        "seoDescription": "The US is ready to build secure AI export cooperation with Indonesia and is exploring US$2bn+ energy and communications deals. Impact on data centres.",
+        "audience": [
+          "CIO",
+          "CTO",
+          "Data Centre Operators",
+          "Compliance Teams"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/as-siap-kerja-sama-ekspor-ai-aman-indonesia-kesepakatan-us2-miliar-en.png"
+      },
+      "ja": {
+        "title": "米国、インドネシアと「安全なAI輸出」協力へ　エネルギー・通信で20億ドル超の商談模索",
+        "dek": "米国務省高官は、インドネシアとの間で安全なAI技術輸出の協力体制を構築する用意があると表明した。Nvidiaが東南アジア4カ国への半導体出荷を停止したと報じられた数日後のことだ。データセンター事業者やクラウド利用企業へのメッセージは、米国のAI技術へのアクセスは「信頼できるパートナー」と見なされるかどうかに左右されるということである。",
+        "summaryHtml": "<ul><li>米国務省のJacob S. Helberg経済担当次官は2026年12月1日（火）のオンライン記者会見で、AI分野でインドネシアと安全な輸出協力を構築する用意があると述べた。同氏は、米国のAI技術群「AI Superintelligence Stack」を安全に輸出し続けられるよう、シンガポールやインドネシアなど域内諸国と協力したいと語った（Antara、Investor.id）。</li><li>Helberg氏によると、米国の技術へのアクセスを維持できるのは信頼できる国とパートナーに限られ、輸出管理政策は国家安全保障に基づく（Antara）。</li><li>AntaraとInvestor.idは、Nvidiaが2026年11月29日にインドネシア、マレーシア、シンガポール、タイへの半導体出荷停止を指示したと報じた。一時的な措置かどうかは不明である。米商務省はこれに先立ち、マレーシア、シンガポール、タイの複数の事業体を輸出管理リストに加えていた。</li><li>同じ会見でHelberg氏は、インドネシアと米国がエネルギーと通信技術の分野で20億ドル超の商業契約の可能性を探っていると述べ、AI産業を支える電力・通信網の整備を例に挙げた。同氏は投資・川下産業相兼ダナンタラ（Danantara）CEOのRosan Roeslani氏、Meutya Hafid通信デジタル相と会談している（Antara）。</li><li>Airlangga Hartarto経済担当調整相は11月26日、インドネシアはデジタル条項を含む米国との相互貿易協定（ART）を結んでおり、国内のNvidia製半導体はデータセンター向けで国外に転売されないため、比較的安全だとの見方を示した（CNBC Indonesia）。</li></ul>",
+        "analysisHtml": "<h3>規制から「信頼」の審査へ</h3><p>Helberg氏の発言は何らかの規制を解除するものではないが、議論の枠組みを変えた。言外のメッセージは、米国製のAI半導体やソフトウェアは引き続き入手できるが、買い手は技術が米国の警戒する相手に渡らないことを示さなければならないということだ。これは半導体がデータセンターで使われ転売されないとするAirlangga氏の主張と符合する。ただ、両者の発言はまだ明確な規則や手続きになっていない。提案された輸出協力の時期、協定の形式、技術的条件を示した情報源はなく、AI機器の買い手にとって不確実性は続いている。</p><h3>電力と通信網も同じパッケージに</h3><p>20億ドルという数字が注目されるのは、半導体ではなくエネルギーと通信に関わるからだ。Helberg氏はこの機会をAI産業向けインフラと明確に結び付けた。インドネシアのデータセンターにとって、安定した電力はGPUへのアクセスと同じくらい重要である。米国はAI技術と支援インフラを組み合わせた広範なパッケージを、パートナーと見なす国に提示したい考えとみられる。ダナンタラCEOとの会談は国有企業がこうした取引の主な相手方になり得ることを示唆するが、具体的な案件名や企業名はまだ公表されていない。</p><h3>誰が得をし、誰がリスクを負うか</h3><p>国内顧客を中心に、整ったコンプライアンス実績を持つデータセンター事業者は、供給の確保で有利な立場にある。一方、所有構造の複雑な外国のテナントに依存する施設は、より厳しい審査を受ける可能性が高い。クラウドを利用する企業も、自社のAIプロジェクトの日程が予算だけでなくワシントンの政策判断に左右されるようになったことを認識すべきだ。</p><h3>注目点</h3><p>インドネシアは、半導体と重要鉱物のサプライチェーンに関する26の国・地域による米国主導の連合「Pax Silica」に参加しておらず、Helberg氏はインドネシアとの協議はPax Silicaではなく二国間の機会に焦点を当てたと述べた。アクセスの条件として、最終用途者の確認など追加の約束をインドネシアが求められるかどうかが焦点となる。Nvidiaがいつ、どのような条件で出荷を再開するかも注視が必要だ。</p>",
+        "actionHtml": "<h3>CIO・CTO</h3><ol><li>新たなGPUを必要とする2027年のAIプロジェクトを見直し、出荷が数カ月遅れる場合のシナリオを用意する。</li><li>クラウド・データセンター事業者に対し、半導体供給の確保策と容量不足のリスクを確認する。</li></ol><h3>データセンター事業者</h3><ol><li>最終用途者の確認に備え、テナントの概要、最終的な所有者、AI機器の使用場所を文書化する。</li><li>ダナンタラを含むインドネシア政府と米国の協議の行方を追い、電力・通信インフラでの協業機会を探る。</li></ol><h3>法務・コンプライアンス部門</h3><ol><li>供給業者やテナントとの契約に、輸出管理の順守と機器の転用禁止に関する条項を盛り込む。</li></ol>",
+        "faqHtml": "<h3>米国はインドネシアへのAI半導体輸出を禁止したのか</h3><p>全面的な禁止は発表されていない。米国は信頼できるパートナーにはアクセスを開くとしているが、Nvidiaは2026年11月29日にインドネシアなどASEAN4カ国への出荷を停止したと報じられている。</p><h3>インドネシアと米国の20億ドルの商談とは</h3><p>Helberg氏によると、両国はエネルギーと通信技術の分野で20億ドル超の商業契約を探っている。案件の詳細は公表されていない。</p><h3>AI Superintelligence Stackとは</h3><p>Helberg氏が米国のAI技術群を指して使った言葉である。入手できる情報源はその中身を詳しく説明していない。</p>",
+        "dataFigure": "20億ドル超",
+        "dataLabel": "インドネシアと米国が模索するエネルギー・通信分野の商業契約の規模",
+        "dataSource": "米国務省Jacob S. Helberg次官、Antara経由、2026年12月1日",
+        "seoTitle": "米国、インドネシアと安全なAI輸出協力へ",
+        "seoDescription": "米国はインドネシアとの安全なAI輸出協力に前向きで、エネルギー・通信で20億ドル超の商談を模索。データセンターとCIOへの影響を解説。",
+        "audience": [
+          "CIO",
+          "CTO",
+          "データセンター事業者",
+          "コンプライアンス部門"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/as-siap-kerja-sama-ekspor-ai-aman-indonesia-kesepakatan-us2-miliar-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/as-siap-kerja-sama-ekspor-ai-aman-indonesia-kesepakatan-us2-miliar.png"
+    },
+    {
+      "slug": "ninja-xpress-tutup-likuidasi-andiarta-muzizat-pendapatan-indonesia-s190-juta",
+      "title": "Ninja Xpress Tutup Setelah Likuidasi 10 November, Pendapatan Indonesia S$190 Juta Turun 8,6% pada FY2025",
+      "category": "Logistics & Supply Chain Tech",
+      "articleType": "analisis",
+      "dek": "PT Andiarta Muzizat, operator Ninja Xpress, telah dibubarkan dan masuk proses likuidasi sejak 10 November 2026, dan perusahaan mengumumkan penutupan layanannya di Indonesia. Bagi penjual daring dan perusahaan yang memakai jasa kurir ini, pertanyaan utamanya kini adalah tagihan, kiriman tertunda, dan pengganti mitra pengiriman.",
+      "summaryHtml": "<ul><li>PT Andiarta Muzizat, badan hukum pengelola Ninja Xpress dan bagian dari grup logistik asal Singapura Ninja Van, tercatat dalam Berita Negara Republik Indonesia Nomor 93 Tahun 2026 telah mengumumkan pembubaran dan likuidasi (Katadata).</li><li>Pembubaran berlaku sejak 10 November 2026 berdasarkan keputusan sirkuler pemegang saham, dengan Roni Heilig Marpaung ditunjuk sebagai likuidator. Kreditur dapat mengajukan tagihan tertulis kepada likuidator dalam 60 hari sejak pengumuman di surat kabar (GEBRAK.ID).</li><li>Perusahaan mengumumkan penutupan lewat LinkedIn dan Instagram. Tanggal unggahan berbeda antarsumber: 30 November (youngster.id), 1 Desember, dan 2 Desember 2026 (Katadata). Tahun mulai beroperasi juga berbeda: 2015 menurut Katadata, 2016 menurut youngster.id.</li><li>Sekretaris Jenderal DPP ASPERINDO Tekad Sukatno membenarkan asosiasi menerima surat pengunduran diri keanggotaan Nomor 012/LGL-NXP/XI/2026 dan menyebut “Ninja Xpress sebagai anggota yang disiplin tidak ada masalah dalam keanggotaannya” (GEBRAK.ID, youngster.id).</li><li>Menurut laporan keuangan Ninja Logistics Pte. Ltd. untuk tahun buku yang berakhir Juni 2025, pendapatan Indonesia S$190 juta, turun 8,6%, atau 21,3% pendapatan grup, kedua setelah Malaysia (S$318,9 juta). Pendapatan grup turun 3,1% ke S$892,7 juta, sementara rugi operasional menyempit dari S$203,4 juta ke S$127 juta (youngster.id).</li></ul>",
+      "analysisHtml": "<h3>Penutupan yang sudah terlihat sejak beberapa bulan</h3><p>Likuidasi diputuskan 10 November, tetapi pengumuman publik baru muncul akhir November hingga awal Desember. Menurut Katadata, sejumlah agen di beberapa daerah sudah berhenti melayani sejak beberapa bulan sebelumnya, dan karyawan mengumumkan pemutusan hubungan kerja di media sosial; seorang mantan staf rekrutmen bahkan membagikan daftar setidaknya 225 nama karyawan untuk membantu mereka mencari kerja. Artinya, gangguan layanan di lapangan kemungkinan sudah dirasakan sebagian pengirim jauh sebelum keputusan resmi diketahui. Bagi tim operasional, ini pelajaran bahwa sinyal awal penarikan diri mitra logistik sering muncul di tingkat agen dan kurir, bukan dari surat resmi.</p><h3>Angka di balik keputusan</h3><p>Tidak ada sumber yang menyebut alasan resmi penutupan. Angka keuangan grup memberi gambaran: pendapatan Indonesia turun 8,6% ketika pendapatan grup hanya turun 3,1%, sehingga Indonesia melemah lebih cepat daripada rata-rata grup. Rugi operasional grup memang menyempit sekitar 38%, tetapi penyempitan itu dicapai lewat pemangkasan biaya, termasuk biaya tenaga kerja yang turun 17,9%. Pola ini sejalan dengan penghentian layanan ekspres Ninja Van di Vietnam pada September 2025. Kemungkinan besar grup memusatkan modal pada pasar yang lebih menguntungkan; pembacaan ini adalah interpretasi, bukan pernyataan perusahaan. Katadata menempatkan penutupan ini dalam konteks pendanaan swasta yang melemah: US$200 juta dari 14 transaksi pada semester I 2026, dibandingkan US$500 juta dari 25 transaksi pada semester II 2025.</p><h3>Yang tidak dijawab pengumuman</h3><p>Pengumuman perpisahan di media sosial berisi ucapan terima kasih, bukan panduan operasional. Sumber yang ada tidak menjelaskan nasib paket yang masih dalam perjalanan, penyelesaian dana COD (bayar di tempat), saldo milik pengirim, atau tanggal terakhir penerimaan paket. Dalam likuidasi, kewajiban perusahaan diselesaikan oleh likuidator sesuai urutan hukum, sehingga pengirim yang masih punya dana tertahan perlu memperlakukan diri sebagai kreditur dan mengajukan tagihan tepat waktu. Tenggat 60 hari sejak pengumuman surat kabar adalah angka yang perlu dicatat bagian keuangan.</p><h3>Dampak bagi pasar last mile</h3><p>Keluarnya satu pemain yang didukung investor besar seperti Alibaba, Grab, dan DPDgroup menunjukkan bahwa skala dan modal tidak menjamin bisnis kurir paket bertahan. Volume yang ditinggalkan kemungkinan berpindah ke pemain yang sudah besar, sehingga konsentrasi pasar bisa meningkat dan daya tawar pengirim kecil berkurang. Perlu dicermati apakah ada pemain lain yang mengikuti langkah serupa di tengah tekanan biaya.</p>",
+      "actionHtml": "<h3>Untuk Kepala Operasional dan Supply Chain</h3><ol><li>Petakan semua kiriman yang masih tercatat di Ninja Xpress dan hubungi likuidator untuk status paket yang belum terkirim.</li><li>Aktifkan minimal dua mitra kurir cadangan dan uji integrasi API-nya sebelum puncak belanja akhir tahun.</li><li>Tambahkan indikator peringatan dini dalam penilaian vendor logistik: penutupan agen, keterlambatan berulang, dan perubahan cakupan wilayah.</li></ol><h3>Untuk CFO dan Tim Keuangan</h3><ol><li>Rekonsiliasi dana COD dan saldo yang belum dicairkan, lalu ajukan tagihan tertulis kepada likuidator dalam batas 60 hari sejak pengumuman surat kabar.</li><li>Tinjau kontrak logistik lain untuk klausul penghentian layanan, pemberitahuan minimum, dan jaminan atas dana COD.</li></ol><h3>Untuk Penjual E-Commerce</h3><ol><li>Perbarui pilihan kurir di toko daring dan informasikan pelanggan yang paketnya mungkin terdampak.</li></ol>",
+      "faqHtml": "<h3>Apakah Ninja Xpress sudah tutup?</h3><p>Ya. PT Andiarta Muzizat, operator Ninja Xpress, dibubarkan dan masuk likuidasi sejak 10 November 2026, dan perusahaan mengumumkan penutupan layanannya di Indonesia.</p><h3>Siapa likuidator Ninja Xpress?</h3><p>Menurut GEBRAK.ID, Roni Heilig Marpaung ditunjuk sebagai likuidator. Kreditur dapat mengajukan tagihan tertulis dalam 60 hari sejak pengumuman di surat kabar.</p><h3>Mengapa Ninja Xpress tutup?</h3><p>Perusahaan tidak menyampaikan alasan resmi. Media mengaitkannya dengan perampingan regional Ninja Van dan turunnya pendapatan Indonesia 8,6% pada tahun buku 2025.</p>",
+      "dataFigure": "S$190 jt",
+      "dataLabel": "pendapatan Ninja Van di Indonesia FY2025 (berakhir Juni 2025), turun 8,6%",
+      "dataSource": "Laporan keuangan Ninja Logistics Pte. Ltd., via youngster.id, 2 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Malaysia",
+            "value": 318.9,
+            "display": "S$318,9 jt"
+          },
+          {
+            "label": "Indonesia",
+            "value": 190,
+            "display": "S$190 jt"
+          }
+        ]
+      },
+      "audience": [
+        "Kepala Operasional",
+        "Kepala Supply Chain",
+        "CFO",
+        "Penjual E-Commerce"
+      ],
+      "tags": [
+        "Ninja Xpress",
+        "Ninja Van",
+        "Likuidasi",
+        "ASPERINDO",
+        "Last mile",
+        "Kurir"
+      ],
+      "sources": [
+        {
+          "name": "Katadata",
+          "title": "Ninja Xpress Resmi Tutup Layanan Di Indonesia",
+          "url": "https://katadata.co.id/digital/startup/6b0f7b3a6462d/ninja-xpress-resmi-tutup-layanan-di-indonesia",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "Katadata",
+          "title": "Ninja Xpress Tutup Setelah 10 Tahun, Bagaimana Nasib Startup Indonesia?",
+          "url": "https://katadata.co.id/digital/startup/6b0fcb34ab503/ninja-xpress-tutup-setelah-10-tahun-bagaimana-nasib-startup-indonesia",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "GEBRAK.ID",
+          "title": "Ninja Xpress Resmi Tutup Permanen, ASPERINDO Benarkan Pembubaran PT Andiarta Muzizat",
+          "url": "https://www.gebrak.id/2026/12/ninja-xpress-resmi-tutup-permanen-asperindo-benarkan-pembubaran-pt-andiarta-muzizat.html",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "youngster.id",
+          "title": "Ninja Van Hengkang dari Indonesia, Entitas Ninja Xpress Masuk Proses Likuidasi",
+          "url": "https://youngster.id/headline/digital-business/ninja-van-hengkang-dari-indonesia-entitas-ninja-xpress-masuk-proses-likuidasi/",
+          "date": "2026-12-02"
+        }
+      ],
+      "seoTitle": "Ninja Xpress Tutup dan Likuidasi: Dampak bagi Pengirim",
+      "seoDescription": "Operator Ninja Xpress, PT Andiarta Muzizat, dilikuidasi sejak 10 November 2026. Pendapatan Indonesia S$190 juta turun 8,6%. Langkah bagi pengirim dan CFO.",
+      "publishAt": "2026-12-03T06:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Ninja Xpress Shuts After 10 November Liquidation; Indonesia Revenue of S$190 Million Fell 8.6% in FY2025",
+        "dek": "PT Andiarta Muzizat, the operator of Ninja Xpress, has been dissolved and in liquidation since 10 November 2026, and the company has announced the closure of its services in Indonesia. For online sellers and companies that used the courier, the key questions now are claims, pending parcels and a replacement delivery partner.",
+        "summaryHtml": "<ul><li>PT Andiarta Muzizat, the legal entity behind Ninja Xpress and part of Singapore logistics group Ninja Van, is recorded in the State Gazette of the Republic of Indonesia No. 93 of 2026 as having announced its dissolution and liquidation (Katadata).</li><li>The dissolution took effect on 10 November 2026 by a circular resolution of shareholders, with Roni Heilig Marpaung appointed as liquidator. Creditors may submit written claims to the liquidator within 60 days of the newspaper announcement (GEBRAK.ID).</li><li>The company announced the closure on LinkedIn and Instagram. Sources differ on the date of the post: 30 November (youngster.id), 1 December and 2 December 2026 (Katadata). They also differ on the launch year: 2015 according to Katadata, 2016 according to youngster.id.</li><li>ASPERINDO Secretary General Tekad Sukatno confirmed the association received the membership resignation letter No. 012/LGL-NXP/XI/2026 and said Ninja Xpress had been a disciplined member with no membership issues (GEBRAK.ID, youngster.id).</li><li>According to the accounts of Ninja Logistics Pte. Ltd. for the year ended June 2025, Indonesia revenue was S$190 million, down 8.6%, or 21.3% of group revenue, second after Malaysia (S$318.9 million). Group revenue fell 3.1% to S$892.7 million, while the operating loss narrowed from S$203.4 million to S$127 million (youngster.id).</li></ul>",
+        "analysisHtml": "<h3>A closure visible for months</h3><p>The liquidation was decided on 10 November, but the public announcement came only between late November and early December. According to Katadata, agents in several regions had stopped serving customers some months earlier, and employees announced layoffs on social media; a former recruitment staffer even shared a list of at least 225 employee names to help them find work. Service disruption on the ground was therefore likely felt by some shippers well before the official decision was known. For operations teams, the lesson is that early signs of a logistics partner's exit often appear at agent and courier level, not in an official letter.</p><h3>The numbers behind the decision</h3><p>No source gives an official reason for the closure. The group's figures offer a picture: Indonesia revenue fell 8.6% while group revenue fell only 3.1%, so Indonesia weakened faster than the group average. The group operating loss narrowed by about 38%, but this came through cost cuts, including a 17.9% fall in labour costs. The pattern fits Ninja Van's halt of express services in Vietnam in September 2025. The group is likely concentrating capital on more profitable markets; this reading is an interpretation, not a company statement. Katadata places the closure in the context of weaker private funding: US$200 million across 14 deals in the first half of 2026, against US$500 million across 25 deals in the second half of 2025.</p><h3>What the announcement does not answer</h3><p>The farewell posts on social media contain thanks, not operational guidance. Available sources do not explain what happens to parcels still in transit, the settlement of COD (cash on delivery) funds, shippers' balances, or the last date for accepting parcels. In a liquidation, the company's obligations are settled by the liquidator in the legal order of priority, so shippers with funds still held need to treat themselves as creditors and file claims on time. The 60-day deadline from the newspaper announcement is a figure finance teams should note.</p><h3>Impact on the last-mile market</h3><p>The exit of a player backed by large investors such as Alibaba, Grab and DPDgroup shows that scale and capital do not guarantee survival in parcel delivery. The volume left behind will likely move to players that are already large, so market concentration may rise and small shippers' bargaining power may fall. Whether other players follow a similar path under cost pressure is worth watching.</p>",
+        "actionHtml": "<h3>For Heads of Operations and Supply Chain</h3><ol><li>Map all shipments still recorded with Ninja Xpress and contact the liquidator about the status of undelivered parcels.</li><li>Activate at least two backup courier partners and test their API integration before the year-end shopping peak.</li><li>Add early-warning indicators to logistics vendor assessments: agent closures, repeated delays and changes in coverage areas.</li></ol><h3>For CFOs and Finance Teams</h3><ol><li>Reconcile COD funds and undisbursed balances, then file written claims with the liquidator within 60 days of the newspaper announcement.</li><li>Review other logistics contracts for service termination clauses, minimum notice and safeguards for COD funds.</li></ol><h3>For E-Commerce Sellers</h3><ol><li>Update courier options in your online store and inform customers whose parcels may be affected.</li></ol>",
+        "faqHtml": "<h3>Has Ninja Xpress closed?</h3><p>Yes. PT Andiarta Muzizat, the operator of Ninja Xpress, was dissolved and entered liquidation on 10 November 2026, and the company has announced the closure of its services in Indonesia.</p><h3>Who is the Ninja Xpress liquidator?</h3><p>According to GEBRAK.ID, Roni Heilig Marpaung was appointed liquidator. Creditors may file written claims within 60 days of the newspaper announcement.</p><h3>Why did Ninja Xpress close?</h3><p>The company has not given an official reason. Media link it to Ninja Van's regional downsizing and the 8.6% fall in Indonesia revenue in fiscal 2025.</p>",
+        "dataFigure": "S$190M",
+        "dataLabel": "Ninja Van revenue in Indonesia, FY2025 (ended June 2025), down 8.6%",
+        "dataSource": "Ninja Logistics Pte. Ltd. accounts, via youngster.id, 2 December 2026",
+        "seoTitle": "Ninja Xpress Closes in Liquidation: What Shippers Must Do",
+        "seoDescription": "Ninja Xpress operator PT Andiarta Muzizat has been in liquidation since 10 November 2026. Indonesia revenue S$190M, down 8.6%. Steps for shippers and CFOs.",
+        "audience": [
+          "Head of Operations",
+          "Head of Supply Chain",
+          "CFO",
+          "E-Commerce Sellers"
+        ],
+        "chart": {
+          "bars": [
+            {
+              "label": "Malaysia",
+              "value": 318.9,
+              "display": "S$318.9M"
+            },
+            {
+              "label": "Indonesia",
+              "value": 190,
+              "display": "S$190M"
+            }
+          ]
+        },
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ninja-xpress-tutup-likuidasi-andiarta-muzizat-pendapatan-indonesia-s190-juta-en.png"
+      },
+      "ja": {
+        "title": "Ninja Xpressが撤退、11月10日に清算開始　インドネシア売上高は2025年度8.6%減の1億9000万Sドル",
+        "dek": "Ninja Xpressを運営するPT Andiarta Muzizatは2026年11月10日付で解散・清算手続きに入り、同社はインドネシアでのサービス終了を発表した。同社を利用してきたオンライン販売事業者や企業にとって、債権の請求、未配達の荷物、代替配送業者の確保が当面の課題となる。",
+        "summaryHtml": "<ul><li>Ninja Xpressの運営法人で、シンガポールの物流グループNinja Van傘下のPT Andiarta Muzizatは、インドネシア共和国官報2026年第93号に解散・清算を公告したと記載されている（Katadata）。</li><li>解散は株主の書面決議により2026年11月10日付で発効し、Roni Heilig Marpaung氏が清算人に選任された。債権者は新聞公告から60日以内に清算人へ書面で債権を届け出ることができる（GEBRAK.ID）。</li><li>同社はLinkedInとInstagramで撤退を発表した。投稿日は情報源により11月30日（youngster.id）、12月1日、12月2日（Katadata）と異なる。事業開始年もKatadataは2015年、youngster.idは2016年としている。</li><li>インドネシア宅配事業者協会（ASPERINDO）のTekad Sukatno事務局長は、会員退会届（第012/LGL-NXP/XI/2026号）の受領を認め、Ninja Xpressは規律ある会員で会員資格上の問題はなかったと述べた（GEBRAK.ID、youngster.id）。</li><li>Ninja Logistics Pte. Ltd.の2025年6月期決算によると、インドネシアの売上高は8.6%減の1億9000万シンガポールドルで、グループ売上高の21.3%を占め、マレーシア（3億1890万Sドル）に次ぐ2位だった。グループ売上高は3.1%減の8億9270万Sドル、営業損失は2億340万Sドルから1億2700万Sドルに縮小した（youngster.id）。</li></ul>",
+        "analysisHtml": "<h3>数カ月前から見えていた撤退</h3><p>清算は11月10日に決まったが、公表は11月下旬から12月初めにずれ込んだ。Katadataによると、複数の地域で代理店が数カ月前から営業を停止し、従業員はSNSで解雇を公表していた。元採用担当者が再就職支援のため少なくとも225人の従業員名簿を公開した例もある。つまり、一部の荷主は正式決定が知られるはるか前から現場でサービスの乱れを感じていた可能性が高い。物流パートナー撤退の初期兆候は、公式文書ではなく代理店や配達員の段階で表れることが多いというのが、運営部門にとっての教訓である。</p><h3>決定の背後にある数字</h3><p>撤退の公式な理由を示した情報源はない。グループの数字が手掛かりとなる。グループ売上高が3.1%減にとどまる中、インドネシアは8.6%減と平均より速く落ち込んだ。グループの営業損失は約38%縮小したが、人件費の17.9%削減を含むコスト削減によるものだ。この動きは、Ninja Vanが2025年9月にベトナムでエクスプレス配送を停止したことと符合する。グループは収益性の高い市場に資本を集中させている可能性が高いが、これは解釈であり会社の説明ではない。Katadataは撤退を民間資金の細りと結び付け、2026年上期の資金調達が14件で2億ドルと、2025年下期の25件・5億ドルから減ったことを挙げている。</p><h3>発表が答えていないこと</h3><p>SNSでの別れのあいさつは感謝の言葉であり、業務上の案内ではない。輸送中の荷物、代金引換（COD）資金の精算、荷主の預かり残高、集荷の最終日について、入手できる情報源は何も説明していない。清算では会社の債務は清算人が法定の順位に従って処理するため、資金が滞留している荷主は自らを債権者と位置付け、期限内に届け出る必要がある。新聞公告から60日という期限は財務部門が押さえておくべき数字だ。</p><h3>ラストマイル市場への影響</h3><p>Alibaba、Grab、DPDgroupといった大手投資家の支援を受けた事業者の撤退は、規模と資本だけでは宅配事業の存続が保証されないことを示す。空いた取扱量はすでに大きな事業者に流れる可能性が高く、市場の集中が進み、小口荷主の交渉力が弱まる恐れがある。コスト圧力の下で他社が追随するかどうかも注視が必要だ。</p>",
+        "actionHtml": "<h3>オペレーション・サプライチェーン責任者</h3><ol><li>Ninja Xpressに登録されたままの出荷をすべて洗い出し、未配達の荷物の状況を清算人に照会する。</li><li>年末の買い物ピーク前に、少なくとも2社の予備配送業者を稼働させ、API連携を試験する。</li><li>物流ベンダー評価に、代理店閉鎖、遅延の繰り返し、配送エリアの変更といった早期警戒指標を加える。</li></ol><h3>CFO・経理財務部門</h3><ol><li>COD資金と未払い残高を照合し、新聞公告から60日以内に清算人へ書面で債権を届け出る。</li><li>他の物流契約について、サービス終了条項、最低通知期間、COD資金の保全策を見直す。</li></ol><h3>EC出店事業者</h3><ol><li>オンラインストアの配送業者の選択肢を更新し、影響を受ける可能性のある顧客に知らせる。</li></ol>",
+        "faqHtml": "<h3>Ninja Xpressは閉鎖されたのか</h3><p>閉鎖された。運営会社PT Andiarta Muzizatは2026年11月10日付で解散・清算に入り、同社はインドネシアでのサービス終了を発表した。</p><h3>Ninja Xpressの清算人は誰か</h3><p>GEBRAK.IDによると、Roni Heilig Marpaung氏が清算人に選任された。債権者は新聞公告から60日以内に書面で債権を届け出ることができる。</p><h3>Ninja Xpressはなぜ撤退したのか</h3><p>会社は公式な理由を示していない。メディアはNinja Vanの地域的な事業縮小や、2025年度のインドネシア売上高8.6%減と関連付けている。</p>",
+        "dataFigure": "1.9億Sドル",
+        "dataLabel": "Ninja Vanのインドネシア売上高（2025年6月期、前年比8.6%減）",
+        "dataSource": "Ninja Logistics Pte. Ltd.決算、youngster.id経由、2026年12月2日",
+        "seoTitle": "Ninja Xpress撤退・清算　荷主が取るべき対応",
+        "seoDescription": "Ninja Xpress運営会社PT Andiarta Muzizatが2026年11月10日に清算入り。インドネシア売上高は8.6%減の1.9億Sドル。荷主とCFOの対応策。",
+        "audience": [
+          "オペレーション責任者",
+          "サプライチェーン責任者",
+          "CFO",
+          "EC出店事業者"
+        ],
+        "chart": {
+          "bars": [
+            {
+              "label": "マレーシア",
+              "value": 318.9,
+              "display": "3.19億S$"
+            },
+            {
+              "label": "インドネシア",
+              "value": 190,
+              "display": "1.9億S$"
+            }
+          ]
+        },
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ninja-xpress-tutup-likuidasi-andiarta-muzizat-pendapatan-indonesia-s190-juta-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ninja-xpress-tutup-likuidasi-andiarta-muzizat-pendapatan-indonesia-s190-juta.png"
+    },
     {
       "slug": "coursera-indonesia-peringkat-29-kredensial-mikro-ai-naik-361-persen",
       "title": "Coursera: Pendaftaran Kredensial Mikro AI di Indonesia Naik 361%, Kursus Keamanan AI 569%, Peringkat 29 dari 98 Negara",
