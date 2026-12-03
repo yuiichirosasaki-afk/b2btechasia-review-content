@@ -1,0 +1,129 @@
+{
+  "slug": "indosat-uipath-agentic-ai-uji-pengendalian-keuangan-icofr-85-persen",
+  "title": "Indosat dan UiPath Kembangkan Agentic AI untuk Uji Kontrol Keuangan, Waktu per Kontrol Ditargetkan Turun 85%",
+  "category": "AI & Automation",
+  "articleType": "analisis",
+  "dek": "Indosat Ooredoo Hutchison (IOH) dan UiPath mengembangkan sistem agentic AI untuk menguji pengendalian internal atas pelaporan keuangan (ICoFR), dengan target waktu uji per kontrol turun dari rata-rata 107 menit menjadi sekitar 16 menit. Kasus ini menunjukkan bahwa agen AI mulai masuk ke fungsi audit dan kepatuhan, bukan hanya layanan pelanggan.",
+  "summaryHtml": "<ul><li>Indosat Ooredoo Hutchison (IOH) bersama UiPath mengembangkan sistem otomasi berbasis agentic AI untuk pengujian Internal Control over Financial Reporting (ICoFR) (Selular.ID, IndoTelko).</li><li>Waktu pengujian per kontrol ditargetkan turun dari rata-rata 107 menit menjadi sekitar 16 menit, atau hingga 85%, dengan potensi penghematan hampir 7.000 jam kerja per tahun (Selular.ID, IndoTelko).</li><li>Tim Business Assurance and Risk Management (BARM) IOH mengelola hampir 550 kontrol keuangan dan operasional secara manual. Bukti uji berasal dari laporan SAP dan Oracle, tangkapan layar, catatan persetujuan, log aktivitas, dan pemeriksaan perhitungan dari platform yang terpisah (Selular.ID, IndoTelko).</li><li>Agen AI membaca bukti tidak terstruktur, menjalankan logika uji, mengidentifikasi temuan, merekomendasikan perbaikan, dan menyiapkan kertas kerja audit. Keputusan penting dan pengecualian dialihkan ke peninjau BARM melalui UiPath Action Center. Pengujian penuh yang kini umumnya dilakukan per enam bulan atau tahunan ditargetkan bisa menjadi bulanan atau sewaktu-waktu (IndoTelko).</li><li>Inisiatif ini meraih Silver Award pada UiPath AI Breakthrough Awards 2026. Karl Crowther, Area Vice President Middle East &amp; Africa and South Asia UiPath, menekankan pengujian tetap berjalan \"dengan manusia tetap menjadi bagian utama dalam proses\" (IndoTelko).</li></ul>",
+  "analysisHtml": "<h3>Target, bukan hasil akhir</h3><p>Kedua sumber tidak sepenuhnya seragam soal status proyek. Judul Selular.ID menyebut waktu uji sudah terpangkas, sementara IndoTelko menulisnya sebagai potensi dan menyebut perluasan ke fungsi assurance lain bergantung pada keberhasilan implementasi dan validasi. Pembaca sebaiknya memperlakukan angka 85% dan 7.000 jam sebagai target proyek, bukan hasil yang sudah diaudit. Tidak ada sumber yang menyebut nilai investasi, jadwal produksi penuh, atau berapa dari sekitar 550 kontrol yang sudah ditangani agen AI.</p><h3>Mengapa ICoFR menjadi sasaran yang masuk akal</h3><p>Pengujian kontrol keuangan adalah pekerjaan yang berulang, berbasis bukti, dan memiliki aturan yang relatif jelas: ambil laporan dari ERP, cocokkan dengan bukti persetujuan, periksa perhitungan, lalu dokumentasikan. Masalahnya, bukti tersebar di SAP, Oracle, dan berbagai dokumen tidak terstruktur. Di sinilah agen AI berbeda dari RPA generasi lama: ia diklaim mampu membaca tangkapan layar dan dokumen, bukan hanya memindahkan data antarsistem. Jika 107 menit per kontrol dikalikan hampir 550 kontrol, terlihat mengapa pengujian penuh selama ini hanya realistis dilakukan per semester atau tahunan.</p><h3>Pergeseran dari audit berkala ke pengawasan berkelanjutan</h3><p>Nilai terbesar kemungkinan bukan penghematan jam kerja, melainkan frekuensi. Kontrol yang diuji bulanan memungkinkan kelemahan ditemukan sebelum menjadi temuan auditor eksternal atau salah saji laporan. Bagi emiten dan perusahaan teregulasi, ini relevan karena kualitas pengendalian internal pada akhirnya diuji oleh auditor dan regulator. Namun, model human-in-the-loop yang ditekankan UiPath juga berarti tim BARM tidak hilang, melainkan berubah peran menjadi peninjau pengecualian.</p><h3>Yang perlu dicermati</h3><p>Ada tiga pertanyaan yang belum dijawab sumber. Pertama, bagaimana auditor eksternal menilai kertas kerja yang disusun agen AI dan apakah mereka menerima bukti tersebut tanpa pengujian ulang. Kedua, bagaimana jejak keputusan agen didokumentasikan agar dapat diaudit. Ketiga, siapa yang bertanggung jawab jika agen salah menyimpulkan suatu kontrol efektif. Perusahaan lain yang ingin meniru pendekatan ini perlu menjawab pertanyaan tersebut sejak desain, bukan setelah sistem berjalan.</p>",
+  "actionHtml": "<h3>Untuk CFO dan Kepala Audit Internal</h3><ol><li>Petakan kontrol ICoFR yang paling banyak memakan waktu dan buktinya berasal dari ERP; kontrol seperti ini paling cocok untuk uji coba otomasi.</li><li>Libatkan auditor eksternal sejak awal untuk menyepakati standar bukti dan dokumentasi kertas kerja yang dihasilkan AI.</li><li>Tetapkan aturan eskalasi: kontrol berisiko tinggi dan setiap pengecualian wajib ditinjau manusia.</li></ol><h3>Untuk CIO dan CTO</h3><ol><li>Pastikan akses agen AI ke SAP, Oracle, dan repositori dokumen memakai akun khusus dengan hak baca terbatas dan log lengkap.</li><li>Ukur hasil uji coba dengan metrik yang dapat diverifikasi, misalnya waktu per kontrol sebelum dan sesudah, serta tingkat kesalahan.</li></ol><h3>Untuk Vendor Otomasi dan Konsultan</h3><ol><li>Siapkan kerangka tata kelola dan jejak audit sebagai bagian produk, karena pembeli di fungsi keuangan akan menanyakannya lebih dulu daripada fitur.</li></ol>",
+  "faqHtml": "<h3>Apa itu ICoFR?</h3><p>Internal Control over Financial Reporting adalah rangkaian pengendalian internal yang memastikan laporan keuangan perusahaan andal. Pengendalian ini diuji secara berkala oleh tim internal dan auditor.</p><h3>Apa yang dilakukan agentic AI dalam proyek Indosat dan UiPath?</h3><p>Menurut IndoTelko, agen AI membaca bukti tidak terstruktur, menjalankan logika uji, mengidentifikasi temuan, merekomendasikan perbaikan, dan menyiapkan kertas kerja audit, dengan keputusan penting tetap ditinjau tim BARM.</p><h3>Berapa penghematan waktunya?</h3><p>Targetnya dari rata-rata 107 menit menjadi sekitar 16 menit per kontrol, atau hingga 85%, dengan potensi hampir 7.000 jam kerja per tahun.</p>",
+  "dataFigure": "85%",
+  "dataLabel": "target pemangkasan waktu uji per kontrol ICoFR di Indosat dengan agentic AI",
+  "dataSource": "Selular.ID dan IndoTelko, 27 dan 30 November 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "Manual",
+        "value": 107,
+        "display": "107 mnt"
+      },
+      {
+        "label": "Agentic AI",
+        "value": 16,
+        "display": "16 mnt"
+      }
+    ]
+  },
+  "audience": [
+    "CFO",
+    "Kepala Audit Internal",
+    "CIO",
+    "Vendor Otomasi"
+  ],
+  "tags": [
+    "Enterprise Adoption",
+    "Indosat Ooredoo Hutchison",
+    "UiPath",
+    "Agentic AI",
+    "ICoFR",
+    "Audit internal"
+  ],
+  "sources": [
+    {
+      "name": "Selular.ID",
+      "title": "Indosat dan UiPath Pangkas Waktu Uji Pengendalian Keuangan Hingga 85 Persen",
+      "url": "https://selular.id/2026/11/indosat-dan-uipath-pangkas-waktu-uji-pengendalian-keuangan-hingga-85-persen/",
+      "date": "2026-11-27"
+    },
+    {
+      "name": "IndoTelko",
+      "title": "IOH dan UiPath otomatisasi pengujian pengendalian keuangan, bisa pangkas waktu 85%",
+      "url": "https://www.indotelko.com/read/1795738159/IndoTelko.com",
+      "date": "2026-11-30"
+    }
+  ],
+  "seoTitle": "Indosat-UiPath: Agentic AI Uji Kontrol Keuangan ICoFR",
+  "seoDescription": "Indosat dan UiPath kembangkan agentic AI untuk uji ICoFR, waktu per kontrol ditargetkan turun 85%. Pelajaran bagi CFO, auditor, dan CIO.",
+  "publishAt": "2026-12-04T06:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Indosat and UiPath Develop Agentic AI for Financial Control Testing, Targeting 85% Less Time per Control",
+    "dek": "Indosat Ooredoo Hutchison (IOH) and UiPath are developing an agentic AI system to test internal control over financial reporting (ICoFR), aiming to cut testing time per control from an average of 107 minutes to about 16 minutes. The case shows AI agents moving into audit and compliance functions, not only customer service.",
+    "summaryHtml": "<ul><li>Indosat Ooredoo Hutchison (IOH) and UiPath are developing an agentic AI automation system for testing Internal Control over Financial Reporting (ICoFR) (Selular.ID, IndoTelko).</li><li>Testing time per control is targeted to fall from an average of 107 minutes to about 16 minutes, or up to 85%, with potential savings of almost 7,000 working hours a year (Selular.ID, IndoTelko).</li><li>IOH's Business Assurance and Risk Management (BARM) team manages nearly 550 financial and operational controls manually. Test evidence comes from SAP and Oracle reports, screenshots, approval records, activity logs and calculation checks spread across separate platforms (Selular.ID, IndoTelko).</li><li>AI agents read unstructured evidence, run test logic, identify findings, recommend fixes and prepare audit working papers. Key decisions and exceptions are routed to BARM reviewers through UiPath Action Center. Full testing, now typically done every six months or annually, is targeted to become monthly or ad hoc (IndoTelko).</li><li>The initiative won a Silver Award at the UiPath AI Breakthrough Awards 2026. Karl Crowther, Area Vice President Middle East &amp; Africa and South Asia at UiPath, stressed that humans remain a central part of the process (IndoTelko).</li></ul>",
+    "analysisHtml": "<h3>A target, not a final result</h3><p>The two sources differ on the project's status. Selular.ID's headline says testing time has been cut, while IndoTelko presents it as potential and says wider use in other assurance functions depends on successful implementation and validation. Readers should treat the 85% and 7,000-hour figures as project targets, not audited results. No source gives the investment value, a full production timeline, or how many of the roughly 550 controls are already handled by AI agents.</p><h3>Why ICoFR is a sensible target</h3><p>Financial control testing is repetitive, evidence-based and relatively rule-bound: pull reports from the ERP, match them with approval evidence, check calculations, then document. The problem is that evidence is scattered across SAP, Oracle and unstructured documents. This is where AI agents differ from older RPA: they are claimed to read screenshots and documents, not just move data between systems. Multiply 107 minutes per control by almost 550 controls and it is clear why full testing has only been realistic every half-year or year.</p><h3>From periodic audit to continuous assurance</h3><p>The biggest value is likely frequency rather than hours saved. Controls tested monthly let weaknesses surface before they become external audit findings or misstatements. For listed and regulated companies this matters because internal control quality is ultimately tested by auditors and regulators. But the human-in-the-loop model UiPath emphasises also means the BARM team does not disappear; its role shifts to reviewing exceptions.</p><h3>What to watch</h3><p>Three questions remain unanswered by the sources. First, how external auditors will assess working papers prepared by AI agents and whether they will accept that evidence without re-testing. Second, how the agent's decision trail is documented so it can be audited. Third, who is accountable if an agent wrongly concludes a control is effective. Companies wanting to copy this approach need to answer these questions at the design stage, not after the system is live.</p>",
+    "actionHtml": "<h3>For CFOs and Heads of Internal Audit</h3><ol><li>Map the ICoFR controls that take the most time and whose evidence comes from the ERP; these suit an automation pilot best.</li><li>Involve external auditors early to agree on evidence standards and documentation for AI-prepared working papers.</li><li>Set escalation rules: high-risk controls and every exception must be reviewed by a person.</li></ol><h3>For CIOs and CTOs</h3><ol><li>Give AI agents access to SAP, Oracle and document repositories through dedicated accounts with limited read rights and full logging.</li><li>Measure pilots with verifiable metrics, such as time per control before and after, and error rates.</li></ol><h3>For Automation Vendors and Consultants</h3><ol><li>Build governance frameworks and audit trails into the product, because buyers in finance will ask about them before features.</li></ol>",
+    "faqHtml": "<h3>What is ICoFR?</h3><p>Internal Control over Financial Reporting is the set of internal controls that make a company's financial statements reliable. It is tested periodically by internal teams and auditors.</p><h3>What does agentic AI do in the Indosat and UiPath project?</h3><p>According to IndoTelko, AI agents read unstructured evidence, run test logic, identify findings, recommend fixes and prepare audit working papers, while key decisions are still reviewed by the BARM team.</p><h3>How much time is saved?</h3><p>The target is from an average of 107 minutes to about 16 minutes per control, or up to 85%, with potential savings of almost 7,000 working hours a year.</p>",
+    "dataFigure": "85%",
+    "dataLabel": "targeted cut in testing time per ICoFR control at Indosat using agentic AI",
+    "dataSource": "Selular.ID and IndoTelko, 27 and 30 November 2026",
+    "chart": {
+      "bars": [
+        {
+          "label": "Manual",
+          "value": 107,
+          "display": "107 min"
+        },
+        {
+          "label": "Agentic AI",
+          "value": 16,
+          "display": "16 min"
+        }
+      ]
+    },
+    "seoTitle": "Indosat and UiPath Use Agentic AI for ICoFR Control Testing",
+    "seoDescription": "Indosat and UiPath develop agentic AI for ICoFR testing, targeting 85% less time per control. Lessons for CFOs, auditors and CIOs in Indonesia.",
+    "audience": [
+      "CFO",
+      "Head of Internal Audit",
+      "CIO",
+      "Automation Vendors"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/indosat-uipath-agentic-ai-uji-pengendalian-keuangan-icofr-85-persen-en.png"
+  },
+  "ja": {
+    "title": "Indosat、UiPathと財務統制テストにエージェント型AI　1統制当たり時間85%削減目指す",
+    "dek": "インドネシア通信大手Indosat Ooredoo Hutchison（IOH）とUiPathは、財務報告に係る内部統制（ICoFR）のテストを担うエージェント型AIシステムを開発している。1統制当たりのテスト時間を平均107分から約16分に短縮する目標だ。AIエージェントが顧客対応だけでなく、監査・コンプライアンス業務にも入り始めたことを示す事例である。",
+    "summaryHtml": "<ul><li>Indosat Ooredoo Hutchison（IOH）はUiPathと共同で、財務報告に係る内部統制（ICoFR）のテストを自動化するエージェント型AIシステムを開発している（Selular.ID、IndoTelko）。</li><li>1統制当たりのテスト時間を平均107分から約16分へ、最大85%短縮することを目指し、年間7000時間近い労働時間の削減余地があるとされる（Selular.ID、IndoTelko）。</li><li>IOHのビジネス・アシュアランス・リスク管理（BARM）チームは約550の財務・業務統制を手作業で管理している。テストの証跡はSAPやOracleのレポート、画面キャプチャー、承認記録、操作ログ、計算検証など別々のプラットフォームに散在する（Selular.ID、IndoTelko）。</li><li>AIエージェントは非構造化の証跡を読み取り、テストロジックを実行し、指摘事項の特定、改善策の提案、監査調書の作成までを担う。重要な判断や例外はUiPath Action Centerを通じてBARMの担当者に回される。現在は半年ごとまたは年1回が一般的な全面テストを、月次や随時に移行させる狙いだ（IndoTelko）。</li><li>同取り組みは「UiPath AI Breakthrough Awards 2026」でシルバー賞を受賞した。UiPathのKarl Crowther地域副社長（中東・アフリカ・南アジア担当）は、人間が引き続きプロセスの中心にあると強調した（IndoTelko）。</li></ul>",
+    "analysisHtml": "<h3>成果ではなく目標</h3><p>プロジェクトの進捗について2つの情報源の書き方は一致していない。Selular.IDは見出しでテスト時間を短縮したと伝える一方、IndoTelkoは可能性として記し、他の保証業務への拡大は導入と検証の成否次第だとしている。85%と7000時間という数字は監査済みの実績ではなく、プロジェクトの目標と受け止めるべきだ。投資額、本格稼働の時期、約550の統制のうちいくつをすでにAIエージェントが扱っているかを示した情報源はない。</p><h3>ICoFRが対象に選ばれる理由</h3><p>財務統制のテストは反復的で証跡に基づき、ルールも比較的明確だ。ERPからレポートを取り出し、承認の証跡と照合し、計算を検証して文書化する。問題は証跡がSAP、Oracle、非構造化文書に分散していることである。ここで、AIエージェントは従来型のRPAと異なり、システム間でデータを移すだけでなく画面キャプチャーや文書も読み取れるとされる。1統制107分に約550統制を掛け合わせれば、全面テストがこれまで半年か1年に1度しか現実的でなかった理由がわかる。</p><h3>定期監査から継続的な保証へ</h3><p>最大の価値は労働時間の削減よりも頻度にあるとみられる。統制を毎月テストできれば、外部監査の指摘や虚偽表示になる前に不備を見つけられる。上場企業や規制対象企業にとっては、内部統制の質は最終的に監査人と規制当局によって試されるため重要である。ただし、UiPathが強調する人間参加型のモデルでは、BARMチームが不要になるわけではなく、例外を審査する役割へと変わる。</p><h3>注目点</h3><p>情報源が答えていない疑問が3つある。第1に、AIエージェントが作成した監査調書を外部監査人がどう評価し、再テストなしで証跡として受け入れるか。第2に、エージェントの判断過程を監査可能な形でどう記録するか。第3に、エージェントが統制を有効と誤って結論づけた場合に誰が責任を負うか。同様の手法を導入したい企業は、稼働後ではなく設計段階でこれらに答える必要がある。</p>",
+    "actionHtml": "<h3>CFO・内部監査責任者</h3><ol><li>最も時間がかかり、証跡がERPから得られるICoFR統制を洗い出す。こうした統制が自動化の試行に最も適している。</li><li>AIが作成する監査調書の証跡基準と文書化について、早い段階で外部監査人と合意する。</li><li>高リスクの統制とすべての例外は人が審査するというエスカレーションルールを定める。</li></ol><h3>CIO・CTO</h3><ol><li>AIエージェントによるSAP、Oracle、文書リポジトリへのアクセスは、読み取り権限を限定し全ログを残す専用アカウントで行う。</li><li>試行の成果は、導入前後の1統制当たり時間やエラー率など検証可能な指標で測る。</li></ol><h3>自動化ベンダー・コンサルタント</h3><ol><li>財務部門の買い手は機能より先にガバナンスと監査証跡を問うため、それらを製品の一部として用意する。</li></ol>",
+    "faqHtml": "<h3>ICoFRとは何か</h3><p>財務報告に係る内部統制（Internal Control over Financial Reporting）のことで、企業の財務諸表の信頼性を確保するための一連の統制である。社内チームと監査人が定期的にテストする。</p><h3>IndosatとUiPathのプロジェクトでエージェント型AIは何をするのか</h3><p>IndoTelkoによると、AIエージェントは非構造化の証跡を読み取り、テストロジックの実行、指摘事項の特定、改善策の提案、監査調書の作成を行う。重要な判断は引き続きBARMチームが審査する。</p><h3>どれだけ時間を削減できるのか</h3><p>1統制当たり平均107分から約16分へ、最大85%の短縮が目標で、年間7000時間近い削減余地があるとされる。</p>",
+    "dataFigure": "85%",
+    "dataLabel": "エージェント型AIによるIndosatのICoFR統制1件当たりテスト時間の削減目標",
+    "dataSource": "Selular.ID、IndoTelko（2026年11月27日・30日）",
+    "chart": {
+      "bars": [
+        {
+          "label": "手作業",
+          "value": 107,
+          "display": "107分"
+        },
+        {
+          "label": "エージェントAI",
+          "value": 16,
+          "display": "16分"
+        }
+      ]
+    },
+    "seoTitle": "Indosat・UiPath、AIで財務統制テスト85%短縮へ",
+    "seoDescription": "IndosatとUiPathがICoFRテストにエージェント型AIを導入し、1統制当たりの時間を85%短縮する目標。CFO・監査・CIOへの示唆。",
+    "audience": [
+      "CFO",
+      "内部監査責任者",
+      "CIO",
+      "自動化ベンダー"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/indosat-uipath-agentic-ai-uji-pengendalian-keuangan-icofr-85-persen-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/indosat-uipath-agentic-ai-uji-pengendalian-keuangan-icofr-85-persen.png"
+}

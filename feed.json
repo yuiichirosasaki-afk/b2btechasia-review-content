@@ -1,7 +1,500 @@
 {
-  "generatedAt": "2026-12-03T02:56:46+07:00",
+  "generatedAt": "2026-12-04T03:02:31+07:00",
   "site": "B2B Tech Asia Review",
   "articles": [
+    {
+      "slug": "linkedin-hapus-email-perusahaan-jabatan-ekspor-koneksi-20-desember-tim-sales",
+      "title": "LinkedIn Hapus Email, Perusahaan, dan Jabatan dari Ekspor Koneksi per 20 Desember: Dampak bagi Tim Sales B2B",
+      "category": "Sales & CRM",
+      "articleType": "berita",
+      "dek": "Mulai 20 Desember 2026, file ekspor koneksi LinkedIn tidak lagi memuat alamat email, perusahaan saat ini, dan jabatan. Tim penjualan B2B dan rekruter yang selama ini mengimpor file tersebut ke CRM perlu menyesuaikan proses sebelum tenggat.",
+      "summaryHtml": "<ul><li>Mulai 20 Desember 2026, file Connections.csv yang diunduh dari LinkedIn tidak lagi memuat alamat email, perusahaan saat ini, dan jabatan kontak. Nama, URL profil, dan tanggal terhubung tetap tersedia (TechRadar, GeekBlog).</li><li>Hingga 20 Desember, pengaturan privasi masing-masing kontak tetap menentukan apakah email mereka muncul dalam ekspor. Sejak November 2018, email memang tidak ditampilkan secara bawaan (TechRadar, GeekBlog).</li><li>LinkedIn menyebut perubahan ini memperkuat perlindungan privasi anggota yang datanya muncul dalam unduhan milik orang lain. Menurut GeekBlog, perubahan diumumkan lewat pemberitahuan di halaman bantuan unduh data tanpa siaran pers, sedangkan TechRadar menyebutnya sebagai unggahan blog LinkedIn (TechRadar, GeekBlog).</li><li>Kelompok yang paling terdampak adalah rekruter, tenaga penjualan, pendiri usaha, dan tim go-to-market. LinkedIn belum menyatakan apakah integrasi CRM atau layanan pengayaan data yang ada akan ikut terdampak (TechRadar).</li><li>Unduhan khusus koneksi bisa dilakukan melalui Settings &amp; Privacy, Data Privacy, lalu unduh data dan pilih koneksi; arsip besar bisa memakan waktu hingga 24 jam dan tautan unduhan aktif 72 jam (TechRadar).</li></ul>",
+      "analysisHtml": "<h3>Kolom yang paling bernilai justru yang hilang</h3><p>Bagi tim penjualan B2B, nama dan URL profil saja hampir tidak bisa langsung dipakai. Nilai file ekspor ada pada perusahaan dan jabatan, karena dua kolom itulah yang dipakai untuk segmentasi akun, penentuan pengambil keputusan, dan pencocokan dengan data di CRM. Contoh yang dikutip GeekBlog dari seorang pengguna menunjukkan pola yang umum: dari 1.086 koneksi, hanya 13 yang menampilkan email, tetapi 1.040 memiliki data perusahaan dan jabatan. Artinya, bagi banyak pengguna, kehilangan terbesar bukan email, melainkan konteks profesional kontak.</p><h3>Privasi sebagai alasan, monetisasi sebagai pertanyaan</h3><p>Alasan resmi LinkedIn adalah privasi pihak ketiga, yakni orang yang datanya ikut terunduh oleh koneksi mereka. Argumen ini sejalan dengan arah regulasi data pribadi di banyak negara, termasuk Indonesia. Namun, sejumlah komentator menduga perubahan ini juga mendorong pengguna ke produk berbayar seperti Sales Navigator. LinkedIn belum mengonfirmasi dugaan tersebut, sehingga perlu dibaca sebagai spekulasi. Yang jelas, akses massal ke data jaringan profesional semakin bergeser dari fitur gratis ke kanal yang dikendalikan platform.</p><h3>Risiko bagi proses penjualan di Indonesia</h3><p>Tidak ada data khusus Indonesia dalam sumber, tetapi praktik mengekspor koneksi LinkedIn ke spreadsheet lalu mengimpornya ke CRM lazim dipakai tim penjualan dan rekrutmen. Perusahaan yang alur prospeknya bergantung pada file ini akan kehilangan kemampuan memperbarui jabatan dan perusahaan kontak secara massal. Kemungkinan dampaknya adalah data CRM yang cepat usang dan beban kerja manual yang meningkat.</p><h3>Yang belum jelas</h3><p>LinkedIn belum menjelaskan apakah permintaan unduhan yang diajukan tepat sebelum 20 Desember masih akan memuat kolom lama, dan belum menyatakan dampak terhadap integrasi resmi. Perlu dicermati juga apakah aturan serupa akan diterapkan pada bagian lain arsip data. Karena tidak ada siaran pers, perusahaan sebaiknya memeriksa langsung halaman bantuan LinkedIn untuk pembaruan.</p>",
+      "actionHtml": "<h3>Untuk Head of Sales dan Sales Operations</h3><ol><li>Unduh arsip koneksi tim penjualan sebelum 20 Desember 2026 dan simpan di repositori yang aman dengan akses terbatas.</li><li>Petakan alur kerja yang bergantung pada ekspor LinkedIn, misalnya impor prospek ke CRM, dan siapkan pengganti.</li><li>Prioritaskan pengumpulan data kontak langsung dari pelanggan melalui formulir dan acara dengan persetujuan yang jelas.</li></ol><h3>Untuk Tim HR dan Rekrutmen</h3><ol><li>Tinjau proses pencarian kandidat yang memakai file ekspor dan pastikan data yang disimpan sesuai kebijakan pelindungan data pribadi perusahaan.</li></ol><h3>Untuk Vendor CRM dan Data Enrichment</h3><ol><li>Jelaskan kepada pelanggan apakah layanan Anda bergantung pada ekspor LinkedIn dan bagaimana kepatuhan privasinya dijaga.</li></ol>",
+      "faqHtml": "<h3>Data apa yang dihapus dari ekspor koneksi LinkedIn?</h3><p>Alamat email, perusahaan saat ini, dan jabatan. Nama, URL profil, dan tanggal terhubung tetap ada.</p><h3>Kapan perubahan ekspor koneksi LinkedIn berlaku?</h3><p>Mulai 20 Desember 2026. Sebelum tanggal itu, pengguna masih bisa mengunduh koneksi dengan kolom lama, sesuai pengaturan privasi masing-masing kontak.</p><h3>Apakah profil LinkedIn tetap bisa dilihat?</h3><p>Ya. Menurut GeekBlog, profil tetap terlihat di LinkedIn; yang berubah hanya unduhan massal.</p>",
+      "dataFigure": "20 Des",
+      "dataLabel": "tanggal email, perusahaan, dan jabatan dihapus dari ekspor koneksi LinkedIn",
+      "dataSource": "TechRadar Pro, 1 Desember 2026",
+      "audience": [
+        "Head of Sales",
+        "Sales Operations",
+        "Tim Rekrutmen",
+        "Vendor CRM"
+      ],
+      "tags": [
+        "LinkedIn",
+        "CRM",
+        "Prospek B2B",
+        "Privasi data",
+        "Sales Navigator"
+      ],
+      "sources": [
+        {
+          "name": "TechRadar Pro",
+          "title": "If you haven't downloaded your LinkedIn connections yet, do it now: on December 20 2026, your exported spreadsheet will lose three of its most useful columns forever",
+          "url": "https://techradar.com/pro/if-you-havent-downloaded-your-linkedin-connections-yet-do-it-now-on-december-20-your-exported-spreadsheet-will-lose-three-of-its-most-useful-columns-forever",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "GeekBlog",
+          "title": "LinkedIn Will Strip Emails and Job Titles From Your Connections Export on December 20. Here's How to Save Them First.",
+          "url": "https://geekblog.net/tech-news/linkedin-connections-export-change-december-20-download-data/",
+          "date": "2026-11-28"
+        }
+      ],
+      "seoTitle": "LinkedIn Hapus Email dan Jabatan dari Ekspor Koneksi",
+      "seoDescription": "Mulai 20 Desember 2026 ekspor koneksi LinkedIn tanpa email, perusahaan, dan jabatan. Langkah bagi tim sales B2B, rekruter, dan pengguna CRM.",
+      "publishAt": "2026-12-04T10:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "LinkedIn Drops Email, Company and Job Title From Connections Export on 20 December: Impact on B2B Sales Teams",
+        "dek": "From 20 December 2026, LinkedIn's connections export file will no longer include email addresses, current employers or job titles. B2B sales teams and recruiters that import the file into their CRM need to adjust their processes before the deadline.",
+        "summaryHtml": "<ul><li>From 20 December 2026, the Connections.csv file downloaded from LinkedIn will no longer include contacts' email addresses, current employers or job titles. Name, profile URL and connection date remain (TechRadar, GeekBlog).</li><li>Until 20 December, each contact's own privacy settings still decide whether their email appears in exports. Emails have been off by default since November 2018 (TechRadar, GeekBlog).</li><li>LinkedIn says the change strengthens privacy protection for members whose data appears in other people's downloads. According to GeekBlog, it was announced through a notice on the data download help page without a press release, while TechRadar describes it as a LinkedIn blog post (TechRadar, GeekBlog).</li><li>The groups most affected are recruiters, sales reps, founders and go-to-market teams. LinkedIn has not said whether existing CRM integrations or data enrichment services will be affected (TechRadar).</li><li>A connections-only download is available via Settings &amp; Privacy, Data Privacy, then download your data and choose connections; large archives can take up to 24 hours and download links stay active for 72 hours (TechRadar).</li></ul>",
+        "analysisHtml": "<h3>The most valuable columns are the ones going</h3><p>For B2B sales teams, names and profile URLs alone are barely usable. The value of the export lies in company and job title, because those two columns drive account segmentation, identifying decision makers and matching with CRM data. An example GeekBlog cites from one user shows a common pattern: of 1,086 connections, only 13 showed an email, but 1,040 had company and job title data. For many users, then, the biggest loss is not email but the contact's professional context.</p><h3>Privacy as the reason, monetisation as the question</h3><p>LinkedIn's official reason is third-party privacy: protecting people whose data is downloaded by their connections. This is in line with the direction of personal data regulation in many countries, including Indonesia. However, some commentators suspect the change also pushes users towards paid products such as Sales Navigator. LinkedIn has not confirmed this, so it should be read as speculation. What is clear is that bulk access to professional network data is moving from a free feature to channels controlled by the platform.</p><h3>Risks for sales processes in Indonesia</h3><p>The sources contain no Indonesia-specific data, but exporting LinkedIn connections to a spreadsheet and importing them into a CRM is common practice for sales and recruitment teams. Companies whose prospecting depends on this file will lose the ability to update contacts' titles and companies in bulk. The likely result is CRM data that goes stale quickly and more manual work.</p><h3>What remains unclear</h3><p>LinkedIn has not said whether download requests made just before 20 December will still include the old columns, nor what the impact will be on official integrations. It is also worth watching whether similar rules will apply to other parts of the data archive. With no press release, companies should check LinkedIn's help page directly for updates.</p>",
+        "actionHtml": "<h3>For Heads of Sales and Sales Operations</h3><ol><li>Download the sales team's connection archives before 20 December 2026 and store them in a secure repository with restricted access.</li><li>Map workflows that depend on LinkedIn exports, such as importing prospects into the CRM, and prepare replacements.</li><li>Prioritise collecting contact data directly from customers through forms and events with clear consent.</li></ol><h3>For HR and Recruitment Teams</h3><ol><li>Review candidate sourcing processes that use export files and make sure stored data complies with the company's personal data protection policy.</li></ol><h3>For CRM and Data Enrichment Vendors</h3><ol><li>Tell customers whether your service depends on LinkedIn exports and how privacy compliance is maintained.</li></ol>",
+        "faqHtml": "<h3>What data is removed from the LinkedIn connections export?</h3><p>Email address, current company and job title. Name, profile URL and connection date remain.</p><h3>When does the LinkedIn connections export change take effect?</h3><p>From 20 December 2026. Before then, users can still download connections with the old columns, subject to each contact's privacy settings.</p><h3>Will LinkedIn profiles still be visible?</h3><p>Yes. According to GeekBlog, profiles stay visible on LinkedIn; only the bulk download changes.</p>",
+        "dataFigure": "20 Dec",
+        "dataLabel": "date email, company and job title are removed from LinkedIn's connections export",
+        "dataSource": "TechRadar Pro, 1 December 2026",
+        "seoTitle": "LinkedIn Removes Email and Job Title From Connections Export",
+        "seoDescription": "From 20 December 2026 LinkedIn's connections export drops email, company and job title. What B2B sales teams, recruiters and CRM users should do.",
+        "audience": [
+          "Head of Sales",
+          "Sales Operations",
+          "Recruitment Teams",
+          "CRM Vendors"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/linkedin-hapus-email-perusahaan-jabatan-ekspor-koneksi-20-desember-tim-sales-en.png"
+      },
+      "ja": {
+        "title": "LinkedIn、12月20日からつながりの書き出しでメール・社名・役職を削除　B2B営業に影響",
+        "dek": "2026年12月20日から、LinkedInのつながり（コネクション）の書き出しファイルにメールアドレス、現在の勤務先、役職が含まれなくなる。このファイルをCRMに取り込んできたB2B営業チームや採用担当者は、期限までに業務手順を見直す必要がある。",
+        "summaryHtml": "<ul><li>2026年12月20日以降、LinkedInからダウンロードするConnections.csvには、相手のメールアドレス、現在の勤務先、役職が含まれなくなる。氏名、プロフィールURL、つながった日付は残る（TechRadar、GeekBlog）。</li><li>12月20日までは、各コンタクトのプライバシー設定によってメールが書き出しに含まれるかが決まる。メールは2018年11月から既定で非表示になっている（TechRadar、GeekBlog）。</li><li>LinkedInは、他人のダウンロードにデータが含まれる会員のプライバシー保護を強化するための変更だとしている。GeekBlogによると、変更はプレスリリースではなくデータダウンロードのヘルプページ上の告知で示された。一方、TechRadarはLinkedInのブログ投稿としている（TechRadar、GeekBlog）。</li><li>最も影響を受けるのは採用担当者、営業担当者、創業者、ゴー・トゥー・マーケット部門である。既存のCRM連携やデータ補完サービスに影響が及ぶかについて、LinkedInは明らかにしていない（TechRadar）。</li><li>つながりのみのダウンロードは「設定とプライバシー」の「データプライバシー」からデータをダウンロードし、つながりを選択して行う。大きなアーカイブは最大24時間かかり、ダウンロードリンクは72時間有効である（TechRadar）。</li></ul>",
+        "analysisHtml": "<h3>消えるのは最も価値の高い列</h3><p>B2B営業チームにとって、氏名とプロフィールURLだけではほとんど使えない。書き出しファイルの価値は勤務先と役職にあり、この2列がアカウントのセグメント分け、意思決定者の特定、CRMデータとの照合に使われる。GeekBlogが紹介したある利用者の例は典型的だ。1086件のつながりのうちメールが表示されたのは13件だけだったが、1040件に勤務先と役職のデータがあった。多くの利用者にとって最大の損失はメールではなく、相手の職業上の文脈である。</p><h3>理由はプライバシー、問われるのは収益化</h3><p>LinkedInの公式な理由は第三者のプライバシー、つまりつながりによってデータをダウンロードされる人々の保護である。これはインドネシアを含む多くの国の個人データ規制の方向性と合致する。ただ、一部の論者は有料製品「Sales Navigator」への誘導も狙いではないかとみている。LinkedInはこれを認めておらず、推測として受け止めるべきだ。明らかなのは、職業ネットワークのデータへの一括アクセスが無料機能からプラットフォームが管理するチャネルへ移りつつあることである。</p><h3>インドネシアの営業プロセスへのリスク</h3><p>情報源にインドネシア固有のデータはないが、LinkedInのつながりを表計算ソフトに書き出してCRMに取り込む方法は営業・採用チームで一般的だ。この方法に依存する企業は、コンタクトの役職や勤務先を一括更新できなくなる。CRMデータが早く陳腐化し、手作業が増える可能性が高い。</p><h3>未解明の点</h3><p>12月20日の直前に申請したダウンロードに旧来の列が含まれるか、公式連携への影響はどうかについて、LinkedInは説明していない。アーカイブの他の部分にも同様のルールが適用されるかも注視が必要だ。プレスリリースがないため、企業はLinkedInのヘルプページで直接更新を確認すべきである。</p>",
+        "actionHtml": "<h3>営業責任者・セールスオペレーション</h3><ol><li>2026年12月20日までに営業チームのつながりのアーカイブをダウンロードし、アクセスを制限した安全な保管場所に保存する。</li><li>見込み客のCRM取り込みなど、LinkedInの書き出しに依存する業務を洗い出し、代替手段を用意する。</li><li>明確な同意を得たフォームやイベントを通じて、顧客から直接連絡先を集めることを優先する。</li></ol><h3>人事・採用チーム</h3><ol><li>書き出しファイルを使う候補者探しの手順を見直し、保存データが自社の個人データ保護方針に沿っているか確認する。</li></ol><h3>CRM・データ補完ベンダー</h3><ol><li>自社サービスがLinkedInの書き出しに依存しているか、プライバシー順守をどう確保しているかを顧客に説明する。</li></ol>",
+        "faqHtml": "<h3>LinkedInのつながりの書き出しから削除されるデータは</h3><p>メールアドレス、現在の勤務先、役職である。氏名、プロフィールURL、つながった日付は残る。</p><h3>変更はいつから適用されるのか</h3><p>2026年12月20日からである。それまでは各コンタクトのプライバシー設定に従い、従来の列を含めてダウンロードできる。</p><h3>LinkedInのプロフィールは引き続き閲覧できるのか</h3><p>できる。GeekBlogによると、プロフィールはLinkedIn上で引き続き表示され、変わるのは一括ダウンロードだけである。</p>",
+        "dataFigure": "12月20日",
+        "dataLabel": "LinkedInのつながり書き出しからメール・勤務先・役職が削除される日",
+        "dataSource": "TechRadar Pro（2026年12月1日）",
+        "seoTitle": "LinkedIn、書き出しからメール・役職を削除",
+        "seoDescription": "2026年12月20日からLinkedInのつながり書き出しでメール、勤務先、役職が削除される。B2B営業、採用担当、CRM利用企業が取るべき対応。",
+        "audience": [
+          "営業責任者",
+          "セールスオペレーション",
+          "採用担当",
+          "CRMベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/linkedin-hapus-email-perusahaan-jabatan-ekspor-koneksi-20-desember-tim-sales-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/linkedin-hapus-email-perusahaan-jabatan-ekspor-koneksi-20-desember-tim-sales.png"
+    },
+    {
+      "slug": "menko-pm-utang-pinjol-rp106-triliun-twp90-5-36-persen-pembiayaan-umkm",
+      "title": "Menko PM Soroti Utang Pinjol Rp106,48 Triliun dan Usul Skema Pembiayaan UMKM, TWP90 Pindar Masih 5,36%",
+      "category": "FinTech & Financial Operations",
+      "articleType": "analisis",
+      "dek": "Menko Pemberdayaan Masyarakat Muhaimin Iskandar menyebut utang pinjaman daring mencapai Rp106,48 triliun dan mendorong skema pembiayaan alternatif untuk UMKM. Pernyataan ini menambah tekanan kebijakan pada industri pindar yang tingkat kredit macetnya, menurut OJK, sudah di atas batas 5%.",
+      "summaryHtml": "<ul><li>Menko Pemberdayaan Masyarakat Muhaimin Iskandar (Cak Imin) melalui akun Instagram-nya menyebut utang pinjaman daring (pinjol) mencapai Rp106,48 triliun, dengan sekitar 60% diambil oleh anak muda. Ia juga menyatakan Presiden Prabowo Subianto menginstruksikan agar praktik rentenir segera dihentikan, dan menilai \"Indonesia sudah darurat pinjol\" (Katadata).</li><li>Data OJK yang dikutip Katadata: outstanding pembiayaan pinjaman daring Rp106 triliun per September 2026, naik 17,02% secara tahunan. Tingkat wanprestasi di atas 90 hari (TWP90) 5,36% pada September 2026, naik dari 4,73% pada Agustus 2026 (Katadata).</li><li>Kepala Eksekutif Pengawas Lembaga Pembiayaan OJK Agusman menyebut peminjam usia 19-34 tahun menyumbang 50,69% pendanaan macet dari peminjam perorangan. Penyelenggara dengan TWP90 di atas 5% masuk Pengawasan Intensif dan wajib menyampaikan rencana perbaikan (Katadata).</li><li>Dalam UMKM Awards 2026 di Jakarta, Rabu, 2 Desember 2026, Cak Imin mendorong skema pembiayaan alternatif yang cepat, mudah diakses, dan terjangkau bagi UMKM dan rumah tangga, termasuk yang tidak dilayani bank, dengan merujuk model PNM Mekaar dan penguatan KUR (Katadata, mengutip Antara).</li><li>Laporan e-Conomy SEA 2026 (Google, Temasek, Bain &amp; Company) memproyeksikan saldo pinjaman daring Indonesia sekitar US$16 miliar atau Rp290,08 triliun pada 2026 (Katadata).</li></ul>",
+      "analysisHtml": "<h3>Pembaruan dari angka yang sudah diketahui</h3><p>Angka TWP90 5,36% bukan data baru; OJK sudah mengumumkannya dalam rapat dewan komisioner Oktober. Yang baru adalah sinyal politik: seorang menteri koordinator secara terbuka mengaitkan instruksi Presiden dengan praktik pinjaman daring, lalu menawarkan skema pembiayaan pengganti untuk UMKM. Bagi industri, pergeseran dari isu pengawasan teknis ke isu kebijakan nasional biasanya berarti ruang toleransi regulator menyempit.</p><h3>Pindar berizin atau pinjol ilegal?</h3><p>Pernyataan Menko PM menyebut rentenir dan pinjol, tetapi angka Rp106,48 triliun yang ia kutip praktis sama dengan outstanding pinjaman daring berizin yang dilaporkan OJK, yakni Rp106 triliun per September. Sumber yang ada tidak menjelaskan apakah instruksi penghentian menyasar pinjol ilegal, praktik penagihan, atau model bisnis pindar secara umum. Ketidakjelasan ini penting: kebijakan yang menyasar pinjol ilegal berdampak berbeda dibanding pembatasan pada platform berizin dan bank yang mendanainya. Sampai ada aturan tertulis, pernyataan ini sebaiknya dibaca sebagai arah kebijakan, bukan ketentuan.</p><h3>Dua angka usia yang tidak boleh dicampur</h3><p>Angka 60% dari Menko PM merujuk pada porsi pinjaman yang diambil anak muda, sedangkan angka 50,69% dari OJK merujuk pada porsi pendanaan macet dari peminjam berusia 19-34 tahun. Keduanya mengukur hal berbeda. Namun, keduanya mengarah pada kesimpulan serupa bagi tim risiko: segmen muda adalah sumber pertumbuhan sekaligus sumber kredit bermasalah, sehingga penilaian kemampuan bayar pada segmen ini kemungkinan menjadi fokus pengawasan.</p><h3>Siapa yang terdampak</h3><p>Penyelenggara dengan TWP90 di atas 5% menghadapi tekanan ganda: Pengawasan Intensif dari OJK dan sorotan publik dari pemerintah. Bank yang menyalurkan dana melalui pindar perlu menghitung ulang risiko kanal ini. Di sisi lain, usulan memperluas skema seperti PNM Mekaar dan KUR bisa menghadirkan pesaing bersubsidi di segmen ultramikro, meskipun sumber belum menyebut desain produk, anggaran, atau jadwalnya. Tidak ada tanggapan asosiasi industri AFPI dalam pemberitaan yang dikutip.</p>",
+      "actionHtml": "<h3>Untuk Direksi dan Kepala Risiko Penyelenggara Pindar</h3><ol><li>Tinjau ulang model penilaian kemampuan bayar untuk peminjam usia 19-34 tahun dan dokumentasikan perubahannya.</li><li>Audit praktik penagihan, termasuk mitra pihak ketiga, karena OJK menyatakan akan menindak penagihan yang tidak patut.</li><li>Siapkan komunikasi publik yang membedakan layanan berizin dari pinjol ilegal.</li></ol><h3>Untuk Bank Mitra Pendana dan CFO</h3><ol><li>Petakan eksposur pendanaan melalui pindar berdasarkan TWP90 masing-masing platform dan tetapkan batas konsentrasi.</li><li>Pantau tindak lanjut tertulis dari pemerintah dan OJK sebelum mengubah strategi penyaluran.</li></ol><h3>Untuk Penyedia Teknologi Credit Scoring</h3><ol><li>Tawarkan fitur yang dapat mendokumentasikan dasar keputusan kredit, karena pengawasan atas penilaian kemampuan bayar kemungkinan diperketat.</li></ol>",
+      "faqHtml": "<h3>Berapa total utang pinjol di Indonesia?</h3><p>Menko PM Muhaimin Iskandar menyebut Rp106,48 triliun. Data OJK yang dikutip Katadata mencatat outstanding pinjaman daring Rp106 triliun per September 2026, naik 17,02% secara tahunan.</p><h3>Apa itu TWP90 dan berapa nilainya sekarang?</h3><p>TWP90 adalah tingkat wanprestasi pinjaman yang menunggak lebih dari 90 hari. Menurut OJK, angkanya 5,36% pada September 2026, naik dari 4,73% pada Agustus.</p><h3>Apa yang terjadi pada penyelenggara dengan TWP90 di atas 5%?</h3><p>Menurut OJK, penyelenggara tersebut masuk Pengawasan Intensif dan wajib menyampaikan rencana perbaikan.</p>",
+      "dataFigure": "5,36%",
+      "dataLabel": "TWP90 pinjaman daring per September 2026, di atas batas 5% Pengawasan Intensif OJK",
+      "dataSource": "OJK via Katadata, 2 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Batas OJK",
+            "value": 5.0,
+            "display": "5%"
+          },
+          {
+            "label": "Agu 2026",
+            "value": 4.73,
+            "display": "4,73%"
+          },
+          {
+            "label": "Sep 2026",
+            "value": 5.36,
+            "display": "5,36%"
+          }
+        ]
+      },
+      "audience": [
+        "Direksi Pindar",
+        "Kepala Risiko",
+        "CFO Bank",
+        "Penyedia Credit Scoring"
+      ],
+      "tags": [
+        "Pindar",
+        "Pinjaman daring",
+        "OJK",
+        "TWP90",
+        "UMKM",
+        "Muhaimin Iskandar"
+      ],
+      "sources": [
+        {
+          "name": "Katadata",
+          "title": "Cak Imin Soroti Utang Pinjol Rp 106 Triliun, Sebut Prabowo Instruksikan Setop",
+          "url": "https://katadata.co.id/digital/fintech/6b0f82c0bd3fd/cak-imin-soroti-utang-pinjol-rp-106-triliun-sebut-prabowo-instruksikan-setop",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "Katadata (Antara)",
+          "title": "Cak Imin Waswas UMKM Terjerat Pinjol, Dorong Skema Pembiayaan Baru",
+          "url": "https://katadata.co.id/digital/fintech/6b0ff540ebb21/cak-imin-waswas-umkm-terjerat-pinjol-dorong-skema-pembiayaan-baru",
+          "date": "2026-12-02"
+        }
+      ],
+      "seoTitle": "Utang Pinjol Rp106,48 Triliun, TWP90 Pindar 5,36%",
+      "seoDescription": "Menko PM soroti utang pinjol Rp106,48 triliun dan usul pembiayaan UMKM; OJK catat TWP90 5,36%. Dampaknya bagi pindar, bank mitra, dan CFO.",
+      "publishAt": "2026-12-04T09:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Coordinating Minister Flags Rp106.48 Trillion Online Loan Debt, Proposes MSME Financing; P2P TWP90 Still 5.36%",
+        "dek": "Coordinating Minister for Community Empowerment Muhaimin Iskandar said online loan debt has reached Rp106.48 trillion and called for alternative financing schemes for MSMEs. The statement adds policy pressure on the licensed online lending industry, whose default rate, according to OJK, is already above the 5% threshold.",
+        "summaryHtml": "<ul><li>Coordinating Minister for Community Empowerment Muhaimin Iskandar (Cak Imin) said on Instagram that online loan (pinjol) debt has reached Rp106.48 trillion, with about 60% taken by young people. He also said President Prabowo Subianto had instructed that loan-shark practices be stopped immediately, and described Indonesia as facing an online-loan emergency (Katadata).</li><li>OJK data cited by Katadata: outstanding online lending of Rp106 trillion as of September 2026, up 17.02% year on year. The 90-day default rate (TWP90) was 5.36% in September 2026, up from 4.73% in August 2026 (Katadata).</li><li>Agusman, OJK Chief Executive of Supervision for Financing Institutions, said borrowers aged 19-34 account for 50.69% of defaulted funding from individual borrowers. Platforms with TWP90 above 5% are placed under Intensive Supervision and must submit remediation plans (Katadata).</li><li>At the UMKM Awards 2026 in Jakarta on Wednesday, 2 December 2026, Cak Imin called for fast, accessible and affordable alternative financing for MSMEs and households, including those not served by banks, citing the PNM Mekaar model and a stronger KUR programme (Katadata, citing Antara).</li><li>The e-Conomy SEA 2026 report (Google, Temasek, Bain &amp; Company) projects Indonesia's online loan balance at about US$16 billion, or Rp290.08 trillion, in 2026 (Katadata).</li></ul>",
+        "analysisHtml": "<h3>An update on figures already known</h3><p>The 5.36% TWP90 is not new; OJK announced it at its October board meeting. What is new is the political signal: a coordinating minister publicly linked a presidential instruction to online lending practices, then offered replacement financing schemes for MSMEs. For the industry, a shift from a technical supervisory issue to a national policy issue usually means the regulator's tolerance narrows.</p><h3>Licensed P2P lenders or illegal lenders?</h3><p>The minister referred to loan sharks and online loans, but the Rp106.48 trillion he cited is practically the same as the licensed online lending outstanding reported by OJK, Rp106 trillion as of September. The sources do not say whether the instruction targets illegal lenders, collection practices or the licensed P2P model in general. This matters: a policy aimed at illegal lenders has a very different impact from restrictions on licensed platforms and the banks that fund them. Until there is a written rule, the statement is best read as policy direction, not regulation.</p><h3>Two age figures that should not be mixed</h3><p>The minister's 60% refers to the share of loans taken by young people, while OJK's 50.69% refers to the share of defaulted funding from borrowers aged 19-34. They measure different things. Yet both point risk teams to the same conclusion: the young segment is both a growth source and a source of bad loans, so affordability assessment in this segment is likely to be a supervisory focus.</p><h3>Who is affected</h3><p>Platforms with TWP90 above 5% face double pressure: Intensive Supervision from OJK and public scrutiny from the government. Banks channelling funds through P2P lenders need to reassess the risk of this channel. Meanwhile, expanding schemes such as PNM Mekaar and KUR could bring subsidised competitors into the ultra-micro segment, though the sources give no product design, budget or timeline. The cited reports carry no response from industry association AFPI.</p>",
+        "actionHtml": "<h3>For Directors and Chief Risk Officers of P2P Lenders</h3><ol><li>Review affordability scoring models for borrowers aged 19-34 and document the changes.</li><li>Audit collection practices, including third-party partners, as OJK says it will act on improper collection.</li><li>Prepare public communication that distinguishes licensed services from illegal lenders.</li></ol><h3>For Partner Banks and CFOs</h3><ol><li>Map funding exposure through P2P lenders by each platform's TWP90 and set concentration limits.</li><li>Watch for written follow-up from the government and OJK before changing channelling strategy.</li></ol><h3>For Credit Scoring Technology Providers</h3><ol><li>Offer features that document the basis of credit decisions, as supervision of affordability assessment is likely to tighten.</li></ol>",
+        "faqHtml": "<h3>How much online loan debt is there in Indonesia?</h3><p>Coordinating Minister Muhaimin Iskandar cited Rp106.48 trillion. OJK data cited by Katadata shows online lending outstanding of Rp106 trillion as of September 2026, up 17.02% year on year.</p><h3>What is TWP90 and what is it now?</h3><p>TWP90 is the rate of loans more than 90 days in default. According to OJK, it was 5.36% in September 2026, up from 4.73% in August.</p><h3>What happens to platforms with TWP90 above 5%?</h3><p>According to OJK, they are placed under Intensive Supervision and must submit remediation plans.</p>",
+        "dataFigure": "5.36%",
+        "dataLabel": "online lending TWP90 in September 2026, above OJK's 5% Intensive Supervision threshold",
+        "dataSource": "OJK via Katadata, 2 December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "OJK limit",
+              "value": 5.0,
+              "display": "5%"
+            },
+            {
+              "label": "Aug 2026",
+              "value": 4.73,
+              "display": "4.73%"
+            },
+            {
+              "label": "Sep 2026",
+              "value": 5.36,
+              "display": "5.36%"
+            }
+          ]
+        },
+        "seoTitle": "Indonesia Online Loan Debt Rp106.48T, P2P TWP90 at 5.36%",
+        "seoDescription": "Minister flags Rp106.48 trillion online loan debt and proposes MSME financing; OJK records 5.36% TWP90. What it means for P2P lenders and banks.",
+        "audience": [
+          "P2P Lender Directors",
+          "Chief Risk Officer",
+          "Bank CFO",
+          "Credit Scoring Providers"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/menko-pm-utang-pinjol-rp106-triliun-twp90-5-36-persen-pembiayaan-umkm-en.png"
+      },
+      "ja": {
+        "title": "インドネシア調整相、オンライン融資債務106兆ルピアを問題視　中小企業向け融資策を提唱、延滞率は5.36%",
+        "dek": "インドネシアのMuhaimin Iskandar地域社会エンパワーメント担当調整相は、オンライン融資の債務が106兆4800億ルピアに達したとして、零細・中小企業（UMKM）向けの代替融資策を求めた。インドネシア金融庁（OJK）によれば延滞率がすでに5%の基準を超えているP2P融資業界への政策的な圧力が強まる。",
+        "summaryHtml": "<ul><li>Muhaimin Iskandar（通称Cak Imin）地域社会エンパワーメント担当調整相は自身のInstagramで、オンライン融資（pinjol）の債務が106兆4800億ルピアに達し、約60%を若者が借りていると述べた。Prabowo Subianto大統領が高利貸し的な慣行を直ちに止めるよう指示したとし、インドネシアはオンライン融資の非常事態にあるとの認識を示した（Katadata）。</li><li>Katadataが引用したOJKのデータによると、オンライン融資残高は2026年9月時点で106兆ルピアと前年比17.02%増加した。90日超延滞率（TWP90）は2026年8月の4.73%から9月に5.36%へ上昇した（Katadata）。</li><li>OJKのAgusman金融会社等監督担当長官は、個人借り手の延滞債権のうち19〜34歳が50.69%を占めると述べた。TWP90が5%を超える事業者は集中監督の対象となり、改善計画の提出が義務づけられる（Katadata）。</li><li>Cak Imin氏は2026年12月2日（水）にジャカルタで開かれた「UMKM Awards 2026」で、銀行が融資しない層を含むUMKMや家計向けに、迅速で利用しやすく手頃な代替融資策が必要だと訴え、国営PNMの「Mekaar」モデルや小口事業融資（KUR）の強化を挙げた（Katadata、Antara引用）。</li><li>報告書「e-Conomy SEA 2026」（Google、Temasek、Bain &amp; Company）は、2026年のインドネシアのオンライン融資残高を約160億ドル（約290兆800億ルピア）と予測している（Katadata）。</li></ul>",
+        "analysisHtml": "<h3>既知の数字の「更新」</h3><p>TWP90の5.36%は新しいデータではなく、OJKが10月の理事会で公表済みだ。新しいのは政治的なシグナルである。調整相が大統領の指示をオンライン融資の慣行と公に結び付け、UMKM向けの代替融資策を打ち出した。業界にとって、技術的な監督問題から国家政策の問題へと移ることは、規制当局の許容範囲が狭まることを通常意味する。</p><h3>認可P2Pか違法業者か</h3><p>調整相は高利貸しとオンライン融資に言及したが、同氏が挙げた106兆4800億ルピアは、OJKが報告した9月時点の認可オンライン融資残高106兆ルピアとほぼ同じである。指示が違法業者、取り立て慣行、認可P2Pのビジネスモデル全般のいずれを対象とするのか、情報源は説明していない。違法業者を狙う政策と、認可プラットフォームやその資金を出す銀行への制限とでは影響が大きく異なるため、この点は重要だ。文書化された規則が出るまでは、規制ではなく政策の方向性として受け止めるべきである。</p><h3>混同してはならない2つの年齢データ</h3><p>調整相の60%は若者が借りた融資の割合を指し、OJKの50.69%は19〜34歳の借り手による延滞債権の割合を指す。両者は異なるものを測っている。ただし、リスク部門にとっての結論は同じだ。若年層は成長の源泉であると同時に不良債権の源泉でもあり、この層の返済能力審査が監督の焦点になる可能性が高い。</p><h3>影響を受けるのは誰か</h3><p>TWP90が5%を超える事業者は、OJKの集中監督と政府からの世論の注目という二重の圧力に直面する。P2P事業者を通じて資金を供給する銀行は、このチャネルのリスクを再評価する必要がある。一方、PNM MekaarやKURのような制度の拡大は、超零細層に補助金付きの競合を生む可能性があるが、商品設計、予算、時期は示されていない。引用された報道には業界団体AFPIの反応は含まれていない。</p>",
+        "actionHtml": "<h3>P2P融資事業者の経営陣・リスク責任者</h3><ol><li>19〜34歳の借り手向けの返済能力審査モデルを見直し、変更点を文書化する。</li><li>OJKは不適切な取り立てに対処するとしており、第三者委託先を含む取り立て慣行を監査する。</li><li>認可サービスと違法業者の違いを明確に示す対外コミュニケーションを準備する。</li></ol><h3>資金提供銀行・CFO</h3><ol><li>P2P事業者経由の資金供給のエクスポージャーを各プラットフォームのTWP90別に把握し、集中限度を設定する。</li><li>貸出戦略を変える前に、政府とOJKの文書による追加措置を注視する。</li></ol><h3>信用スコアリング技術企業</h3><ol><li>返済能力審査への監督が強まる可能性が高いため、与信判断の根拠を記録できる機能を提供する。</li></ol>",
+        "faqHtml": "<h3>インドネシアのオンライン融資債務はいくらか</h3><p>Muhaimin Iskandar調整相は106兆4800億ルピアとしている。Katadataが引用したOJKのデータでは、2026年9月時点の残高は106兆ルピアで前年比17.02%増である。</p><h3>TWP90とは何か、現在の水準は</h3><p>90日超延滞している融資の比率である。OJKによると2026年9月は5.36%で、8月の4.73%から上昇した。</p><h3>TWP90が5%を超えた事業者はどうなるのか</h3><p>OJKによると、集中監督の対象となり、改善計画の提出を求められる。</p>",
+        "dataFigure": "5.36%",
+        "dataLabel": "2026年9月のオンライン融資のTWP90（OJK集中監督の基準5%を超過）",
+        "dataSource": "OJK、Katadata経由（2026年12月2日）",
+        "chart": {
+          "bars": [
+            {
+              "label": "OJK基準",
+              "value": 5.0,
+              "display": "5%"
+            },
+            {
+              "label": "2026年8月",
+              "value": 4.73,
+              "display": "4.73%"
+            },
+            {
+              "label": "2026年9月",
+              "value": 5.36,
+              "display": "5.36%"
+            }
+          ]
+        },
+        "seoTitle": "インドネシアのオンライン融資債務106兆ルピア",
+        "seoDescription": "インドネシア調整相がオンライン融資債務106兆ルピアを問題視しUMKM向け融資策を提唱。OJKの延滞率は5.36%。P2P事業者と銀行への影響。",
+        "audience": [
+          "P2P事業者経営陣",
+          "リスク責任者",
+          "銀行CFO",
+          "信用スコアリング企業"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/menko-pm-utang-pinjol-rp106-triliun-twp90-5-36-persen-pembiayaan-umkm-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/menko-pm-utang-pinjol-rp106-triliun-twp90-5-36-persen-pembiayaan-umkm.png"
+    },
+    {
+      "slug": "mma-pasar-iklan-digital-indonesia-us4-51-miliar-2031-retail-media-kreator",
+      "title": "MMA: Pasar Iklan Digital Indonesia Diproyeksikan US$4,51 Miliar pada 2031, Retail Media Tumbuh 17,8%",
+      "category": "Marketing Technology",
+      "articleType": "analisis",
+      "dek": "Laporan Modern Marketing Reckoner 2026-2027 dari MMA Indonesia memproyeksikan pasar iklan digital naik dari US$3,41 miliar pada 2026 menjadi US$4,51 miliar pada 2031. Pertumbuhan tahunan yang tersirat dari angka itu moderat, sehingga persaingan anggaran bergeser ke retail media, kreator, dan AI.",
+      "summaryHtml": "<ul><li>Marketing + Media Alliance Indonesia (MMA Indonesia) meluncurkan laporan Modern Marketing Reckoner 2026-2027 pada Kamis, 3 Desember 2026, di Jakarta (Liputan6, MMA Global).</li><li>Pasar iklan digital Indonesia diproyeksikan tumbuh dari US$3,41 miliar (Rp62,84 triliun) pada 2026 menjadi US$4,51 miliar (Rp83,12 triliun) pada 2031, dengan kurs Rp18.430 per dolar AS, menurut Country Head MMA Indonesia Shanti Tolani (Liputan6).</li><li>Indonesia memiliki lebih dari 12 juta kreator konten yang memproduksi hingga 1 juta konten per bulan. Belanja retail media naik 17,8% secara tahunan, dan pengiklan menggeser 7 poin persentase belanja dari kanal analog ke digital pada 2023-2025 (MMA Global, Liputan6).</li><li>Menurut Tolani, 70% masyarakat Indonesia memercayai merek yang direkomendasikan profesional, dan 88% iklan video di Indonesia tergolong viewable (Liputan6).</li><li>Di tingkat regional, 57% pasar tergolong pengadopsi AI tingkat lanjut dan 80% organisasi mengintegrasikan AI dalam rencana pemasaran setidaknya pada tingkat moderat. Laporan juga menyebut rencana platform pembiayaan berbasis kekayaan intelektual senilai Rp10 triliun untuk sektor kreatif (MMA Global).</li></ul>",
+      "analysisHtml": "<h3>Pertumbuhan moderat, bukan ledakan</h3><p>Kenaikan dari US$3,41 miliar ke US$4,51 miliar dalam lima tahun berarti tambahan sekitar sepertiga, atau rata-rata kira-kira 6% per tahun jika dihitung majemuk. Angka ini lebih tenang dibanding narasi pertumbuhan digital yang biasa terdengar. Implikasinya bagi pemasar: kue iklan digital memang membesar, tetapi tidak cukup cepat untuk menampung semua platform baru. Setiap kanal yang tumbuh di atas rata-rata, seperti retail media dengan 17,8%, kemungkinan besar mengambil porsi dari kanal lain.</p><h3>Angka pasar berbeda tergantung sumber</h3><p>Perlu dicatat, estimasi MMA tidak sama dengan data lain. Marketing.co.id, mengutip Statista melalui laporan Digital 2027 DataReportal, menyebut belanja iklan digital Indonesia 2026 sekitar US$3,97 miliar. Selisih ini wajar karena perbedaan metodologi dan cakupan, tetapi CMO perlu konsisten memakai satu acuan ketika menyusun target pangsa atau membandingkan efisiensi belanja antartahun.</p><h3>Kreator dan retail media menjadi medan utama</h3><p>Lebih dari 12 juta kreator dan hingga 1 juta konten per bulan berarti pasokan inventori konten sangat besar, sehingga tantangannya bergeser dari menemukan kreator menjadi mengukur hasil dan menjaga keamanan merek. Retail media menarik karena dekat dengan transaksi dan memakai data pembeli dari platform belanja. Kombinasi keduanya menguntungkan platform yang memiliki data transaksi, dan menekan agensi serta penerbit yang hanya menjual jangkauan.</p><h3>Yang belum dijawab laporan</h3><p>Data AI dalam laporan bersifat regional, bukan khusus Indonesia, sehingga belum jelas seberapa jauh pemasar lokal benar-benar memakai AI di luar pembuatan konten. Rencana platform pembiayaan berbasis kekayaan intelektual Rp10 triliun juga belum disertai rincian pengelola, syarat, dan jadwal. Perlu dicermati apakah skema ini akan terbuka bagi kreator dan studio skala kecil yang menjadi tulang punggung ekosistem konten.</p>",
+      "actionHtml": "<h3>Untuk CMO dan Kepala Pemasaran Digital</h3><ol><li>Tetapkan satu sumber acuan ukuran pasar dan gunakan secara konsisten dalam perencanaan anggaran 2027.</li><li>Uji alokasi retail media dengan metrik penjualan tambahan, bukan hanya impresi atau klik.</li><li>Susun kerangka pengukuran kampanye kreator yang seragam, termasuk kesesuaian merek dan kontribusi penjualan.</li></ol><h3>Untuk Growth Lead dan Tim Data</h3><ol><li>Petakan di mana AI sudah dipakai dalam rantai pemasaran, dari riset hingga optimasi media, dan ukur dampaknya.</li><li>Pastikan data pelanggan yang dipakai untuk penargetan dan kerja sama retail media sesuai aturan pelindungan data pribadi.</li></ol><h3>Untuk Agensi dan Penyedia Adtech</h3><ol><li>Kembangkan layanan pengukuran lintas kanal yang dapat menunjukkan kontribusi kreator dan retail media terhadap penjualan.</li></ol>",
+      "faqHtml": "<h3>Berapa nilai pasar iklan digital Indonesia?</h3><p>MMA Indonesia memproyeksikan US$3,41 miliar (Rp62,84 triliun) pada 2026 dan US$4,51 miliar (Rp83,12 triliun) pada 2031. Sumber lain, Statista melalui DataReportal, memperkirakan sekitar US$3,97 miliar untuk 2026.</p><h3>Apa itu retail media?</h3><p>Iklan yang ditayangkan di platform milik peritel atau marketplace dengan memanfaatkan data pembeli. Menurut MMA, belanja retail media di Indonesia naik 17,8% secara tahunan.</p><h3>Berapa jumlah kreator konten di Indonesia?</h3><p>Menurut laporan MMA Indonesia, lebih dari 12 juta kreator, yang memproduksi hingga 1 juta konten per bulan.</p>",
+      "dataFigure": "US$4,51 M",
+      "dataLabel": "proyeksi pasar iklan digital Indonesia pada 2031",
+      "dataSource": "MMA Indonesia, Modern Marketing Reckoner 2026-2027, 3 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "2026",
+            "value": 3.41,
+            "display": "US$3,41 M"
+          },
+          {
+            "label": "2031",
+            "value": 4.51,
+            "display": "US$4,51 M"
+          }
+        ]
+      },
+      "audience": [
+        "CMO",
+        "Kepala Pemasaran Digital",
+        "Growth Lead",
+        "Agensi dan Adtech"
+      ],
+      "tags": [
+        "MMA Indonesia",
+        "Iklan digital",
+        "Retail media",
+        "Kreator konten",
+        "AI pemasaran"
+      ],
+      "sources": [
+        {
+          "name": "Liputan6.com",
+          "title": "MMA Prediksi Pasar Iklan Digital Indonesia Dapat Tembus Rp 83,12 Triliun",
+          "url": "https://www.liputan6.com/bisnis/read/8347986/mma-prediksi-pasar-iklan-digital-indonesia-dapat-tembus-rp-8312-triliun",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "MMA Global",
+          "title": "Marketing Reckoner 2026-2027 Industry Report Release",
+          "url": "https://mmaglobal.com/node/61325",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Marketing.co.id",
+          "title": "Iklan Digital Indonesia 2026 Naik 16,9%, tetapi Konsumen Makin Selektif",
+          "url": "https://marketing.co.id/iklan-digital-indonesia-2026-ad-blocker/",
+          "date": "2026-11-17"
+        }
+      ],
+      "seoTitle": "Pasar Iklan Digital Indonesia US$4,51 Miliar 2031: MMA",
+      "seoDescription": "MMA Indonesia proyeksikan pasar iklan digital US$3,41 miliar (2026) ke US$4,51 miliar (2031); retail media naik 17,8%. Apa artinya bagi CMO.",
+      "publishAt": "2026-12-04T07:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "MMA: Indonesia's Digital Ad Market Projected at US$4.51 Billion by 2031, Retail Media Up 17.8%",
+        "dek": "MMA Indonesia's Modern Marketing Reckoner 2026-2027 projects the digital advertising market rising from US$3.41 billion in 2026 to US$4.51 billion in 2031. The implied annual growth is moderate, so the competition for budgets is shifting to retail media, creators and AI.",
+        "summaryHtml": "<ul><li>Marketing + Media Alliance Indonesia (MMA Indonesia) launched its Modern Marketing Reckoner 2026-2027 report on Thursday, 3 December 2026, in Jakarta (Liputan6, MMA Global).</li><li>Indonesia's digital ad market is projected to grow from US$3.41 billion (Rp62.84 trillion) in 2026 to US$4.51 billion (Rp83.12 trillion) in 2031, at Rp18,430 per US dollar, according to MMA Indonesia Country Head Shanti Tolani (Liputan6).</li><li>Indonesia has more than 12 million content creators producing up to 1 million pieces of content a month. Retail media spending rose 17.8% year on year, and advertisers shifted 7 percentage points of spend from analogue to digital channels in 2023-2025 (MMA Global, Liputan6).</li><li>According to Tolani, 70% of Indonesians trust brands recommended by professionals, and 88% of video ads in Indonesia are viewable (Liputan6).</li><li>Regionally, 57% of the market are advanced AI adopters and 80% of organisations integrate AI into marketing plans at a moderate level or higher. The report also mentions a planned Rp10 trillion intellectual-property-based financing platform for the creative sector (MMA Global).</li></ul>",
+        "analysisHtml": "<h3>Moderate growth, not a boom</h3><p>Rising from US$3.41 billion to US$4.51 billion over five years means an increase of about a third, or roughly 6% a year compounded. That is calmer than the usual digital growth narrative. The implication for marketers: the digital ad pie is growing, but not fast enough to accommodate every new platform. Any channel growing above average, such as retail media at 17.8%, is likely taking share from others.</p><h3>Market figures differ by source</h3><p>MMA's estimate does not match other data. Marketing.co.id, citing Statista via DataReportal's Digital 2027 report, puts Indonesia's 2026 digital ad spend at about US$3.97 billion. The gap is normal given different methods and scope, but CMOs should consistently use one reference when setting share targets or comparing spending efficiency year to year.</p><h3>Creators and retail media are the main battleground</h3><p>More than 12 million creators and up to 1 million pieces of content a month mean a huge supply of content inventory, so the challenge shifts from finding creators to measuring results and protecting brand safety. Retail media is attractive because it sits close to the transaction and uses shopper data from commerce platforms. The combination favours platforms that own transaction data and squeezes agencies and publishers that only sell reach.</p><h3>What the report does not answer</h3><p>The AI data in the report is regional, not Indonesia-specific, so it is unclear how far local marketers actually use AI beyond content creation. The planned Rp10 trillion IP-based financing platform also comes without details on its manager, terms and timeline. It is worth watching whether the scheme will be open to the small creators and studios that form the backbone of the content ecosystem.</p>",
+        "actionHtml": "<h3>For CMOs and Heads of Digital Marketing</h3><ol><li>Choose one market-size reference and use it consistently in 2027 budget planning.</li><li>Test retail media allocations against incremental sales, not just impressions or clicks.</li><li>Build a uniform measurement framework for creator campaigns, including brand fit and sales contribution.</li></ol><h3>For Growth Leads and Data Teams</h3><ol><li>Map where AI is already used across the marketing chain, from research to media optimisation, and measure its impact.</li><li>Make sure customer data used for targeting and retail media partnerships complies with personal data protection rules.</li></ol><h3>For Agencies and Adtech Providers</h3><ol><li>Develop cross-channel measurement services that show how creators and retail media contribute to sales.</li></ol>",
+        "faqHtml": "<h3>How big is Indonesia's digital ad market?</h3><p>MMA Indonesia projects US$3.41 billion (Rp62.84 trillion) in 2026 and US$4.51 billion (Rp83.12 trillion) in 2031. Another source, Statista via DataReportal, estimates about US$3.97 billion for 2026.</p><h3>What is retail media?</h3><p>Advertising shown on platforms owned by retailers or marketplaces, using shopper data. According to MMA, retail media spending in Indonesia rose 17.8% year on year.</p><h3>How many content creators are there in Indonesia?</h3><p>According to MMA Indonesia's report, more than 12 million, producing up to 1 million pieces of content a month.</p>",
+        "dataFigure": "US$4.51B",
+        "dataLabel": "projected size of Indonesia's digital ad market in 2031",
+        "dataSource": "MMA Indonesia, Modern Marketing Reckoner 2026-2027, 3 December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "2026",
+              "value": 3.41,
+              "display": "US$3.41B"
+            },
+            {
+              "label": "2031",
+              "value": 4.51,
+              "display": "US$4.51B"
+            }
+          ]
+        },
+        "seoTitle": "Indonesia Digital Ad Market to Hit US$4.51B by 2031: MMA",
+        "seoDescription": "MMA Indonesia projects digital ad market rising from US$3.41B (2026) to US$4.51B (2031); retail media up 17.8%. What it means for CMOs.",
+        "audience": [
+          "CMO",
+          "Head of Digital Marketing",
+          "Growth Lead",
+          "Agencies and Adtech"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/mma-pasar-iklan-digital-indonesia-us4-51-miliar-2031-retail-media-kreator-en.png"
+      },
+      "ja": {
+        "title": "インドネシアのデジタル広告市場、2031年に45億1000万ドルへ　リテールメディア17.8%増＝MMA",
+        "dek": "MMA Indonesiaの報告書「Modern Marketing Reckoner 2026-2027」は、デジタル広告市場が2026年の34億1000万ドルから2031年に45億1000万ドルへ拡大すると予測した。年率に換算した伸びは緩やかで、予算の奪い合いはリテールメディア、クリエイター、AIへと移っている。",
+        "summaryHtml": "<ul><li>Marketing + Media Alliance Indonesia（MMA Indonesia）は2026年12月3日（木）、ジャカルタで報告書「Modern Marketing Reckoner 2026-2027」を発表した（Liputan6、MMA Global）。</li><li>MMA IndonesiaのShanti Tolaniカントリーヘッドによると、インドネシアのデジタル広告市場は2026年の34億1000万ドル（Rp62兆8400億）から2031年に45億1000万ドル（Rp83兆1200億）へ拡大する見通しだ。換算レートは1ドル＝1万8430ルピア（Liputan6）。</li><li>インドネシアには1200万人超のコンテンツクリエイターがおり、月最大100万本のコンテンツを制作している。リテールメディアへの支出は前年比17.8%増え、広告主は2023〜25年にアナログからデジタルへ支出を7ポイント移した（MMA Global、Liputan6）。</li><li>Tolani氏によると、インドネシア人の70%は専門家が推奨するブランドを信頼し、同国の動画広告の88%がビューアブル（視認可能）である（Liputan6）。</li><li>地域全体では市場の57%がAIの先進的導入者で、80%の組織が中程度以上にAIをマーケティング計画に組み込んでいる。報告書はまた、クリエイティブ分野向けに知的財産を担保とする10兆ルピア規模の融資プラットフォームの計画にも触れた（MMA Global）。</li></ul>",
+        "analysisHtml": "<h3>急拡大ではなく緩やかな成長</h3><p>5年間で34億1000万ドルから45億1000万ドルへの拡大は約3分の1増で、複利換算で年率およそ6%となる。よく語られるデジタル成長の物語より落ち着いた数字だ。マーケターにとっての含意は、デジタル広告のパイは拡大するものの、新しいプラットフォームをすべて受け入れるほど速くはないということである。17.8%増のリテールメディアのように平均を上回って伸びるチャネルは、他のチャネルからシェアを奪っている可能性が高い。</p><h3>市場規模は出典によって異なる</h3><p>MMAの推計は他のデータと一致しない点に注意が必要だ。Marketing.co.idはDataReportalの「Digital 2027」経由でStatistaのデータを引用し、2026年のインドネシアのデジタル広告支出を約39億7000万ドルとしている。手法や対象範囲が異なるため差が出るのは自然だが、CMOはシェア目標の設定や年度間の支出効率の比較では一つの基準を一貫して使う必要がある。</p><h3>クリエイターとリテールメディアが主戦場</h3><p>1200万人超のクリエイターと月最大100万本のコンテンツは、コンテンツ在庫の供給が極めて大きいことを意味し、課題はクリエイター探しから成果測定とブランドセーフティーの確保へ移る。リテールメディアは取引に近く、購買プラットフォームの購買者データを使える点が魅力だ。両者の組み合わせは取引データを持つプラットフォームに有利に働き、リーチだけを売る代理店やメディアを圧迫する。</p><h3>報告書が答えていない点</h3><p>報告書のAIに関するデータはインドネシア単独ではなく地域全体のもので、国内のマーケターがコンテンツ制作以外でどこまでAIを使っているかは明らかでない。10兆ルピアの知的財産担保型融資プラットフォームの計画も、運営主体、条件、時期の詳細がない。コンテンツ生態系を支える小規模クリエイターやスタジオが利用できる仕組みになるかが注目点である。</p>",
+        "actionHtml": "<h3>CMO・デジタルマーケティング責任者</h3><ol><li>市場規模の基準を一つに決め、2027年の予算計画で一貫して使う。</li><li>リテールメディアへの配分は、インプレッションやクリック数だけでなく売上の増分で検証する。</li><li>ブランド適合性と売上貢献を含む、クリエイター施策の統一的な測定枠組みを整える。</li></ol><h3>グロース責任者・データチーム</h3><ol><li>調査からメディア最適化まで、マーケティングのどこでAIを使っているかを洗い出し、効果を測定する。</li><li>ターゲティングやリテールメディア提携に使う顧客データが個人データ保護規則に沿っているか確認する。</li></ol><h3>広告代理店・アドテク企業</h3><ol><li>クリエイターとリテールメディアの売上貢献を示せるクロスチャネルの測定サービスを開発する。</li></ol>",
+        "faqHtml": "<h3>インドネシアのデジタル広告市場の規模は</h3><p>MMA Indonesiaは2026年に34億1000万ドル（Rp62兆8400億）、2031年に45億1000万ドル（Rp83兆1200億）と予測する。DataReportal経由のStatistaは2026年を約39億7000万ドルと推計している。</p><h3>リテールメディアとは</h3><p>小売企業やマーケットプレイスが自社プラットフォーム上で購買者データを活用して配信する広告である。MMAによると、インドネシアのリテールメディア支出は前年比17.8%増えた。</p><h3>インドネシアのコンテンツクリエイターは何人いるのか</h3><p>MMA Indonesiaの報告書によると1200万人超で、月最大100万本のコンテンツを制作している。</p>",
+        "dataFigure": "45.1億ドル",
+        "dataLabel": "2031年のインドネシアのデジタル広告市場規模の予測",
+        "dataSource": "MMA Indonesia「Modern Marketing Reckoner 2026-2027」（2026年12月3日）",
+        "chart": {
+          "bars": [
+            {
+              "label": "2026年",
+              "value": 3.41,
+              "display": "34.1億ドル"
+            },
+            {
+              "label": "2031年",
+              "value": 4.51,
+              "display": "45.1億ドル"
+            }
+          ]
+        },
+        "seoTitle": "インドネシアのデジタル広告、2031年45億ドル＝MMA",
+        "seoDescription": "MMA Indonesiaはデジタル広告市場が2026年の34億1000万ドルから2031年に45億1000万ドルへ拡大と予測。リテールメディアは17.8%増。CMOへの示唆。",
+        "audience": [
+          "CMO",
+          "デジタルマーケティング責任者",
+          "グロース責任者",
+          "広告代理店・アドテク"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/mma-pasar-iklan-digital-indonesia-us4-51-miliar-2031-retail-media-kreator-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/mma-pasar-iklan-digital-indonesia-us4-51-miliar-2031-retail-media-kreator.png"
+    },
+    {
+      "slug": "indosat-uipath-agentic-ai-uji-pengendalian-keuangan-icofr-85-persen",
+      "title": "Indosat dan UiPath Kembangkan Agentic AI untuk Uji Kontrol Keuangan, Waktu per Kontrol Ditargetkan Turun 85%",
+      "category": "AI & Automation",
+      "articleType": "analisis",
+      "dek": "Indosat Ooredoo Hutchison (IOH) dan UiPath mengembangkan sistem agentic AI untuk menguji pengendalian internal atas pelaporan keuangan (ICoFR), dengan target waktu uji per kontrol turun dari rata-rata 107 menit menjadi sekitar 16 menit. Kasus ini menunjukkan bahwa agen AI mulai masuk ke fungsi audit dan kepatuhan, bukan hanya layanan pelanggan.",
+      "summaryHtml": "<ul><li>Indosat Ooredoo Hutchison (IOH) bersama UiPath mengembangkan sistem otomasi berbasis agentic AI untuk pengujian Internal Control over Financial Reporting (ICoFR) (Selular.ID, IndoTelko).</li><li>Waktu pengujian per kontrol ditargetkan turun dari rata-rata 107 menit menjadi sekitar 16 menit, atau hingga 85%, dengan potensi penghematan hampir 7.000 jam kerja per tahun (Selular.ID, IndoTelko).</li><li>Tim Business Assurance and Risk Management (BARM) IOH mengelola hampir 550 kontrol keuangan dan operasional secara manual. Bukti uji berasal dari laporan SAP dan Oracle, tangkapan layar, catatan persetujuan, log aktivitas, dan pemeriksaan perhitungan dari platform yang terpisah (Selular.ID, IndoTelko).</li><li>Agen AI membaca bukti tidak terstruktur, menjalankan logika uji, mengidentifikasi temuan, merekomendasikan perbaikan, dan menyiapkan kertas kerja audit. Keputusan penting dan pengecualian dialihkan ke peninjau BARM melalui UiPath Action Center. Pengujian penuh yang kini umumnya dilakukan per enam bulan atau tahunan ditargetkan bisa menjadi bulanan atau sewaktu-waktu (IndoTelko).</li><li>Inisiatif ini meraih Silver Award pada UiPath AI Breakthrough Awards 2026. Karl Crowther, Area Vice President Middle East &amp; Africa and South Asia UiPath, menekankan pengujian tetap berjalan \"dengan manusia tetap menjadi bagian utama dalam proses\" (IndoTelko).</li></ul>",
+      "analysisHtml": "<h3>Target, bukan hasil akhir</h3><p>Kedua sumber tidak sepenuhnya seragam soal status proyek. Judul Selular.ID menyebut waktu uji sudah terpangkas, sementara IndoTelko menulisnya sebagai potensi dan menyebut perluasan ke fungsi assurance lain bergantung pada keberhasilan implementasi dan validasi. Pembaca sebaiknya memperlakukan angka 85% dan 7.000 jam sebagai target proyek, bukan hasil yang sudah diaudit. Tidak ada sumber yang menyebut nilai investasi, jadwal produksi penuh, atau berapa dari sekitar 550 kontrol yang sudah ditangani agen AI.</p><h3>Mengapa ICoFR menjadi sasaran yang masuk akal</h3><p>Pengujian kontrol keuangan adalah pekerjaan yang berulang, berbasis bukti, dan memiliki aturan yang relatif jelas: ambil laporan dari ERP, cocokkan dengan bukti persetujuan, periksa perhitungan, lalu dokumentasikan. Masalahnya, bukti tersebar di SAP, Oracle, dan berbagai dokumen tidak terstruktur. Di sinilah agen AI berbeda dari RPA generasi lama: ia diklaim mampu membaca tangkapan layar dan dokumen, bukan hanya memindahkan data antarsistem. Jika 107 menit per kontrol dikalikan hampir 550 kontrol, terlihat mengapa pengujian penuh selama ini hanya realistis dilakukan per semester atau tahunan.</p><h3>Pergeseran dari audit berkala ke pengawasan berkelanjutan</h3><p>Nilai terbesar kemungkinan bukan penghematan jam kerja, melainkan frekuensi. Kontrol yang diuji bulanan memungkinkan kelemahan ditemukan sebelum menjadi temuan auditor eksternal atau salah saji laporan. Bagi emiten dan perusahaan teregulasi, ini relevan karena kualitas pengendalian internal pada akhirnya diuji oleh auditor dan regulator. Namun, model human-in-the-loop yang ditekankan UiPath juga berarti tim BARM tidak hilang, melainkan berubah peran menjadi peninjau pengecualian.</p><h3>Yang perlu dicermati</h3><p>Ada tiga pertanyaan yang belum dijawab sumber. Pertama, bagaimana auditor eksternal menilai kertas kerja yang disusun agen AI dan apakah mereka menerima bukti tersebut tanpa pengujian ulang. Kedua, bagaimana jejak keputusan agen didokumentasikan agar dapat diaudit. Ketiga, siapa yang bertanggung jawab jika agen salah menyimpulkan suatu kontrol efektif. Perusahaan lain yang ingin meniru pendekatan ini perlu menjawab pertanyaan tersebut sejak desain, bukan setelah sistem berjalan.</p>",
+      "actionHtml": "<h3>Untuk CFO dan Kepala Audit Internal</h3><ol><li>Petakan kontrol ICoFR yang paling banyak memakan waktu dan buktinya berasal dari ERP; kontrol seperti ini paling cocok untuk uji coba otomasi.</li><li>Libatkan auditor eksternal sejak awal untuk menyepakati standar bukti dan dokumentasi kertas kerja yang dihasilkan AI.</li><li>Tetapkan aturan eskalasi: kontrol berisiko tinggi dan setiap pengecualian wajib ditinjau manusia.</li></ol><h3>Untuk CIO dan CTO</h3><ol><li>Pastikan akses agen AI ke SAP, Oracle, dan repositori dokumen memakai akun khusus dengan hak baca terbatas dan log lengkap.</li><li>Ukur hasil uji coba dengan metrik yang dapat diverifikasi, misalnya waktu per kontrol sebelum dan sesudah, serta tingkat kesalahan.</li></ol><h3>Untuk Vendor Otomasi dan Konsultan</h3><ol><li>Siapkan kerangka tata kelola dan jejak audit sebagai bagian produk, karena pembeli di fungsi keuangan akan menanyakannya lebih dulu daripada fitur.</li></ol>",
+      "faqHtml": "<h3>Apa itu ICoFR?</h3><p>Internal Control over Financial Reporting adalah rangkaian pengendalian internal yang memastikan laporan keuangan perusahaan andal. Pengendalian ini diuji secara berkala oleh tim internal dan auditor.</p><h3>Apa yang dilakukan agentic AI dalam proyek Indosat dan UiPath?</h3><p>Menurut IndoTelko, agen AI membaca bukti tidak terstruktur, menjalankan logika uji, mengidentifikasi temuan, merekomendasikan perbaikan, dan menyiapkan kertas kerja audit, dengan keputusan penting tetap ditinjau tim BARM.</p><h3>Berapa penghematan waktunya?</h3><p>Targetnya dari rata-rata 107 menit menjadi sekitar 16 menit per kontrol, atau hingga 85%, dengan potensi hampir 7.000 jam kerja per tahun.</p>",
+      "dataFigure": "85%",
+      "dataLabel": "target pemangkasan waktu uji per kontrol ICoFR di Indosat dengan agentic AI",
+      "dataSource": "Selular.ID dan IndoTelko, 27 dan 30 November 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Manual",
+            "value": 107,
+            "display": "107 mnt"
+          },
+          {
+            "label": "Agentic AI",
+            "value": 16,
+            "display": "16 mnt"
+          }
+        ]
+      },
+      "audience": [
+        "CFO",
+        "Kepala Audit Internal",
+        "CIO",
+        "Vendor Otomasi"
+      ],
+      "tags": [
+        "Enterprise Adoption",
+        "Indosat Ooredoo Hutchison",
+        "UiPath",
+        "Agentic AI",
+        "ICoFR",
+        "Audit internal"
+      ],
+      "sources": [
+        {
+          "name": "Selular.ID",
+          "title": "Indosat dan UiPath Pangkas Waktu Uji Pengendalian Keuangan Hingga 85 Persen",
+          "url": "https://selular.id/2026/11/indosat-dan-uipath-pangkas-waktu-uji-pengendalian-keuangan-hingga-85-persen/",
+          "date": "2026-11-27"
+        },
+        {
+          "name": "IndoTelko",
+          "title": "IOH dan UiPath otomatisasi pengujian pengendalian keuangan, bisa pangkas waktu 85%",
+          "url": "https://www.indotelko.com/read/1795738159/IndoTelko.com",
+          "date": "2026-11-30"
+        }
+      ],
+      "seoTitle": "Indosat-UiPath: Agentic AI Uji Kontrol Keuangan ICoFR",
+      "seoDescription": "Indosat dan UiPath kembangkan agentic AI untuk uji ICoFR, waktu per kontrol ditargetkan turun 85%. Pelajaran bagi CFO, auditor, dan CIO.",
+      "publishAt": "2026-12-04T06:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Indosat and UiPath Develop Agentic AI for Financial Control Testing, Targeting 85% Less Time per Control",
+        "dek": "Indosat Ooredoo Hutchison (IOH) and UiPath are developing an agentic AI system to test internal control over financial reporting (ICoFR), aiming to cut testing time per control from an average of 107 minutes to about 16 minutes. The case shows AI agents moving into audit and compliance functions, not only customer service.",
+        "summaryHtml": "<ul><li>Indosat Ooredoo Hutchison (IOH) and UiPath are developing an agentic AI automation system for testing Internal Control over Financial Reporting (ICoFR) (Selular.ID, IndoTelko).</li><li>Testing time per control is targeted to fall from an average of 107 minutes to about 16 minutes, or up to 85%, with potential savings of almost 7,000 working hours a year (Selular.ID, IndoTelko).</li><li>IOH's Business Assurance and Risk Management (BARM) team manages nearly 550 financial and operational controls manually. Test evidence comes from SAP and Oracle reports, screenshots, approval records, activity logs and calculation checks spread across separate platforms (Selular.ID, IndoTelko).</li><li>AI agents read unstructured evidence, run test logic, identify findings, recommend fixes and prepare audit working papers. Key decisions and exceptions are routed to BARM reviewers through UiPath Action Center. Full testing, now typically done every six months or annually, is targeted to become monthly or ad hoc (IndoTelko).</li><li>The initiative won a Silver Award at the UiPath AI Breakthrough Awards 2026. Karl Crowther, Area Vice President Middle East &amp; Africa and South Asia at UiPath, stressed that humans remain a central part of the process (IndoTelko).</li></ul>",
+        "analysisHtml": "<h3>A target, not a final result</h3><p>The two sources differ on the project's status. Selular.ID's headline says testing time has been cut, while IndoTelko presents it as potential and says wider use in other assurance functions depends on successful implementation and validation. Readers should treat the 85% and 7,000-hour figures as project targets, not audited results. No source gives the investment value, a full production timeline, or how many of the roughly 550 controls are already handled by AI agents.</p><h3>Why ICoFR is a sensible target</h3><p>Financial control testing is repetitive, evidence-based and relatively rule-bound: pull reports from the ERP, match them with approval evidence, check calculations, then document. The problem is that evidence is scattered across SAP, Oracle and unstructured documents. This is where AI agents differ from older RPA: they are claimed to read screenshots and documents, not just move data between systems. Multiply 107 minutes per control by almost 550 controls and it is clear why full testing has only been realistic every half-year or year.</p><h3>From periodic audit to continuous assurance</h3><p>The biggest value is likely frequency rather than hours saved. Controls tested monthly let weaknesses surface before they become external audit findings or misstatements. For listed and regulated companies this matters because internal control quality is ultimately tested by auditors and regulators. But the human-in-the-loop model UiPath emphasises also means the BARM team does not disappear; its role shifts to reviewing exceptions.</p><h3>What to watch</h3><p>Three questions remain unanswered by the sources. First, how external auditors will assess working papers prepared by AI agents and whether they will accept that evidence without re-testing. Second, how the agent's decision trail is documented so it can be audited. Third, who is accountable if an agent wrongly concludes a control is effective. Companies wanting to copy this approach need to answer these questions at the design stage, not after the system is live.</p>",
+        "actionHtml": "<h3>For CFOs and Heads of Internal Audit</h3><ol><li>Map the ICoFR controls that take the most time and whose evidence comes from the ERP; these suit an automation pilot best.</li><li>Involve external auditors early to agree on evidence standards and documentation for AI-prepared working papers.</li><li>Set escalation rules: high-risk controls and every exception must be reviewed by a person.</li></ol><h3>For CIOs and CTOs</h3><ol><li>Give AI agents access to SAP, Oracle and document repositories through dedicated accounts with limited read rights and full logging.</li><li>Measure pilots with verifiable metrics, such as time per control before and after, and error rates.</li></ol><h3>For Automation Vendors and Consultants</h3><ol><li>Build governance frameworks and audit trails into the product, because buyers in finance will ask about them before features.</li></ol>",
+        "faqHtml": "<h3>What is ICoFR?</h3><p>Internal Control over Financial Reporting is the set of internal controls that make a company's financial statements reliable. It is tested periodically by internal teams and auditors.</p><h3>What does agentic AI do in the Indosat and UiPath project?</h3><p>According to IndoTelko, AI agents read unstructured evidence, run test logic, identify findings, recommend fixes and prepare audit working papers, while key decisions are still reviewed by the BARM team.</p><h3>How much time is saved?</h3><p>The target is from an average of 107 minutes to about 16 minutes per control, or up to 85%, with potential savings of almost 7,000 working hours a year.</p>",
+        "dataFigure": "85%",
+        "dataLabel": "targeted cut in testing time per ICoFR control at Indosat using agentic AI",
+        "dataSource": "Selular.ID and IndoTelko, 27 and 30 November 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "Manual",
+              "value": 107,
+              "display": "107 min"
+            },
+            {
+              "label": "Agentic AI",
+              "value": 16,
+              "display": "16 min"
+            }
+          ]
+        },
+        "seoTitle": "Indosat and UiPath Use Agentic AI for ICoFR Control Testing",
+        "seoDescription": "Indosat and UiPath develop agentic AI for ICoFR testing, targeting 85% less time per control. Lessons for CFOs, auditors and CIOs in Indonesia.",
+        "audience": [
+          "CFO",
+          "Head of Internal Audit",
+          "CIO",
+          "Automation Vendors"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/indosat-uipath-agentic-ai-uji-pengendalian-keuangan-icofr-85-persen-en.png"
+      },
+      "ja": {
+        "title": "Indosat、UiPathと財務統制テストにエージェント型AI　1統制当たり時間85%削減目指す",
+        "dek": "インドネシア通信大手Indosat Ooredoo Hutchison（IOH）とUiPathは、財務報告に係る内部統制（ICoFR）のテストを担うエージェント型AIシステムを開発している。1統制当たりのテスト時間を平均107分から約16分に短縮する目標だ。AIエージェントが顧客対応だけでなく、監査・コンプライアンス業務にも入り始めたことを示す事例である。",
+        "summaryHtml": "<ul><li>Indosat Ooredoo Hutchison（IOH）はUiPathと共同で、財務報告に係る内部統制（ICoFR）のテストを自動化するエージェント型AIシステムを開発している（Selular.ID、IndoTelko）。</li><li>1統制当たりのテスト時間を平均107分から約16分へ、最大85%短縮することを目指し、年間7000時間近い労働時間の削減余地があるとされる（Selular.ID、IndoTelko）。</li><li>IOHのビジネス・アシュアランス・リスク管理（BARM）チームは約550の財務・業務統制を手作業で管理している。テストの証跡はSAPやOracleのレポート、画面キャプチャー、承認記録、操作ログ、計算検証など別々のプラットフォームに散在する（Selular.ID、IndoTelko）。</li><li>AIエージェントは非構造化の証跡を読み取り、テストロジックを実行し、指摘事項の特定、改善策の提案、監査調書の作成までを担う。重要な判断や例外はUiPath Action Centerを通じてBARMの担当者に回される。現在は半年ごとまたは年1回が一般的な全面テストを、月次や随時に移行させる狙いだ（IndoTelko）。</li><li>同取り組みは「UiPath AI Breakthrough Awards 2026」でシルバー賞を受賞した。UiPathのKarl Crowther地域副社長（中東・アフリカ・南アジア担当）は、人間が引き続きプロセスの中心にあると強調した（IndoTelko）。</li></ul>",
+        "analysisHtml": "<h3>成果ではなく目標</h3><p>プロジェクトの進捗について2つの情報源の書き方は一致していない。Selular.IDは見出しでテスト時間を短縮したと伝える一方、IndoTelkoは可能性として記し、他の保証業務への拡大は導入と検証の成否次第だとしている。85%と7000時間という数字は監査済みの実績ではなく、プロジェクトの目標と受け止めるべきだ。投資額、本格稼働の時期、約550の統制のうちいくつをすでにAIエージェントが扱っているかを示した情報源はない。</p><h3>ICoFRが対象に選ばれる理由</h3><p>財務統制のテストは反復的で証跡に基づき、ルールも比較的明確だ。ERPからレポートを取り出し、承認の証跡と照合し、計算を検証して文書化する。問題は証跡がSAP、Oracle、非構造化文書に分散していることである。ここで、AIエージェントは従来型のRPAと異なり、システム間でデータを移すだけでなく画面キャプチャーや文書も読み取れるとされる。1統制107分に約550統制を掛け合わせれば、全面テストがこれまで半年か1年に1度しか現実的でなかった理由がわかる。</p><h3>定期監査から継続的な保証へ</h3><p>最大の価値は労働時間の削減よりも頻度にあるとみられる。統制を毎月テストできれば、外部監査の指摘や虚偽表示になる前に不備を見つけられる。上場企業や規制対象企業にとっては、内部統制の質は最終的に監査人と規制当局によって試されるため重要である。ただし、UiPathが強調する人間参加型のモデルでは、BARMチームが不要になるわけではなく、例外を審査する役割へと変わる。</p><h3>注目点</h3><p>情報源が答えていない疑問が3つある。第1に、AIエージェントが作成した監査調書を外部監査人がどう評価し、再テストなしで証跡として受け入れるか。第2に、エージェントの判断過程を監査可能な形でどう記録するか。第3に、エージェントが統制を有効と誤って結論づけた場合に誰が責任を負うか。同様の手法を導入したい企業は、稼働後ではなく設計段階でこれらに答える必要がある。</p>",
+        "actionHtml": "<h3>CFO・内部監査責任者</h3><ol><li>最も時間がかかり、証跡がERPから得られるICoFR統制を洗い出す。こうした統制が自動化の試行に最も適している。</li><li>AIが作成する監査調書の証跡基準と文書化について、早い段階で外部監査人と合意する。</li><li>高リスクの統制とすべての例外は人が審査するというエスカレーションルールを定める。</li></ol><h3>CIO・CTO</h3><ol><li>AIエージェントによるSAP、Oracle、文書リポジトリへのアクセスは、読み取り権限を限定し全ログを残す専用アカウントで行う。</li><li>試行の成果は、導入前後の1統制当たり時間やエラー率など検証可能な指標で測る。</li></ol><h3>自動化ベンダー・コンサルタント</h3><ol><li>財務部門の買い手は機能より先にガバナンスと監査証跡を問うため、それらを製品の一部として用意する。</li></ol>",
+        "faqHtml": "<h3>ICoFRとは何か</h3><p>財務報告に係る内部統制（Internal Control over Financial Reporting）のことで、企業の財務諸表の信頼性を確保するための一連の統制である。社内チームと監査人が定期的にテストする。</p><h3>IndosatとUiPathのプロジェクトでエージェント型AIは何をするのか</h3><p>IndoTelkoによると、AIエージェントは非構造化の証跡を読み取り、テストロジックの実行、指摘事項の特定、改善策の提案、監査調書の作成を行う。重要な判断は引き続きBARMチームが審査する。</p><h3>どれだけ時間を削減できるのか</h3><p>1統制当たり平均107分から約16分へ、最大85%の短縮が目標で、年間7000時間近い削減余地があるとされる。</p>",
+        "dataFigure": "85%",
+        "dataLabel": "エージェント型AIによるIndosatのICoFR統制1件当たりテスト時間の削減目標",
+        "dataSource": "Selular.ID、IndoTelko（2026年11月27日・30日）",
+        "chart": {
+          "bars": [
+            {
+              "label": "手作業",
+              "value": 107,
+              "display": "107分"
+            },
+            {
+              "label": "エージェントAI",
+              "value": 16,
+              "display": "16分"
+            }
+          ]
+        },
+        "seoTitle": "Indosat・UiPath、AIで財務統制テスト85%短縮へ",
+        "seoDescription": "IndosatとUiPathがICoFRテストにエージェント型AIを導入し、1統制当たりの時間を85%短縮する目標。CFO・監査・CIOへの示唆。",
+        "audience": [
+          "CFO",
+          "内部監査責任者",
+          "CIO",
+          "自動化ベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/indosat-uipath-agentic-ai-uji-pengendalian-keuangan-icofr-85-persen-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/indosat-uipath-agentic-ai-uji-pengendalian-keuangan-icofr-85-persen.png"
+    },
     {
       "slug": "pph-22-marketplace-rp254-miliar-oktober-pmk-37-2025-panduan-penjual",
       "title": "PPh 22 Marketplace Rp254,66 Miliar dalam Sebulan: Cara Kerja PMK 37/2025 bagi Penjual Online",

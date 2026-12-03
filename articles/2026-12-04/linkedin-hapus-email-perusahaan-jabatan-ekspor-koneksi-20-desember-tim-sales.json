@@ -1,0 +1,86 @@
+{
+  "slug": "linkedin-hapus-email-perusahaan-jabatan-ekspor-koneksi-20-desember-tim-sales",
+  "title": "LinkedIn Hapus Email, Perusahaan, dan Jabatan dari Ekspor Koneksi per 20 Desember: Dampak bagi Tim Sales B2B",
+  "category": "Sales & CRM",
+  "articleType": "berita",
+  "dek": "Mulai 20 Desember 2026, file ekspor koneksi LinkedIn tidak lagi memuat alamat email, perusahaan saat ini, dan jabatan. Tim penjualan B2B dan rekruter yang selama ini mengimpor file tersebut ke CRM perlu menyesuaikan proses sebelum tenggat.",
+  "summaryHtml": "<ul><li>Mulai 20 Desember 2026, file Connections.csv yang diunduh dari LinkedIn tidak lagi memuat alamat email, perusahaan saat ini, dan jabatan kontak. Nama, URL profil, dan tanggal terhubung tetap tersedia (TechRadar, GeekBlog).</li><li>Hingga 20 Desember, pengaturan privasi masing-masing kontak tetap menentukan apakah email mereka muncul dalam ekspor. Sejak November 2018, email memang tidak ditampilkan secara bawaan (TechRadar, GeekBlog).</li><li>LinkedIn menyebut perubahan ini memperkuat perlindungan privasi anggota yang datanya muncul dalam unduhan milik orang lain. Menurut GeekBlog, perubahan diumumkan lewat pemberitahuan di halaman bantuan unduh data tanpa siaran pers, sedangkan TechRadar menyebutnya sebagai unggahan blog LinkedIn (TechRadar, GeekBlog).</li><li>Kelompok yang paling terdampak adalah rekruter, tenaga penjualan, pendiri usaha, dan tim go-to-market. LinkedIn belum menyatakan apakah integrasi CRM atau layanan pengayaan data yang ada akan ikut terdampak (TechRadar).</li><li>Unduhan khusus koneksi bisa dilakukan melalui Settings &amp; Privacy, Data Privacy, lalu unduh data dan pilih koneksi; arsip besar bisa memakan waktu hingga 24 jam dan tautan unduhan aktif 72 jam (TechRadar).</li></ul>",
+  "analysisHtml": "<h3>Kolom yang paling bernilai justru yang hilang</h3><p>Bagi tim penjualan B2B, nama dan URL profil saja hampir tidak bisa langsung dipakai. Nilai file ekspor ada pada perusahaan dan jabatan, karena dua kolom itulah yang dipakai untuk segmentasi akun, penentuan pengambil keputusan, dan pencocokan dengan data di CRM. Contoh yang dikutip GeekBlog dari seorang pengguna menunjukkan pola yang umum: dari 1.086 koneksi, hanya 13 yang menampilkan email, tetapi 1.040 memiliki data perusahaan dan jabatan. Artinya, bagi banyak pengguna, kehilangan terbesar bukan email, melainkan konteks profesional kontak.</p><h3>Privasi sebagai alasan, monetisasi sebagai pertanyaan</h3><p>Alasan resmi LinkedIn adalah privasi pihak ketiga, yakni orang yang datanya ikut terunduh oleh koneksi mereka. Argumen ini sejalan dengan arah regulasi data pribadi di banyak negara, termasuk Indonesia. Namun, sejumlah komentator menduga perubahan ini juga mendorong pengguna ke produk berbayar seperti Sales Navigator. LinkedIn belum mengonfirmasi dugaan tersebut, sehingga perlu dibaca sebagai spekulasi. Yang jelas, akses massal ke data jaringan profesional semakin bergeser dari fitur gratis ke kanal yang dikendalikan platform.</p><h3>Risiko bagi proses penjualan di Indonesia</h3><p>Tidak ada data khusus Indonesia dalam sumber, tetapi praktik mengekspor koneksi LinkedIn ke spreadsheet lalu mengimpornya ke CRM lazim dipakai tim penjualan dan rekrutmen. Perusahaan yang alur prospeknya bergantung pada file ini akan kehilangan kemampuan memperbarui jabatan dan perusahaan kontak secara massal. Kemungkinan dampaknya adalah data CRM yang cepat usang dan beban kerja manual yang meningkat.</p><h3>Yang belum jelas</h3><p>LinkedIn belum menjelaskan apakah permintaan unduhan yang diajukan tepat sebelum 20 Desember masih akan memuat kolom lama, dan belum menyatakan dampak terhadap integrasi resmi. Perlu dicermati juga apakah aturan serupa akan diterapkan pada bagian lain arsip data. Karena tidak ada siaran pers, perusahaan sebaiknya memeriksa langsung halaman bantuan LinkedIn untuk pembaruan.</p>",
+  "actionHtml": "<h3>Untuk Head of Sales dan Sales Operations</h3><ol><li>Unduh arsip koneksi tim penjualan sebelum 20 Desember 2026 dan simpan di repositori yang aman dengan akses terbatas.</li><li>Petakan alur kerja yang bergantung pada ekspor LinkedIn, misalnya impor prospek ke CRM, dan siapkan pengganti.</li><li>Prioritaskan pengumpulan data kontak langsung dari pelanggan melalui formulir dan acara dengan persetujuan yang jelas.</li></ol><h3>Untuk Tim HR dan Rekrutmen</h3><ol><li>Tinjau proses pencarian kandidat yang memakai file ekspor dan pastikan data yang disimpan sesuai kebijakan pelindungan data pribadi perusahaan.</li></ol><h3>Untuk Vendor CRM dan Data Enrichment</h3><ol><li>Jelaskan kepada pelanggan apakah layanan Anda bergantung pada ekspor LinkedIn dan bagaimana kepatuhan privasinya dijaga.</li></ol>",
+  "faqHtml": "<h3>Data apa yang dihapus dari ekspor koneksi LinkedIn?</h3><p>Alamat email, perusahaan saat ini, dan jabatan. Nama, URL profil, dan tanggal terhubung tetap ada.</p><h3>Kapan perubahan ekspor koneksi LinkedIn berlaku?</h3><p>Mulai 20 Desember 2026. Sebelum tanggal itu, pengguna masih bisa mengunduh koneksi dengan kolom lama, sesuai pengaturan privasi masing-masing kontak.</p><h3>Apakah profil LinkedIn tetap bisa dilihat?</h3><p>Ya. Menurut GeekBlog, profil tetap terlihat di LinkedIn; yang berubah hanya unduhan massal.</p>",
+  "dataFigure": "20 Des",
+  "dataLabel": "tanggal email, perusahaan, dan jabatan dihapus dari ekspor koneksi LinkedIn",
+  "dataSource": "TechRadar Pro, 1 Desember 2026",
+  "audience": [
+    "Head of Sales",
+    "Sales Operations",
+    "Tim Rekrutmen",
+    "Vendor CRM"
+  ],
+  "tags": [
+    "LinkedIn",
+    "CRM",
+    "Prospek B2B",
+    "Privasi data",
+    "Sales Navigator"
+  ],
+  "sources": [
+    {
+      "name": "TechRadar Pro",
+      "title": "If you haven't downloaded your LinkedIn connections yet, do it now: on December 20 2026, your exported spreadsheet will lose three of its most useful columns forever",
+      "url": "https://techradar.com/pro/if-you-havent-downloaded-your-linkedin-connections-yet-do-it-now-on-december-20-your-exported-spreadsheet-will-lose-three-of-its-most-useful-columns-forever",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "GeekBlog",
+      "title": "LinkedIn Will Strip Emails and Job Titles From Your Connections Export on December 20. Here's How to Save Them First.",
+      "url": "https://geekblog.net/tech-news/linkedin-connections-export-change-december-20-download-data/",
+      "date": "2026-11-28"
+    }
+  ],
+  "seoTitle": "LinkedIn Hapus Email dan Jabatan dari Ekspor Koneksi",
+  "seoDescription": "Mulai 20 Desember 2026 ekspor koneksi LinkedIn tanpa email, perusahaan, dan jabatan. Langkah bagi tim sales B2B, rekruter, dan pengguna CRM.",
+  "publishAt": "2026-12-04T10:30:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "LinkedIn Drops Email, Company and Job Title From Connections Export on 20 December: Impact on B2B Sales Teams",
+    "dek": "From 20 December 2026, LinkedIn's connections export file will no longer include email addresses, current employers or job titles. B2B sales teams and recruiters that import the file into their CRM need to adjust their processes before the deadline.",
+    "summaryHtml": "<ul><li>From 20 December 2026, the Connections.csv file downloaded from LinkedIn will no longer include contacts' email addresses, current employers or job titles. Name, profile URL and connection date remain (TechRadar, GeekBlog).</li><li>Until 20 December, each contact's own privacy settings still decide whether their email appears in exports. Emails have been off by default since November 2018 (TechRadar, GeekBlog).</li><li>LinkedIn says the change strengthens privacy protection for members whose data appears in other people's downloads. According to GeekBlog, it was announced through a notice on the data download help page without a press release, while TechRadar describes it as a LinkedIn blog post (TechRadar, GeekBlog).</li><li>The groups most affected are recruiters, sales reps, founders and go-to-market teams. LinkedIn has not said whether existing CRM integrations or data enrichment services will be affected (TechRadar).</li><li>A connections-only download is available via Settings &amp; Privacy, Data Privacy, then download your data and choose connections; large archives can take up to 24 hours and download links stay active for 72 hours (TechRadar).</li></ul>",
+    "analysisHtml": "<h3>The most valuable columns are the ones going</h3><p>For B2B sales teams, names and profile URLs alone are barely usable. The value of the export lies in company and job title, because those two columns drive account segmentation, identifying decision makers and matching with CRM data. An example GeekBlog cites from one user shows a common pattern: of 1,086 connections, only 13 showed an email, but 1,040 had company and job title data. For many users, then, the biggest loss is not email but the contact's professional context.</p><h3>Privacy as the reason, monetisation as the question</h3><p>LinkedIn's official reason is third-party privacy: protecting people whose data is downloaded by their connections. This is in line with the direction of personal data regulation in many countries, including Indonesia. However, some commentators suspect the change also pushes users towards paid products such as Sales Navigator. LinkedIn has not confirmed this, so it should be read as speculation. What is clear is that bulk access to professional network data is moving from a free feature to channels controlled by the platform.</p><h3>Risks for sales processes in Indonesia</h3><p>The sources contain no Indonesia-specific data, but exporting LinkedIn connections to a spreadsheet and importing them into a CRM is common practice for sales and recruitment teams. Companies whose prospecting depends on this file will lose the ability to update contacts' titles and companies in bulk. The likely result is CRM data that goes stale quickly and more manual work.</p><h3>What remains unclear</h3><p>LinkedIn has not said whether download requests made just before 20 December will still include the old columns, nor what the impact will be on official integrations. It is also worth watching whether similar rules will apply to other parts of the data archive. With no press release, companies should check LinkedIn's help page directly for updates.</p>",
+    "actionHtml": "<h3>For Heads of Sales and Sales Operations</h3><ol><li>Download the sales team's connection archives before 20 December 2026 and store them in a secure repository with restricted access.</li><li>Map workflows that depend on LinkedIn exports, such as importing prospects into the CRM, and prepare replacements.</li><li>Prioritise collecting contact data directly from customers through forms and events with clear consent.</li></ol><h3>For HR and Recruitment Teams</h3><ol><li>Review candidate sourcing processes that use export files and make sure stored data complies with the company's personal data protection policy.</li></ol><h3>For CRM and Data Enrichment Vendors</h3><ol><li>Tell customers whether your service depends on LinkedIn exports and how privacy compliance is maintained.</li></ol>",
+    "faqHtml": "<h3>What data is removed from the LinkedIn connections export?</h3><p>Email address, current company and job title. Name, profile URL and connection date remain.</p><h3>When does the LinkedIn connections export change take effect?</h3><p>From 20 December 2026. Before then, users can still download connections with the old columns, subject to each contact's privacy settings.</p><h3>Will LinkedIn profiles still be visible?</h3><p>Yes. According to GeekBlog, profiles stay visible on LinkedIn; only the bulk download changes.</p>",
+    "dataFigure": "20 Dec",
+    "dataLabel": "date email, company and job title are removed from LinkedIn's connections export",
+    "dataSource": "TechRadar Pro, 1 December 2026",
+    "seoTitle": "LinkedIn Removes Email and Job Title From Connections Export",
+    "seoDescription": "From 20 December 2026 LinkedIn's connections export drops email, company and job title. What B2B sales teams, recruiters and CRM users should do.",
+    "audience": [
+      "Head of Sales",
+      "Sales Operations",
+      "Recruitment Teams",
+      "CRM Vendors"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/linkedin-hapus-email-perusahaan-jabatan-ekspor-koneksi-20-desember-tim-sales-en.png"
+  },
+  "ja": {
+    "title": "LinkedIn、12月20日からつながりの書き出しでメール・社名・役職を削除　B2B営業に影響",
+    "dek": "2026年12月20日から、LinkedInのつながり（コネクション）の書き出しファイルにメールアドレス、現在の勤務先、役職が含まれなくなる。このファイルをCRMに取り込んできたB2B営業チームや採用担当者は、期限までに業務手順を見直す必要がある。",
+    "summaryHtml": "<ul><li>2026年12月20日以降、LinkedInからダウンロードするConnections.csvには、相手のメールアドレス、現在の勤務先、役職が含まれなくなる。氏名、プロフィールURL、つながった日付は残る（TechRadar、GeekBlog）。</li><li>12月20日までは、各コンタクトのプライバシー設定によってメールが書き出しに含まれるかが決まる。メールは2018年11月から既定で非表示になっている（TechRadar、GeekBlog）。</li><li>LinkedInは、他人のダウンロードにデータが含まれる会員のプライバシー保護を強化するための変更だとしている。GeekBlogによると、変更はプレスリリースではなくデータダウンロードのヘルプページ上の告知で示された。一方、TechRadarはLinkedInのブログ投稿としている（TechRadar、GeekBlog）。</li><li>最も影響を受けるのは採用担当者、営業担当者、創業者、ゴー・トゥー・マーケット部門である。既存のCRM連携やデータ補完サービスに影響が及ぶかについて、LinkedInは明らかにしていない（TechRadar）。</li><li>つながりのみのダウンロードは「設定とプライバシー」の「データプライバシー」からデータをダウンロードし、つながりを選択して行う。大きなアーカイブは最大24時間かかり、ダウンロードリンクは72時間有効である（TechRadar）。</li></ul>",
+    "analysisHtml": "<h3>消えるのは最も価値の高い列</h3><p>B2B営業チームにとって、氏名とプロフィールURLだけではほとんど使えない。書き出しファイルの価値は勤務先と役職にあり、この2列がアカウントのセグメント分け、意思決定者の特定、CRMデータとの照合に使われる。GeekBlogが紹介したある利用者の例は典型的だ。1086件のつながりのうちメールが表示されたのは13件だけだったが、1040件に勤務先と役職のデータがあった。多くの利用者にとって最大の損失はメールではなく、相手の職業上の文脈である。</p><h3>理由はプライバシー、問われるのは収益化</h3><p>LinkedInの公式な理由は第三者のプライバシー、つまりつながりによってデータをダウンロードされる人々の保護である。これはインドネシアを含む多くの国の個人データ規制の方向性と合致する。ただ、一部の論者は有料製品「Sales Navigator」への誘導も狙いではないかとみている。LinkedInはこれを認めておらず、推測として受け止めるべきだ。明らかなのは、職業ネットワークのデータへの一括アクセスが無料機能からプラットフォームが管理するチャネルへ移りつつあることである。</p><h3>インドネシアの営業プロセスへのリスク</h3><p>情報源にインドネシア固有のデータはないが、LinkedInのつながりを表計算ソフトに書き出してCRMに取り込む方法は営業・採用チームで一般的だ。この方法に依存する企業は、コンタクトの役職や勤務先を一括更新できなくなる。CRMデータが早く陳腐化し、手作業が増える可能性が高い。</p><h3>未解明の点</h3><p>12月20日の直前に申請したダウンロードに旧来の列が含まれるか、公式連携への影響はどうかについて、LinkedInは説明していない。アーカイブの他の部分にも同様のルールが適用されるかも注視が必要だ。プレスリリースがないため、企業はLinkedInのヘルプページで直接更新を確認すべきである。</p>",
+    "actionHtml": "<h3>営業責任者・セールスオペレーション</h3><ol><li>2026年12月20日までに営業チームのつながりのアーカイブをダウンロードし、アクセスを制限した安全な保管場所に保存する。</li><li>見込み客のCRM取り込みなど、LinkedInの書き出しに依存する業務を洗い出し、代替手段を用意する。</li><li>明確な同意を得たフォームやイベントを通じて、顧客から直接連絡先を集めることを優先する。</li></ol><h3>人事・採用チーム</h3><ol><li>書き出しファイルを使う候補者探しの手順を見直し、保存データが自社の個人データ保護方針に沿っているか確認する。</li></ol><h3>CRM・データ補完ベンダー</h3><ol><li>自社サービスがLinkedInの書き出しに依存しているか、プライバシー順守をどう確保しているかを顧客に説明する。</li></ol>",
+    "faqHtml": "<h3>LinkedInのつながりの書き出しから削除されるデータは</h3><p>メールアドレス、現在の勤務先、役職である。氏名、プロフィールURL、つながった日付は残る。</p><h3>変更はいつから適用されるのか</h3><p>2026年12月20日からである。それまでは各コンタクトのプライバシー設定に従い、従来の列を含めてダウンロードできる。</p><h3>LinkedInのプロフィールは引き続き閲覧できるのか</h3><p>できる。GeekBlogによると、プロフィールはLinkedIn上で引き続き表示され、変わるのは一括ダウンロードだけである。</p>",
+    "dataFigure": "12月20日",
+    "dataLabel": "LinkedInのつながり書き出しからメール・勤務先・役職が削除される日",
+    "dataSource": "TechRadar Pro（2026年12月1日）",
+    "seoTitle": "LinkedIn、書き出しからメール・役職を削除",
+    "seoDescription": "2026年12月20日からLinkedInのつながり書き出しでメール、勤務先、役職が削除される。B2B営業、採用担当、CRM利用企業が取るべき対応。",
+    "audience": [
+      "営業責任者",
+      "セールスオペレーション",
+      "採用担当",
+      "CRMベンダー"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/linkedin-hapus-email-perusahaan-jabatan-ekspor-koneksi-20-desember-tim-sales-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/linkedin-hapus-email-perusahaan-jabatan-ekspor-koneksi-20-desember-tim-sales.png"
+}
