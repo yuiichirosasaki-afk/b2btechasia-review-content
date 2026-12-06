@@ -1,0 +1,136 @@
+{
+  "slug": "ojk-pengawasan-market-conduct-suptech-regtech-iasc-blokir-rp950-miliar",
+  "title": "OJK Perluas Pengawasan Market Conduct Berbasis SupTech dan RegTech, IASC Sudah Blokir Rp950,98 Miliar Dana Penipuan",
+  "category": "Legal, Compliance & Governance Tech",
+  "articleType": "analisis",
+  "dek": "OJK menegaskan pengawasan perilaku pasar akan mencakup seluruh siklus produk keuangan dengan dukungan SupTech, RegTech, dan tata kelola AI, serta menyiapkan sistem pelacakan aliran dana penipuan. Data IASC menunjukkan baru sekitar seperlima dana yang diblokir yang sudah kembali ke korban, celah yang ingin dipersempit regulator.",
+  "summaryHtml": "<ul><li>Ketua Dewan Komisioner OJK Friderica Widyasari Dewi menyatakan pengawasan perilaku pasar (market conduct) berbasis risiko akan mencakup seluruh siklus produk, didukung Supervisory Technology (SupTech), Regulatory Technology (RegTech), tata kelola AI yang bertanggung jawab, dan penegakan hukum yang memberi efek jera. Ia menyebut pengawasan itu “harus melampaui sekadar pemeriksaan kepatuhan” (Pasardana, OJK).</li><li>OJK sedang mengembangkan aplikasi anti-scam untuk membantu masyarakat mendeteksi potensi penipuan sebelum bertransaksi, serta sistem otomatis National Fraud Portal money trail untuk mempercepat penelusuran aliran dana, pemblokiran rekening, dan pengembalian dana korban (OJK, Antara, Pasardana).</li><li>Indonesia Anti-Scam Centre (IASC), yang melibatkan 21 kementerian dan lembaga, telah menerima 780.706 laporan, memblokir 792.397 rekening, memblokir dana Rp950,98 miliar, dan mengembalikan lebih dari Rp210,89 miliar kepada konsumen (OJK, Antara, Pasardana).</li><li>Kepala Eksekutif Pengawas Perilaku Pelaku Usaha Jasa Keuangan, Edukasi dan Pelindungan Konsumen OJK Dicky Kartikoyono menyebut tiga pilar: edukasi dan literasi, pengawasan perilaku pasar, serta penanganan pengaduan terintegrasi melalui APPK, Satgas PASTI, dan IASC. Pengawasan berjalan dari desain produk hingga penggunaannya, terutama layanan digital di internet, marketplace, dan kanal pembayaran digital (Pasardana).</li><li>Pernyataan disampaikan dalam rangkaian Annual General Meeting dan Seminar Internasional FinCoNet 2026 yang diselenggarakan OJK di Nusa Dua, Bali, 2–4 Desember 2026, dengan peserta regulator dari antara lain Australia, Brasil, Kanada, Filipina, Afrika Selatan, dan Inggris (Antara, OJK).</li></ul>",
+  "analysisHtml": "<h3>Dari cek kepatuhan ke hasil bagi konsumen</h3><p>Pesan utama OJK adalah pergeseran cara mengawasi. Selama ini kepatuhan sering diukur dari kelengkapan dokumen dan prosedur. Pengawasan sepanjang siklus produk berarti regulator juga menilai apakah produk sesuai kebutuhan dan kemampuan konsumen, termasuk risiko utang berlebih, sejak tahap desain. Bagi bank, perusahaan pembiayaan, pindar, dan penyedia pembayaran, ini berarti keputusan desain produk, skrip pemasaran, dan proses penagihan berpotensi menjadi objek pemeriksaan, bukan hanya laporan kepatuhan.</p><h3>Celah pengembalian dana</h3><p>Angka IASC memperlihatkan masalah yang ingin diatasi sistem money trail. Dari Rp950,98 miliar yang diblokir, baru sekitar Rp210,89 miliar atau kira-kira 22% yang kembali ke konsumen (hitungan redaksi). Kesenjangan ini kemungkinan mencerminkan lambatnya penelusuran dana yang sudah berpindah antarrekening dan antarlembaga. Jika National Fraud Portal money trail berjalan otomatis, lembaga keuangan kemungkinan akan menerima permintaan penelusuran dan pemblokiran dengan tenggat yang lebih pendek, sehingga kesiapan operasional dan integrasi data menjadi syarat.</p><h3>SupTech di regulator, RegTech di industri</h3><p>Penyebutan SupTech dan integrasi data APPK, Satgas PASTI, dan IASC untuk sistem peringatan dini menunjukkan OJK akan semakin mengandalkan analisis data, bukan hanya pemeriksaan berkala. Konsekuensinya, data pengaduan dan transaksi mencurigakan yang dilaporkan industri akan dibaca bersama untuk memetakan pola penipuan. Lembaga yang datanya tidak konsisten atau lambat dilaporkan kemungkinan lebih mudah tersorot. Di sisi lain, ini membuka pasar bagi penyedia RegTech, deteksi fraud, dan manajemen pengaduan.</p><h3>Yang belum dijelaskan</h3><p>Sumber tidak menyebut nomor peraturan baru, jadwal peluncuran aplikasi anti-scam, maupun tanggal operasional sistem money trail. Belum jelas pula kewajiban teknis apa yang akan dibebankan kepada lembaga jasa keuangan, misalnya standar pertukaran data atau tenggat respons. Kehadiran Meta di antara pembicara seminar serta penekanan pada penipuan lintas negara mengisyaratkan bahwa platform digital juga masuk dalam percakapan, tetapi bentuk kerja sama formalnya belum diumumkan. Sampai ada aturan tertulis, pernyataan ini sebaiknya dibaca sebagai arah kebijakan.</p>",
+  "actionHtml": "<h3>Untuk Direktur Kepatuhan dan Chief Risk Officer</h3><ol><li>Petakan pengendalian di setiap tahap siklus produk, mulai dari desain, pemasaran, penjualan digital, hingga penagihan, dan dokumentasikan dasar penilaian kesesuaian produk bagi konsumen.</li><li>Tinjau kualitas dan konsistensi data pengaduan yang dilaporkan, karena data tersebut kemungkinan dipakai untuk sistem peringatan dini regulator.</li></ol><h3>Untuk CISO dan Kepala Anti-Fraud</h3><ol><li>Uji waktu respons internal untuk permintaan pemblokiran rekening dan penelusuran dana, dan siapkan jalur eskalasi di luar jam kerja.</li><li>Siapkan integrasi data dengan mekanisme IASC dan sistem money trail sejak awal, termasuk format data dan otorisasi akses.</li></ol><h3>Untuk Penyedia RegTech dan Solusi Fraud</h3><ol><li>Kembangkan fitur pelaporan pengaduan, jejak audit keputusan produk, dan pelacakan dana yang dapat menyesuaikan dengan format data regulator setelah ketentuan teknis terbit.</li></ol>",
+  "faqHtml": "<h3>Apa itu pengawasan market conduct OJK?</h3><p>Pengawasan perilaku pelaku usaha jasa keuangan terhadap konsumen, mulai dari desain produk, pemasaran, hingga penanganan pengaduan. OJK menyatakan pengawasannya berbasis risiko dan mencakup seluruh siklus produk.</p><h3>Berapa dana penipuan yang sudah diblokir IASC?</h3><p>Menurut OJK, IASC telah memblokir dana Rp950,98 miliar dari 792.397 rekening dan mengembalikan lebih dari Rp210,89 miliar kepada konsumen, dari 780.706 laporan.</p><h3>Apa itu National Fraud Portal money trail?</h3><p>Sistem otomatis yang sedang dikembangkan OJK untuk menelusuri aliran dana hasil penipuan, mempercepat pemblokiran rekening, dan mempercepat pengembalian dana korban. Jadwal operasionalnya belum diumumkan.</p>",
+  "dataFigure": "Rp950,98 M",
+  "dataLabel": "dana penipuan yang diblokir melalui IASC; baru Rp210,89 miliar dikembalikan ke konsumen",
+  "dataSource": "OJK, 4 Desember 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "Dikembalikan",
+        "value": 210.89,
+        "display": "Rp211 M"
+      },
+      {
+        "label": "Diblokir",
+        "value": 950.98,
+        "display": "Rp951 M"
+      }
+    ]
+  },
+  "audience": [
+    "Direktur Kepatuhan",
+    "Chief Risk Officer",
+    "CISO",
+    "Penyedia RegTech"
+  ],
+  "tags": [
+    "OJK",
+    "Market conduct",
+    "SupTech",
+    "RegTech",
+    "IASC",
+    "Anti-scam",
+    "FinCoNet"
+  ],
+  "sources": [
+    {
+      "name": "OJK",
+      "title": "OJK Perkuat Pengawasan Market Conduct dan Pelindungan Konsumen, OJK dan FinCoNet Gelar Seminar Internasional",
+      "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-dan-FinCoNet-Gelar-Seminar-Internasional-Peran-Pengawasan-Perilaku-Pasar-dalam-Membangun-Kepercayaan-di-SJK.aspx",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "ANTARA News",
+      "title": "OJK strengthens market conduct oversight to combat cross-border scams",
+      "url": "https://en.antaranews.com/news/447871/ojk-strengthens-market-conduct-oversight-to-combat-cross-border-scams",
+      "date": "2026-12-06"
+    },
+    {
+      "name": "Pasardana",
+      "title": "OJK Perketat Pengawasan Industri Keuangan, Siapkan Aplikasi Anti-Scam dan Pelacakan Dana Penipuan",
+      "url": "https://pasardana.id/news/2026/12/4/ojk-perketat-pengawasan-industri-keuangan-siapkan-aplikasi-anti-scam-dan-pelacakan-dana-penipuan",
+      "date": "2026-12-04"
+    }
+  ],
+  "seoTitle": "OJK Perluas Pengawasan Market Conduct, IASC Blokir Rp950 M",
+  "seoDescription": "OJK perluas pengawasan market conduct berbasis SupTech, RegTech, dan AI; IASC blokir Rp950,98 miliar. Yang perlu disiapkan tim kepatuhan dan fraud.",
+  "publishAt": "2026-12-07T07:30:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "OJK Expands Market Conduct Supervision With SupTech and RegTech; IASC Has Blocked Rp950.98 Billion in Scam Funds",
+    "dek": "OJK said market conduct supervision will cover the entire financial product lifecycle, supported by SupTech, RegTech and AI governance, and is building a system to trace scam fund flows. IASC data show only about a fifth of blocked funds have been returned to victims, a gap the regulator wants to narrow.",
+    "summaryHtml": "<ul><li>OJK Board of Commissioners Chair Friderica Widyasari Dewi said risk-based market conduct supervision will cover the whole product lifecycle, supported by Supervisory Technology (SupTech), Regulatory Technology (RegTech), responsible AI governance and deterrent enforcement. She said: “Market conduct supervision must go beyond mere compliance checks” (Antara, Pasardana, OJK).</li><li>OJK is developing an anti-scam app to help the public detect potential fraud before transacting, and an automated National Fraud Portal money trail system to speed up fund tracing, account blocking and victim restitution (OJK, Antara, Pasardana).</li><li>The Indonesia Anti-Scam Centre (IASC), involving 21 ministries and agencies, has received 780,706 reports, blocked 792,397 accounts, blocked Rp950.98 billion in funds and returned more than Rp210.89 billion to consumers (OJK, Antara, Pasardana).</li><li>Dicky Kartikoyono, OJK Chief Executive for Market Conduct Supervision, Consumer Education and Protection, described three pillars: education and literacy, market conduct supervision, and integrated complaint handling through APPK, the PASTI Task Force and IASC. Supervision runs from product design to use, especially digital services on the internet, marketplaces and digital payment channels (Pasardana).</li><li>The statements were made around the FinCoNet Annual General Meeting and International Seminar 2026, hosted by OJK in Nusa Dua, Bali, on 2–4 December 2026, with regulators from countries including Australia, Brazil, Canada, the Philippines, South Africa and the UK (Antara, OJK).</li></ul>",
+    "analysisHtml": "<h3>From compliance checks to consumer outcomes</h3><p>OJK's main message is a shift in how it supervises. Compliance has often been measured by complete documents and procedures. Lifecycle supervision means the regulator also assesses whether products fit consumers' needs and ability to pay, including the risk of over-indebtedness, from the design stage. For banks, finance companies, P2P lenders and payment providers, product design decisions, marketing scripts and collection processes may become subject to examination, not only compliance reports.</p><h3>The restitution gap</h3><p>The IASC figures show the problem the money trail system is meant to address. Of Rp950.98 billion blocked, only about Rp210.89 billion, roughly 22%, has been returned to consumers (our calculation). The gap likely reflects slow tracing of funds that have already moved between accounts and institutions. If the National Fraud Portal money trail runs automatically, financial institutions will likely receive tracing and blocking requests with shorter deadlines, making operational readiness and data integration a requirement.</p><h3>SupTech at the regulator, RegTech in the industry</h3><p>The reference to SupTech and to integrating APPK, PASTI Task Force and IASC data for early warning suggests OJK will rely more on data analysis rather than only periodic examinations. Complaint and suspicious transaction data reported by the industry will be read together to map fraud patterns. Institutions whose data are inconsistent or late are likely to stand out. This also opens a market for RegTech, fraud detection and complaint management providers.</p><h3>What has not been explained</h3><p>The sources do not name a new regulation number, a launch date for the anti-scam app, or an operational date for the money trail system. It is also unclear what technical obligations financial institutions will face, such as data exchange standards or response deadlines. Meta's presence among the seminar speakers and the emphasis on cross-border scams suggest digital platforms are part of the conversation, but no formal cooperation has been announced. Until there is a written rule, the statements are best read as policy direction.</p>",
+    "actionHtml": "<h3>For Compliance Directors and Chief Risk Officers</h3><ol><li>Map controls at each stage of the product lifecycle, from design, marketing and digital sales to collections, and document how product suitability for consumers is assessed.</li><li>Review the quality and consistency of reported complaint data, as these data will likely feed the regulator's early warning systems.</li></ol><h3>For CISOs and Heads of Anti-Fraud</h3><ol><li>Test internal response times for account blocking and fund tracing requests, and set up escalation paths outside business hours.</li><li>Prepare data integration with IASC mechanisms and the money trail system early, including data formats and access authorisation.</li></ol><h3>For RegTech and Fraud Solution Providers</h3><ol><li>Build complaint reporting, product-decision audit trails and fund tracing features that can adapt to regulator data formats once technical rules are issued.</li></ol>",
+    "faqHtml": "<h3>What is OJK market conduct supervision?</h3><p>Supervision of how financial service providers treat consumers, from product design and marketing to complaint handling. OJK says its supervision is risk-based and covers the whole product lifecycle.</p><h3>How much scam money has IASC blocked?</h3><p>According to OJK, IASC has blocked Rp950.98 billion across 792,397 accounts and returned more than Rp210.89 billion to consumers, from 780,706 reports.</p><h3>What is the National Fraud Portal money trail?</h3><p>An automated system OJK is developing to trace scam fund flows, speed up account blocking and accelerate victim restitution. Its operational date has not been announced.</p>",
+    "dataFigure": "Rp951B",
+    "dataLabel": "scam funds blocked through IASC; only Rp210.89 billion returned to consumers",
+    "dataSource": "OJK, 4 December 2026",
+    "chart": {
+      "bars": [
+        {
+          "label": "Returned",
+          "value": 210.89,
+          "display": "Rp211B"
+        },
+        {
+          "label": "Blocked",
+          "value": 950.98,
+          "display": "Rp951B"
+        }
+      ]
+    },
+    "seoTitle": "OJK Expands Market Conduct Oversight; IASC Blocks Rp951B",
+    "seoDescription": "OJK expands market conduct supervision with SupTech, RegTech and AI governance; IASC has blocked Rp950.98 billion. What compliance teams should do.",
+    "audience": [
+      "Compliance Director",
+      "Chief Risk Officer",
+      "CISO",
+      "RegTech Provider"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ojk-pengawasan-market-conduct-suptech-regtech-iasc-blokir-rp950-miliar-en.png"
+  },
+  "ja": {
+    "title": "OJK、SupTech・RegTechで行為規制監督を拡大　詐欺対策センターの凍結資金は約9510億ルピア",
+    "dek": "インドネシア金融庁（OJK）は、金融商品のライフサイクル全体を対象に、SupTech、RegTech、AIガバナンスを活用した市場行為（マーケット・コンダクト）監督を進めると表明し、詐欺資金の流れを追跡するシステムも整備中だ。詐欺対策センター（IASC）のデータでは、凍結資金のうち被害者に返還されたのは約5分の1にとどまり、当局はこの差を縮めたい考えだ。",
+    "summaryHtml": "<ul><li>OJKのフリデリカ・ウィディアサリ・デウィ長官は、リスクベースの市場行為監督を商品のライフサイクル全体に広げ、SupTech、RegTech、責任あるAIガバナンス、抑止力のある法執行で支えると述べた。監督は単なるコンプライアンス確認を超える必要があるとした（Pasardana、Antara、OJK）。</li><li>OJKは取引前に詐欺の可能性を見抜くための詐欺対策アプリと、資金の流れの追跡、口座凍結、被害者への返金を迅速化する自動システム「National Fraud Portal money trail」を開発している（OJK、Antara、Pasardana）。</li><li>21の省庁・機関が参加するIndonesia Anti-Scam Centre（IASC）は、78万706件の通報を受け、79万2397口座を凍結し、9509億8000万ルピアの資金を凍結、2108億9000万ルピア超を消費者に返還した（OJK、Antara、Pasardana）。</li><li>OJKのディッキー・カルティコヨノ金融サービス事業者行動監督・教育・消費者保護担当長官は、教育・リテラシー、市場行為監督、APPK、PASTIタスクフォース、IASCによる統合的な苦情処理の3本柱を説明した。監督は商品設計から利用まで及び、特にインターネット、マーケットプレイス、デジタル決済チャネルのサービスが対象となる（Pasardana）。</li><li>発言は、OJKが12月2〜4日にバリ島ヌサドゥアで開いたFinCoNet年次総会・国際セミナー2026に合わせたもので、オーストラリア、ブラジル、カナダ、フィリピン、南アフリカ、英国などの規制当局が参加した（Antara、OJK）。</li></ul>",
+    "analysisHtml": "<h3>形式的な遵守確認から消費者への成果へ</h3><p>OJKの主なメッセージは監督手法の転換である。これまでコンプライアンスは書類や手続きの整備状況で測られがちだった。ライフサイクル全体の監督とは、商品が消費者のニーズと返済能力に合っているか、過剰債務のリスクを含めて設計段階から当局が評価することを意味する。銀行、ノンバンク、P2P融資、決済事業者にとって、商品設計、販売トーク、回収手続きが検査対象になり得る。</p><h3>返還のギャップ</h3><p>IASCの数字は、money trailシステムが解決しようとする問題を示す。凍結された9509億8000万ルピアのうち、消費者に戻ったのは約2108億9000万ルピア、約22%にとどまる（編集部試算）。口座間や金融機関間で既に移動した資金の追跡が遅いことが背景とみられる。自動化が実現すれば、金融機関は追跡・凍結の要請をより短い期限で受ける可能性が高く、業務態勢とデータ連携が前提条件となる。</p><h3>当局のSupTech、業界のRegTech</h3><p>SupTechへの言及や、早期警戒のためのAPPK、PASTI、IASCのデータ統合は、OJKが定期検査だけでなくデータ分析への依存を強めることを示す。業界が報告する苦情や疑わしい取引のデータは、詐欺のパターン把握のため一体的に分析される。データが不整合だったり報告が遅れたりする金融機関は目立ちやすくなるだろう。同時に、RegTech、不正検知、苦情管理のベンダーには市場機会となる。</p><h3>説明されていない点</h3><p>情報源は新たな規則の番号、詐欺対策アプリの公開時期、money trailの稼働日を示していない。データ交換基準や対応期限など、金融機関にどのような技術的義務が課されるかも不明だ。セミナー登壇者にMetaが含まれ、国境を越える詐欺が強調された点はデジタルプラットフォームも議論の対象であることを示唆するが、正式な協力枠組みは発表されていない。成文化されるまでは政策の方向性として受け止めるべきである。</p>",
+    "actionHtml": "<h3>コンプライアンス責任者・CRO</h3><ol><li>商品設計、販売促進、デジタル販売、回収まで各段階の統制を洗い出し、商品の適合性評価の根拠を文書化する。</li><li>当局の早期警戒システムに使われる可能性が高いため、報告する苦情データの品質と一貫性を見直す。</li></ol><h3>CISO・不正対策責任者</h3><ol><li>口座凍結と資金追跡の要請に対する社内の対応時間を検証し、営業時間外のエスカレーション経路を整える。</li><li>IASCとmoney trailシステムとのデータ連携を、データ形式やアクセス権限を含め早期に準備する。</li></ol><h3>RegTech・不正対策ベンダー</h3><ol><li>技術要件が公表された後に当局のデータ形式へ対応できる苦情報告、商品判断の監査証跡、資金追跡の機能を整える。</li></ol>",
+    "faqHtml": "<h3>OJKの市場行為監督とは何か</h3><p>金融サービス事業者の消費者への行為を、商品設計、販売から苦情処理まで監督するもの。OJKはリスクベースで商品のライフサイクル全体を対象とするとしている。</p><h3>IASCはどれだけの詐欺資金を凍結したか</h3><p>OJKによると、78万706件の通報に基づき79万2397口座で9509億8000万ルピアを凍結し、2108億9000万ルピア超を消費者に返還した。</p><h3>National Fraud Portal money trailとは何か</h3><p>OJKが開発中の、詐欺資金の流れを追跡し、口座凍結と被害者への返金を迅速化する自動システムである。稼働時期は発表されていない。</p>",
+    "dataFigure": "9510億Rp",
+    "dataLabel": "IASCを通じて凍結された詐欺資金。消費者への返還は2108億9000万ルピア",
+    "dataSource": "OJK、2026年12月4日",
+    "chart": {
+      "bars": [
+        {
+          "label": "返還",
+          "value": 210.89,
+          "display": "2109億"
+        },
+        {
+          "label": "凍結",
+          "value": 950.98,
+          "display": "9510億"
+        }
+      ]
+    },
+    "seoTitle": "OJK、行為規制監督を拡大　詐欺資金9510億ルピア凍結",
+    "seoDescription": "インドネシア金融庁がSupTech・RegTech・AIガバナンスで市場行為監督を拡大。詐欺対策センターは9509億8000万ルピアを凍結。金融機関の対応を解説。",
+    "audience": [
+      "コンプライアンス責任者",
+      "CRO",
+      "CISO",
+      "RegTechベンダー"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ojk-pengawasan-market-conduct-suptech-regtech-iasc-blokir-rp950-miliar-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ojk-pengawasan-market-conduct-suptech-regtech-iasc-blokir-rp950-miliar.png"
+}

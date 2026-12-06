@@ -1,7 +1,619 @@
 {
-  "generatedAt": "2026-12-04T03:02:31+07:00",
+  "generatedAt": "2026-12-07T03:03:30+07:00",
   "site": "B2B Tech Asia Review",
   "articles": [
+    {
+      "slug": "kemnaker-80801-pekerja-phk-januari-november-2026-jawa-barat-data-jkp",
+      "title": "Kemnaker Catat 80.801 Pekerja Terkena PHK hingga November 2026, Jawa Barat 16.764 Orang: Cara Membaca Datanya",
+      "category": "HR Tech & Workforce Management",
+      "articleType": "analisis",
+      "dek": "Data Satu Data Kemnaker menunjukkan 80.801 pekerja terkena PHK sepanjang Januari–November 2026, sedikit di atas 79.302 orang pada periode yang sama tahun lalu. Kemnaker sendiri mengingatkan bahwa angka antarperiode tidak bisa dibandingkan langsung, sehingga HR dan CFO perlu membaca data ini dengan hati-hati sebelum menjadikannya dasar perencanaan tenaga kerja 2027.",
+      "summaryHtml": "<ul><li>Kementerian Ketenagakerjaan mencatat 80.801 pekerja terkena PHK pada Januari–November 2026 melalui sistem Jaminan Kehilangan Pekerjaan (JKP), berdasarkan data Satu Data Kemnaker yang dikutip Sabtu, 5 Desember 2026 (detikFinance).</li><li>Angka tersebut bertambah 8.465 orang dari publikasi Januari–Oktober 2026 yang mencatat 72.336 orang. Pekerja yang mengundurkan diri, pensiun, mengalami cacat total tetap, atau meninggal dunia tidak dihitung (detikFinance).</li><li>Jawa Barat mencatat 16.764 orang atau sekitar 20,75% dari total, disusul Banten 10.197, Jawa Tengah 7.760, Jawa Timur 7.054, dan DKI Jakarta 6.226. Di luar Jawa, angka tertinggi ada di Kalimantan Timur 4.561, Sumatera Utara 3.891, Kalimantan Selatan 3.723, dan Sulawesi Tengah 3.101 (detikFinance).</li><li>Kemnaker menyatakan data enam bulan terakhir masih dinamis dan bahwa “angka antar periode publikasi tidak dapat dibandingkan secara langsung”. Program JKP diatur PP Nomor 6 Tahun 2025 dan Permenaker Nomor 2 Tahun 2025, dengan batas pengajuan manfaat enam bulan sejak tanggal PHK (detikFinance).</li><li>Sebagai pembanding, data Satu Data Kemnaker yang dikutip pada 22 Desember 2025 mencatat 79.302 pekerja terkena PHK pada Januari–November 2025, dengan Jawa Barat 17.234 orang (Bloomberg Technoz).</li></ul>",
+      "analysisHtml": "<h3>Naik tipis, bukan lonjakan</h3><p>Dibanding Januari–November 2025, angka 2026 hanya bertambah 1.499 orang atau sekitar 1,9% (hitungan redaksi). Jawa Barat bahkan turun dari 17.234 menjadi 16.764 orang. Namun, kedua angka diambil pada titik publikasi yang berbeda, dan Kemnaker menegaskan data antarperiode tidak dapat dibandingkan langsung karena data enam bulan terakhir masih terus diperbarui. Kesimpulan yang aman: PHK 2026 berada di kisaran yang sama dengan 2025, belum ada bukti penurunan.</p><h3>Mengapa angka bulanan menyesatkan</h3><p>Selisih 8.465 orang antara publikasi Oktober dan November tidak berarti 8.465 PHK terjadi pada November saja. Karena data berasal dari sistem JKP dan klaim dapat diajukan hingga enam bulan setelah PHK, setiap publikasi baru juga memperbarui bulan-bulan sebelumnya. Hal ini terlihat pada data tahun lalu: Bloomberg Technoz mencatat angka November 2025 saat itu hanya 565 orang. Angka bulan terakhir hampir pasti akan direvisi naik, sehingga tren baru dapat dibaca beberapa bulan kemudian.</p><h3>Konsentrasi wilayah</h3><p>Lima provinsi di Jawa, termasuk Banten dan DKI Jakarta, menyumbang 48.001 orang atau sekitar 59% dari total. Yang juga menonjol adalah Kalimantan Timur, Kalimantan Selatan, dan Sulawesi Tengah, yang bersama-sama mencatat 11.385 orang. Sumber tidak merinci sektor atau penyebab PHK, sehingga kaitan dengan industri tertentu belum dapat dipastikan. Data juga disusun menurut provinsi domisili pekerja, bukan lokasi perusahaan.</p><h3>Yang tidak tercakup data</h3><p>Karena dihimpun melalui sistem JKP, angka ini kemungkinan tidak mencakup pekerja yang tidak terdaftar atau tidak mengajukan klaim, termasuk pekerja informal. Angka Kemnaker sebaiknya dibaca sebagai batas bawah PHK formal yang tercatat, bukan gambaran lengkap pasar kerja. Bagi perusahaan, keterbatasan ini berarti data internal dan data industri sendiri tetap diperlukan untuk perencanaan.</p>",
+      "actionHtml": "<h3>Untuk Direktur HR</h3><ol><li>Pastikan setiap proses PHK disertai dokumen yang dibutuhkan pekerja untuk mengajukan manfaat JKP, mengingat batas pengajuan enam bulan sejak tanggal PHK menurut PP 6/2025 dan Permenaker 2/2025.</li><li>Gunakan data Kemnaker sebagai konteks makro saja, dan dasarkan perencanaan tenaga kerja 2027 pada data internal tentang perputaran pekerja, produktivitas, dan kebutuhan keterampilan.</li><li>Jika beroperasi di Jawa Barat, Banten, atau provinsi dengan PHK tinggi, manfaatkan ketersediaan tenaga berpengalaman untuk rekrutmen selektif.</li></ol><h3>Untuk CFO</h3><ol><li>Masukkan biaya restrukturisasi dan kewajiban pesangon dalam skenario anggaran 2027, terpisah dari biaya gaji rutin.</li></ol><h3>Untuk Vendor HR Tech</h3><ol><li>Tawarkan modul offboarding yang menyiapkan dokumen administrasi JKP dan jejak audit proses PHK secara otomatis.</li></ol>",
+      "faqHtml": "<h3>Berapa jumlah PHK di Indonesia tahun 2026?</h3><p>Kemnaker mencatat 80.801 pekerja terkena PHK pada Januari–November 2026 melalui sistem JKP. Angka ini masih dapat diperbarui karena data enam bulan terakhir bersifat dinamis.</p><h3>Provinsi mana dengan PHK terbanyak?</h3><p>Jawa Barat dengan 16.764 orang, sekitar 20,75% dari total, diikuti Banten 10.197 orang dan Jawa Tengah 7.760 orang.</p><h3>Berapa lama batas pengajuan manfaat JKP?</h3><p>Manfaat JKP dapat diajukan paling lama enam bulan sejak tanggal PHK, sesuai PP Nomor 6 Tahun 2025 dan Permenaker Nomor 2 Tahun 2025.</p>",
+      "dataFigure": "80.801",
+      "dataLabel": "pekerja terkena PHK Januari–November 2026 menurut sistem JKP Kemnaker",
+      "dataSource": "Satu Data Kemnaker via detikFinance, 5 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Jan–Nov 2025",
+            "value": 79302,
+            "display": "79.302"
+          },
+          {
+            "label": "Jan–Okt 2026",
+            "value": 72336,
+            "display": "72.336"
+          },
+          {
+            "label": "Jan–Nov 2026",
+            "value": 80801,
+            "display": "80.801"
+          }
+        ]
+      },
+      "audience": [
+        "Direktur HR",
+        "CFO",
+        "Kepala Hubungan Industrial",
+        "Vendor HR Tech"
+      ],
+      "tags": [
+        "PHK",
+        "Kemnaker",
+        "JKP",
+        "Satu Data Kemnaker",
+        "Jawa Barat",
+        "Perencanaan tenaga kerja"
+      ],
+      "sources": [
+        {
+          "name": "detikFinance",
+          "title": "Rincian Jumlah Korban PHK Setiap Provinsi, Total 80.801 Orang",
+          "url": "https://finance.detik.com/energi/d-8785049/rincian-jumlah-korban-phk-setiap-provinsi-total-80-801-orang",
+          "date": "2026-12-06"
+        },
+        {
+          "name": "detikFinance",
+          "title": "Korban PHK Tembus 80.000 Orang!",
+          "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8784381/korban-phk-tembus-80-000-orang",
+          "date": "2026-12-05"
+        },
+        {
+          "name": "Bloomberg Technoz",
+          "title": "Kemnaker: 79.302 Orang Kena PHK Sepanjang 2025",
+          "url": "https://www.bloombergtechnoz.com/detail-news/94172/kemnaker-79-302-orang-kena-phk-sepanjang-2025",
+          "date": "2025-12-22"
+        }
+      ],
+      "seoTitle": "PHK 2026 Capai 80.801 Pekerja hingga November, Jabar Teratas",
+      "seoDescription": "Kemnaker catat 80.801 pekerja kena PHK Januari–November 2026, Jawa Barat 16.764. Cara membaca data JKP dan langkah bagi HR dan CFO.",
+      "publishAt": "2026-12-07T10:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Manpower Ministry Records 80,801 Layoffs Through November 2026, 16,764 in West Java: How to Read the Data",
+        "dek": "Manpower Ministry data show 80,801 workers laid off in January–November 2026, slightly above 79,302 in the same period last year. The ministry itself warns that figures from different publication periods cannot be compared directly, so HR leaders and CFOs should read the data carefully before using it to plan 2027 workforce needs.",
+        "summaryHtml": "<ul><li>The Ministry of Manpower (Kemnaker) recorded 80,801 workers laid off in January–November 2026 through the Job Loss Insurance (JKP) system, according to Satu Data Kemnaker figures cited on Saturday, 5 December 2026 (detikFinance).</li><li>The figure is 8,465 higher than the January–October 2026 publication of 72,336. Workers who resigned, retired, became totally and permanently disabled, or died are excluded (detikFinance).</li><li>West Java recorded 16,764, about 20.75% of the total, followed by Banten 10,197, Central Java 7,760, East Java 7,054 and Jakarta 6,226. Outside Java, the highest figures were East Kalimantan 4,561, North Sumatra 3,891, South Kalimantan 3,723 and Central Sulawesi 3,101 (detikFinance).</li><li>Kemnaker said data for the last six months remain dynamic and that figures from different publication periods cannot be compared directly. The JKP programme is governed by Government Regulation No. 6 of 2025 and Manpower Minister Regulation No. 2 of 2025, with benefits claimable up to six months after the layoff date (detikFinance).</li><li>For comparison, Satu Data Kemnaker figures cited on 22 December 2025 showed 79,302 workers laid off in January–November 2025, including 17,234 in West Java (Bloomberg Technoz).</li></ul>",
+        "analysisHtml": "<h3>A slight rise, not a surge</h3><p>Compared with January–November 2025, the 2026 figure is only 1,499 higher, about 1.9% (our calculation). West Java actually fell from 17,234 to 16,764. But the two figures were taken at different publication points, and Kemnaker stresses that they cannot be compared directly because the latest six months of data keep being updated. The safe conclusion: layoffs in 2026 are in the same range as 2025, with no evidence yet of a decline.</p><h3>Why monthly figures mislead</h3><p>The 8,465 difference between the October and November publications does not mean 8,465 layoffs happened in November alone. Because the data come from the JKP system and claims can be filed up to six months after a layoff, each new publication also updates earlier months. Last year's data show this: Bloomberg Technoz reported the November 2025 figure at the time as only 565. The latest month will almost certainly be revised up, so trends can only be read a few months later.</p><h3>Regional concentration</h3><p>Five provinces in Java, including Banten and Jakarta, account for 48,001 workers, about 59% of the total. Also notable are East Kalimantan, South Kalimantan and Central Sulawesi, which together recorded 11,385. The sources do not break down layoffs by sector or cause, so links to specific industries cannot be confirmed. The data are also compiled by the worker's province of residence, not the company's location.</p><h3>What the data do not cover</h3><p>Because the figures are collected through the JKP system, they likely exclude workers who are not registered or do not file claims, including informal workers. Kemnaker's figures are best read as a floor for recorded formal-sector layoffs, not a full picture of the labour market. For companies, this means their own internal and industry data remain necessary for planning.</p>",
+        "actionHtml": "<h3>For HR Directors</h3><ol><li>Make sure every layoff comes with the documents workers need to claim JKP benefits, given the six-month claim window from the layoff date under GR 6/2025 and Manpower Minister Regulation 2/2025.</li><li>Use Kemnaker data only as macro context, and base 2027 workforce planning on internal data on turnover, productivity and skills needs.</li><li>If you operate in West Java, Banten or other high-layoff provinces, use the availability of experienced workers for selective hiring.</li></ol><h3>For CFOs</h3><ol><li>Include restructuring costs and severance obligations in 2027 budget scenarios, separate from regular payroll.</li></ol><h3>For HR Tech Vendors</h3><ol><li>Offer offboarding modules that automatically prepare JKP paperwork and an audit trail of the layoff process.</li></ol>",
+        "faqHtml": "<h3>How many layoffs were there in Indonesia in 2026?</h3><p>Kemnaker recorded 80,801 workers laid off in January–November 2026 through the JKP system. The figure may still be updated because the latest six months of data are dynamic.</p><h3>Which province had the most layoffs?</h3><p>West Java, with 16,764 workers or about 20.75% of the total, followed by Banten with 10,197 and Central Java with 7,760.</p><h3>What is the deadline to claim JKP benefits?</h3><p>JKP benefits can be claimed up to six months after the layoff date, under Government Regulation No. 6 of 2025 and Manpower Minister Regulation No. 2 of 2025.</p>",
+        "dataFigure": "80,801",
+        "dataLabel": "workers laid off in January–November 2026 according to Kemnaker's JKP system",
+        "dataSource": "Satu Data Kemnaker via detikFinance, 5 December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "Jan–Nov 2025",
+              "value": 79302,
+              "display": "79,302"
+            },
+            {
+              "label": "Jan–Oct 2026",
+              "value": 72336,
+              "display": "72,336"
+            },
+            {
+              "label": "Jan–Nov 2026",
+              "value": 80801,
+              "display": "80,801"
+            }
+          ]
+        },
+        "seoTitle": "Indonesia Layoffs Reach 80,801 Through November 2026",
+        "seoDescription": "Kemnaker recorded 80,801 layoffs in January–November 2026, 16,764 in West Java. How to read the JKP data and what HR leaders and CFOs should do.",
+        "audience": [
+          "HR Director",
+          "CFO",
+          "Head of Industrial Relations",
+          "HR Tech Vendor"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/kemnaker-80801-pekerja-phk-januari-november-2026-jawa-barat-data-jkp-en.png"
+      },
+      "ja": {
+        "title": "インドネシアの解雇者数、2026年1〜11月で8万801人　西ジャワ州が1万6764人　データの読み方",
+        "dek": "インドネシア労働省のデータによると、2026年1〜11月に解雇（PHK）された労働者は8万801人で、前年同期の7万9302人をわずかに上回った。ただし同省自身が公表時点の異なる数値は直接比較できないと注意を促しており、人事責任者やCFOは27年の人員計画に使う前に慎重に読み解く必要がある。",
+        "summaryHtml": "<ul><li>労働省（Kemnaker）は、失業保険制度（JKP）を通じて2026年1〜11月に8万801人の解雇を記録した。12月5日（土）に引用された同省データポータル「Satu Data Kemnaker」の数値である（detikFinance）。</li><li>1〜10月の公表値7万2336人から8465人増えた。自己都合退職、定年退職、全面的な永久障害、死亡は含まれない（detikFinance）。</li><li>州別では西ジャワ州が1万6764人と全体の約20.75%を占め、バンテン州1万197人、中部ジャワ州7760人、東ジャワ州7054人、ジャカルタ特別州6226人が続く。ジャワ島外では東カリマンタン州4561人、北スマトラ州3891人、南カリマンタン州3723人、中部スラウェシ州3101人が多い（detikFinance）。</li><li>労働省は直近6カ月のデータは変動し得るとし、公表時期の異なる数値は直接比較できないと説明した。JKPは2025年政令第6号と労働相規則第2号で定められ、給付申請は解雇日から6カ月以内である（detikFinance）。</li><li>比較として、2025年12月22日に引用された同データでは、25年1〜11月の解雇者は7万9302人、うち西ジャワ州は1万7234人だった（Bloomberg Technoz）。</li></ul>",
+        "analysisHtml": "<h3>急増ではなく微増</h3><p>25年1〜11月と比べ、26年の数字は1499人、約1.9%の増加にとどまる（編集部試算）。西ジャワ州はむしろ1万7234人から1万6764人に減った。ただ両者は公表時点が異なり、直近6カ月のデータは更新され続けるため直接比較できないと労働省は強調する。確実に言えるのは、26年の解雇は25年と同水準で、減少の兆しはまだないということだ。</p><h3>月次の数字が誤解を招く理由</h3><p>10月と11月の公表値の差8465人は、11月だけで8465人が解雇されたことを意味しない。データはJKPに由来し、申請は解雇後6カ月まで可能なため、新たな公表のたびに過去の月も更新される。前年のデータがそれを示す。Bloomberg Technozは当時、25年11月の数値をわずか565人と報じていた。直近月の数値はほぼ確実に上方修正されるため、傾向は数カ月後にしか読み取れない。</p><h3>地域の集中</h3><p>バンテン州とジャカルタを含むジャワの5州で4万8001人と、全体の約59%を占める。東カリマンタン、南カリマンタン、中部スラウェシの3州も合計1万1385人と目立つ。情報源は業種別や理由別の内訳を示しておらず、特定産業との関連は確認できない。また、データは企業の所在地ではなく労働者の居住州で集計されている。</p><h3>データに含まれないもの</h3><p>JKPを通じて集計されるため、未加入者や申請しない労働者、インフォーマル部門の労働者は含まれない可能性が高い。労働省の数値は記録された正規部門の解雇の下限と読むべきで、労働市場の全体像ではない。企業にとっては、社内データや業界データが計画に引き続き欠かせないことを意味する。</p>",
+        "actionHtml": "<h3>人事責任者</h3><ol><li>政令6/2025と労働相規則2/2025に基づく解雇日から6カ月の申請期限を踏まえ、解雇の際には労働者がJKP給付を申請するのに必要な書類を必ず用意する。</li><li>労働省データはマクロの参考にとどめ、27年の人員計画は離職率、生産性、必要スキルに関する社内データに基づいて立てる。</li><li>西ジャワ州、バンテン州など解雇の多い州で事業を行う場合は、経験者を選択的に採用する機会として活用する。</li></ol><h3>CFO・財務責任者</h3><ol><li>リストラ費用と退職金債務を、通常の給与費とは分けて27年の予算シナリオに織り込む。</li></ol><h3>HRテック・ベンダー</h3><ol><li>JKPの事務書類と解雇手続きの監査証跡を自動で作成するオフボーディング機能を提供する。</li></ol>",
+        "faqHtml": "<h3>2026年のインドネシアの解雇者数は</h3><p>労働省はJKPを通じ、26年1〜11月に8万801人の解雇を記録した。直近6カ月のデータは変動するため、数値は今後更新される可能性がある。</p><h3>解雇が最も多い州は</h3><p>西ジャワ州で1万6764人、全体の約20.75%。バンテン州1万197人、中部ジャワ州7760人が続く。</p><h3>JKP給付の申請期限は</h3><p>2025年政令第6号と労働相規則第2号により、解雇日から6カ月以内に申請できる。</p>",
+        "dataFigure": "8万801人",
+        "dataLabel": "労働省JKPに基づく2026年1〜11月の解雇者数",
+        "dataSource": "Satu Data Kemnaker（detikFinance経由）、2026年12月5日",
+        "chart": {
+          "bars": [
+            {
+              "label": "25年1〜11月",
+              "value": 79302,
+              "display": "7万9302"
+            },
+            {
+              "label": "26年1〜10月",
+              "value": 72336,
+              "display": "7万2336"
+            },
+            {
+              "label": "26年1〜11月",
+              "value": 80801,
+              "display": "8万801"
+            }
+          ]
+        },
+        "seoTitle": "インドネシア解雇者、26年1〜11月で8万801人",
+        "seoDescription": "インドネシア労働省は2026年1〜11月の解雇者を8万801人と記録。西ジャワ州が1万6764人。JKPデータの読み方と人事・財務責任者の対応を解説。",
+        "audience": [
+          "人事責任者",
+          "CFO",
+          "労使関係責任者",
+          "HRテック・ベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/kemnaker-80801-pekerja-phk-januari-november-2026-jawa-barat-data-jkp-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/kemnaker-80801-pekerja-phk-januari-november-2026-jawa-barat-data-jkp.png"
+    },
+    {
+      "slug": "harbolnas-2026-resmi-dibuka-target-rp40-triliun-ota-ride-hailing-produk-lokal",
+      "title": "Harbolnas 2026 Resmi Dibuka dengan Target Rp40 Triliun, Cakupan Meluas ke OTA, Ride-Hailing, dan Social Commerce",
+      "category": "E-Commerce & Retail Tech",
+      "articleType": "analisis",
+      "dek": "Kementerian Perdagangan menetapkan target transaksi Harbolnas 2026 sebesar Rp40 triliun, naik dari realisasi Rp36,4 triliun pada 2025, dan memperluas program ke pariwisata, transportasi, serta hiburan digital. Perluasan ini mengubah cara membaca angka transaksi dan menambah pekerjaan bagi platform yang diminta menyediakan halaman khusus produk lokal.",
+      "summaryHtml": "<ul><li>Menteri Perdagangan Budi Santoso membuka Harbolnas 2026 di Gandaria City, Jakarta, Jumat, 4 Desember 2026, dengan target transaksi Rp40 triliun, naik sekitar 5–10% dari realisasi 2025 sebesar Rp36,4 triliun (Kontan, Investortrust).</li><li>Harbolnas 2026 berlangsung 10–16 Desember 2026. Enam dari tujuh hari dikhususkan untuk promosi produk lokal dengan tema <em>Pilih Lokal untuk Nusantara</em>. Lebih dari 1.200 pelaku usaha terdaftar hingga pendaftaran ditutup 28 November 2026 (Kontan, Investortrust, IDN Times).</li><li>Cakupan diperluas ke layanan pariwisata, transportasi, dan hiburan digital termasuk gim, dengan kanal penjualan yang kini mencakup online travel agent (OTA), ride-hailing, dan social commerce (Kontan, Investortrust).</li><li>Pemerintah mendorong platform menyediakan halaman khusus produk lokal sesuai Permendag Nomor 19. Kontan menyebut aturan itu terbit 2026, sedangkan IDN Times menulis Permendag Nomor 19 Tahun 2025. Program Road to Harbolnas bersama Asosiasi E-Commerce Indonesia (idEA) melatih 500 mahasiswa dan UMKM di bidang makanan-minuman, fesyen, dan kriya, termasuk klinik NIB, SNI, dan desain produk (Kontan, IDN Times).</li><li>Budi Santoso menyatakan, “Kami optimistis Harbolnas 2026 mendorong pertumbuhan ekonomi.” Menko Perekonomian Airlangga Hartarto mengutip indikator konsumen Oktober 2026 di level 119,9, di atas ambang 100, dan indeks penjualan ritel 221,8 (Kontan, Investortrust).</li></ul>",
+      "analysisHtml": "<h3>Target di batas atas</h3><p>Pemerintah menyebut kenaikan 5–10%, tetapi angka Rp40 triliun sebenarnya berada di ujung atas rentang itu. Dibanding realisasi Rp36,4 triliun, target tersebut setara kenaikan sekitar 9,9% (hitungan redaksi), sedangkan kenaikan 5% hanya menghasilkan sekitar Rp38,2 triliun. Artinya, pemerintah memasang target yang hanya tercapai bila belanja konsumen benar-benar kuat selama tujuh hari, sesuai sinyal indikator konsumen yang dikutip Airlangga.</p><h3>Cakupan baru, pembanding yang berubah</h3><p>Masuknya OTA, ride-hailing, hiburan digital, dan pariwisata membuat Harbolnas tidak lagi semata festival belanja barang di marketplace. Sumber tidak menjelaskan apakah realisasi 2025 sebesar Rp36,4 triliun dihitung dengan cakupan yang sama. Jika tidak, sebagian pertumbuhan 2026 kemungkinan berasal dari kategori yang baru dihitung, bukan dari kenaikan belanja di kanal lama. Perlu dicermati bagaimana penyelenggara melaporkan rincian realisasi per kategori setelah 16 Desember.</p><h3>Produk lokal menjadi kewajiban operasional platform</h3><p>Dorongan agar platform membuat halaman khusus produk lokal berdasarkan Permendag Nomor 19 menuntut kemampuan teknis: penandaan katalog, verifikasi asal produk, dan kurasi penjual. Klinik NIB dan SNI dalam Road to Harbolnas menunjukkan bahwa legalitas dan standar produk menjadi syarat masuk etalase lokal. Perbedaan tahun aturan dalam pemberitaan, 2025 menurut IDN Times dan 2026 menurut Kontan, sebaiknya diverifikasi tim legal platform langsung pada salinan resmi.</p><h3>Siapa diuntungkan</h3><p>Pemain OTA dan ride-hailing mendapat panggung promosi nasional yang sebelumnya identik dengan marketplace. UMKM yang sudah mengantongi NIB dan sertifikasi berpeluang mendapat visibilitas lebih besar di halaman produk lokal. Sebaliknya, penjual produk impor kemungkinan bersaing di ruang promosi yang lebih sempit selama enam hari bertema lokal. Penyedia logistik dan pembayaran perlu bersiap menghadapi lonjakan transaksi dalam jendela waktu yang padat.</p>",
+      "actionHtml": "<h3>Untuk Kepala E-Commerce dan Operasional Platform</h3><ol><li>Pastikan sistem penandaan dan verifikasi produk lokal siap sebelum 10 Desember, termasuk pengecekan NIB dan SNI penjual.</li><li>Pisahkan pelaporan transaksi per kategori, seperti barang, perjalanan, transportasi, dan hiburan digital, agar hasil kampanye dapat dibandingkan secara adil dengan tahun lalu.</li></ol><h3>Untuk CMO dan Kepala Penjualan Merek Ritel</h3><ol><li>Siapkan materi promosi yang menonjolkan produk lokal untuk enam hari bertema lokal, dan jadwalkan promosi produk lain di luar jendela tersebut.</li><li>Uji kemitraan lintas kanal dengan OTA atau ride-hailing bila produk Anda relevan dengan perjalanan dan layanan antar.</li></ol><h3>Untuk Penyedia Logistik, Pembayaran, dan Teknologi Ritel</h3><ol><li>Uji beban sistem dan kapasitas layanan pelanggan untuk puncak 10–16 Desember, serta siapkan prosedur penanganan gangguan.</li></ol>",
+      "faqHtml": "<h3>Kapan Harbolnas 2026 berlangsung?</h3><p>Harbolnas 2026 berlangsung 10–16 Desember 2026, dengan enam hari dikhususkan untuk promosi produk lokal.</p><h3>Berapa target transaksi Harbolnas 2026?</h3><p>Kementerian Perdagangan menargetkan Rp40 triliun, naik sekitar 5–10% dari realisasi 2025 sebesar Rp36,4 triliun.</p><h3>Platform apa saja yang ikut Harbolnas 2026?</h3><p>Selain marketplace, Harbolnas 2026 mencakup online travel agent, ride-hailing, dan social commerce, serta layanan pariwisata, transportasi, dan hiburan digital termasuk gim.</p>",
+      "dataFigure": "Rp40 T",
+      "dataLabel": "target transaksi Harbolnas 2026, naik dari realisasi Rp36,4 triliun pada 2025",
+      "dataSource": "Kementerian Perdagangan via Kontan, 4 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Real. 2025",
+            "value": 36.4,
+            "display": "Rp36,4 T"
+          },
+          {
+            "label": "Target 2026",
+            "value": 40,
+            "display": "Rp40 T"
+          }
+        ]
+      },
+      "audience": [
+        "Kepala E-Commerce",
+        "CMO",
+        "Kepala Penjualan Ritel",
+        "Penyedia Logistik dan Pembayaran"
+      ],
+      "tags": [
+        "Harbolnas 2026",
+        "Kemendag",
+        "idEA",
+        "Produk lokal",
+        "Permendag 19",
+        "Social commerce",
+        "E-commerce"
+      ],
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Harbolnas 2026 Bidik Transaksi Rp 40 Triliun, Naik hingga 10%",
+          "url": "https://industri.kontan.co.id/news/harbolnas-2026-bidik-transaksi-rp-40-triliun-naik-hingga-10",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Investortrust",
+          "title": "Naik 10%, Pemerintah Targetkan Transaksi Harbolnas 2026 Tembus Rp40 Triliun",
+          "url": "https://investortrust.id/business/124609/naik-10-pemerintah-targetkan-transaksi-harbolnas-2026-tembus-rp40-triliun",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "IDN Times",
+          "title": "Harbolnas 2026 Ditarget Tembus Rp40 Triliun, Fokus Produk Lokal",
+          "url": "https://www.idntimes.com/business/economy/harbolnas-2026-ditarget-tembus-rp40-triliun-fokus-produk-lokal-00-9rgjk-1rf61d",
+          "date": "2026-12-04"
+        }
+      ],
+      "seoTitle": "Harbolnas 2026 Target Rp40 Triliun, Meluas ke OTA dan Ojol",
+      "seoDescription": "Harbolnas 2026 (10–16 Desember) dibuka dengan target Rp40 triliun dan meluas ke OTA, ride-hailing, social commerce. Dampaknya bagi platform dan merek.",
+      "publishAt": "2026-12-07T09:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Harbolnas 2026 Opens With Rp40 Trillion Target, Expands to Online Travel, Ride-Hailing and Social Commerce",
+        "dek": "The Trade Ministry has set a Harbolnas 2026 transaction target of Rp40 trillion, up from Rp36.4 trillion realised in 2025, and extended the programme to tourism, transport and digital entertainment. The expansion changes how the transaction figure should be read and adds work for platforms asked to provide dedicated local-product pages.",
+        "summaryHtml": "<ul><li>Trade Minister Budi Santoso launched Harbolnas 2026 at Gandaria City, Jakarta, on Friday, 4 December 2026, with a transaction target of Rp40 trillion, up about 5–10% from the 2025 realisation of Rp36.4 trillion (Kontan, Investortrust).</li><li>Harbolnas 2026 runs 10–16 December 2026. Six of the seven days are dedicated to promoting local products under the theme <em>Pilih Lokal untuk Nusantara</em> (Choose Local for the Archipelago). More than 1,200 businesses registered before registration closed on 28 November 2026 (Kontan, Investortrust, IDN Times).</li><li>The scope has been extended to tourism, transport and digital entertainment including games, with sales channels now covering online travel agents (OTAs), ride-hailing and social commerce (Kontan, Investortrust).</li><li>The government is encouraging platforms to provide dedicated local-product pages under Trade Minister Regulation (Permendag) No. 19. Kontan says the regulation was issued in 2026, while IDN Times refers to Permendag No. 19 of 2025. The Road to Harbolnas programme with the Indonesian E-Commerce Association (idEA) trained 500 students and MSMEs in food and beverage, fashion and crafts, including clinics on business registration (NIB), national standards (SNI) and product design (Kontan, IDN Times).</li><li>Budi Santoso said he was optimistic Harbolnas 2026 would support economic growth. Coordinating Minister for Economic Affairs Airlangga Hartarto cited an October 2026 consumer indicator of 119.9, above the 100 threshold, and a retail sales index of 221.8 (Kontan, Investortrust).</li></ul>",
+        "analysisHtml": "<h3>A target at the top of the range</h3><p>The government speaks of a 5–10% increase, but Rp40 trillion sits at the top of that range. Against Rp36.4 trillion realised, it equals growth of about 9.9% (our calculation), while 5% growth would yield only about Rp38.2 trillion. The government has set a target that is met only if consumer spending is genuinely strong across the seven days, in line with the consumer indicators Airlangga cited.</p><h3>New scope, a changed baseline</h3><p>Adding OTAs, ride-hailing, digital entertainment and tourism means Harbolnas is no longer just a marketplace shopping festival. The sources do not say whether the Rp36.4 trillion 2025 figure was calculated on the same scope. If not, part of the 2026 growth will likely come from newly counted categories rather than higher spending in existing channels. Watch how organisers break down results by category after 16 December.</p><h3>Local products become an operational task for platforms</h3><p>The push for dedicated local-product pages under Permendag No. 19 requires technical capability: catalogue tagging, verification of product origin and seller curation. The NIB and SNI clinics in Road to Harbolnas show that legal registration and product standards are becoming entry requirements for local storefronts. Because reports differ on the regulation's year, 2025 according to IDN Times and 2026 according to Kontan, platform legal teams should check the official text directly.</p><h3>Who benefits</h3><p>OTA and ride-hailing players gain a national promotional stage previously associated with marketplaces. MSMEs that already hold NIB and certifications stand to gain visibility on local-product pages. Sellers of imported goods, on the other hand, are likely to compete for narrower promotional space during the six local-themed days. Logistics and payment providers need to prepare for transaction spikes in a compressed window.</p>",
+        "actionHtml": "<h3>For Heads of E-Commerce and Platform Operations</h3><ol><li>Make sure local-product tagging and verification are ready before 10 December, including checks of sellers' NIB and SNI.</li><li>Report transactions by category, such as goods, travel, transport and digital entertainment, so campaign results can be compared fairly with last year.</li></ol><h3>For CMOs and Heads of Sales at Retail Brands</h3><ol><li>Prepare promotions that highlight local products for the six local-themed days, and schedule other products outside that window.</li><li>Test cross-channel partnerships with OTAs or ride-hailing platforms if your products fit travel or delivery use cases.</li></ol><h3>For Logistics, Payment and Retail Technology Providers</h3><ol><li>Load-test systems and customer service capacity for the 10–16 December peak, and prepare incident procedures.</li></ol>",
+        "faqHtml": "<h3>When is Harbolnas 2026?</h3><p>Harbolnas 2026 runs from 10 to 16 December 2026, with six days dedicated to promoting local products.</p><h3>What is the Harbolnas 2026 transaction target?</h3><p>The Trade Ministry targets Rp40 trillion, up about 5–10% from the 2025 realisation of Rp36.4 trillion.</p><h3>Which platforms take part in Harbolnas 2026?</h3><p>Besides marketplaces, Harbolnas 2026 covers online travel agents, ride-hailing and social commerce, as well as tourism, transport and digital entertainment including games.</p>",
+        "dataFigure": "Rp40T",
+        "dataLabel": "Harbolnas 2026 transaction target, up from Rp36.4 trillion realised in 2025",
+        "dataSource": "Trade Ministry via Kontan, 4 December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "2025 actual",
+              "value": 36.4,
+              "display": "Rp36.4T"
+            },
+            {
+              "label": "2026 target",
+              "value": 40,
+              "display": "Rp40T"
+            }
+          ]
+        },
+        "seoTitle": "Harbolnas 2026 Targets Rp40T, Adds OTAs and Ride-Hailing",
+        "seoDescription": "Harbolnas 2026 (10–16 Dec) opens with a Rp40 trillion target and adds OTAs, ride-hailing and social commerce. What it means for platforms and brands.",
+        "audience": [
+          "Head of E-Commerce",
+          "CMO",
+          "Head of Retail Sales",
+          "Logistics and Payment Provider"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/harbolnas-2026-resmi-dibuka-target-rp40-triliun-ota-ride-hailing-produk-lokal-en.png"
+      },
+      "ja": {
+        "title": "インドネシア「ハルボルナス2026」開幕、取引目標40兆ルピア　旅行予約・配車・ソーシャルコマースに拡大",
+        "dek": "インドネシア商業省は、全国オンラインショッピングデー「ハルボルナス（Harbolnas）2026」の取引目標を、2025年実績の36.4兆ルピアから40兆ルピアに引き上げ、観光、交通、デジタル娯楽にも対象を広げた。対象拡大により取引額の読み方が変わるうえ、国産品専用ページの設置を求められるプラットフォームの負担も増える。",
+        "summaryHtml": "<ul><li>ブディ・サントソ商業相は12月4日（金）、ジャカルタのガンダリア・シティでハルボルナス2026を開幕させ、取引目標を40兆ルピアとした。25年実績36.4兆ルピアから約5〜10%増となる（Kontan、Investortrust）。</li><li>会期は12月10〜16日の7日間で、うち6日間を国産品の販促に充てる。テーマは<em>Pilih Lokal untuk Nusantara</em>（国産を選ぼう）。11月28日の締め切りまでに1200社超の事業者が登録した（Kontan、Investortrust、IDN Times）。</li><li>対象は観光、交通、ゲームを含むデジタル娯楽に広がり、販売チャネルにはオンライン旅行代理店（OTA）、配車アプリ、ソーシャルコマースが加わった（Kontan、Investortrust）。</li><li>政府は商業相規則（Permendag）第19号に基づき、プラットフォームに国産品専用ページの設置を促している。Kontanは同規則を2026年発布とし、IDN Timesは2025年第19号と記している。インドネシアEコマース協会（idEA）と実施した「Road to Harbolnas」では、飲食、ファッション、工芸分野の学生・中小零細企業500者に研修を行い、事業者番号（NIB）、国家規格（SNI）、製品デザインの相談会も設けた（Kontan、IDN Times）。</li><li>ブディ商業相は、ハルボルナス2026が経済成長を後押しすると楽観していると述べた。アイルランガ・ハルタルト経済担当調整相は、10月の消費者指標が基準の100を上回る119.9、小売売上指数が221.8だったと指摘した（Kontan、Investortrust）。</li></ul>",
+        "analysisHtml": "<h3>目標はレンジの上限</h3><p>政府は5〜10%増としているが、40兆ルピアはその上限に位置する。実績36.4兆ルピアに対して約9.9%増に相当し（編集部試算）、5%増なら約38.2兆ルピアにとどまる。アイルランガ氏が挙げた消費者指標どおり、7日間の消費が本当に力強い場合にのみ達成できる目標といえる。</p><h3>対象拡大で比較の基準が変わる</h3><p>OTA、配車、デジタル娯楽、観光が加わり、ハルボルナスはもはやマーケットプレイスの買い物祭りにとどまらない。情報源は、25年実績36.4兆ルピアが同じ範囲で算出されたかを示していない。そうでなければ、26年の伸びの一部は既存チャネルの消費増ではなく、新たに計上されるカテゴリーによるものとなる可能性が高い。12月16日以降、主催者がカテゴリー別の内訳をどう公表するかを注視すべきだ。</p><h3>国産品対応はプラットフォームの業務課題に</h3><p>第19号に基づく国産品専用ページには、商品タグ付け、原産地の確認、出品者の選別といった技術的対応が要る。研修でNIBとSNIの相談会が設けられたことは、法的登録と製品規格が国産品売り場への参加条件になりつつあることを示す。規則の年がIDN Timesでは2025年、Kontanでは2026年と報道によって異なるため、プラットフォームの法務部門は公式文書で直接確認すべきである。</p><h3>恩恵を受けるのは誰か</h3><p>OTAと配車事業者は、従来マーケットプレイスのものだった全国的な販促の舞台を得る。NIBや認証を取得済みの中小零細企業は国産品ページでの露出拡大が見込める。一方、輸入品の販売者は国産テーマの6日間、狭い販促枠で競うことになりそうだ。物流・決済事業者は短期間に集中する取引急増への備えが必要となる。</p>",
+        "actionHtml": "<h3>Eコマース責任者・プラットフォーム運営責任者</h3><ol><li>12月10日までに、出品者のNIBやSNIの確認を含む国産品のタグ付けと検証の仕組みを整える。</li><li>物品、旅行、交通、デジタル娯楽などカテゴリー別に取引を集計し、前年と公平に比較できるようにする。</li></ol><h3>CMO・小売ブランドの営業責任者</h3><ol><li>国産テーマの6日間向けに国産品を前面に出した販促を用意し、それ以外の商品はその期間外に配置する。</li><li>旅行や配達と相性の良い商品であれば、OTAや配車アプリとのチャネル横断的な提携を試す。</li></ol><h3>物流・決済・リテールテック事業者</h3><ol><li>12月10〜16日のピークに向けてシステムと顧客対応の負荷試験を行い、障害対応手順を準備する。</li></ol>",
+        "faqHtml": "<h3>ハルボルナス2026の会期はいつか</h3><p>2026年12月10〜16日で、うち6日間が国産品の販促に充てられる。</p><h3>ハルボルナス2026の取引目標は</h3><p>商業省は40兆ルピアを目標とし、25年実績の36.4兆ルピアから約5〜10%増としている。</p><h3>どのようなプラットフォームが参加するのか</h3><p>マーケットプレイスに加え、オンライン旅行代理店、配車アプリ、ソーシャルコマースが参加し、観光、交通、ゲームを含むデジタル娯楽も対象となる。</p>",
+        "dataFigure": "40兆Rp",
+        "dataLabel": "ハルボルナス2026の取引目標（25年実績は36.4兆ルピア）",
+        "dataSource": "インドネシア商業省（Kontan経由）、2026年12月4日",
+        "chart": {
+          "bars": [
+            {
+              "label": "25年実績",
+              "value": 36.4,
+              "display": "36.4兆"
+            },
+            {
+              "label": "26年目標",
+              "value": 40,
+              "display": "40兆"
+            }
+          ]
+        },
+        "seoTitle": "ハルボルナス2026開幕、取引目標40兆ルピア",
+        "seoDescription": "インドネシアのハルボルナス2026（12月10〜16日）が取引目標40兆ルピアで開幕。OTA、配車、ソーシャルコマースに拡大。プラットフォームとブランドへの影響を解説。",
+        "audience": [
+          "Eコマース責任者",
+          "CMO",
+          "小売営業責任者",
+          "物流・決済事業者"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/harbolnas-2026-resmi-dibuka-target-rp40-triliun-ota-ride-hailing-produk-lokal-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/harbolnas-2026-resmi-dibuka-target-rp40-triliun-ota-ride-hailing-produk-lokal.png"
+    },
+    {
+      "slug": "ojk-pengawasan-market-conduct-suptech-regtech-iasc-blokir-rp950-miliar",
+      "title": "OJK Perluas Pengawasan Market Conduct Berbasis SupTech dan RegTech, IASC Sudah Blokir Rp950,98 Miliar Dana Penipuan",
+      "category": "Legal, Compliance & Governance Tech",
+      "articleType": "analisis",
+      "dek": "OJK menegaskan pengawasan perilaku pasar akan mencakup seluruh siklus produk keuangan dengan dukungan SupTech, RegTech, dan tata kelola AI, serta menyiapkan sistem pelacakan aliran dana penipuan. Data IASC menunjukkan baru sekitar seperlima dana yang diblokir yang sudah kembali ke korban, celah yang ingin dipersempit regulator.",
+      "summaryHtml": "<ul><li>Ketua Dewan Komisioner OJK Friderica Widyasari Dewi menyatakan pengawasan perilaku pasar (market conduct) berbasis risiko akan mencakup seluruh siklus produk, didukung Supervisory Technology (SupTech), Regulatory Technology (RegTech), tata kelola AI yang bertanggung jawab, dan penegakan hukum yang memberi efek jera. Ia menyebut pengawasan itu “harus melampaui sekadar pemeriksaan kepatuhan” (Pasardana, OJK).</li><li>OJK sedang mengembangkan aplikasi anti-scam untuk membantu masyarakat mendeteksi potensi penipuan sebelum bertransaksi, serta sistem otomatis National Fraud Portal money trail untuk mempercepat penelusuran aliran dana, pemblokiran rekening, dan pengembalian dana korban (OJK, Antara, Pasardana).</li><li>Indonesia Anti-Scam Centre (IASC), yang melibatkan 21 kementerian dan lembaga, telah menerima 780.706 laporan, memblokir 792.397 rekening, memblokir dana Rp950,98 miliar, dan mengembalikan lebih dari Rp210,89 miliar kepada konsumen (OJK, Antara, Pasardana).</li><li>Kepala Eksekutif Pengawas Perilaku Pelaku Usaha Jasa Keuangan, Edukasi dan Pelindungan Konsumen OJK Dicky Kartikoyono menyebut tiga pilar: edukasi dan literasi, pengawasan perilaku pasar, serta penanganan pengaduan terintegrasi melalui APPK, Satgas PASTI, dan IASC. Pengawasan berjalan dari desain produk hingga penggunaannya, terutama layanan digital di internet, marketplace, dan kanal pembayaran digital (Pasardana).</li><li>Pernyataan disampaikan dalam rangkaian Annual General Meeting dan Seminar Internasional FinCoNet 2026 yang diselenggarakan OJK di Nusa Dua, Bali, 2–4 Desember 2026, dengan peserta regulator dari antara lain Australia, Brasil, Kanada, Filipina, Afrika Selatan, dan Inggris (Antara, OJK).</li></ul>",
+      "analysisHtml": "<h3>Dari cek kepatuhan ke hasil bagi konsumen</h3><p>Pesan utama OJK adalah pergeseran cara mengawasi. Selama ini kepatuhan sering diukur dari kelengkapan dokumen dan prosedur. Pengawasan sepanjang siklus produk berarti regulator juga menilai apakah produk sesuai kebutuhan dan kemampuan konsumen, termasuk risiko utang berlebih, sejak tahap desain. Bagi bank, perusahaan pembiayaan, pindar, dan penyedia pembayaran, ini berarti keputusan desain produk, skrip pemasaran, dan proses penagihan berpotensi menjadi objek pemeriksaan, bukan hanya laporan kepatuhan.</p><h3>Celah pengembalian dana</h3><p>Angka IASC memperlihatkan masalah yang ingin diatasi sistem money trail. Dari Rp950,98 miliar yang diblokir, baru sekitar Rp210,89 miliar atau kira-kira 22% yang kembali ke konsumen (hitungan redaksi). Kesenjangan ini kemungkinan mencerminkan lambatnya penelusuran dana yang sudah berpindah antarrekening dan antarlembaga. Jika National Fraud Portal money trail berjalan otomatis, lembaga keuangan kemungkinan akan menerima permintaan penelusuran dan pemblokiran dengan tenggat yang lebih pendek, sehingga kesiapan operasional dan integrasi data menjadi syarat.</p><h3>SupTech di regulator, RegTech di industri</h3><p>Penyebutan SupTech dan integrasi data APPK, Satgas PASTI, dan IASC untuk sistem peringatan dini menunjukkan OJK akan semakin mengandalkan analisis data, bukan hanya pemeriksaan berkala. Konsekuensinya, data pengaduan dan transaksi mencurigakan yang dilaporkan industri akan dibaca bersama untuk memetakan pola penipuan. Lembaga yang datanya tidak konsisten atau lambat dilaporkan kemungkinan lebih mudah tersorot. Di sisi lain, ini membuka pasar bagi penyedia RegTech, deteksi fraud, dan manajemen pengaduan.</p><h3>Yang belum dijelaskan</h3><p>Sumber tidak menyebut nomor peraturan baru, jadwal peluncuran aplikasi anti-scam, maupun tanggal operasional sistem money trail. Belum jelas pula kewajiban teknis apa yang akan dibebankan kepada lembaga jasa keuangan, misalnya standar pertukaran data atau tenggat respons. Kehadiran Meta di antara pembicara seminar serta penekanan pada penipuan lintas negara mengisyaratkan bahwa platform digital juga masuk dalam percakapan, tetapi bentuk kerja sama formalnya belum diumumkan. Sampai ada aturan tertulis, pernyataan ini sebaiknya dibaca sebagai arah kebijakan.</p>",
+      "actionHtml": "<h3>Untuk Direktur Kepatuhan dan Chief Risk Officer</h3><ol><li>Petakan pengendalian di setiap tahap siklus produk, mulai dari desain, pemasaran, penjualan digital, hingga penagihan, dan dokumentasikan dasar penilaian kesesuaian produk bagi konsumen.</li><li>Tinjau kualitas dan konsistensi data pengaduan yang dilaporkan, karena data tersebut kemungkinan dipakai untuk sistem peringatan dini regulator.</li></ol><h3>Untuk CISO dan Kepala Anti-Fraud</h3><ol><li>Uji waktu respons internal untuk permintaan pemblokiran rekening dan penelusuran dana, dan siapkan jalur eskalasi di luar jam kerja.</li><li>Siapkan integrasi data dengan mekanisme IASC dan sistem money trail sejak awal, termasuk format data dan otorisasi akses.</li></ol><h3>Untuk Penyedia RegTech dan Solusi Fraud</h3><ol><li>Kembangkan fitur pelaporan pengaduan, jejak audit keputusan produk, dan pelacakan dana yang dapat menyesuaikan dengan format data regulator setelah ketentuan teknis terbit.</li></ol>",
+      "faqHtml": "<h3>Apa itu pengawasan market conduct OJK?</h3><p>Pengawasan perilaku pelaku usaha jasa keuangan terhadap konsumen, mulai dari desain produk, pemasaran, hingga penanganan pengaduan. OJK menyatakan pengawasannya berbasis risiko dan mencakup seluruh siklus produk.</p><h3>Berapa dana penipuan yang sudah diblokir IASC?</h3><p>Menurut OJK, IASC telah memblokir dana Rp950,98 miliar dari 792.397 rekening dan mengembalikan lebih dari Rp210,89 miliar kepada konsumen, dari 780.706 laporan.</p><h3>Apa itu National Fraud Portal money trail?</h3><p>Sistem otomatis yang sedang dikembangkan OJK untuk menelusuri aliran dana hasil penipuan, mempercepat pemblokiran rekening, dan mempercepat pengembalian dana korban. Jadwal operasionalnya belum diumumkan.</p>",
+      "dataFigure": "Rp950,98 M",
+      "dataLabel": "dana penipuan yang diblokir melalui IASC; baru Rp210,89 miliar dikembalikan ke konsumen",
+      "dataSource": "OJK, 4 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Dikembalikan",
+            "value": 210.89,
+            "display": "Rp211 M"
+          },
+          {
+            "label": "Diblokir",
+            "value": 950.98,
+            "display": "Rp951 M"
+          }
+        ]
+      },
+      "audience": [
+        "Direktur Kepatuhan",
+        "Chief Risk Officer",
+        "CISO",
+        "Penyedia RegTech"
+      ],
+      "tags": [
+        "OJK",
+        "Market conduct",
+        "SupTech",
+        "RegTech",
+        "IASC",
+        "Anti-scam",
+        "FinCoNet"
+      ],
+      "sources": [
+        {
+          "name": "OJK",
+          "title": "OJK Perkuat Pengawasan Market Conduct dan Pelindungan Konsumen, OJK dan FinCoNet Gelar Seminar Internasional",
+          "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-dan-FinCoNet-Gelar-Seminar-Internasional-Peran-Pengawasan-Perilaku-Pasar-dalam-Membangun-Kepercayaan-di-SJK.aspx",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "ANTARA News",
+          "title": "OJK strengthens market conduct oversight to combat cross-border scams",
+          "url": "https://en.antaranews.com/news/447871/ojk-strengthens-market-conduct-oversight-to-combat-cross-border-scams",
+          "date": "2026-12-06"
+        },
+        {
+          "name": "Pasardana",
+          "title": "OJK Perketat Pengawasan Industri Keuangan, Siapkan Aplikasi Anti-Scam dan Pelacakan Dana Penipuan",
+          "url": "https://pasardana.id/news/2026/12/4/ojk-perketat-pengawasan-industri-keuangan-siapkan-aplikasi-anti-scam-dan-pelacakan-dana-penipuan",
+          "date": "2026-12-04"
+        }
+      ],
+      "seoTitle": "OJK Perluas Pengawasan Market Conduct, IASC Blokir Rp950 M",
+      "seoDescription": "OJK perluas pengawasan market conduct berbasis SupTech, RegTech, dan AI; IASC blokir Rp950,98 miliar. Yang perlu disiapkan tim kepatuhan dan fraud.",
+      "publishAt": "2026-12-07T07:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "OJK Expands Market Conduct Supervision With SupTech and RegTech; IASC Has Blocked Rp950.98 Billion in Scam Funds",
+        "dek": "OJK said market conduct supervision will cover the entire financial product lifecycle, supported by SupTech, RegTech and AI governance, and is building a system to trace scam fund flows. IASC data show only about a fifth of blocked funds have been returned to victims, a gap the regulator wants to narrow.",
+        "summaryHtml": "<ul><li>OJK Board of Commissioners Chair Friderica Widyasari Dewi said risk-based market conduct supervision will cover the whole product lifecycle, supported by Supervisory Technology (SupTech), Regulatory Technology (RegTech), responsible AI governance and deterrent enforcement. She said: “Market conduct supervision must go beyond mere compliance checks” (Antara, Pasardana, OJK).</li><li>OJK is developing an anti-scam app to help the public detect potential fraud before transacting, and an automated National Fraud Portal money trail system to speed up fund tracing, account blocking and victim restitution (OJK, Antara, Pasardana).</li><li>The Indonesia Anti-Scam Centre (IASC), involving 21 ministries and agencies, has received 780,706 reports, blocked 792,397 accounts, blocked Rp950.98 billion in funds and returned more than Rp210.89 billion to consumers (OJK, Antara, Pasardana).</li><li>Dicky Kartikoyono, OJK Chief Executive for Market Conduct Supervision, Consumer Education and Protection, described three pillars: education and literacy, market conduct supervision, and integrated complaint handling through APPK, the PASTI Task Force and IASC. Supervision runs from product design to use, especially digital services on the internet, marketplaces and digital payment channels (Pasardana).</li><li>The statements were made around the FinCoNet Annual General Meeting and International Seminar 2026, hosted by OJK in Nusa Dua, Bali, on 2–4 December 2026, with regulators from countries including Australia, Brazil, Canada, the Philippines, South Africa and the UK (Antara, OJK).</li></ul>",
+        "analysisHtml": "<h3>From compliance checks to consumer outcomes</h3><p>OJK's main message is a shift in how it supervises. Compliance has often been measured by complete documents and procedures. Lifecycle supervision means the regulator also assesses whether products fit consumers' needs and ability to pay, including the risk of over-indebtedness, from the design stage. For banks, finance companies, P2P lenders and payment providers, product design decisions, marketing scripts and collection processes may become subject to examination, not only compliance reports.</p><h3>The restitution gap</h3><p>The IASC figures show the problem the money trail system is meant to address. Of Rp950.98 billion blocked, only about Rp210.89 billion, roughly 22%, has been returned to consumers (our calculation). The gap likely reflects slow tracing of funds that have already moved between accounts and institutions. If the National Fraud Portal money trail runs automatically, financial institutions will likely receive tracing and blocking requests with shorter deadlines, making operational readiness and data integration a requirement.</p><h3>SupTech at the regulator, RegTech in the industry</h3><p>The reference to SupTech and to integrating APPK, PASTI Task Force and IASC data for early warning suggests OJK will rely more on data analysis rather than only periodic examinations. Complaint and suspicious transaction data reported by the industry will be read together to map fraud patterns. Institutions whose data are inconsistent or late are likely to stand out. This also opens a market for RegTech, fraud detection and complaint management providers.</p><h3>What has not been explained</h3><p>The sources do not name a new regulation number, a launch date for the anti-scam app, or an operational date for the money trail system. It is also unclear what technical obligations financial institutions will face, such as data exchange standards or response deadlines. Meta's presence among the seminar speakers and the emphasis on cross-border scams suggest digital platforms are part of the conversation, but no formal cooperation has been announced. Until there is a written rule, the statements are best read as policy direction.</p>",
+        "actionHtml": "<h3>For Compliance Directors and Chief Risk Officers</h3><ol><li>Map controls at each stage of the product lifecycle, from design, marketing and digital sales to collections, and document how product suitability for consumers is assessed.</li><li>Review the quality and consistency of reported complaint data, as these data will likely feed the regulator's early warning systems.</li></ol><h3>For CISOs and Heads of Anti-Fraud</h3><ol><li>Test internal response times for account blocking and fund tracing requests, and set up escalation paths outside business hours.</li><li>Prepare data integration with IASC mechanisms and the money trail system early, including data formats and access authorisation.</li></ol><h3>For RegTech and Fraud Solution Providers</h3><ol><li>Build complaint reporting, product-decision audit trails and fund tracing features that can adapt to regulator data formats once technical rules are issued.</li></ol>",
+        "faqHtml": "<h3>What is OJK market conduct supervision?</h3><p>Supervision of how financial service providers treat consumers, from product design and marketing to complaint handling. OJK says its supervision is risk-based and covers the whole product lifecycle.</p><h3>How much scam money has IASC blocked?</h3><p>According to OJK, IASC has blocked Rp950.98 billion across 792,397 accounts and returned more than Rp210.89 billion to consumers, from 780,706 reports.</p><h3>What is the National Fraud Portal money trail?</h3><p>An automated system OJK is developing to trace scam fund flows, speed up account blocking and accelerate victim restitution. Its operational date has not been announced.</p>",
+        "dataFigure": "Rp951B",
+        "dataLabel": "scam funds blocked through IASC; only Rp210.89 billion returned to consumers",
+        "dataSource": "OJK, 4 December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "Returned",
+              "value": 210.89,
+              "display": "Rp211B"
+            },
+            {
+              "label": "Blocked",
+              "value": 950.98,
+              "display": "Rp951B"
+            }
+          ]
+        },
+        "seoTitle": "OJK Expands Market Conduct Oversight; IASC Blocks Rp951B",
+        "seoDescription": "OJK expands market conduct supervision with SupTech, RegTech and AI governance; IASC has blocked Rp950.98 billion. What compliance teams should do.",
+        "audience": [
+          "Compliance Director",
+          "Chief Risk Officer",
+          "CISO",
+          "RegTech Provider"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ojk-pengawasan-market-conduct-suptech-regtech-iasc-blokir-rp950-miliar-en.png"
+      },
+      "ja": {
+        "title": "OJK、SupTech・RegTechで行為規制監督を拡大　詐欺対策センターの凍結資金は約9510億ルピア",
+        "dek": "インドネシア金融庁（OJK）は、金融商品のライフサイクル全体を対象に、SupTech、RegTech、AIガバナンスを活用した市場行為（マーケット・コンダクト）監督を進めると表明し、詐欺資金の流れを追跡するシステムも整備中だ。詐欺対策センター（IASC）のデータでは、凍結資金のうち被害者に返還されたのは約5分の1にとどまり、当局はこの差を縮めたい考えだ。",
+        "summaryHtml": "<ul><li>OJKのフリデリカ・ウィディアサリ・デウィ長官は、リスクベースの市場行為監督を商品のライフサイクル全体に広げ、SupTech、RegTech、責任あるAIガバナンス、抑止力のある法執行で支えると述べた。監督は単なるコンプライアンス確認を超える必要があるとした（Pasardana、Antara、OJK）。</li><li>OJKは取引前に詐欺の可能性を見抜くための詐欺対策アプリと、資金の流れの追跡、口座凍結、被害者への返金を迅速化する自動システム「National Fraud Portal money trail」を開発している（OJK、Antara、Pasardana）。</li><li>21の省庁・機関が参加するIndonesia Anti-Scam Centre（IASC）は、78万706件の通報を受け、79万2397口座を凍結し、9509億8000万ルピアの資金を凍結、2108億9000万ルピア超を消費者に返還した（OJK、Antara、Pasardana）。</li><li>OJKのディッキー・カルティコヨノ金融サービス事業者行動監督・教育・消費者保護担当長官は、教育・リテラシー、市場行為監督、APPK、PASTIタスクフォース、IASCによる統合的な苦情処理の3本柱を説明した。監督は商品設計から利用まで及び、特にインターネット、マーケットプレイス、デジタル決済チャネルのサービスが対象となる（Pasardana）。</li><li>発言は、OJKが12月2〜4日にバリ島ヌサドゥアで開いたFinCoNet年次総会・国際セミナー2026に合わせたもので、オーストラリア、ブラジル、カナダ、フィリピン、南アフリカ、英国などの規制当局が参加した（Antara、OJK）。</li></ul>",
+        "analysisHtml": "<h3>形式的な遵守確認から消費者への成果へ</h3><p>OJKの主なメッセージは監督手法の転換である。これまでコンプライアンスは書類や手続きの整備状況で測られがちだった。ライフサイクル全体の監督とは、商品が消費者のニーズと返済能力に合っているか、過剰債務のリスクを含めて設計段階から当局が評価することを意味する。銀行、ノンバンク、P2P融資、決済事業者にとって、商品設計、販売トーク、回収手続きが検査対象になり得る。</p><h3>返還のギャップ</h3><p>IASCの数字は、money trailシステムが解決しようとする問題を示す。凍結された9509億8000万ルピアのうち、消費者に戻ったのは約2108億9000万ルピア、約22%にとどまる（編集部試算）。口座間や金融機関間で既に移動した資金の追跡が遅いことが背景とみられる。自動化が実現すれば、金融機関は追跡・凍結の要請をより短い期限で受ける可能性が高く、業務態勢とデータ連携が前提条件となる。</p><h3>当局のSupTech、業界のRegTech</h3><p>SupTechへの言及や、早期警戒のためのAPPK、PASTI、IASCのデータ統合は、OJKが定期検査だけでなくデータ分析への依存を強めることを示す。業界が報告する苦情や疑わしい取引のデータは、詐欺のパターン把握のため一体的に分析される。データが不整合だったり報告が遅れたりする金融機関は目立ちやすくなるだろう。同時に、RegTech、不正検知、苦情管理のベンダーには市場機会となる。</p><h3>説明されていない点</h3><p>情報源は新たな規則の番号、詐欺対策アプリの公開時期、money trailの稼働日を示していない。データ交換基準や対応期限など、金融機関にどのような技術的義務が課されるかも不明だ。セミナー登壇者にMetaが含まれ、国境を越える詐欺が強調された点はデジタルプラットフォームも議論の対象であることを示唆するが、正式な協力枠組みは発表されていない。成文化されるまでは政策の方向性として受け止めるべきである。</p>",
+        "actionHtml": "<h3>コンプライアンス責任者・CRO</h3><ol><li>商品設計、販売促進、デジタル販売、回収まで各段階の統制を洗い出し、商品の適合性評価の根拠を文書化する。</li><li>当局の早期警戒システムに使われる可能性が高いため、報告する苦情データの品質と一貫性を見直す。</li></ol><h3>CISO・不正対策責任者</h3><ol><li>口座凍結と資金追跡の要請に対する社内の対応時間を検証し、営業時間外のエスカレーション経路を整える。</li><li>IASCとmoney trailシステムとのデータ連携を、データ形式やアクセス権限を含め早期に準備する。</li></ol><h3>RegTech・不正対策ベンダー</h3><ol><li>技術要件が公表された後に当局のデータ形式へ対応できる苦情報告、商品判断の監査証跡、資金追跡の機能を整える。</li></ol>",
+        "faqHtml": "<h3>OJKの市場行為監督とは何か</h3><p>金融サービス事業者の消費者への行為を、商品設計、販売から苦情処理まで監督するもの。OJKはリスクベースで商品のライフサイクル全体を対象とするとしている。</p><h3>IASCはどれだけの詐欺資金を凍結したか</h3><p>OJKによると、78万706件の通報に基づき79万2397口座で9509億8000万ルピアを凍結し、2108億9000万ルピア超を消費者に返還した。</p><h3>National Fraud Portal money trailとは何か</h3><p>OJKが開発中の、詐欺資金の流れを追跡し、口座凍結と被害者への返金を迅速化する自動システムである。稼働時期は発表されていない。</p>",
+        "dataFigure": "9510億Rp",
+        "dataLabel": "IASCを通じて凍結された詐欺資金。消費者への返還は2108億9000万ルピア",
+        "dataSource": "OJK、2026年12月4日",
+        "chart": {
+          "bars": [
+            {
+              "label": "返還",
+              "value": 210.89,
+              "display": "2109億"
+            },
+            {
+              "label": "凍結",
+              "value": 950.98,
+              "display": "9510億"
+            }
+          ]
+        },
+        "seoTitle": "OJK、行為規制監督を拡大　詐欺資金9510億ルピア凍結",
+        "seoDescription": "インドネシア金融庁がSupTech・RegTech・AIガバナンスで市場行為監督を拡大。詐欺対策センターは9509億8000万ルピアを凍結。金融機関の対応を解説。",
+        "audience": [
+          "コンプライアンス責任者",
+          "CRO",
+          "CISO",
+          "RegTechベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ojk-pengawasan-market-conduct-suptech-regtech-iasc-blokir-rp950-miliar-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ojk-pengawasan-market-conduct-suptech-regtech-iasc-blokir-rp950-miliar.png"
+    },
+    {
+      "slug": "komdigi-target-kapasitas-pusat-data-4-2-gw-2030-peta-jalan-rpjmn",
+      "title": "Komdigi Bidik Kapasitas Pusat Data 2,5–4,2 GW pada 2030, Proyeksi 2026 Hanya 580–650 MW dari Target 807 MW",
+      "category": "Cloud & IT Infrastructure",
+      "articleType": "analisis",
+      "dek": "Kementerian Komunikasi dan Digital memaparkan peta jalan pusat data 2027–2030 dengan target kapasitas nasional 2,5–4,2 GW. Namun, kapasitas 2026 diproyeksikan hanya 580–650 MW, di bawah target RPJMN 807 MW, sehingga jarak antara rencana dan realisasi menjadi pertanyaan utama bagi pengguna dan investor pusat data.",
+      "summaryHtml": "<ul><li>Komdigi menargetkan kapasitas pusat data nasional 2,5–4,2 GW pada 2030 untuk menopang kebutuhan komputasi AI. Target RPJMN: 807 MW pada 2026, 1,2 GW pada 2027, 1,6 GW pada 2028, dan lebih dari 2 GW pada 2029 (Katadata).</li><li>Dalam ukuran per kapita, targetnya 2,81 watt (2026) hingga 6,87 watt (2029). Realisasi 2025 tercatat 1,30 watt per kapita dari target 1,47 watt, sedangkan kapasitas 2026 diproyeksikan 580–650 MW (Katadata). Antara mencatat titik awal 0,74 watt per kapita pada 2024.</li><li>Peta jalan dibagi empat tahap: 2027 penyelesaian rancangan Perpres peta jalan pusat data dan sistem kabel komunikasi laut (SKKL); 2028 percepatan kawasan pusat data serta keterbukaan PUE dan WUE; 2029 kluster di luar Jabodetabek mulai beroperasi dan pengadaan energi hijau dimulai; 2030 Indonesia menjadi hub pusat data regional (Katadata, Antara).</li><li>Pembagian wilayah: Jabodetabek untuk cloud dan inferensi AI berlatensi rendah; koridor Bekasi–Karawang–Purwakarta–Batang untuk hyperscale; Batam dan Bintan untuk permintaan regional dan internasional; Kalimantan, Papua, dan daerah berpotensi energi terbarukan untuk pelatihan AI dan pemulihan bencana (Katadata, Antara).</li><li>Direktur Strategi dan Kebijakan Infrastruktur Digital Komdigi Denny Setiawan menyampaikan paparan ini di Jakarta pada 3 Desember 2026 dan menilai “masih diperlukan percepatan pengembangan kapasitas pusat data”. Data PLN yang dikutip menunjukkan sekitar 99% daya pusat data yang tersambung masih berada di sistem Jawa-Madura-Bali (Katadata).</li></ul>",
+      "analysisHtml": "<h3>Jarak antara target dan realisasi</h3><p>Angka yang paling penting dalam paparan ini justru bukan 4,2 GW, melainkan proyeksi 2026. Jika kapasitas tahun ini hanya 580–650 MW, kekurangannya terhadap target 807 MW sekitar 157–227 MW, atau 20–28% di bawah rencana. Pola serupa terlihat pada 2025: realisasi 1,30 watt per kapita setara sekitar 88% dari target 1,47 watt. Untuk mencapai lebih dari 2 GW pada 2029 dari titik 650 MW, kapasitas perlu naik lebih dari tiga kali dalam tiga tahun. Batas atas 4,2 GW pada 2030 berarti kenaikan sekitar 6,5 kali. Hitungan ini adalah olahan redaksi dari angka sumber, bukan proyeksi Komdigi.</p><h3>Rentang target yang lebar</h3><p>Rentang 2,5–4,2 GW menunjukkan pemerintah sendiri belum yakin seberapa cepat permintaan AI dan pasokan listrik akan bertemu. Selisih 1,7 GW di antara batas bawah dan atas hampir sama dengan seluruh target 2028. Bagi perencana infrastruktur, angka batas bawah lebih aman dijadikan acuan. Sumber tidak menjelaskan asumsi permintaan di balik rentang tersebut, termasuk porsi kebutuhan pelatihan AI dibanding beban cloud biasa.</p><h3>Listrik menentukan peta wilayah</h3><p>Rencana memindahkan pelatihan AI ke Kalimantan, Papua, dan wilayah berenergi terbarukan berhadapan dengan kenyataan bahwa sekitar 99% daya pusat data yang tersambung masih di Jawa-Madura-Bali. Karena itu, kluster di luar Jabodetabek baru dijadwalkan beroperasi pada 2029. Dalam jangka pendek, kapasitas baru kemungkinan tetap terkonsentrasi di Jabodetabek dan koridor Bekasi–Karawang, sehingga persaingan memperoleh daya dan lahan di sana diperkirakan tetap ketat.</p><h3>Regulasi lebih dulu, kewajiban baru menyusul</h3><p>Tahun 2027 diposisikan sebagai tahun penyelesaian Perpres pusat data dan SKKL. Denny Setiawan, seperti dikutip Antara, menekankan pentingnya koordinasi dan kepastian penegakan aturan. Hal yang perlu dicermati operator adalah rencana keterbukaan PUE (efisiensi energi) dan WUE (efisiensi air) pada 2028. Sumber belum menjelaskan apakah keterbukaan itu wajib, kepada siapa dilaporkan, atau apakah ada ambang batas. Paparan juga belum menyebut insentif fiskal, meski sektor ini dinyatakan terbuka penuh bagi investasi asing melalui perizinan berbasis risiko.</p>",
+      "actionHtml": "<h3>Untuk CIO dan Kepala Infrastruktur TI</h3><ol><li>Susun rencana kapasitas 2027–2028 dengan asumsi pasokan colocation di Jabodetabek tetap ketat, dan amankan kontrak kapasitas lebih awal untuk beban inferensi AI yang butuh latensi rendah.</li><li>Pisahkan beban kerja berdasarkan kebutuhan latensi: inferensi dan layanan transaksi di dekat pengguna, sedangkan pelatihan model dan pemulihan bencana bisa direncanakan di lokasi lain ketika kluster baru tersedia.</li><li>Mulai minta data PUE dan WUE dari penyedia pusat data sekarang, agar perbandingan biaya energi dan target keberlanjutan tidak menunggu aturan keterbukaan 2028.</li></ol><h3>Untuk Operator Pusat Data dan Investor</h3><ol><li>Pantau rancangan Perpres pusat data dan SKKL, terutama ketentuan zona, kewajiban pelaporan, dan insentif yang belum diumumkan.</li><li>Siapkan sistem pengukuran PUE dan WUE yang dapat diaudit sebelum keterbukaan menjadi kewajiban.</li></ol><h3>Untuk Vendor Daya, Pendingin, dan Konektivitas</h3><ol><li>Petakan peluang di koridor hyperscale dan di wilayah berenergi terbarukan, termasuk kebutuhan serat optik dan stasiun pendaratan kabel yang terintegrasi dengan kawasan.</li></ol>",
+      "faqHtml": "<h3>Berapa target kapasitas pusat data Indonesia pada 2030?</h3><p>Komdigi menargetkan 2,5–4,2 GW pada 2030. Target antaranya menurut RPJMN adalah 807 MW pada 2026, 1,2 GW pada 2027, 1,6 GW pada 2028, dan lebih dari 2 GW pada 2029.</p><h3>Berapa kapasitas pusat data Indonesia pada 2026?</h3><p>Komdigi memproyeksikan 580–650 MW pada 2026, di bawah target RPJMN sebesar 807 MW.</p><h3>Di mana pusat data untuk pelatihan AI akan dibangun?</h3><p>Peta jalan mengarahkan pelatihan AI dan pemulihan bencana ke Kalimantan, Papua, dan wilayah lain yang berpotensi energi terbarukan, dengan kluster di luar Jabodetabek dijadwalkan mulai beroperasi pada 2029.</p>",
+      "dataFigure": "4,2 GW",
+      "dataLabel": "batas atas target kapasitas pusat data nasional 2030 (rentang 2,5–4,2 GW)",
+      "dataSource": "Komdigi via Katadata, 3 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Proy. 26",
+            "value": 650,
+            "display": "580-650"
+          },
+          {
+            "label": "2026",
+            "value": 807,
+            "display": "807 MW"
+          },
+          {
+            "label": "2027",
+            "value": 1200,
+            "display": "1,2 GW"
+          },
+          {
+            "label": "2028",
+            "value": 1600,
+            "display": "1,6 GW"
+          },
+          {
+            "label": "2029",
+            "value": 2000,
+            "display": ">2 GW"
+          },
+          {
+            "label": "2030",
+            "value": 4200,
+            "display": "4,2 GW"
+          }
+        ]
+      },
+      "audience": [
+        "CIO",
+        "Kepala Infrastruktur TI",
+        "Operator Pusat Data",
+        "Investor Infrastruktur"
+      ],
+      "tags": [
+        "Pusat data",
+        "Komdigi",
+        "RPJMN",
+        "Peta jalan",
+        "SKKL",
+        "AI",
+        "PUE"
+      ],
+      "sources": [
+        {
+          "name": "Katadata",
+          "title": "RI Berambisi Jadi Pusat Data Regional, Kapasitas Dibidik 4,2 GW",
+          "url": "https://katadata.co.id/finansial/makro/6b117b494d55d/ri-berambisi-jadi-pusat-data-regional-kapasitas-dibidik-4-2-gw",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "ANTARA News",
+          "title": "Indonesia to develop data center ecosystem through 2030",
+          "url": "https://en.antaranews.com/news/447323/indonesia-to-develop-data-center-ecosystem-through-2030",
+          "date": "2026-12-04"
+        }
+      ],
+      "seoTitle": "Target Pusat Data 4,2 GW pada 2030, Proyeksi 2026 650 MW",
+      "seoDescription": "Komdigi bidik kapasitas pusat data 2,5–4,2 GW pada 2030, tapi 2026 diproyeksikan 580–650 MW dari target 807 MW. Dampaknya bagi CIO dan operator.",
+      "publishAt": "2026-12-07T06:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Komdigi Targets 2.5–4.2 GW of Data Center Capacity by 2030; 2026 Projected at Only 580–650 MW Against 807 MW Target",
+        "dek": "The Ministry of Communication and Digital Affairs has laid out a 2027–2030 data center roadmap with a national capacity target of 2.5–4.2 GW. But 2026 capacity is projected at only 580–650 MW, below the 807 MW national plan target, making the gap between plan and delivery the key question for data center users and investors.",
+        "summaryHtml": "<ul><li>Komdigi targets national data center capacity of 2.5–4.2 GW by 2030 to support AI computing needs. National Medium-Term Development Plan (RPJMN) targets: 807 MW in 2026, 1.2 GW in 2027, 1.6 GW in 2028 and more than 2 GW in 2029 (Katadata).</li><li>Per capita, the targets run from 2.81 watts (2026) to 6.87 watts (2029). Actual 2025 capacity was 1.30 watts per capita against a 1.47-watt target, and 2026 capacity is projected at 580–650 MW (Katadata). Antara cites a starting point of 0.74 watts per capita in 2024.</li><li>The roadmap has four stages: 2027, finalising a draft Presidential Regulation on the roadmap for data centers and submarine cable systems (SKKL); 2028, accelerating data center zones and disclosing PUE and WUE; 2029, clusters outside Greater Jakarta start operating and green energy procurement begins; 2030, Indonesia becomes a regional data center hub (Katadata, Antara).</li><li>Regional allocation: Greater Jakarta for cloud and low-latency AI inference; the Bekasi–Karawang–Purwakarta–Batang corridor for hyperscale; Batam and Bintan for regional and international demand; Kalimantan, Papua and other renewable-energy areas for AI training and disaster recovery (Katadata, Antara).</li><li>Denny Setiawan, Komdigi's Director of Digital Infrastructure Strategy and Policy, presented the plan in Jakarta on 3 December 2026 and said data center capacity development still needs to accelerate. PLN data cited shows about 99% of connected data center power is still in the Java-Madura-Bali grid (Katadata).</li></ul>",
+        "analysisHtml": "<h3>The gap between target and delivery</h3><p>The most important number here is not 4.2 GW but the 2026 projection. If capacity this year reaches only 580–650 MW, the shortfall against the 807 MW target is about 157–227 MW, or 20–28% below plan. 2025 showed a similar pattern: 1.30 watts per capita was about 88% of the 1.47-watt target. Reaching more than 2 GW in 2029 from 650 MW means more than tripling capacity in three years; the 4.2 GW upper bound for 2030 implies roughly a 6.5-fold increase. These are our calculations from the source figures, not Komdigi projections.</p><h3>A wide target range</h3><p>The 2.5–4.2 GW range suggests the government itself is unsure how quickly AI demand and power supply will meet. The 1.7 GW difference between the low and high ends is almost equal to the entire 2028 target. For infrastructure planners, the lower bound is the safer reference. The sources do not explain the demand assumptions behind the range, including how much is AI training versus ordinary cloud load.</p><h3>Power shapes the regional map</h3><p>The plan to move AI training to Kalimantan, Papua and renewable-rich regions runs into the fact that about 99% of connected data center power is still in Java-Madura-Bali. That is why clusters outside Greater Jakarta are not scheduled to operate until 2029. In the near term, new capacity is likely to stay concentrated in Greater Jakarta and the Bekasi–Karawang corridor, so competition for power and land there is expected to remain tight.</p><h3>Regulation first, obligations later</h3><p>2027 is positioned as the year to finalise the data center and SKKL regulation. Denny Setiawan, quoted by Antara, said: “What we need to strengthen is coordination and certainty in enforcing those regulations.” Operators should watch the plan for PUE (energy efficiency) and WUE (water efficiency) disclosure in 2028. The sources do not say whether disclosure will be mandatory, to whom it will be reported, or whether thresholds will apply. Nor does the presentation mention fiscal incentives, although the sector is described as fully open to foreign investment through risk-based licensing.</p>",
+        "actionHtml": "<h3>For CIOs and Heads of IT Infrastructure</h3><ol><li>Plan 2027–2028 capacity assuming colocation supply in Greater Jakarta stays tight, and secure capacity contracts early for latency-sensitive AI inference.</li><li>Separate workloads by latency: inference and transactional services near users; model training and disaster recovery can be planned elsewhere as new clusters become available.</li><li>Start asking data center providers for PUE and WUE data now, so energy cost and sustainability comparisons do not wait for 2028 disclosure rules.</li></ol><h3>For Data Center Operators and Investors</h3><ol><li>Track the draft regulation on data centers and SKKL, especially zoning, reporting obligations and incentives not yet announced.</li><li>Build auditable PUE and WUE measurement before disclosure becomes an obligation.</li></ol><h3>For Power, Cooling and Connectivity Vendors</h3><ol><li>Map opportunities in the hyperscale corridor and in renewable-rich regions, including fibre and cable landing stations integrated with data center zones.</li></ol>",
+        "faqHtml": "<h3>What is Indonesia's data center capacity target for 2030?</h3><p>Komdigi targets 2.5–4.2 GW by 2030. Interim RPJMN targets are 807 MW in 2026, 1.2 GW in 2027, 1.6 GW in 2028 and more than 2 GW in 2029.</p><h3>What is Indonesia's data center capacity in 2026?</h3><p>Komdigi projects 580–650 MW in 2026, below the RPJMN target of 807 MW.</p><h3>Where will AI training data centers be built?</h3><p>The roadmap points AI training and disaster recovery to Kalimantan, Papua and other renewable-rich regions, with clusters outside Greater Jakarta scheduled to start operating in 2029.</p>",
+        "dataFigure": "4.2 GW",
+        "dataLabel": "upper end of the 2030 national data center capacity target (range 2.5–4.2 GW)",
+        "dataSource": "Komdigi via Katadata, 3 December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "2026 proj",
+              "value": 650,
+              "display": "580-650"
+            },
+            {
+              "label": "2026",
+              "value": 807,
+              "display": "807 MW"
+            },
+            {
+              "label": "2027",
+              "value": 1200,
+              "display": "1.2 GW"
+            },
+            {
+              "label": "2028",
+              "value": 1600,
+              "display": "1.6 GW"
+            },
+            {
+              "label": "2029",
+              "value": 2000,
+              "display": ">2 GW"
+            },
+            {
+              "label": "2030",
+              "value": 4200,
+              "display": "4.2 GW"
+            }
+          ]
+        },
+        "seoTitle": "Indonesia Eyes 4.2 GW Data Centers by 2030; 2026 at 650 MW",
+        "seoDescription": "Komdigi targets 2.5–4.2 GW of data center capacity by 2030, but 2026 is projected at 580–650 MW vs an 807 MW target. What it means for CIOs.",
+        "audience": [
+          "CIO",
+          "Head of IT Infrastructure",
+          "Data Center Operator",
+          "Infrastructure Investor"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/komdigi-target-kapasitas-pusat-data-4-2-gw-2030-peta-jalan-rpjmn-en.png"
+      },
+      "ja": {
+        "title": "インドネシア、2030年にデータセンター容量2.5〜4.2GW目標　26年は計画807MWに対し580〜650MWの見通し",
+        "dek": "インドネシア通信デジタル省（Komdigi）は2027〜2030年のデータセンター・ロードマップを示し、全国の容量目標を2.5〜4.2GWとした。ただ2026年の容量は580〜650MWと、国家中期開発計画（RPJMN）の目標807MWを下回る見通しで、計画と実績の差が利用企業と投資家にとって最大の論点となる。",
+        "summaryHtml": "<ul><li>Komdigiは、AIの計算需要を支えるため、2030年の全国データセンター容量目標を2.5〜4.2GWとした。RPJMNの目標は2026年807MW、27年1.2GW、28年1.6GW、29年2GW超である（Katadata）。</li><li>1人当たりでは2026年2.81ワットから29年6.87ワットが目標。25年の実績は目標1.47ワットに対し1.30ワットで、26年の容量は580〜650MWと見込まれる（Katadata）。Antaraは24年の起点を1人当たり0.74ワットとしている。</li><li>ロードマップは4段階。27年にデータセンターと海底ケーブル（SKKL）のロードマップに関する大統領令案を仕上げ、28年にデータセンター区域の整備加速とPUE・WUEの開示、29年にジャボデタベック（首都圏）外のクラスター稼働とグリーン電力調達の開始、30年に地域のデータセンター・ハブとなる（Katadata、Antara）。</li><li>地域配分は、首都圏がクラウドと低遅延のAI推論、ブカシ〜カラワン〜プルワカルタ〜バタン回廊がハイパースケール、バタム・ビンタンが地域・国際需要、カリマンタンやパプアなど再生可能エネルギーの潜在力がある地域がAI学習と災害復旧向けとされる（Katadata、Antara）。</li><li>Komdigiのデニー・セティアワン・デジタルインフラ戦略政策局長は12月3日にジャカルタで計画を説明し、データセンター容量の整備をなお加速する必要があると述べた。引用されたPLNのデータでは、接続済みデータセンター電力の約99%がジャワ・マドゥラ・バリ系統に集中している（Katadata）。</li></ul>",
+        "analysisHtml": "<h3>目標と実績の差</h3><p>今回の発表で最も重要な数字は4.2GWではなく、26年の見通しである。今年の容量が580〜650MWにとどまれば、目標807MWに対し約157〜227MW、20〜28%の未達となる。25年も同様で、1人当たり1.30ワットは目標1.47ワットの約88%だった。650MWから29年に2GW超へ到達するには3年で3倍以上、30年の上限4.2GWなら約6.5倍の拡大が必要になる。これらは情報源の数字に基づく編集部の試算であり、Komdigiの予測ではない。</p><h3>幅の広い目標</h3><p>2.5〜4.2GWという幅は、AI需要と電力供給がどの速さでかみ合うか、政府自身も確信を持てていないことを示す。上限と下限の差1.7GWは、28年の目標全体にほぼ匹敵する。インフラ計画では下限を基準にする方が安全だ。情報源は、AI学習と通常のクラウド負荷の比率など、幅の背景にある需要想定を示していない。</p><h3>電力が地域地図を決める</h3><p>AI学習をカリマンタンやパプア、再エネ地域へ移す計画は、接続済み電力の約99%がジャワ・マドゥラ・バリに集中する現実と向き合う。首都圏外のクラスター稼働が29年に設定されているのはそのためだ。短期的には新規容量は首都圏とブカシ〜カラワン回廊に集中し続け、電力と用地の争奪は厳しいままとみられる。</p><h3>規制が先、義務は後から</h3><p>27年はデータセンターとSKKLに関する大統領令を仕上げる年と位置づけられた。セティアワン氏はAntaraの報道で、規制執行の調整と確実性を強化する必要があると述べた。事業者が注視すべきは28年のPUE（エネルギー効率）とWUE（水効率）の開示計画である。開示が義務か、報告先はどこか、基準値を設けるかは示されていない。外国投資にはリスクベースの許認可を通じて全面開放されているとされる一方、税制優遇には触れていない。</p>",
+        "actionHtml": "<h3>CIO・ITインフラ責任者</h3><ol><li>首都圏のコロケーション供給が逼迫し続ける前提で27〜28年の容量計画を立て、低遅延が必要なAI推論向け容量の契約を早めに確保する。</li><li>遅延要件で負荷を分け、推論と取引系サービスは利用者の近くに置き、モデル学習と災害復旧は新クラスターの整備に合わせて他地域を検討する。</li><li>28年の開示ルールを待たず、データセンター事業者にPUEとWUEのデータを今から求める。</li></ol><h3>データセンター事業者・投資家</h3><ol><li>データセンターとSKKLの大統領令案、特に区域、報告義務、未発表の優遇措置を注視する。</li><li>開示が義務化される前に、監査可能なPUE・WUE計測の仕組みを整える。</li></ol><h3>電力・冷却・通信ベンダー</h3><ol><li>ハイパースケール回廊と再エネ地域での機会、区域と一体化した光ファイバーや陸揚げ局の需要を洗い出す。</li></ol>",
+        "faqHtml": "<h3>インドネシアの2030年データセンター容量目標は</h3><p>Komdigiは30年に2.5〜4.2GWを目標とする。RPJMNの中間目標は26年807MW、27年1.2GW、28年1.6GW、29年2GW超である。</p><h3>2026年の容量はどの程度か</h3><p>Komdigiは26年を580〜650MWと見込んでおり、RPJMN目標の807MWを下回る。</p><h3>AI学習用データセンターはどこに建設されるのか</h3><p>ロードマップはAI学習と災害復旧をカリマンタン、パプアなど再エネの潜在力がある地域に振り向け、首都圏外のクラスターは29年の稼働開始を予定する。</p>",
+        "dataFigure": "4.2GW",
+        "dataLabel": "2030年の全国データセンター容量目標の上限（2.5〜4.2GW）",
+        "dataSource": "Komdigi（Katadata経由）、2026年12月3日",
+        "chart": {
+          "bars": [
+            {
+              "label": "見通し",
+              "value": 650,
+              "display": "580-650"
+            },
+            {
+              "label": "26年",
+              "value": 807,
+              "display": "807MW"
+            },
+            {
+              "label": "27年",
+              "value": 1200,
+              "display": "1.2GW"
+            },
+            {
+              "label": "28年",
+              "value": 1600,
+              "display": "1.6GW"
+            },
+            {
+              "label": "29年",
+              "value": 2000,
+              "display": "2GW超"
+            },
+            {
+              "label": "30年",
+              "value": 4200,
+              "display": "4.2GW"
+            }
+          ]
+        },
+        "seoTitle": "インドネシアDC容量、2030年に最大4.2GW目標",
+        "seoDescription": "インドネシア通信デジタル省は2030年のデータセンター容量を2.5〜4.2GWと設定。26年は目標807MWに対し580〜650MWの見通し。CIOと事業者への影響を解説。",
+        "audience": [
+          "CIO",
+          "ITインフラ責任者",
+          "データセンター事業者",
+          "インフラ投資家"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/komdigi-target-kapasitas-pusat-data-4-2-gw-2030-peta-jalan-rpjmn-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/komdigi-target-kapasitas-pusat-data-4-2-gw-2030-peta-jalan-rpjmn.png"
+    },
     {
       "slug": "linkedin-hapus-email-perusahaan-jabatan-ekspor-koneksi-20-desember-tim-sales",
       "title": "LinkedIn Hapus Email, Perusahaan, dan Jabatan dari Ekspor Koneksi per 20 Desember: Dampak bagi Tim Sales B2B",

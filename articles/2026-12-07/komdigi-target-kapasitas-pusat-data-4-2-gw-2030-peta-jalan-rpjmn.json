@@ -1,0 +1,190 @@
+{
+  "slug": "komdigi-target-kapasitas-pusat-data-4-2-gw-2030-peta-jalan-rpjmn",
+  "title": "Komdigi Bidik Kapasitas Pusat Data 2,5–4,2 GW pada 2030, Proyeksi 2026 Hanya 580–650 MW dari Target 807 MW",
+  "category": "Cloud & IT Infrastructure",
+  "articleType": "analisis",
+  "dek": "Kementerian Komunikasi dan Digital memaparkan peta jalan pusat data 2027–2030 dengan target kapasitas nasional 2,5–4,2 GW. Namun, kapasitas 2026 diproyeksikan hanya 580–650 MW, di bawah target RPJMN 807 MW, sehingga jarak antara rencana dan realisasi menjadi pertanyaan utama bagi pengguna dan investor pusat data.",
+  "summaryHtml": "<ul><li>Komdigi menargetkan kapasitas pusat data nasional 2,5–4,2 GW pada 2030 untuk menopang kebutuhan komputasi AI. Target RPJMN: 807 MW pada 2026, 1,2 GW pada 2027, 1,6 GW pada 2028, dan lebih dari 2 GW pada 2029 (Katadata).</li><li>Dalam ukuran per kapita, targetnya 2,81 watt (2026) hingga 6,87 watt (2029). Realisasi 2025 tercatat 1,30 watt per kapita dari target 1,47 watt, sedangkan kapasitas 2026 diproyeksikan 580–650 MW (Katadata). Antara mencatat titik awal 0,74 watt per kapita pada 2024.</li><li>Peta jalan dibagi empat tahap: 2027 penyelesaian rancangan Perpres peta jalan pusat data dan sistem kabel komunikasi laut (SKKL); 2028 percepatan kawasan pusat data serta keterbukaan PUE dan WUE; 2029 kluster di luar Jabodetabek mulai beroperasi dan pengadaan energi hijau dimulai; 2030 Indonesia menjadi hub pusat data regional (Katadata, Antara).</li><li>Pembagian wilayah: Jabodetabek untuk cloud dan inferensi AI berlatensi rendah; koridor Bekasi–Karawang–Purwakarta–Batang untuk hyperscale; Batam dan Bintan untuk permintaan regional dan internasional; Kalimantan, Papua, dan daerah berpotensi energi terbarukan untuk pelatihan AI dan pemulihan bencana (Katadata, Antara).</li><li>Direktur Strategi dan Kebijakan Infrastruktur Digital Komdigi Denny Setiawan menyampaikan paparan ini di Jakarta pada 3 Desember 2026 dan menilai “masih diperlukan percepatan pengembangan kapasitas pusat data”. Data PLN yang dikutip menunjukkan sekitar 99% daya pusat data yang tersambung masih berada di sistem Jawa-Madura-Bali (Katadata).</li></ul>",
+  "analysisHtml": "<h3>Jarak antara target dan realisasi</h3><p>Angka yang paling penting dalam paparan ini justru bukan 4,2 GW, melainkan proyeksi 2026. Jika kapasitas tahun ini hanya 580–650 MW, kekurangannya terhadap target 807 MW sekitar 157–227 MW, atau 20–28% di bawah rencana. Pola serupa terlihat pada 2025: realisasi 1,30 watt per kapita setara sekitar 88% dari target 1,47 watt. Untuk mencapai lebih dari 2 GW pada 2029 dari titik 650 MW, kapasitas perlu naik lebih dari tiga kali dalam tiga tahun. Batas atas 4,2 GW pada 2030 berarti kenaikan sekitar 6,5 kali. Hitungan ini adalah olahan redaksi dari angka sumber, bukan proyeksi Komdigi.</p><h3>Rentang target yang lebar</h3><p>Rentang 2,5–4,2 GW menunjukkan pemerintah sendiri belum yakin seberapa cepat permintaan AI dan pasokan listrik akan bertemu. Selisih 1,7 GW di antara batas bawah dan atas hampir sama dengan seluruh target 2028. Bagi perencana infrastruktur, angka batas bawah lebih aman dijadikan acuan. Sumber tidak menjelaskan asumsi permintaan di balik rentang tersebut, termasuk porsi kebutuhan pelatihan AI dibanding beban cloud biasa.</p><h3>Listrik menentukan peta wilayah</h3><p>Rencana memindahkan pelatihan AI ke Kalimantan, Papua, dan wilayah berenergi terbarukan berhadapan dengan kenyataan bahwa sekitar 99% daya pusat data yang tersambung masih di Jawa-Madura-Bali. Karena itu, kluster di luar Jabodetabek baru dijadwalkan beroperasi pada 2029. Dalam jangka pendek, kapasitas baru kemungkinan tetap terkonsentrasi di Jabodetabek dan koridor Bekasi–Karawang, sehingga persaingan memperoleh daya dan lahan di sana diperkirakan tetap ketat.</p><h3>Regulasi lebih dulu, kewajiban baru menyusul</h3><p>Tahun 2027 diposisikan sebagai tahun penyelesaian Perpres pusat data dan SKKL. Denny Setiawan, seperti dikutip Antara, menekankan pentingnya koordinasi dan kepastian penegakan aturan. Hal yang perlu dicermati operator adalah rencana keterbukaan PUE (efisiensi energi) dan WUE (efisiensi air) pada 2028. Sumber belum menjelaskan apakah keterbukaan itu wajib, kepada siapa dilaporkan, atau apakah ada ambang batas. Paparan juga belum menyebut insentif fiskal, meski sektor ini dinyatakan terbuka penuh bagi investasi asing melalui perizinan berbasis risiko.</p>",
+  "actionHtml": "<h3>Untuk CIO dan Kepala Infrastruktur TI</h3><ol><li>Susun rencana kapasitas 2027–2028 dengan asumsi pasokan colocation di Jabodetabek tetap ketat, dan amankan kontrak kapasitas lebih awal untuk beban inferensi AI yang butuh latensi rendah.</li><li>Pisahkan beban kerja berdasarkan kebutuhan latensi: inferensi dan layanan transaksi di dekat pengguna, sedangkan pelatihan model dan pemulihan bencana bisa direncanakan di lokasi lain ketika kluster baru tersedia.</li><li>Mulai minta data PUE dan WUE dari penyedia pusat data sekarang, agar perbandingan biaya energi dan target keberlanjutan tidak menunggu aturan keterbukaan 2028.</li></ol><h3>Untuk Operator Pusat Data dan Investor</h3><ol><li>Pantau rancangan Perpres pusat data dan SKKL, terutama ketentuan zona, kewajiban pelaporan, dan insentif yang belum diumumkan.</li><li>Siapkan sistem pengukuran PUE dan WUE yang dapat diaudit sebelum keterbukaan menjadi kewajiban.</li></ol><h3>Untuk Vendor Daya, Pendingin, dan Konektivitas</h3><ol><li>Petakan peluang di koridor hyperscale dan di wilayah berenergi terbarukan, termasuk kebutuhan serat optik dan stasiun pendaratan kabel yang terintegrasi dengan kawasan.</li></ol>",
+  "faqHtml": "<h3>Berapa target kapasitas pusat data Indonesia pada 2030?</h3><p>Komdigi menargetkan 2,5–4,2 GW pada 2030. Target antaranya menurut RPJMN adalah 807 MW pada 2026, 1,2 GW pada 2027, 1,6 GW pada 2028, dan lebih dari 2 GW pada 2029.</p><h3>Berapa kapasitas pusat data Indonesia pada 2026?</h3><p>Komdigi memproyeksikan 580–650 MW pada 2026, di bawah target RPJMN sebesar 807 MW.</p><h3>Di mana pusat data untuk pelatihan AI akan dibangun?</h3><p>Peta jalan mengarahkan pelatihan AI dan pemulihan bencana ke Kalimantan, Papua, dan wilayah lain yang berpotensi energi terbarukan, dengan kluster di luar Jabodetabek dijadwalkan mulai beroperasi pada 2029.</p>",
+  "dataFigure": "4,2 GW",
+  "dataLabel": "batas atas target kapasitas pusat data nasional 2030 (rentang 2,5–4,2 GW)",
+  "dataSource": "Komdigi via Katadata, 3 Desember 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "Proy. 26",
+        "value": 650,
+        "display": "580-650"
+      },
+      {
+        "label": "2026",
+        "value": 807,
+        "display": "807 MW"
+      },
+      {
+        "label": "2027",
+        "value": 1200,
+        "display": "1,2 GW"
+      },
+      {
+        "label": "2028",
+        "value": 1600,
+        "display": "1,6 GW"
+      },
+      {
+        "label": "2029",
+        "value": 2000,
+        "display": ">2 GW"
+      },
+      {
+        "label": "2030",
+        "value": 4200,
+        "display": "4,2 GW"
+      }
+    ]
+  },
+  "audience": [
+    "CIO",
+    "Kepala Infrastruktur TI",
+    "Operator Pusat Data",
+    "Investor Infrastruktur"
+  ],
+  "tags": [
+    "Pusat data",
+    "Komdigi",
+    "RPJMN",
+    "Peta jalan",
+    "SKKL",
+    "AI",
+    "PUE"
+  ],
+  "sources": [
+    {
+      "name": "Katadata",
+      "title": "RI Berambisi Jadi Pusat Data Regional, Kapasitas Dibidik 4,2 GW",
+      "url": "https://katadata.co.id/finansial/makro/6b117b494d55d/ri-berambisi-jadi-pusat-data-regional-kapasitas-dibidik-4-2-gw",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "ANTARA News",
+      "title": "Indonesia to develop data center ecosystem through 2030",
+      "url": "https://en.antaranews.com/news/447323/indonesia-to-develop-data-center-ecosystem-through-2030",
+      "date": "2026-12-04"
+    }
+  ],
+  "seoTitle": "Target Pusat Data 4,2 GW pada 2030, Proyeksi 2026 650 MW",
+  "seoDescription": "Komdigi bidik kapasitas pusat data 2,5–4,2 GW pada 2030, tapi 2026 diproyeksikan 580–650 MW dari target 807 MW. Dampaknya bagi CIO dan operator.",
+  "publishAt": "2026-12-07T06:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Komdigi Targets 2.5–4.2 GW of Data Center Capacity by 2030; 2026 Projected at Only 580–650 MW Against 807 MW Target",
+    "dek": "The Ministry of Communication and Digital Affairs has laid out a 2027–2030 data center roadmap with a national capacity target of 2.5–4.2 GW. But 2026 capacity is projected at only 580–650 MW, below the 807 MW national plan target, making the gap between plan and delivery the key question for data center users and investors.",
+    "summaryHtml": "<ul><li>Komdigi targets national data center capacity of 2.5–4.2 GW by 2030 to support AI computing needs. National Medium-Term Development Plan (RPJMN) targets: 807 MW in 2026, 1.2 GW in 2027, 1.6 GW in 2028 and more than 2 GW in 2029 (Katadata).</li><li>Per capita, the targets run from 2.81 watts (2026) to 6.87 watts (2029). Actual 2025 capacity was 1.30 watts per capita against a 1.47-watt target, and 2026 capacity is projected at 580–650 MW (Katadata). Antara cites a starting point of 0.74 watts per capita in 2024.</li><li>The roadmap has four stages: 2027, finalising a draft Presidential Regulation on the roadmap for data centers and submarine cable systems (SKKL); 2028, accelerating data center zones and disclosing PUE and WUE; 2029, clusters outside Greater Jakarta start operating and green energy procurement begins; 2030, Indonesia becomes a regional data center hub (Katadata, Antara).</li><li>Regional allocation: Greater Jakarta for cloud and low-latency AI inference; the Bekasi–Karawang–Purwakarta–Batang corridor for hyperscale; Batam and Bintan for regional and international demand; Kalimantan, Papua and other renewable-energy areas for AI training and disaster recovery (Katadata, Antara).</li><li>Denny Setiawan, Komdigi's Director of Digital Infrastructure Strategy and Policy, presented the plan in Jakarta on 3 December 2026 and said data center capacity development still needs to accelerate. PLN data cited shows about 99% of connected data center power is still in the Java-Madura-Bali grid (Katadata).</li></ul>",
+    "analysisHtml": "<h3>The gap between target and delivery</h3><p>The most important number here is not 4.2 GW but the 2026 projection. If capacity this year reaches only 580–650 MW, the shortfall against the 807 MW target is about 157–227 MW, or 20–28% below plan. 2025 showed a similar pattern: 1.30 watts per capita was about 88% of the 1.47-watt target. Reaching more than 2 GW in 2029 from 650 MW means more than tripling capacity in three years; the 4.2 GW upper bound for 2030 implies roughly a 6.5-fold increase. These are our calculations from the source figures, not Komdigi projections.</p><h3>A wide target range</h3><p>The 2.5–4.2 GW range suggests the government itself is unsure how quickly AI demand and power supply will meet. The 1.7 GW difference between the low and high ends is almost equal to the entire 2028 target. For infrastructure planners, the lower bound is the safer reference. The sources do not explain the demand assumptions behind the range, including how much is AI training versus ordinary cloud load.</p><h3>Power shapes the regional map</h3><p>The plan to move AI training to Kalimantan, Papua and renewable-rich regions runs into the fact that about 99% of connected data center power is still in Java-Madura-Bali. That is why clusters outside Greater Jakarta are not scheduled to operate until 2029. In the near term, new capacity is likely to stay concentrated in Greater Jakarta and the Bekasi–Karawang corridor, so competition for power and land there is expected to remain tight.</p><h3>Regulation first, obligations later</h3><p>2027 is positioned as the year to finalise the data center and SKKL regulation. Denny Setiawan, quoted by Antara, said: “What we need to strengthen is coordination and certainty in enforcing those regulations.” Operators should watch the plan for PUE (energy efficiency) and WUE (water efficiency) disclosure in 2028. The sources do not say whether disclosure will be mandatory, to whom it will be reported, or whether thresholds will apply. Nor does the presentation mention fiscal incentives, although the sector is described as fully open to foreign investment through risk-based licensing.</p>",
+    "actionHtml": "<h3>For CIOs and Heads of IT Infrastructure</h3><ol><li>Plan 2027–2028 capacity assuming colocation supply in Greater Jakarta stays tight, and secure capacity contracts early for latency-sensitive AI inference.</li><li>Separate workloads by latency: inference and transactional services near users; model training and disaster recovery can be planned elsewhere as new clusters become available.</li><li>Start asking data center providers for PUE and WUE data now, so energy cost and sustainability comparisons do not wait for 2028 disclosure rules.</li></ol><h3>For Data Center Operators and Investors</h3><ol><li>Track the draft regulation on data centers and SKKL, especially zoning, reporting obligations and incentives not yet announced.</li><li>Build auditable PUE and WUE measurement before disclosure becomes an obligation.</li></ol><h3>For Power, Cooling and Connectivity Vendors</h3><ol><li>Map opportunities in the hyperscale corridor and in renewable-rich regions, including fibre and cable landing stations integrated with data center zones.</li></ol>",
+    "faqHtml": "<h3>What is Indonesia's data center capacity target for 2030?</h3><p>Komdigi targets 2.5–4.2 GW by 2030. Interim RPJMN targets are 807 MW in 2026, 1.2 GW in 2027, 1.6 GW in 2028 and more than 2 GW in 2029.</p><h3>What is Indonesia's data center capacity in 2026?</h3><p>Komdigi projects 580–650 MW in 2026, below the RPJMN target of 807 MW.</p><h3>Where will AI training data centers be built?</h3><p>The roadmap points AI training and disaster recovery to Kalimantan, Papua and other renewable-rich regions, with clusters outside Greater Jakarta scheduled to start operating in 2029.</p>",
+    "dataFigure": "4.2 GW",
+    "dataLabel": "upper end of the 2030 national data center capacity target (range 2.5–4.2 GW)",
+    "dataSource": "Komdigi via Katadata, 3 December 2026",
+    "chart": {
+      "bars": [
+        {
+          "label": "2026 proj",
+          "value": 650,
+          "display": "580-650"
+        },
+        {
+          "label": "2026",
+          "value": 807,
+          "display": "807 MW"
+        },
+        {
+          "label": "2027",
+          "value": 1200,
+          "display": "1.2 GW"
+        },
+        {
+          "label": "2028",
+          "value": 1600,
+          "display": "1.6 GW"
+        },
+        {
+          "label": "2029",
+          "value": 2000,
+          "display": ">2 GW"
+        },
+        {
+          "label": "2030",
+          "value": 4200,
+          "display": "4.2 GW"
+        }
+      ]
+    },
+    "seoTitle": "Indonesia Eyes 4.2 GW Data Centers by 2030; 2026 at 650 MW",
+    "seoDescription": "Komdigi targets 2.5–4.2 GW of data center capacity by 2030, but 2026 is projected at 580–650 MW vs an 807 MW target. What it means for CIOs.",
+    "audience": [
+      "CIO",
+      "Head of IT Infrastructure",
+      "Data Center Operator",
+      "Infrastructure Investor"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/komdigi-target-kapasitas-pusat-data-4-2-gw-2030-peta-jalan-rpjmn-en.png"
+  },
+  "ja": {
+    "title": "インドネシア、2030年にデータセンター容量2.5〜4.2GW目標　26年は計画807MWに対し580〜650MWの見通し",
+    "dek": "インドネシア通信デジタル省（Komdigi）は2027〜2030年のデータセンター・ロードマップを示し、全国の容量目標を2.5〜4.2GWとした。ただ2026年の容量は580〜650MWと、国家中期開発計画（RPJMN）の目標807MWを下回る見通しで、計画と実績の差が利用企業と投資家にとって最大の論点となる。",
+    "summaryHtml": "<ul><li>Komdigiは、AIの計算需要を支えるため、2030年の全国データセンター容量目標を2.5〜4.2GWとした。RPJMNの目標は2026年807MW、27年1.2GW、28年1.6GW、29年2GW超である（Katadata）。</li><li>1人当たりでは2026年2.81ワットから29年6.87ワットが目標。25年の実績は目標1.47ワットに対し1.30ワットで、26年の容量は580〜650MWと見込まれる（Katadata）。Antaraは24年の起点を1人当たり0.74ワットとしている。</li><li>ロードマップは4段階。27年にデータセンターと海底ケーブル（SKKL）のロードマップに関する大統領令案を仕上げ、28年にデータセンター区域の整備加速とPUE・WUEの開示、29年にジャボデタベック（首都圏）外のクラスター稼働とグリーン電力調達の開始、30年に地域のデータセンター・ハブとなる（Katadata、Antara）。</li><li>地域配分は、首都圏がクラウドと低遅延のAI推論、ブカシ〜カラワン〜プルワカルタ〜バタン回廊がハイパースケール、バタム・ビンタンが地域・国際需要、カリマンタンやパプアなど再生可能エネルギーの潜在力がある地域がAI学習と災害復旧向けとされる（Katadata、Antara）。</li><li>Komdigiのデニー・セティアワン・デジタルインフラ戦略政策局長は12月3日にジャカルタで計画を説明し、データセンター容量の整備をなお加速する必要があると述べた。引用されたPLNのデータでは、接続済みデータセンター電力の約99%がジャワ・マドゥラ・バリ系統に集中している（Katadata）。</li></ul>",
+    "analysisHtml": "<h3>目標と実績の差</h3><p>今回の発表で最も重要な数字は4.2GWではなく、26年の見通しである。今年の容量が580〜650MWにとどまれば、目標807MWに対し約157〜227MW、20〜28%の未達となる。25年も同様で、1人当たり1.30ワットは目標1.47ワットの約88%だった。650MWから29年に2GW超へ到達するには3年で3倍以上、30年の上限4.2GWなら約6.5倍の拡大が必要になる。これらは情報源の数字に基づく編集部の試算であり、Komdigiの予測ではない。</p><h3>幅の広い目標</h3><p>2.5〜4.2GWという幅は、AI需要と電力供給がどの速さでかみ合うか、政府自身も確信を持てていないことを示す。上限と下限の差1.7GWは、28年の目標全体にほぼ匹敵する。インフラ計画では下限を基準にする方が安全だ。情報源は、AI学習と通常のクラウド負荷の比率など、幅の背景にある需要想定を示していない。</p><h3>電力が地域地図を決める</h3><p>AI学習をカリマンタンやパプア、再エネ地域へ移す計画は、接続済み電力の約99%がジャワ・マドゥラ・バリに集中する現実と向き合う。首都圏外のクラスター稼働が29年に設定されているのはそのためだ。短期的には新規容量は首都圏とブカシ〜カラワン回廊に集中し続け、電力と用地の争奪は厳しいままとみられる。</p><h3>規制が先、義務は後から</h3><p>27年はデータセンターとSKKLに関する大統領令を仕上げる年と位置づけられた。セティアワン氏はAntaraの報道で、規制執行の調整と確実性を強化する必要があると述べた。事業者が注視すべきは28年のPUE（エネルギー効率）とWUE（水効率）の開示計画である。開示が義務か、報告先はどこか、基準値を設けるかは示されていない。外国投資にはリスクベースの許認可を通じて全面開放されているとされる一方、税制優遇には触れていない。</p>",
+    "actionHtml": "<h3>CIO・ITインフラ責任者</h3><ol><li>首都圏のコロケーション供給が逼迫し続ける前提で27〜28年の容量計画を立て、低遅延が必要なAI推論向け容量の契約を早めに確保する。</li><li>遅延要件で負荷を分け、推論と取引系サービスは利用者の近くに置き、モデル学習と災害復旧は新クラスターの整備に合わせて他地域を検討する。</li><li>28年の開示ルールを待たず、データセンター事業者にPUEとWUEのデータを今から求める。</li></ol><h3>データセンター事業者・投資家</h3><ol><li>データセンターとSKKLの大統領令案、特に区域、報告義務、未発表の優遇措置を注視する。</li><li>開示が義務化される前に、監査可能なPUE・WUE計測の仕組みを整える。</li></ol><h3>電力・冷却・通信ベンダー</h3><ol><li>ハイパースケール回廊と再エネ地域での機会、区域と一体化した光ファイバーや陸揚げ局の需要を洗い出す。</li></ol>",
+    "faqHtml": "<h3>インドネシアの2030年データセンター容量目標は</h3><p>Komdigiは30年に2.5〜4.2GWを目標とする。RPJMNの中間目標は26年807MW、27年1.2GW、28年1.6GW、29年2GW超である。</p><h3>2026年の容量はどの程度か</h3><p>Komdigiは26年を580〜650MWと見込んでおり、RPJMN目標の807MWを下回る。</p><h3>AI学習用データセンターはどこに建設されるのか</h3><p>ロードマップはAI学習と災害復旧をカリマンタン、パプアなど再エネの潜在力がある地域に振り向け、首都圏外のクラスターは29年の稼働開始を予定する。</p>",
+    "dataFigure": "4.2GW",
+    "dataLabel": "2030年の全国データセンター容量目標の上限（2.5〜4.2GW）",
+    "dataSource": "Komdigi（Katadata経由）、2026年12月3日",
+    "chart": {
+      "bars": [
+        {
+          "label": "見通し",
+          "value": 650,
+          "display": "580-650"
+        },
+        {
+          "label": "26年",
+          "value": 807,
+          "display": "807MW"
+        },
+        {
+          "label": "27年",
+          "value": 1200,
+          "display": "1.2GW"
+        },
+        {
+          "label": "28年",
+          "value": 1600,
+          "display": "1.6GW"
+        },
+        {
+          "label": "29年",
+          "value": 2000,
+          "display": "2GW超"
+        },
+        {
+          "label": "30年",
+          "value": 4200,
+          "display": "4.2GW"
+        }
+      ]
+    },
+    "seoTitle": "インドネシアDC容量、2030年に最大4.2GW目標",
+    "seoDescription": "インドネシア通信デジタル省は2030年のデータセンター容量を2.5〜4.2GWと設定。26年は目標807MWに対し580〜650MWの見通し。CIOと事業者への影響を解説。",
+    "audience": [
+      "CIO",
+      "ITインフラ責任者",
+      "データセンター事業者",
+      "インフラ投資家"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/komdigi-target-kapasitas-pusat-data-4-2-gw-2030-peta-jalan-rpjmn-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/komdigi-target-kapasitas-pusat-data-4-2-gw-2030-peta-jalan-rpjmn.png"
+}
