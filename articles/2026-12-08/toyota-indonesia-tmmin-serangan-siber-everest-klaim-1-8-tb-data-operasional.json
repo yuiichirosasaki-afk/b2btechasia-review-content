@@ -1,0 +1,94 @@
+{
+  "slug": "toyota-indonesia-tmmin-serangan-siber-everest-klaim-1-8-tb-data-operasional",
+  "title": "Toyota Indonesia (TMMIN) Konfirmasi Serangan Siber, Kelompok Everest Klaim Kuasai 1,8 TB Data",
+  "category": "Cybersecurity & Data Protection",
+  "articleType": "analisis",
+  "dek": "PT Toyota Motor Manufacturing Indonesia (TMMIN) mengonfirmasi akses ilegal ke basis datanya dan menyatakan data operasional perusahaan terdampak, tetapi data pribadi konsumen tidak bocor. Kelompok ransomware Everest mengklaim memegang sekitar 1,8 TB data, termasuk dokumen pemasok dan rencana produksi, sehingga risiko kasus ini meluas ke rantai pasok otomotif.",
+  "summaryHtml": "<ul><li>TMMIN menyampaikan dalam pernyataan resmi, yang menurut CNN Indonesia bertanggal Sabtu, 5 Desember 2026, bahwa terjadi serangan siber berupa akses ilegal ke basis data milik perusahaan. Data operasional perusahaan terdampak (CNN Indonesia, KatadataOTO, tvOne).</li><li>Perusahaan menyatakan serangan telah dilokalisasi, investigasi internal berjalan, perlindungan data diperkuat, dan koordinasi dilakukan dengan pihak terkait. Menurut TMMIN, “Sejauh ini dapat dipastikan tidak terdapat data dan informasi krusial” yang bocor, terutama data pribadi konsumen (CNN Indonesia).</li><li>Pada Jumat, 4 Desember 2026, kelompok ransomware Everest mencantumkan TMMIN sebagai korban dan mengklaim menguasai sekitar 1,8 TB data. Klaim ini belum dikonfirmasi perusahaan (tvOne, KatadataOTO).</li><li>Menurut klaim Everest, data tersebut mencakup operasi di Indonesia, pengembangan kendaraan, rencana produksi, mesin dan baterai, perangkat lunak dan layanan kendaraan terhubung, data mutu dan pengujian, serta kontrak pemasok dan keuangan. CNN Indonesia dan tvOne menyebut catatan pelanggan juga masuk daftar klaim, sedangkan KatadataOTO tidak mencantumkannya.</li><li>Everest dilaporkan mengancam memublikasikan data dalam 5–6 hari. CNN Indonesia menambahkan syarat bila tebusan tidak dibayar. Tidak ada sumber yang menyebut keterlibatan BSSN, Komdigi, atau dampak terhadap produksi.</li></ul>",
+  "analysisHtml": "<h3>Yang dikonfirmasi dan yang masih berupa klaim</h3><p>Pernyataan TMMIN mengakui dua hal: ada akses ilegal ke basis data, dan data operasional perusahaan terdampak. Yang dibantah adalah kebocoran data krusial, terutama data pribadi konsumen. Sementara itu, volume 1,8 TB, isi data, dan tenggat publikasi seluruhnya bersumber dari klaim kelompok peretas yang belum diverifikasi. Pembaca perlu memisahkan kedua lapisan ini. Daftar klaim Everest yang menyebut catatan pelanggan bertentangan langsung dengan bantahan perusahaan, dan tidak ada sumber yang sejauh ini dapat memastikan mana yang benar.</p><h3>Risiko bergeser ke rantai pasok</h3><p>Jika sebagian klaim terbukti, kategori yang paling berisiko bukan data konsumen, melainkan kontrak pemasok, keuangan, dan rencana produksi. Data jenis ini dapat dipakai untuk penipuan berbasis email bisnis, misalnya permintaan perubahan rekening pembayaran yang meniru pemasok atau pembeli. Karena industri otomotif bertumpu pada jaringan pemasok berlapis, perusahaan komponen yang berhubungan dengan TMMIN kemungkinan menjadi sasaran lanjutan, meski belum ada laporan tentang hal itu.</p><h3>Yang tidak dijelaskan dalam pernyataan</h3><p>TMMIN tidak menyebut kapan serangan terjadi, sistem mana yang ditembus, apakah ada enkripsi data, atau apakah produksi terganggu. Pernyataan juga tidak menyebut pelaporan ke BSSN atau Komdigi, Bila data pribadi ternyata terdampak, kewajiban pemberitahuan kepada subjek data dalam UU PDP akan menjadi relevan. Karena perusahaan menyatakan data pribadi aman, kewajiban itu kemungkinan dinilai tidak berlaku. Perlu dicermati apakah penilaian tersebut bertahan bila Everest benar-benar memublikasikan data.</p><h3>Yang patut dicermati berikutnya</h3><p>Tenggat 5–6 hari yang disebut Everest jatuh sekitar 9–10 Desember 2026 bila dihitung dari 4 Desember (hitungan redaksi). Publikasi atau tidaknya data pada periode itu akan menjadi ujian pertama atas klaim kedua pihak. TMMIN berjanji menyampaikan perkembangan lebih lanjut, dan isi pembaruan itu, terutama soal cakupan data pemasok, akan menentukan langkah yang perlu diambil mitra bisnisnya.</p>",
+  "actionHtml": "<h3>Untuk CISO dan CIO pemasok otomotif</h3><ol><li>Tingkatkan verifikasi untuk setiap permintaan perubahan rekening, faktur, atau jadwal pengiriman yang mengatasnamakan pelanggan otomotif, dengan konfirmasi melalui saluran kedua.</li><li>Tinjau kredensial portal dan akses sistem bersama dengan pelanggan, lalu rotasi kata sandi dan token yang dipakai untuk pertukaran data.</li><li>Siapkan pemantauan situs kebocoran dan forum gelap untuk nama perusahaan Anda selama dua pekan ke depan.</li></ol><h3>Untuk CFO dan Kepala Pengadaan</h3><ol><li>Pastikan prosedur pembayaran mensyaratkan persetujuan ganda untuk perubahan data bank pemasok.</li><li>Inventarisasi kontrak dan dokumen yang dibagikan kepada pelanggan besar, agar dampak dapat dinilai cepat bila data dipublikasikan.</li></ol><h3>Untuk Penyedia Keamanan Siber</h3><ol><li>Tawarkan penilaian risiko pihak ketiga yang berfokus pada rantai pasok manufaktur, bukan hanya perlindungan titik akhir.</li></ol>",
+  "faqHtml": "<h3>Apakah data pelanggan Toyota Indonesia bocor?</h3><p>TMMIN menyatakan tidak ada data krusial yang bocor, terutama data pribadi konsumen. Namun, kelompok Everest mengklaim catatan pelanggan termasuk dalam data yang dikuasainya. Klaim itu belum diverifikasi.</p><h3>Siapa kelompok Everest?</h3><p>Everest adalah kelompok ransomware yang mencantumkan TMMIN sebagai korban di situs kebocorannya pada 4 Desember 2026 dan mengklaim menguasai sekitar 1,8 TB data.</p><h3>Apa yang perlu dilakukan pemasok Toyota?</h3><p>Pemasok sebaiknya waspada terhadap penipuan pembayaran yang memanfaatkan data kontrak, memperketat verifikasi perubahan rekening, dan merotasi akses sistem yang dipakai bersama.</p>",
+  "dataFigure": "1,8 TB",
+  "dataLabel": "volume data yang diklaim kelompok Everest, belum dikonfirmasi TMMIN",
+  "dataSource": "tvOne dan KatadataOTO, 6–7 Desember 2026",
+  "audience": [
+    "CISO",
+    "CIO",
+    "CFO",
+    "Kepala Pengadaan"
+  ],
+  "tags": [
+    "TMMIN",
+    "Toyota Indonesia",
+    "Everest",
+    "Ransomware",
+    "Rantai pasok",
+    "Otomotif",
+    "UU PDP"
+  ],
+  "sources": [
+    {
+      "name": "CNN Indonesia",
+      "title": "Toyota Indonesia Pastikan Data Pribadi Konsumen Tidak Bocor",
+      "url": "https://www.cnnindonesia.com/otomotif/20261207112556-579-1435797/toyota-indonesia-pastikan-data-pribadi-konsumen-tidak-bocor",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "tvOne",
+      "title": "Toyota Indonesia Diterpa Serangan Siber, Hacker Klaim Kantongi 1,8 TB Data Internal",
+      "url": "https://www.tvonenews.com/lifestyle/otomotif/482362-toyota-indonesia-diretas-hacker-klaim-kuasai-18-tb-data-internal",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "KatadataOTO",
+      "title": "Kena Serangan Siber, Toyota Pastikan Data Pelanggan Tetap Aman",
+      "url": "https://otomotif.katadata.co.id/news/kena-serangan-siber-toyota-pastikan-data-pelanggan-tetap-aman-25739",
+      "date": "2026-12-06"
+    }
+  ],
+  "seoTitle": "Serangan Siber TMMIN: Everest Klaim 1,8 TB Data Toyota",
+  "seoDescription": "TMMIN konfirmasi serangan siber dan data operasional terdampak, data konsumen disebut aman. Everest klaim 1,8 TB data. Risiko bagi pemasok otomotif.",
+  "publishAt": "2026-12-08T06:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Toyota Indonesia (TMMIN) Confirms Cyberattack as Everest Group Claims 1.8 TB of Data",
+    "dek": "PT Toyota Motor Manufacturing Indonesia (TMMIN) has confirmed illegal access to its database and said company operational data was affected, but that consumers' personal data did not leak. The Everest ransomware group claims to hold about 1.8 TB of data, including supplier documents and production plans, extending the risk to the automotive supply chain.",
+    "summaryHtml": "<ul><li>TMMIN said in an official statement, dated Saturday, 5 December 2026 according to CNN Indonesia, that a cyberattack had taken the form of illegal access to a company database. Company operational data was affected (CNN Indonesia, KatadataOTO, tvOne).</li><li>The company said the attack had been contained, an internal investigation was under way, data protection had been strengthened and it was coordinating with relevant parties. TMMIN said that so far it could confirm no crucial data or information had leaked, particularly consumers' personal data (CNN Indonesia).</li><li>On Friday, 4 December 2026, the Everest ransomware group listed TMMIN as a victim and claimed to hold about 1.8 TB of data. The company has not confirmed the claim (tvOne, KatadataOTO).</li><li>According to Everest's claim, the data covers Indonesian operations, vehicle development, production plans, engines and batteries, software and connected-vehicle services, quality and testing data, and supplier contracts and finance. CNN Indonesia and tvOne say customer records are also on the claimed list; KatadataOTO does not include them.</li><li>Everest reportedly threatened to publish the data within 5–6 days. CNN Indonesia adds that this applies if no ransom is paid. No source mentions involvement by BSSN or Komdigi, or any impact on production.</li></ul>",
+    "analysisHtml": "<h3>What is confirmed and what is still a claim</h3><p>TMMIN's statement admits two things: there was illegal access to a database, and company operational data was affected. What it denies is a leak of crucial data, particularly consumers' personal data. The 1.8 TB volume, the content of the data and the publication deadline all come from claims by the hacking group that have not been verified. Readers should keep these two layers apart. Everest's claimed list, which mentions customer records, directly contradicts the company's denial, and no source can yet establish which is correct.</p><h3>Risk shifts to the supply chain</h3><p>If part of the claim proves true, the most sensitive categories are not consumer data but supplier contracts, finance and production plans. Such data can be used for business email fraud, for example requests to change payment account details that impersonate suppliers or buyers. Because the automotive industry relies on layered supplier networks, component companies dealing with TMMIN could become follow-on targets, although there are no reports of this so far.</p><h3>What the statement does not explain</h3><p>TMMIN did not say when the attack happened, which systems were breached, whether data was encrypted, or whether production was disrupted. The statement also does not mention reporting to BSSN or Komdigi, If personal data turns out to be affected, the notification duties under the Personal Data Protection Law would become relevant. Since the company says personal data is safe, it has likely concluded that obligation does not apply. Whether that assessment holds if Everest actually publishes data is worth watching.</p><h3>What to watch next</h3><p>The 5–6 day deadline cited by Everest falls around 9–10 December 2026 if counted from 4 December (editorial calculation). Whether data is published in that window will be the first test of both sides' claims. TMMIN has promised further updates, and their content, particularly on the scope of supplier data, will determine what its business partners need to do.</p>",
+    "actionHtml": "<h3>For CISOs and CIOs at automotive suppliers</h3><ol><li>Raise verification for any request to change accounts, invoices or delivery schedules made in the name of automotive customers, with confirmation through a second channel.</li><li>Review credentials for portals and systems shared with customers, and rotate passwords and tokens used for data exchange.</li><li>Monitor leak sites and dark-web forums for your company name over the next two weeks.</li></ol><h3>For CFOs and Heads of Procurement</h3><ol><li>Make sure payment procedures require dual approval for changes to supplier bank details.</li><li>Inventory contracts and documents shared with major customers so the impact can be assessed quickly if data is published.</li></ol><h3>For cybersecurity vendors</h3><ol><li>Offer third-party risk assessments focused on the manufacturing supply chain, not only endpoint protection.</li></ol>",
+    "faqHtml": "<h3>Did Toyota Indonesia customer data leak?</h3><p>TMMIN says no crucial data leaked, particularly consumers' personal data. However, the Everest group claims customer records are among the data it holds. That claim has not been verified.</p><h3>Who is the Everest group?</h3><p>Everest is a ransomware group that listed TMMIN as a victim on its leak site on 4 December 2026 and claims to hold about 1.8 TB of data.</p><h3>What should Toyota suppliers do?</h3><p>Suppliers should watch for payment fraud that exploits contract data, tighten verification of account changes and rotate access to shared systems.</p>",
+    "dataFigure": "1.8 TB",
+    "dataLabel": "volume of data claimed by the Everest group, not confirmed by TMMIN",
+    "dataSource": "tvOne and KatadataOTO, 6–7 December 2026",
+    "seoTitle": "TMMIN Cyberattack: Everest Claims 1.8 TB of Toyota Data",
+    "seoDescription": "TMMIN confirms a cyberattack affecting operational data and says consumer data is safe. Everest claims 1.8 TB. What it means for automotive suppliers.",
+    "audience": [
+      "CISO",
+      "CIO",
+      "CFO",
+      "Head of Procurement"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/toyota-indonesia-tmmin-serangan-siber-everest-klaim-1-8-tb-data-operasional-en.png"
+  },
+  "ja": {
+    "title": "トヨタ・インドネシア（TMMIN）がサイバー攻撃を確認　犯行集団Everestは1.8TBのデータ保有を主張",
+    "dek": "トヨタ・モーター・マニュファクチャリング・インドネシア（TMMIN）は、データベースへの不正アクセスを確認し、会社の業務データが影響を受けたと明らかにした。一方で消費者の個人データは流出していないとしている。ランサムウェア集団Everestは、サプライヤー関連文書や生産計画を含む約1.8TBのデータを保有すると主張しており、リスクは自動車サプライチェーンに広がる。",
+    "summaryHtml": "<ul><li>TMMINは、CNNインドネシアによれば2026年12月5日（土）付の公式声明で、自社データベースへの不正アクセスというサイバー攻撃があったと発表した。会社の業務データが影響を受けた（CNN Indonesia、KatadataOTO、tvOne）。</li><li>同社は、攻撃を局所化し、社内調査を進め、データ保護を強化し、関係機関と連携していると説明した。TMMINは、現時点で重要なデータや情報、特に消費者の個人データの流出はないと確認できると述べた（CNN Indonesia）。</li><li>12月4日（金）、ランサムウェア集団EverestがTMMINを被害者として掲載し、約1.8TBのデータを保有すると主張した。同社はこの主張を確認していない（tvOne、KatadataOTO）。</li><li>Everestの主張によれば、データにはインドネシア事業、車両開発、生産計画、エンジン・電池、ソフトウエアとコネクテッドサービス、品質・試験データ、サプライヤー契約と財務が含まれる。CNNインドネシアとtvOneは顧客記録も主張リストに含まれるとするが、KatadataOTOは記載していない。</li><li>Everestは5〜6日以内にデータを公開すると脅したと報じられた。CNNインドネシアは身代金が支払われない場合との条件を付記している。国家サイバー暗号庁（BSSN）や通信デジタル省（Komdigi）の関与、生産への影響に触れた報道はない。</li></ul>",
+    "analysisHtml": "<h3>確認された事実と主張にとどまるもの</h3><p>TMMINの声明が認めたのは、データベースへの不正アクセスと、会社の業務データへの影響の2点だ。否定したのは重要データ、特に消費者の個人データの流出である。一方、1.8TBという容量、データの中身、公開期限はいずれも未検証の犯行集団の主張に基づく。読者は両者を区別する必要がある。顧客記録を含むとするEverestの主張は会社の否定と真っ向から食い違い、現時点でどちらが正しいかを確かめられる情報源はない。</p><h3>リスクはサプライチェーンへ</h3><p>主張の一部が事実であれば、最も危険なのは消費者データではなく、サプライヤー契約、財務、生産計画である。こうしたデータは、サプライヤーや購入者を装って支払口座の変更を求めるビジネスメール詐欺などに悪用され得る。自動車産業は多層的なサプライヤー網に依存しているため、TMMINと取引する部品メーカーが次の標的となる可能性がある。ただし現時点でそうした報告はない。</p><h3>声明が説明していないこと</h3><p>TMMINは、攻撃の発生時期、侵入されたシステム、データ暗号化の有無、生産への影響を明らかにしていない。BSSNやKomdigiへの報告にも触れていない。個人データが影響を受けていれば、個人データ保護法（UU PDP）に基づくデータ主体への通知義務が問題となる。同社は個人データは安全だとしており、この義務は適用されないと判断した可能性が高い。Everestが実際にデータを公開した場合にその判断が維持されるか注視すべきだ。</p><h3>今後の焦点</h3><p>Everestが示した5〜6日の期限は、12月4日起算で12月9〜10日ごろに当たる（編集部試算）。この期間にデータが公開されるかどうかが、双方の主張を検証する最初の試金石となる。TMMINは続報を約束しており、特にサプライヤー関連データの範囲に関する内容が、取引先の対応を左右する。</p>",
+    "actionHtml": "<h3>自動車部品メーカーのCISO・CIO</h3><ol><li>自動車メーカーの名義で届く口座、請求書、納期の変更依頼について、別経路での確認を含め検証を強化する。</li><li>顧客と共有するポータルやシステムのアクセス権を見直し、データ交換に使うパスワードとトークンを更新する。</li><li>今後2週間、リークサイトやダークウェブで自社名を監視する。</li></ol><h3>CFO・調達責任者</h3><ol><li>サプライヤーの銀行情報変更には二重承認を必須とする。</li><li>大口顧客と共有した契約・文書を棚卸しし、データ公開時に影響を迅速に評価できるようにする。</li></ol><h3>サイバーセキュリティ事業者</h3><ol><li>エンドポイント保護にとどまらず、製造業サプライチェーンに焦点を当てた第三者リスク評価を提案する。</li></ol>",
+    "faqHtml": "<h3>トヨタ・インドネシアの顧客データは流出したのか</h3><p>TMMINは重要データ、特に消費者の個人データの流出はないとしている。ただしEverestは顧客記録も保有していると主張しており、この主張は検証されていない。</p><h3>Everestとはどのような集団か</h3><p>2026年12月4日にTMMINを被害者としてリークサイトに掲載し、約1.8TBのデータ保有を主張しているランサムウェア集団である。</p><h3>トヨタのサプライヤーは何をすべきか</h3><p>契約データを悪用した支払詐欺に警戒し、口座変更の検証を厳格化し、共有システムのアクセス権を更新すべきだ。</p>",
+    "dataFigure": "1.8TB",
+    "dataLabel": "Everestが保有を主張するデータ量（TMMINは未確認）",
+    "dataSource": "tvOne、KatadataOTO、2026年12月6〜7日",
+    "seoTitle": "TMMINにサイバー攻撃、Everestが1.8TB保有主張",
+    "seoDescription": "トヨタ・インドネシア（TMMIN）がサイバー攻撃を確認。業務データに影響、消費者データは安全と説明。Everestは1.8TB保有を主張。部品メーカーへの影響を解説。",
+    "audience": [
+      "CISO",
+      "CIO",
+      "CFO",
+      "調達責任者"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/toyota-indonesia-tmmin-serangan-siber-everest-klaim-1-8-tb-data-operasional-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/toyota-indonesia-tmmin-serangan-siber-everest-klaim-1-8-tb-data-operasional.png"
+}

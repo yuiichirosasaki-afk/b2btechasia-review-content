@@ -1,0 +1,94 @@
+{
+  "slug": "synnex-metrodata-distributor-futurity-platform-konsolidasi-ai-air-gapped",
+  "title": "Synnex Metrodata Jadi Distributor Futurity: Platform Konsolidasi AI dengan 100+ Integrasi, Bisa Air-Gapped",
+  "category": "Enterprise Software & ERP",
+  "articleType": "analisis",
+  "dek": "PT Synnex Metrodata Indonesia (SMI) resmi menjadi distributor platform konsolidasi AI Futurity di Indonesia, dengan opsi penerapan di cloud region Indonesia, on-premise, hingga air-gapped. Kesepakatan ini menandai pergeseran tawaran AI perusahaan dari chatbot tunggal ke lapisan yang menghubungkan data, aplikasi, dan alur kerja lintas sistem lama.",
+  "summaryHtml": "<ul><li>SMI mengumumkan kemitraan dengan Futurity di Jakarta pada 3 Desember 2026. SMI menjadi distributor resmi Futurity di Indonesia, mencakup pemasaran, penjualan, integrasi, implementasi, dan dukungan purnajual. Nilai kerja sama tidak diungkapkan (Selular, Kontan).</li><li>Platform Futurity terdiri atas Atlas (lapisan konteks yang memetakan data, entitas, relasi, dan hak akses), Corint (asisten AI yang membaca dokumen, menganalisis data, menjalankan kode, dan menyebut sumber), Workflows (otomasi multi-langkah dengan opsi persetujuan manusia), dan Command Center (Selular, Kontan).</li><li>Platform dapat diterapkan di cloud region Indonesia, on-premise, atau air-gapped. Futurity mengklaim lebih dari 100 integrasi layanan eksternal tersedia bawaan, ditambah integrasi khusus untuk sistem lama dan buatan sendiri, program pilot, serta Forward Deployed Engineers (Selular, Kontan, Antara).</li><li>Sektor sasaran meliputi perbankan dan jasa keuangan, pemerintahan, manufaktur, logistik, dan ritel. CEO dan Co-Founder Futurity Miklos Sunario menyatakan, “Organisasi di Indonesia tidak kekurangan teknologi.” CTO SMI Lie Heng menekankan integrasi terpadu sebagai fondasi (Kontan, Selular).</li><li>SMI adalah usaha patungan PT Metrodata Electronics Tbk dan Synnex Technology International Corp. dengan tujuh pusat distribusi di kota besar Indonesia (Kontan). Antara memuat pengumuman yang sama sebagai siaran pers pada 7 Desember 2026.</li></ul>",
+  "analysisHtml": "<h3>Masalah yang dijual: sistem yang tidak saling bicara</h3><p>Pesan inti kedua perusahaan adalah bahwa perusahaan Indonesia tidak kekurangan perangkat lunak, tetapi sistemnya terpisah-pisah. Ini menggambarkan kondisi umum di bank, BUMN, dan manufaktur yang menjalankan ERP, core system, dan aplikasi departemen dari vendor berbeda. Tawaran Futurity adalah lapisan di atas sistem yang ada, bukan pengganti, sehingga tidak memerlukan migrasi besar. Pendekatan ini menarik bagi CIO yang enggan menyentuh sistem inti, tetapi juga berarti kualitas hasil sangat bergantung pada kualitas data dan hak akses di sistem sumber.</p><h3>Opsi air-gapped sebagai pembeda di pasar regulasi ketat</h3><p>Penerapan on-premise dan air-gapped, serta model AI yang dikelola pelanggan, menjawab kekhawatiran sektor keuangan dan pemerintahan soal data yang keluar dari lingkungan sendiri. Seiring makin ketatnya aturan pelindungan data, kemampuan menjaga data tetap di Indonesia kemungkinan menjadi syarat pengadaan, bukan sekadar fitur. Pelacakan aktivitas AI dan langkah persetujuan manusia juga relevan untuk audit internal.</p><h3>Yang belum terjawab</h3><p>Pengumuman tidak menyebut pelanggan pertama, harga, target pendapatan, atau jadwal komersial. Angka lebih dari 100 integrasi bawaan adalah klaim vendor yang belum diuji independen, dan Kontan menyebutnya secara eksplisit sebagai klaim. Sumber juga tidak menjelaskan rekam jejak Futurity di pasar lain. Bagi pembeli, kemungkinan besar bukti nyata baru terlihat dari program pilot yang ditawarkan.</p><h3>Peran distributor dalam pasar AI perusahaan</h3><p>Model distribusi seperti ini memindahkan beban implementasi ke jaringan mitra SMI. Keuntungannya adalah jangkauan ke kota besar melalui tujuh pusat distribusi. Tantangannya, platform yang menyentuh banyak sistem inti membutuhkan keahlian integrasi yang tidak selalu dimiliki reseller. Perlu dicermati seberapa banyak implementasi awal ditangani langsung oleh Forward Deployed Engineers Futurity dibanding mitra lokal.</p>",
+  "actionHtml": "<h3>Untuk CIO dan Kepala Arsitektur Enterprise</h3><ol><li>Sebelum menilai platform konsolidasi AI, inventarisasi sistem inti, sumber data, dan matriks hak akses, karena kualitas hasil bergantung pada keduanya.</li><li>Minta pilot dengan kasus penggunaan terukur, misalnya rekonsiliasi data antardepartemen, dan tetapkan metrik keberhasilan sebelum mulai.</li><li>Verifikasi daftar integrasi bawaan terhadap sistem yang benar-benar Anda pakai, termasuk ERP dan core system lokal.</li></ol><h3>Untuk CISO dan Kepala Kepatuhan</h3><ol><li>Pastikan opsi penerapan yang dipilih sesuai kebijakan lokasi data dan bahwa jejak audit aktivitas AI dapat diekspor ke sistem pemantauan Anda.</li></ol><h3>Untuk Mitra dan Integrator Sistem</h3><ol><li>Siapkan kompetensi integrasi sistem lama, karena proyek konsolidasi AI lebih menyerupai proyek integrasi daripada penjualan lisensi.</li></ol>",
+  "faqHtml": "<h3>Apa itu platform konsolidasi AI?</h3><p>Platform yang menghubungkan aplikasi, data, alur kerja, dan model AI dalam satu lapisan di atas sistem yang sudah ada, sehingga AI dapat bekerja lintas departemen tanpa mengganti sistem inti.</p><h3>Apakah platform Futurity bisa dijalankan tanpa cloud publik?</h3><p>Ya. Menurut pengumuman, platform dapat diterapkan di cloud region Indonesia, on-premise, atau air-gapped.</p><h3>Sektor apa yang disasar Synnex Metrodata dan Futurity?</h3><p>Perbankan dan jasa keuangan, pemerintahan, manufaktur, logistik, dan ritel.</p>",
+  "dataFigure": "100+",
+  "dataLabel": "integrasi layanan eksternal bawaan yang diklaim Futurity",
+  "dataSource": "Kontan dan Selular, 3 Desember 2026",
+  "audience": [
+    "CIO",
+    "Kepala Arsitektur Enterprise",
+    "CISO",
+    "Integrator Sistem"
+  ],
+  "tags": [
+    "Deals",
+    "Synnex Metrodata",
+    "Futurity",
+    "Metrodata Electronics",
+    "Konsolidasi AI",
+    "Integrasi sistem",
+    "On-premise"
+  ],
+  "sources": [
+    {
+      "name": "Kontan",
+      "title": "Synnex Metrodata Perluas Pasar Solusi AI ke Sektor Manufaktur dan Keuangan",
+      "url": "https://industri.kontan.co.id/news/synnex-metrodata-perluas-pasar-solusi-ai-ke-sektor-manufaktur-dan-keuangan",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "Selular",
+      "title": "Synnex Metrodata Gandeng Futurity, Hadirkan Platform Konsolidasi AI",
+      "url": "https://selular.id/2026/12/synnex-metrodata-gandeng-futurity-hadirkan-platform-konsolidasi-ai/",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "Antara (siaran pers)",
+      "title": "PT Synnex Metrodata Indonesia Bermitra dengan Futurity untuk Hadirkan Konsolidasi AI bagi Perusahaan di Indonesia",
+      "url": "https://www.antaranews.com/berita/5903171/pt-synnex-metrodata-indonesia-bermitra-dengan-futurity-untuk-hadirkan-konsolidasi-ai-bagi-perusahaan-di-indonesia",
+      "date": "2026-12-07"
+    }
+  ],
+  "seoTitle": "Synnex Metrodata Jadi Distributor Platform AI Futurity",
+  "seoDescription": "Synnex Metrodata jadi distributor Futurity: platform konsolidasi AI dengan 100+ integrasi, bisa on-premise dan air-gapped. Apa artinya bagi CIO.",
+  "publishAt": "2026-12-08T10:30:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Synnex Metrodata Becomes Futurity Distributor: AI Consolidation Platform With 100+ Integrations, Air-Gap Option",
+    "dek": "PT Synnex Metrodata Indonesia (SMI) has become the official distributor in Indonesia of Futurity's AI consolidation platform, with deployment options in an Indonesian cloud region, on-premise or air-gapped. The deal marks a shift in enterprise AI offerings from standalone chatbots to a layer connecting data, applications and workflows across legacy systems.",
+    "summaryHtml": "<ul><li>SMI announced its partnership with Futurity in Jakarta on 3 December 2026. SMI becomes Futurity's official distributor in Indonesia, covering marketing, sales, integration, implementation and after-sales support. The value of the deal was not disclosed (Selular, Kontan).</li><li>Futurity's platform consists of Atlas (a context layer mapping data, entities, relationships and access rights), Corint (an AI assistant that reads documents, analyses data, runs code and cites sources), Workflows (multi-step automation with optional human approval) and Command Center (Selular, Kontan).</li><li>The platform can be deployed in an Indonesian cloud region, on-premise or air-gapped. Futurity claims more than 100 out-of-the-box integrations with external services, plus custom integration for legacy and in-house systems, pilot programmes and Forward Deployed Engineers (Selular, Kontan, Antara).</li><li>Target sectors are banking and financial services, government, manufacturing, logistics and retail. Futurity co-founder and CEO Miklos Sunario said organisations in Indonesia do not lack technology. SMI CTO Lie Heng stressed integrated systems as a foundation (Kontan, Selular).</li><li>SMI is a joint venture of PT Metrodata Electronics Tbk and Synnex Technology International Corp. with seven distribution centres in major Indonesian cities (Kontan). Antara carried the same announcement as a press release on 7 December 2026.</li></ul>",
+    "analysisHtml": "<h3>The problem being sold: systems that do not talk to each other</h3><p>The core message from both companies is that Indonesian enterprises do not lack software, but their systems are fragmented. This reflects a common situation at banks, state-owned enterprises and manufacturers running ERP, core systems and departmental applications from different vendors. Futurity's offer is a layer on top of existing systems rather than a replacement, so no major migration is needed. The approach appeals to CIOs reluctant to touch core systems, but it also means output quality depends heavily on data quality and access rights in the source systems.</p><h3>Air-gapped deployment as a differentiator in a tightly regulated market</h3><p>On-premise and air-gapped deployment, plus customer-managed AI models, address concerns in finance and government about data leaving their own environment. As data protection rules tighten, the ability to keep data in Indonesia is likely to become a procurement requirement rather than a feature. AI activity tracking and human approval steps are also relevant for internal audit.</p><h3>What remains unanswered</h3><p>The announcement names no first customers, pricing, revenue targets or commercial timetable. The figure of more than 100 built-in integrations is a vendor claim not independently tested, and Kontan explicitly describes it as a claim. The sources also do not describe Futurity's track record in other markets. For buyers, real evidence will most likely come from the pilot programmes on offer.</p><h3>The distributor's role in the enterprise AI market</h3><p>This distribution model shifts the implementation burden onto SMI's partner network. The advantage is reach into major cities through seven distribution centres. The challenge is that a platform touching many core systems requires integration expertise that resellers do not always have. It is worth watching how many early implementations are handled directly by Futurity's Forward Deployed Engineers rather than local partners.</p>",
+    "actionHtml": "<h3>For CIOs and Heads of Enterprise Architecture</h3><ol><li>Before evaluating an AI consolidation platform, inventory core systems, data sources and the access-rights matrix, because output quality depends on them.</li><li>Ask for a pilot with a measurable use case, such as cross-department data reconciliation, and set success metrics before starting.</li><li>Check the list of built-in integrations against the systems you actually use, including local ERP and core systems.</li></ol><h3>For CISOs and Heads of Compliance</h3><ol><li>Make sure the chosen deployment option fits your data-location policy and that AI activity audit trails can be exported to your monitoring systems.</li></ol><h3>For partners and system integrators</h3><ol><li>Build legacy-integration skills, because AI consolidation projects resemble integration projects more than licence sales.</li></ol>",
+    "faqHtml": "<h3>What is an AI consolidation platform?</h3><p>A platform that connects applications, data, workflows and AI models in one layer on top of existing systems, so AI can work across departments without replacing core systems.</p><h3>Can Futurity's platform run without a public cloud?</h3><p>Yes. According to the announcement, it can be deployed in an Indonesian cloud region, on-premise or air-gapped.</p><h3>Which sectors are Synnex Metrodata and Futurity targeting?</h3><p>Banking and financial services, government, manufacturing, logistics and retail.</p>",
+    "dataFigure": "100+",
+    "dataLabel": "built-in external service integrations claimed by Futurity",
+    "dataSource": "Kontan and Selular, 3 December 2026",
+    "seoTitle": "Synnex Metrodata to Distribute Futurity AI Platform",
+    "seoDescription": "Synnex Metrodata becomes Futurity distributor in Indonesia: AI consolidation platform with 100+ integrations, on-premise and air-gapped options.",
+    "audience": [
+      "CIO",
+      "Head of Enterprise Architecture",
+      "CISO",
+      "System Integrators"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/synnex-metrodata-distributor-futurity-platform-konsolidasi-ai-air-gapped-en.png"
+  },
+  "ja": {
+    "title": "シネックス・メトロデータがFuturityの販売代理店に　100超の連携、エアギャップ対応のAI統合基盤",
+    "dek": "PTシネックス・メトロデータ・インドネシア（SMI）は、FuturityのAI統合プラットフォームのインドネシアにおける正規販売代理店となった。インドネシアのクラウドリージョン、オンプレミス、エアギャップ環境での導入に対応する。企業向けAIの提案が単体のチャットボットから、既存システムをまたいでデータ、アプリ、業務フローをつなぐ層へ移りつつあることを示す。",
+    "summaryHtml": "<ul><li>SMIは2026年12月3日、ジャカルタでFuturityとの提携を発表した。SMIはインドネシアでの正規販売代理店として、マーケティング、販売、統合、導入、アフターサポートを担う。提携額は非公表（Selular、Kontan）。</li><li>Futurityの基盤は、データ、エンティティ、関係、アクセス権を可視化する文脈層Atlas、文書の読解、データ分析、コード実行、出典提示を行うAIアシスタントCorint、人による承認を組み込める多段階自動化Workflows、Command Centerで構成される（Selular、Kontan）。</li><li>導入先はインドネシアのクラウドリージョン、オンプレミス、エアギャップ環境から選べる。Futurityは100超の外部サービス連携を標準搭載していると主張し、レガシー・自社開発システムとの個別連携、試験導入、Forward Deployed Engineersも提供する（Selular、Kontan、Antara）。</li><li>対象は銀行・金融、政府、製造、物流、小売。Futurity共同創業者兼CEOのミクロス・スナリオ氏は、インドネシアの組織は技術に不足していないと述べた。SMIのリー・ヘンCTOは統合が基盤だと強調した（Kontan、Selular）。</li><li>SMIはPTメトロデータ・エレクトロニクスとSynnex Technology Internationalの合弁で、主要都市に7つの物流拠点を持つ（Kontan）。Antaraは12月7日に同じ発表をプレスリリースとして掲載した。</li></ul>",
+    "analysisHtml": "<h3>売り込む課題はつながらないシステム</h3><p>両社の主張の核心は、インドネシア企業はソフトウエアに不足していないが、システムが分断されているという点だ。異なるベンダーのERP、基幹システム、部門アプリを併用する銀行、国営企業、製造業によく見られる状況である。Futurityは既存システムの置き換えではなく上に載る層を提案しており、大規模移行は不要となる。基幹システムに手を付けたくないCIOには魅力的だが、成果は元システムのデータ品質とアクセス権の整備状況に大きく左右される。</p><h3>規制の厳しい市場でエアギャップが差別化要因に</h3><p>オンプレミスやエアギャップでの導入、顧客管理のAIモデルは、データが自社環境の外に出ることを懸念する金融・政府部門に応えるものだ。データ保護規制が厳しくなるなか、データを国内にとどめる能力は機能ではなく調達条件になる可能性が高い。AI操作の追跡と人による承認も内部監査に資する。</p><h3>未解明の点</h3><p>発表には初期顧客、価格、売上目標、商用化の時期がない。100超の標準連携はベンダーの主張で独立した検証はなく、Kontanも主張として報じている。Futurityの他市場での実績も示されていない。買い手にとっての実証は、提供される試験導入を通じて初めて見えてくる可能性が高い。</p><h3>企業向けAI市場における販売代理店の役割</h3><p>この販売モデルは導入の負担をSMIのパートナー網に移す。7つの物流拠点を通じて主要都市に届く点は強みだ。一方、多くの基幹システムに触れる基盤には、販売店が必ずしも持たない統合の専門性が要る。初期導入のうちどれだけをFuturityのForward Deployed Engineersが直接担い、どれだけを現地パートナーが担うかを注視したい。</p>",
+    "actionHtml": "<h3>CIO・エンタープライズアーキテクチャ責任者</h3><ol><li>AI統合基盤を評価する前に、基幹システム、データソース、アクセス権マトリクスを棚卸しする。成果はこれらに左右される。</li><li>部門間のデータ照合など測定可能な用途で試験導入を求め、開始前に成功指標を定める。</li><li>標準連携の一覧を、現地のERPや基幹システムを含む実際の利用システムと照合する。</li></ol><h3>CISO・コンプライアンス責任者</h3><ol><li>選ぶ導入形態がデータ所在地の方針に合致し、AI操作の監査証跡を監視システムに出力できるか確認する。</li></ol><h3>パートナー・システムインテグレーター</h3><ol><li>AI統合案件はライセンス販売よりも統合案件に近いため、レガシー連携の能力を整える。</li></ol>",
+    "faqHtml": "<h3>AI統合プラットフォームとは何か</h3><p>既存システムの上でアプリ、データ、業務フロー、AIモデルを一つの層につなぎ、基幹システムを置き換えずに部門横断でAIを使えるようにする基盤である。</p><h3>Futurityの基盤はパブリッククラウドなしで動くのか</h3><p>動く。発表によれば、インドネシアのクラウドリージョン、オンプレミス、エアギャップ環境に導入できる。</p><h3>対象業種は</h3><p>銀行・金融、政府、製造、物流、小売である。</p>",
+    "dataFigure": "100超",
+    "dataLabel": "Futurityが主張する標準搭載の外部サービス連携数",
+    "dataSource": "Kontan、Selular、2026年12月3日",
+    "seoTitle": "シネックス・メトロデータ、FuturityのAI基盤販売",
+    "seoDescription": "シネックス・メトロデータがFuturityのインドネシア販売代理店に。100超の連携を持つAI統合基盤、オンプレミスやエアギャップにも対応。CIOへの示唆。",
+    "audience": [
+      "CIO",
+      "エンタープライズアーキテクチャ責任者",
+      "CISO",
+      "システムインテグレーター"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/synnex-metrodata-distributor-futurity-platform-konsolidasi-ai-air-gapped-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/synnex-metrodata-distributor-futurity-platform-konsolidasi-ai-air-gapped.png"
+}
