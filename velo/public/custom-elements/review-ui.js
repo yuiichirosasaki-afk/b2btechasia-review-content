@@ -758,21 +758,23 @@ ${label ? `<span class="rv-kicker" style="font-size:11px;display:flex;gap:8px;al
     out.push(`${d.kicker ? `<div class="rv-kicker" style="font-size:12px;margin-bottom:8px"><a href="${L('/review?kategori=' + (lh ? lh.s : ''))}" style="color:${RED}">${esc(d.kicker)}</a></div>` : ''}
 <div class="rv-sechead" style="border-top:none;padding-top:0"><h1 class="rv-serif rv-list-title" style="margin:0;font-size:40px;font-weight:700;color:${NAVY};display:flex;gap:14px;align-items:center">${lh && lh.s === d.active ? this.hubBadge(lh, 40) : ''}${esc(d.heading || '')}</h1>
 ${d.intro ? `<span style="font-size:14px;color:${MUTED}">${esc(d.intro)}</span>` : ''}</div>`);
-    // A banner after every 6 cards; the first one is for visitors, the next for vendors.
-    const withAds = (cards) => cards.map((c, i) => c + ((i + 1) % 6 === 0 && i + 1 < cards.length
-      ? (((i + 1) / 6) % 2 === 1 ? this.vendorWide(d, L) : this.leader(d, L, 0, true)) : '')).join('');
+    // A banner after every `every` cards (two full rows on desktop: 3 article columns, 4 press-release
+    // columns); the first one is for visitors, the next for vendors. `dense` lets later cards fill a
+    // row the banner would leave half empty when the screen width gives a different column count.
+    const withAds = (cards, every) => cards.map((c, i) => c + ((i + 1) % every === 0 && i + 1 < cards.length
+      ? (((i + 1) / every) % 2 === 1 ? this.vendorWide(d, L) : this.leader(d, L, 0, true)) : '')).join('');
     if (arts.length) {
-      out.push(`<div class="rv-grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:28px;gap:40px 32px">
+      out.push(`<div class="rv-grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));grid-auto-flow:row dense;margin-top:28px;gap:40px 32px">
 ${withAds(arts.map((a) => `<a href="${L('/review/' + a.slug)}" style="display:flex;flex-direction:column;gap:10px">
 ${this.heroImage(a, L)}
 <span class="rv-kicker" style="font-size:11px;color:${RED};margin-top:4px">${esc(catName(a.category))} · ${esc(typeName(a.articleType))}</span>
 <span class="rv-serif" style="font-size:22px;line-height:1.25;font-weight:700">${esc(a.title)}</span>
 <span style="font-size:15px;line-height:1.55;color:${MUTED}">${esc(a.dek)}</span>
-<span style="font-size:13px;color:${SUB}">${esc(date(a.publishAt))}</span></a>`))}
+<span style="font-size:13px;color:${SUB}">${esc(date(a.publishAt))}</span></a>`), 6)}
 </div>`);
     } else if (pr.length) {
-      out.push(`<div class="rv-grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:36px 28px;margin-top:28px">
-${withAds(pr.map((r) => this.prCard(r, L, false)))}
+      out.push(`<div class="rv-grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));grid-auto-flow:row dense;gap:36px 28px;margin-top:28px">
+${withAds(pr.map((r) => this.prCard(r, L, false)), 8)}
 </div>`);
     } else {
       out.push(`<p style="margin-top:28px;font-size:17px;color:${MUTED}">${t.empty}</p>`);
