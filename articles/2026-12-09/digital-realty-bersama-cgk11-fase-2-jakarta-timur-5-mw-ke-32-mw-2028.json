@@ -1,0 +1,129 @@
+{
+  "slug": "digital-realty-bersama-cgk11-fase-2-jakarta-timur-5-mw-ke-32-mw-2028",
+  "title": "Digital Realty Bersama Mulai Bangun Fase 2 CGK11 Jakarta Timur, Kapasitas Naik dari 5 MW ke 32 MW pada 2028",
+  "category": "Cloud & IT Infrastructure",
+  "articleType": "berita",
+  "dek": "Digital Realty Bersama melakukan peletakan batu pertama Fase 2 pusat data CGK11 di Jakarta Timur pada 8 Desember 2026. Tambahan 27 MW kapasitas TI di gedung delapan lantai dengan 16 data hall ditargetkan rampung pada 2028 dan diarahkan untuk komputasi berkinerja tinggi serta beban kerja AI.",
+  "summaryHtml": "<ul><li>Digital Realty Bersama memulai pembangunan Fase 2 pusat data CGK11 di Jakarta Timur dengan peletakan batu pertama pada Selasa, 8 Desember 2026. Penyelesaian ditargetkan pada 2028 (Kontan, Katadata).</li><li>Kapasitas CGK11 akan naik dari 5 MW saat ini menjadi 32 MW, dengan tambahan 27 MW kapasitas TI. Fase 2 berupa gedung delapan lantai seluas lebih dari 17.000 meter persegi dengan 16 data hall (Kontan, Katadata).</li><li>Fasilitas ini bersifat carrier-neutral, memiliki node IIX-JK2 milik APJII di lokasi, dan bersertifikasi LEED Gold. Desainnya mengacu pada fasilitas bersertifikasi Tier IV dan ditujukan untuk komputasi berkinerja tinggi serta beban kerja AI (Kontan, Katadata).</li><li>President Director Digital Realty Bersama Raymond Yan menyatakan, \"Rencana peningkatan kapasitas menjadi 32MW ini dirancang untuk memberikan tambahan skalabilitas.\" Perusahaan juga mengoperasikan CGK10 di Jakarta Barat (Kontan).</li><li>Secara global, Digital Realty memiliki lebih dari 300 pusat data di lebih dari 55 kota metropolitan di lebih dari 30 negara. Kedua sumber tidak menyebut nilai investasi maupun nama pelanggan (Kontan, Katadata).</li></ul>",
+  "analysisHtml": "<h3>Lonjakan enam kali lipat di satu kampus</h3><p>Kenaikan dari 5 MW ke 32 MW berarti kapasitas CGK11 menjadi sekitar 6,4 kali lipat. Dengan 16 data hall untuk tambahan 27 MW, rata-rata kapasitas per hall sekitar 1,7 MW (perhitungan redaksi; distribusi sebenarnya tidak disebutkan). Angka ini relevan karena beban kerja AI membutuhkan kepadatan daya per rak yang jauh lebih tinggi daripada server konvensional. Namun, siaran perusahaan tidak merinci kepadatan daya per rak maupun teknologi pendinginan yang dipakai, dua faktor yang menentukan apakah sebuah hall benar-benar siap untuk klaster GPU.</p><h3>Konektivitas sebagai nilai jual</h3><p>Keberadaan node IIX-JK2 milik APJII di lokasi dan model carrier-neutral menjadi daya tarik bagi perusahaan yang membutuhkan latensi rendah ke banyak operator dan penyedia cloud sekaligus. Bagi bank, perusahaan media, atau penyedia layanan digital, kombinasi ini memudahkan arsitektur hibrida, misalnya menempatkan inferensi AI dan data sensitif di colocation sambil tetap terhubung ke cloud publik. Kedua sumber tidak menyebut tarif, kontrak awal, atau pelanggan yang telah memesan kapasitas Fase 2.</p><h3>Yang tidak dijawab siaran pers</h3><p>Ada tiga hal yang perlu dicermati. Pertama, nilai investasi tidak diungkap, sehingga sulit membandingkan biaya per MW dengan proyek lain. Kedua, sumber tidak menjelaskan pasokan listrik untuk tambahan 27 MW, padahal ketersediaan daya kerap disebut sebagai kendala industri pusat data. Ketiga, target 2028 berarti kapasitas baru belum tersedia untuk kebutuhan AI yang mendesak pada 2027. Perusahaan yang merencanakan migrasi atau ekspansi tahun depan masih bergantung pada kapasitas yang sudah beroperasi.</p><h3>Apa artinya bagi pasar colocation Jakarta</h3><p>Ekspansi ini menambah pilihan colocation berskala menengah di Jakarta Timur, melengkapi CGK10 milik perusahaan yang sama di Jakarta Barat. Kemungkinan besar, persaingan antaroperator akan bergeser dari sekadar luas ruang ke kemampuan menampung rak berdaya tinggi dan kecepatan penyerahan kapasitas. Bagi pembeli, ini memberi daya tawar lebih besar bila kontrak dinegosiasikan sebelum kapasitas baru terisi.</p>",
+  "actionHtml": "<h3>Untuk CIO dan Kepala Infrastruktur</h3><ol><li>Petakan kebutuhan kapasitas AI dan HPC 2027–2029 dan pisahkan yang mendesak dari yang dapat menunggu kapasitas baru pada 2028.</li><li>Saat menilai colocation, minta data kepadatan daya per rak, opsi pendinginan cair, dan sumber pasokan listrik, bukan hanya luas ruang.</li><li>Pertimbangkan pemesanan kapasitas lebih awal untuk mendapatkan posisi tawar yang lebih baik.</li></ol><h3>Untuk CFO</h3><ol><li>Bandingkan total biaya colocation dengan cloud publik untuk beban kerja inferensi AI yang stabil dan berjangka panjang.</li></ol><h3>Untuk Penyedia Cloud dan Integrator</h3><ol><li>Manfaatkan fasilitas carrier-neutral dengan node pertukaran internet di lokasi untuk menawarkan arsitektur hibrida berlatensi rendah kepada klien.</li></ol>",
+  "faqHtml": "<h3>Berapa kapasitas pusat data CGK11 Digital Realty Bersama?</h3><p>CGK11 di Jakarta Timur saat ini berkapasitas 5 MW dan akan menjadi 32 MW setelah Fase 2 rampung, yang ditargetkan pada 2028.</p><h3>Kapan Fase 2 CGK11 selesai dibangun?</h3><p>Peletakan batu pertama dilakukan pada 8 Desember 2026 dan penyelesaian ditargetkan pada 2028.</p><h3>Apakah CGK11 cocok untuk beban kerja AI?</h3><p>Perusahaan menyebut Fase 2 ditujukan untuk komputasi berkinerja tinggi dan beban kerja AI, tetapi belum merinci kepadatan daya per rak atau teknologi pendinginannya.</p>",
+  "dataFigure": "32 MW",
+  "dataLabel": "kapasitas TI pusat data CGK11 Jakarta Timur setelah Fase 2, naik dari 5 MW",
+  "dataSource": "Digital Realty Bersama via Kontan dan Katadata, 8 Desember 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "Saat ini",
+        "value": 5,
+        "display": "5 MW"
+      },
+      {
+        "label": "Target 2028",
+        "value": 32,
+        "display": "32 MW"
+      }
+    ]
+  },
+  "audience": [
+    "CIO",
+    "Kepala Infrastruktur",
+    "CFO",
+    "Penyedia Cloud"
+  ],
+  "tags": [
+    "Digital Realty Bersama",
+    "Pusat data",
+    "CGK11",
+    "Colocation",
+    "Beban kerja AI",
+    "APJII"
+  ],
+  "sources": [
+    {
+      "name": "Kontan",
+      "title": "Digital Realty Bersama Tambah Kapasitas Data Center CGK11 Jadi 32 MW pada 2028",
+      "url": "https://industri.kontan.co.id/news/digital-realty-bersama-tambah-kapasitas-data-center-cgk11-jadi-32-mw-pada-2028",
+      "date": "2026-12-08"
+    },
+    {
+      "name": "Katadata",
+      "title": "Digital Realty Perbesar Data Center Jakarta, Antisipasi Lonjakan Kebutuhan AI",
+      "url": "https://katadata.co.id/digital/teknologi/6b17c4684d1bd/digital-realty-perbesar-data-center-jakarta-antisipasi-lonjakan-kebutuhan-ai",
+      "date": "2026-12-08"
+    }
+  ],
+  "seoTitle": "Digital Realty Bersama Perbesar CGK11 Jadi 32 MW pada 2028",
+  "seoDescription": "Digital Realty Bersama mulai bangun Fase 2 pusat data CGK11 Jakarta Timur: kapasitas naik dari 5 MW ke 32 MW, 16 data hall, rampung 2028.",
+  "publishAt": "2026-12-09T09:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Digital Realty Bersama Breaks Ground on CGK11 Phase 2 in East Jakarta, Lifting Capacity From 5 MW to 32 MW by 2028",
+    "dek": "Digital Realty Bersama broke ground on Phase 2 of its CGK11 data centre in East Jakarta on 8 December 2026. The additional 27 MW of IT capacity, in an eight-storey building with 16 data halls, is due for completion in 2028 and is aimed at high-performance computing and AI workloads.",
+    "summaryHtml": "<ul><li>Digital Realty Bersama began building Phase 2 of its CGK11 data centre in East Jakarta with a groundbreaking on Tuesday, 8 December 2026. Completion is targeted for 2028 (Kontan, Katadata).</li><li>CGK11's capacity will rise from 5 MW today to 32 MW, adding 27 MW of IT capacity. Phase 2 is an eight-storey building of more than 17,000 square metres with 16 data halls (Kontan, Katadata).</li><li>The facility is carrier-neutral, hosts an APJII IIX-JK2 internet exchange node on site and is LEED Gold certified. Its design draws on Tier IV certified facilities and targets high-performance computing and AI workloads (Kontan, Katadata).</li><li>Digital Realty Bersama President Director Raymond Yan said the plan to raise capacity to 32 MW is designed to provide additional scalability. The company also operates CGK10 in West Jakarta (Kontan).</li><li>Globally, Digital Realty has more than 300 data centres in more than 55 metro areas across more than 30 countries. Neither source gives an investment value or customer names (Kontan, Katadata).</li></ul>",
+    "analysisHtml": "<h3>A six-fold jump on one campus</h3><p>Going from 5 MW to 32 MW means CGK11's capacity becomes roughly 6.4 times larger. With 16 data halls for the additional 27 MW, average capacity per hall is about 1.7 MW (our calculation; the actual distribution is not disclosed). This matters because AI workloads need far higher power density per rack than conventional servers. However, the company's statement does not specify rack power density or cooling technology, the two factors that decide whether a hall is truly ready for GPU clusters.</p><h3>Connectivity as a selling point</h3><p>An on-site APJII IIX-JK2 node and a carrier-neutral model appeal to companies needing low latency to many carriers and cloud providers at once. For banks, media companies and digital service providers, the combination eases hybrid architectures, for example placing AI inference and sensitive data in colocation while staying connected to public cloud. Neither source mentions pricing, anchor contracts or customers that have reserved Phase 2 capacity.</p><h3>What the press release does not answer</h3><p>Three points deserve attention. First, the investment value is not disclosed, making it hard to compare cost per MW with other projects. Second, the sources do not explain the power supply for the additional 27 MW, even though power availability is often cited as a constraint for the data centre industry. Third, a 2028 target means the new capacity will not be available for urgent AI needs in 2027. Companies planning migrations or expansions next year still depend on capacity already in operation.</p><h3>What it means for Jakarta's colocation market</h3><p>The expansion adds a mid-scale colocation option in East Jakarta, complementing the same company's CGK10 in West Jakarta. Competition among operators is likely to shift from floor space to the ability to host high-power racks and the speed of capacity handover. For buyers, this offers more bargaining power if contracts are negotiated before the new capacity fills up.</p>",
+    "actionHtml": "<h3>For CIOs and Heads of Infrastructure</h3><ol><li>Map AI and HPC capacity needs for 2027–2029 and separate urgent needs from those that can wait for new capacity in 2028.</li><li>When assessing colocation, ask for rack power density, liquid-cooling options and power supply sources, not just floor space.</li><li>Consider reserving capacity early to secure a better negotiating position.</li></ol><h3>For CFOs</h3><ol><li>Compare the total cost of colocation with public cloud for stable, long-term AI inference workloads.</li></ol><h3>For Cloud Providers and Integrators</h3><ol><li>Use carrier-neutral facilities with on-site internet exchange nodes to offer clients low-latency hybrid architectures.</li></ol>",
+    "faqHtml": "<h3>What is the capacity of Digital Realty Bersama's CGK11 data centre?</h3><p>CGK11 in East Jakarta currently has 5 MW and will reach 32 MW once Phase 2 is completed, targeted for 2028.</p><h3>When will CGK11 Phase 2 be completed?</h3><p>Groundbreaking took place on 8 December 2026 and completion is targeted for 2028.</p><h3>Is CGK11 suitable for AI workloads?</h3><p>The company says Phase 2 targets high-performance computing and AI workloads, but has not detailed rack power density or cooling technology.</p>",
+    "dataFigure": "32 MW",
+    "dataLabel": "IT capacity of CGK11 in East Jakarta after Phase 2, up from 5 MW",
+    "dataSource": "Digital Realty Bersama via Kontan and Katadata, 8 December 2026",
+    "chart": {
+      "bars": [
+        {
+          "label": "Current",
+          "value": 5,
+          "display": "5 MW"
+        },
+        {
+          "label": "2028 target",
+          "value": 32,
+          "display": "32 MW"
+        }
+      ]
+    },
+    "seoTitle": "Digital Realty Bersama Expands Jakarta CGK11 to 32 MW",
+    "seoDescription": "Digital Realty Bersama breaks ground on CGK11 Phase 2 in East Jakarta: capacity rises from 5 MW to 32 MW, 16 data halls, completion in 2028.",
+    "audience": [
+      "CIO",
+      "Head of Infrastructure",
+      "CFO",
+      "Cloud Providers"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/digital-realty-bersama-cgk11-fase-2-jakarta-timur-5-mw-ke-32-mw-2028-en.png"
+  },
+  "ja": {
+    "title": "Digital Realty Bersama、東ジャカルタのCGK11第2期に着工　容量を5MWから2028年に32MWへ",
+    "dek": "Digital Realty Bersamaは2026年12月8日、東ジャカルタのデータセンターCGK11第2期の起工式を行った。16のデータホールを備える8階建ての建屋でIT容量を27MW積み増し、2028年の完成を目指す。高性能計算とAIワークロードを想定している。",
+    "summaryHtml": "<ul><li>Digital Realty Bersamaは12月8日（火）、東ジャカルタのデータセンターCGK11第2期の起工式を行い、建設に着手した。完成は2028年を目標とする（Kontan、Katadata）。</li><li>CGK11の容量は現在の5MWから32MWに拡大し、IT容量は27MW増える。第2期は延べ床面積1万7000平方メートル超の8階建てで、データホールは16室（Kontan、Katadata）。</li><li>施設はキャリアニュートラルで、インドネシア・インターネットサービスプロバイダー協会（APJII）のIIX-JK2ノードを構内に持ち、LEEDゴールド認証を取得している。Tier IV認証施設の設計を踏まえ、高性能計算とAIワークロードを対象とする（Kontan、Katadata）。</li><li>Digital Realty Bersamaのレイモンド・ヤン社長は、32MWへの増強計画は拡張性を高めるためのものだと述べた。同社は西ジャカルタでCGK10も運営している（Kontan）。</li><li>Digital Realtyは世界30カ国超、55超の都市圏で300超のデータセンターを持つ。両情報源とも投資額や顧客名は示していない（Kontan、Katadata）。</li></ul>",
+    "analysisHtml": "<h3>1つのキャンパスで6倍超に</h3><p>5MWから32MWへの拡大で、CGK11の容量は約6.4倍になる。追加の27MWを16ホールで割ると1ホール当たり平均約1.7MW（編集部試算。実際の配分は非公表）。AIワークロードは従来型サーバーよりラック当たりの電力密度がはるかに高いため、この数字には意味がある。ただし同社の発表はラック当たりの電力密度も冷却技術も示しておらず、ホールが本当にGPUクラスターに対応できるかを左右する2つの要素が不明だ。</p><h3>接続性が売り物</h3><p>構内のIIX-JK2ノードとキャリアニュートラルの形態は、多数の通信事業者やクラウド事業者に同時に低遅延で接続したい企業に訴求する。銀行、メディア企業、デジタルサービス事業者にとっては、AI推論や機密データをコロケーションに置きつつパブリッククラウドとつなぐハイブリッド構成が組みやすくなる。両情報源とも料金、初期契約、第2期の容量を予約済みの顧客には触れていない。</p><h3>発表が答えていない点</h3><p>注視すべき点は3つある。第一に投資額が非公表で、1MW当たりのコストを他の案件と比べにくい。第二に、電力の確保がデータセンター業界の制約としてしばしば挙げられるにもかかわらず、追加27MW分の電力供給について情報源は説明していない。第三に、2028年の完成目標では、2027年の差し迫ったAI需要には間に合わない。来年に移行や拡張を計画する企業は、稼働済みの容量に頼るしかない。</p><h3>ジャカルタのコロケーション市場への意味</h3><p>今回の拡張は東ジャカルタに中規模のコロケーションの選択肢を加え、同社が西ジャカルタで運営するCGK10を補完する。事業者間の競争は、床面積から高電力ラックの収容能力と容量引き渡しの速さへと移る可能性が高い。購入側にとっては、新規容量が埋まる前に契約交渉すれば交渉力が増す。</p>",
+    "actionHtml": "<h3>CIO・インフラ責任者</h3><ol><li>2027〜2029年のAI・HPC容量の需要を洗い出し、急ぐものと2028年の新規容量を待てるものを分ける。</li><li>コロケーションの評価では、床面積だけでなく、ラック当たりの電力密度、液冷の選択肢、電力の供給源を確認する。</li><li>交渉で有利な立場を得るため、早期の容量予約を検討する。</li></ol><h3>CFO</h3><ol><li>安定的で長期のAI推論ワークロードについて、コロケーションとパブリッククラウドの総コストを比較する。</li></ol><h3>クラウド事業者・システムインテグレーター</h3><ol><li>構内にインターネットエクスチェンジのノードを持つキャリアニュートラル施設を活用し、低遅延のハイブリッド構成を顧客に提案する。</li></ol>",
+    "faqHtml": "<h3>Digital Realty BersamaのCGK11の容量はどれくらいか</h3><p>東ジャカルタのCGK11は現在5MWで、2028年に予定する第2期の完成後は32MWとなる。</p><h3>CGK11第2期はいつ完成するのか</h3><p>2026年12月8日に起工式を行い、2028年の完成を目指している。</p><h3>CGK11はAIワークロードに適しているか</h3><p>同社は第2期が高性能計算とAIワークロードを対象とすると説明しているが、ラック当たりの電力密度や冷却技術の詳細は示していない。</p>",
+    "dataFigure": "32MW",
+    "dataLabel": "第2期完成後の東ジャカルタCGK11のIT容量（現在5MW）",
+    "dataSource": "Digital Realty Bersama（Kontan、Katadata経由）、2026年12月8日",
+    "chart": {
+      "bars": [
+        {
+          "label": "現在",
+          "value": 5,
+          "display": "5MW"
+        },
+        {
+          "label": "2028年目標",
+          "value": 32,
+          "display": "32MW"
+        }
+      ]
+    },
+    "seoTitle": "ジャカルタCGK11、2028年に32MWへ拡張",
+    "seoDescription": "Digital Realty Bersamaが東ジャカルタのCGK11第2期に着工。容量を5MWから32MWへ拡大し、16データホールを2028年に完成させる。",
+    "audience": [
+      "CIO",
+      "インフラ責任者",
+      "CFO",
+      "クラウド事業者"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/digital-realty-bersama-cgk11-fase-2-jakarta-timur-5-mw-ke-32-mw-2028-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/digital-realty-bersama-cgk11-fase-2-jakarta-timur-5-mw-ke-32-mw-2028.png"
+}

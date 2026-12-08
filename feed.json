@@ -1,7 +1,482 @@
 {
-  "generatedAt": "2026-12-08T03:00:28+07:00",
+  "generatedAt": "2026-12-09T02:58:23+07:00",
   "site": "B2B Tech Asia Review",
   "articles": [
+    {
+      "slug": "permenaker-18-2026-bsu-rp600-ribu-sekaligus-upah-lapor-bpjs-agustus",
+      "title": "Permenaker 18/2026: BSU Jadi Rp600.000 Dibayar Sekaligus, Upah yang Dilaporkan ke BPJS Agustus Jadi Penentu",
+      "category": "HR Tech & Workforce Management",
+      "articleType": "analisis",
+      "dek": "Kemnaker menerbitkan Permenaker 18/2026 yang mengubah Bantuan Subsidi Upah 2026 menjadi Rp600.000 yang dibayar sekaligus, dari skema sebelumnya Rp900.000 untuk tiga bulan. Kelayakan pekerja ditentukan dari upah yang dilaporkan pemberi kerja ke BPJS Ketenagakerjaan pada Agustus 2026, sehingga kualitas data payroll perusahaan ikut menentukan siapa yang menerima.",
+      "summaryHtml": "<ul><li>Menteri Ketenagakerjaan Yassierli menetapkan Permenaker Nomor 18 Tahun 2026, perubahan ketiga atas Permenaker 10/2022 tentang pedoman bantuan subsidi gaji/upah. Aturan ini ditetapkan dan diundangkan pada 4 Desember 2026 dan berlaku sejak diundangkan (Detik).</li><li>Bantuan Subsidi Upah (BSU) ditetapkan Rp600.000 dan dibayarkan sekaligus, dengan jumlah tetap bergantung pada banyaknya pekerja yang memenuhi syarat dan pagu anggaran dalam DIPA Kemnaker. Menurut JournalArta, skema sebelumnya dalam Permenaker 16/2026 adalah Rp300.000 per bulan selama tiga bulan atau Rp900.000 (Detik, JournalArta).</li><li>Syarat penerima: WNI dengan NIK, peserta aktif BPJS Ketenagakerjaan sampai Agustus 2026, dan upah paling banyak Rp3,5 juta per bulan, atau sebesar UMK/UMP yang dibulatkan ke atas hingga ratusan ribu bila lebih tinggi. ASN, TNI, dan Polri dikecualikan (Detik).</li><li>Upah yang dipakai adalah upah terakhir yang dilaporkan pemberi kerja ke BPJS Ketenagakerjaan pada Agustus 2026, terdiri atas upah pokok dan tunjangan tetap. Aturan baru juga menghapus lampiran Permenaker 16/2026 yang memuat daftar daerah dengan UMK di atas Rp3,5 juta (Detik).</li><li>JournalArta melaporkan 12,27 juta pekerja menunggu pencairan dan pembayaran direncanakan pada Desember. Menko Perekonomian Airlangga Hartarto, 8 Desember 2026, menyatakan, \"BSU itu setiap bulannya Rp 300 ribu, tergantung sisa bulannya berapa,\" dan menyebut sebagian alokasi dapat bergeser ke 2027. Tidak ada pendaftaran mandiri; verifikasi memakai basis data kepesertaan BPJS Ketenagakerjaan (JournalArta).</li></ul>",
+      "analysisHtml": "<h3>Nominal per bulan tetap, jumlah bulannya yang dipangkas</h3><p>Banyak judul menyebut BSU dipangkas, tetapi pernyataan Airlangga menunjukkan nilai bulanannya tidak berubah, yaitu Rp300.000. Yang berkurang adalah durasinya, dari tiga bulan menjadi dua bulan, sehingga totalnya turun dari Rp900.000 menjadi Rp600.000. Menurut JournalArta, pencairan Oktober dibatalkan karena proses tata kelola harus dirampungkan lebih dulu, dan Wakil Menko Perekonomian Dradjad Hari Wibowo menyebut skema disepakati untuk November dan Desember 2026. Bagi pekerja, perbedaan ini kecil; bagi pemerintah, ini menunjukkan ruang fiskal dan waktu penyaluran yang menyempit menjelang akhir tahun anggaran.</p><h3>Data payroll Agustus menjadi kunci</h3><p>Poin paling relevan bagi perusahaan adalah Pasal 4: upah yang menentukan kelayakan adalah upah terakhir yang dilaporkan pemberi kerja ke BPJS Ketenagakerjaan pada Agustus 2026. Artinya, keputusan administratif tim HR beberapa bulan lalu kini menentukan siapa yang menerima bantuan. Pekerja yang upah riilnya di bawah batas tetapi dilaporkan lebih tinggi, atau sebaliknya, akan diproses sesuai data yang tercatat. Karena tidak ada pendaftaran mandiri, koreksi di tingkat pekerja hampir tidak mungkin dilakukan pada tahap ini.</p><h3>Batas upah yang mengikuti UMK</h3><p>Penghapusan lampiran daftar daerah dengan UMK di atas Rp3,5 juta tidak menghapus prinsipnya: di daerah seperti itu, batas upah mengikuti UMK atau UMP yang dibulatkan ke atas. Untuk perusahaan dengan karyawan di banyak provinsi, ini berarti batas kelayakan berbeda per lokasi kerja. Sistem HR yang menyimpan lokasi kerja dan komponen upah pokok serta tunjangan tetap secara terpisah akan lebih mudah menjawab pertanyaan karyawan.</p><h3>Yang belum jelas</h3><p>Detik tidak menyebut jadwal pencairan maupun jumlah penerima; angka 12,27 juta pekerja dan rencana pembayaran Desember berasal dari JournalArta, sementara Airlangga menyebut sebagian alokasi dapat bergeser ke 2027. Perlu dicermati apakah penyaluran benar-benar tuntas sebelum akhir tahun. Peringatan tentang tautan BSU palsu juga perlu ditanggapi serius, karena pekerja yang menunggu bantuan menjadi sasaran empuk penipuan digital.</p>",
+      "actionHtml": "<h3>Untuk Direktur HR dan Tim Payroll</h3><ol><li>Cocokkan data upah yang dilaporkan ke BPJS Ketenagakerjaan untuk Agustus 2026 dengan catatan payroll internal, terutama komponen upah pokok dan tunjangan tetap.</li><li>Siapkan jawaban standar untuk karyawan tentang syarat BSU, batas upah per lokasi kerja, dan kanal resmi seperti bsu.kemnaker.go.id serta aplikasi JMO.</li><li>Jadikan kepatuhan pelaporan upah bulanan ke BPJS Ketenagakerjaan sebagai indikator kinerja tim payroll, karena data ini kini dipakai untuk program pemerintah.</li></ol><h3>Untuk CISO dan Tim Komunikasi Internal</h3><ol><li>Kirim imbauan kepada karyawan agar hanya memakai kanal resmi dan mewaspadai tautan BSU palsu yang meminta data pribadi atau rekening.</li></ol><h3>Untuk Vendor HRIS dan Payroll</h3><ol><li>Sediakan laporan rekonsiliasi antara upah di sistem payroll dan upah yang dilaporkan ke BPJS Ketenagakerjaan, dengan pemisahan komponen upah pokok dan tunjangan tetap.</li></ol>",
+      "faqHtml": "<h3>Berapa BSU 2026 dan kapan dibayarkan?</h3><p>Permenaker 18/2026 menetapkan BSU Rp600.000 yang dibayarkan sekaligus. JournalArta melaporkan pembayaran direncanakan pada Desember, sementara Menko Perekonomian menyebut sebagian alokasi dapat bergeser ke 2027.</p><h3>Siapa yang berhak menerima BSU 2026?</h3><p>WNI dengan NIK, peserta aktif BPJS Ketenagakerjaan sampai Agustus 2026, dengan upah paling banyak Rp3,5 juta per bulan atau sebesar UMK/UMP yang dibulatkan bila lebih tinggi. ASN, TNI, dan Polri tidak termasuk.</p><h3>Upah mana yang dipakai untuk menentukan kelayakan BSU?</h3><p>Upah terakhir yang dilaporkan pemberi kerja ke BPJS Ketenagakerjaan pada Agustus 2026, terdiri atas upah pokok dan tunjangan tetap.</p>",
+      "dataFigure": "Rp600 rb",
+      "dataLabel": "BSU 2026 per pekerja, dibayar sekaligus menurut Permenaker 18/2026",
+      "dataSource": "Permenaker 18/2026 via Detik dan JournalArta, 8 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Permen 16",
+            "value": 900000,
+            "display": "Rp900 rb"
+          },
+          {
+            "label": "Permen 18",
+            "value": 600000,
+            "display": "Rp600 rb"
+          }
+        ]
+      },
+      "audience": [
+        "Direktur HR",
+        "Tim Payroll",
+        "CISO",
+        "Vendor HRIS"
+      ],
+      "tags": [
+        "BSU 2026",
+        "Permenaker 18/2026",
+        "BPJS Ketenagakerjaan",
+        "Payroll",
+        "Kemnaker",
+        "Subsidi upah"
+      ],
+      "sources": [
+        {
+          "name": "Detik",
+          "title": "BSU 2026 Rp600 Ribu Dibayar Sekaligus, Simak Aturan Terbarunya",
+          "url": "https://www.detik.com/jatim/berita/d-8788191/bsu-2026-rp600-ribu-dibayar-sekaligus-simak-aturan-terbarunya",
+          "date": "2026-12-08"
+        },
+        {
+          "name": "JournalArta",
+          "title": "BSU 2026 Dipangkas Jadi Rp600 Ribu, Cair Sekaligus untuk 12,27 Juta Pekerja",
+          "url": "https://journalarta.com/news/2026/12/08/bsu-2026-dipangkas-jadi-rp600-ribu-cair-sekaligus-untuk-1227-juta-pekerja/",
+          "date": "2026-12-08"
+        }
+      ],
+      "seoTitle": "BSU 2026 Rp600.000: Isi Permenaker 18/2026 bagi HR",
+      "seoDescription": "Permenaker 18/2026: BSU 2026 Rp600.000 dibayar sekaligus. Kelayakan pakai upah yang dilaporkan ke BPJS Ketenagakerjaan Agustus 2026.",
+      "publishAt": "2026-12-09T10:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Manpower Regulation 18/2026: Wage Subsidy Set at Rp600,000 in One Payment, Wages Reported to BPJS in August Decide Eligibility",
+        "dek": "The Ministry of Manpower issued Regulation 18/2026, changing the 2026 Wage Subsidy Assistance (BSU) to Rp600,000 paid in one lump sum, from an earlier scheme of Rp900,000 over three months. Eligibility is based on the wage employers reported to BPJS Ketenagakerjaan in August 2026, so the quality of company payroll data helps decide who receives it.",
+        "summaryHtml": "<ul><li>Manpower Minister Yassierli issued Manpower Regulation (Permenaker) No. 18 of 2026, the third amendment to Permenaker 10/2022 on wage subsidy guidelines. It was enacted and promulgated on 4 December 2026 and took effect on promulgation (Detik).</li><li>The Wage Subsidy Assistance (BSU) is set at Rp600,000, paid in one lump sum, with the total still depending on the number of eligible workers and the budget ceiling in the ministry's DIPA. According to JournalArta, the earlier scheme under Permenaker 16/2026 was Rp300,000 per month for three months, or Rp900,000 (Detik, JournalArta).</li><li>Eligibility: Indonesian citizens with a national ID number (NIK), active BPJS Ketenagakerjaan members through August 2026, earning at most Rp3.5 million per month, or the district/provincial minimum wage rounded up to the nearest hundred thousand where that is higher. Civil servants, military and police are excluded (Detik).</li><li>The wage used is the last wage the employer reported to BPJS Ketenagakerjaan in August 2026, comprising basic wage and fixed allowances. The new rule also deletes the annex of Permenaker 16/2026 listing regions with minimum wages above Rp3.5 million (Detik).</li><li>JournalArta reported that 12.27 million workers are awaiting payment, planned for December. Coordinating Minister for Economic Affairs Airlangga Hartarto said on 8 December 2026 that the subsidy is Rp300,000 per month depending on how many months remain, and that part of the allocation may shift to 2027. There is no self-registration; verification uses the BPJS Ketenagakerjaan membership database (JournalArta).</li></ul>",
+        "analysisHtml": "<h3>The monthly amount is unchanged; the number of months was cut</h3><p>Many headlines say the subsidy was cut, but Airlangga's statement shows the monthly value is unchanged at Rp300,000. What fell is the duration, from three months to two, bringing the total down from Rp900,000 to Rp600,000. According to JournalArta, the October payout was cancelled because a governance process had to be completed first, and Deputy Coordinating Minister for Economic Affairs Dradjad Hari Wibowo said the scheme was agreed for November and December 2026. For workers the difference is small; for the government it points to tighter fiscal room and delivery time near the end of the budget year.</p><h3>August payroll data is the key</h3><p>The most relevant point for companies is Article 4: eligibility depends on the last wage the employer reported to BPJS Ketenagakerjaan in August 2026. HR teams' administrative decisions months ago now determine who receives aid. Workers whose actual wage is below the limit but was reported higher, or vice versa, will be processed according to the recorded data. With no self-registration, corrections at the worker level are practically impossible at this stage.</p><h3>A wage limit that follows the minimum wage</h3><p>Deleting the annex of regions with minimum wages above Rp3.5 million does not remove the principle: in such regions, the wage limit follows the district or provincial minimum wage rounded up. For companies with staff in many provinces, eligibility limits differ by work location. HR systems that store work location, basic wage and fixed allowances separately will find it easier to answer employee questions.</p><h3>What remains unclear</h3><p>Detik does not give a payment schedule or number of recipients; the 12.27 million figure and the December payment plan come from JournalArta, while Airlangga said part of the allocation may shift to 2027. It is worth watching whether disbursement is actually completed before year-end. Warnings about fake BSU links should also be taken seriously, as workers awaiting aid are easy targets for digital fraud.</p>",
+        "actionHtml": "<h3>For HR Directors and Payroll Teams</h3><ol><li>Reconcile wages reported to BPJS Ketenagakerjaan for August 2026 with internal payroll records, especially basic wage and fixed allowances.</li><li>Prepare standard answers for employees on BSU eligibility, wage limits by work location and official channels such as bsu.kemnaker.go.id and the JMO app.</li><li>Make accurate monthly wage reporting to BPJS Ketenagakerjaan a payroll team KPI, since this data is now used for government programmes.</li></ol><h3>For CISOs and Internal Communications</h3><ol><li>Remind employees to use only official channels and beware of fake BSU links asking for personal or bank details.</li></ol><h3>For HRIS and Payroll Vendors</h3><ol><li>Provide reconciliation reports between payroll wages and wages reported to BPJS Ketenagakerjaan, separating basic wage and fixed allowances.</li></ol>",
+        "faqHtml": "<h3>How much is BSU 2026 and when is it paid?</h3><p>Permenaker 18/2026 sets BSU at Rp600,000 paid in one lump sum. JournalArta reported payment is planned for December, while the Coordinating Minister for Economic Affairs said part of the allocation may shift to 2027.</p><h3>Who is eligible for BSU 2026?</h3><p>Indonesian citizens with a NIK, active BPJS Ketenagakerjaan members through August 2026, earning at most Rp3.5 million per month or the minimum wage, rounded up, where that is higher. Civil servants, military and police are excluded.</p><h3>Which wage is used to determine BSU eligibility?</h3><p>The last wage the employer reported to BPJS Ketenagakerjaan in August 2026, comprising basic wage and fixed allowances.</p>",
+        "dataFigure": "Rp600K",
+        "dataLabel": "BSU 2026 per worker, paid in one lump sum under Permenaker 18/2026",
+        "dataSource": "Permenaker 18/2026 via Detik and JournalArta, 8 December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "Reg. 16",
+              "value": 900000,
+              "display": "Rp900K"
+            },
+            {
+              "label": "Reg. 18",
+              "value": 600000,
+              "display": "Rp600K"
+            }
+          ]
+        },
+        "seoTitle": "Indonesia Wage Subsidy 2026 Set at Rp600,000: What HR Needs",
+        "seoDescription": "Manpower Regulation 18/2026 sets the 2026 wage subsidy at Rp600,000 in one payment; eligibility uses wages reported to BPJS in August 2026.",
+        "audience": [
+          "HR Director",
+          "Payroll Team",
+          "CISO",
+          "HRIS Vendors"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/permenaker-18-2026-bsu-rp600-ribu-sekaligus-upah-lapor-bpjs-agustus-en.png"
+      },
+      "ja": {
+        "title": "労働省令2026年第18号、賃金補助を60万ルピア一括支給に　8月にBPJSへ届け出た賃金が受給の決め手",
+        "dek": "インドネシア労働省は2026年省令第18号を公布し、2026年の賃金補助金（BSU）を3カ月で計90万ルピアとしていた従来案から、60万ルピアの一括支給に改めた。受給資格は雇用主が2026年8月に雇用社会保障機関（BPJS Ketenagakerjaan）へ届け出た賃金で判定されるため、企業の給与データの質が受給者を左右する。",
+        "summaryHtml": "<ul><li>ヤシエルリ労働相は、賃金補助の指針を定めた労働省令2022年第10号の第3次改正として、2026年労働省令第18号を制定した。12月4日に制定・公布され、公布日から施行された（Detik）。</li><li>賃金補助（BSU）は60万ルピアを一括で支給する。総額は対象労働者数と労働省予算（DIPA）の上限に左右される。JournalArtaによると、従来の2026年省令第16号の案は月30万ルピアを3カ月、計90万ルピアだった（Detik、JournalArta）。</li><li>受給条件は、国民識別番号（NIK）を持つインドネシア国民で、2026年8月時点でBPJS Ketenagakerjaanの有効な加入者であり、月給が350万ルピア以下であること。地域最低賃金がこれを上回る地域では、10万ルピア単位で切り上げた最低賃金が上限となる。公務員、国軍、警察は対象外（Detik）。</li><li>判定に使う賃金は、雇用主が2026年8月にBPJS Ketenagakerjaanへ最後に届け出た基本給と固定手当である。新省令は、最低賃金が350万ルピアを超える地域を列挙した第16号の付属書も削除した（Detik）。</li><li>JournalArtaによると、支給を待つ労働者は1227万人で、12月の支給が予定されている。アイルランガ・ハルタルト経済担当調整相は12月8日、補助は月30万ルピアで残りの月数次第だと述べ、配分の一部は2027年にずれ込む可能性があるとした。本人による申請はなく、BPJS Ketenagakerjaanの加入者データで確認する（JournalArta）。</li></ul>",
+        "analysisHtml": "<h3>月額は据え置き、減ったのは月数</h3><p>多くの見出しは補助の削減と報じたが、アイルランガ氏の発言によれば月額30万ルピアは変わっていない。減ったのは期間で、3カ月から2カ月になり、総額が90万ルピアから60万ルピアに下がった。JournalArtaによると、10月の支給はガバナンス手続きの完了が必要として見送られ、ドラジャット・ハリ・ウィボウォ経済担当副調整相は11月と12月の2カ月分で合意したと述べた。労働者にとって差は小さいが、政府にとっては年度末に向けて財政余地と支給期間が狭まっていることを示す。</p><h3>8月の給与データが鍵</h3><p>企業にとって最も重要なのは第4条だ。受給資格は、雇用主が2026年8月にBPJS Ketenagakerjaanへ最後に届け出た賃金で決まる。つまり数カ月前の人事部門の事務処理が、いま補助の受給者を決めている。実際の賃金が上限を下回るのに高く届け出られた労働者、あるいはその逆の場合も、記録上のデータに従って処理される。本人申請がないため、現段階で労働者側から訂正することは事実上できない。</p><h3>最低賃金に連動する賃金上限</h3><p>最低賃金が350万ルピアを超える地域の一覧を削除しても原則は変わらず、そうした地域では切り上げた地域・州の最低賃金が上限となる。複数の州に従業員を抱える企業では、勤務地ごとに受給上限が異なる。勤務地、基本給、固定手当を区別して管理する人事システムがあれば、従業員の問い合わせに答えやすい。</p><h3>不明な点</h3><p>Detikは支給日程も受給者数も示していない。1227万人という数字と12月支給の予定はJournalArtaによるもので、アイルランガ氏は配分の一部が2027年にずれ込む可能性に言及した。年内に支給が完了するか注視が必要だ。補助を待つ労働者はデジタル詐欺の格好の標的となるため、偽のBSUリンクへの警告にも真剣に対応すべきである。</p>",
+        "actionHtml": "<h3>人事責任者・給与担当</h3><ol><li>2026年8月分としてBPJS Ketenagakerjaanに届け出た賃金を社内の給与記録と照合し、特に基本給と固定手当を確認する。</li><li>BSUの受給条件、勤務地別の賃金上限、bsu.kemnaker.go.idやJMOアプリなど公式窓口について、従業員向けの標準回答を用意する。</li><li>このデータが政府の施策に使われるようになった以上、BPJS Ketenagakerjaanへの毎月の正確な賃金届け出を給与担当のKPIとする。</li></ol><h3>CISO・社内広報</h3><ol><li>公式窓口のみを使い、個人情報や口座情報を求める偽のBSUリンクに注意するよう従業員に周知する。</li></ol><h3>人事・給与システムベンダー</h3><ol><li>給与システム上の賃金とBPJS Ketenagakerjaanへの届け出賃金を、基本給と固定手当に分けて突き合わせる照合レポートを提供する。</li></ol>",
+        "faqHtml": "<h3>2026年のBSUはいくらで、いつ支給されるのか</h3><p>2026年労働省令第18号はBSUを60万ルピアの一括支給と定めた。JournalArtaは12月の支給予定と報じ、経済担当調整相は配分の一部が2027年にずれ込む可能性に触れた。</p><h3>2026年のBSUの対象者は誰か</h3><p>NIKを持つインドネシア国民で、2026年8月時点でBPJS Ketenagakerjaanの有効な加入者であり、月給350万ルピア以下、または上回る場合は切り上げた最低賃金以下の人。公務員、国軍、警察は対象外。</p><h3>受給判定にはどの賃金が使われるのか</h3><p>雇用主が2026年8月にBPJS Ketenagakerjaanへ最後に届け出た基本給と固定手当である。</p>",
+        "dataFigure": "60万ルピア",
+        "dataLabel": "2026年BSUの1人当たり支給額（省令第18号、一括支給）",
+        "dataSource": "労働省令2026年第18号（Detik、JournalArta経由）、2026年12月8日",
+        "chart": {
+          "bars": [
+            {
+              "label": "第16号",
+              "value": 900000,
+              "display": "90万"
+            },
+            {
+              "label": "第18号",
+              "value": 600000,
+              "display": "60万"
+            }
+          ]
+        },
+        "seoTitle": "インドネシア賃金補助、60万ルピア一括支給に",
+        "seoDescription": "インドネシア労働省令2026年第18号で賃金補助BSUは60万ルピアの一括支給に。受給判定は8月にBPJSへ届け出た賃金を使う。",
+        "audience": [
+          "人事責任者",
+          "給与担当",
+          "CISO",
+          "人事システムベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/permenaker-18-2026-bsu-rp600-ribu-sekaligus-upah-lapor-bpjs-agustus-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/permenaker-18-2026-bsu-rp600-ribu-sekaligus-upah-lapor-bpjs-agustus.png"
+    },
+    {
+      "slug": "digital-realty-bersama-cgk11-fase-2-jakarta-timur-5-mw-ke-32-mw-2028",
+      "title": "Digital Realty Bersama Mulai Bangun Fase 2 CGK11 Jakarta Timur, Kapasitas Naik dari 5 MW ke 32 MW pada 2028",
+      "category": "Cloud & IT Infrastructure",
+      "articleType": "berita",
+      "dek": "Digital Realty Bersama melakukan peletakan batu pertama Fase 2 pusat data CGK11 di Jakarta Timur pada 8 Desember 2026. Tambahan 27 MW kapasitas TI di gedung delapan lantai dengan 16 data hall ditargetkan rampung pada 2028 dan diarahkan untuk komputasi berkinerja tinggi serta beban kerja AI.",
+      "summaryHtml": "<ul><li>Digital Realty Bersama memulai pembangunan Fase 2 pusat data CGK11 di Jakarta Timur dengan peletakan batu pertama pada Selasa, 8 Desember 2026. Penyelesaian ditargetkan pada 2028 (Kontan, Katadata).</li><li>Kapasitas CGK11 akan naik dari 5 MW saat ini menjadi 32 MW, dengan tambahan 27 MW kapasitas TI. Fase 2 berupa gedung delapan lantai seluas lebih dari 17.000 meter persegi dengan 16 data hall (Kontan, Katadata).</li><li>Fasilitas ini bersifat carrier-neutral, memiliki node IIX-JK2 milik APJII di lokasi, dan bersertifikasi LEED Gold. Desainnya mengacu pada fasilitas bersertifikasi Tier IV dan ditujukan untuk komputasi berkinerja tinggi serta beban kerja AI (Kontan, Katadata).</li><li>President Director Digital Realty Bersama Raymond Yan menyatakan, \"Rencana peningkatan kapasitas menjadi 32MW ini dirancang untuk memberikan tambahan skalabilitas.\" Perusahaan juga mengoperasikan CGK10 di Jakarta Barat (Kontan).</li><li>Secara global, Digital Realty memiliki lebih dari 300 pusat data di lebih dari 55 kota metropolitan di lebih dari 30 negara. Kedua sumber tidak menyebut nilai investasi maupun nama pelanggan (Kontan, Katadata).</li></ul>",
+      "analysisHtml": "<h3>Lonjakan enam kali lipat di satu kampus</h3><p>Kenaikan dari 5 MW ke 32 MW berarti kapasitas CGK11 menjadi sekitar 6,4 kali lipat. Dengan 16 data hall untuk tambahan 27 MW, rata-rata kapasitas per hall sekitar 1,7 MW (perhitungan redaksi; distribusi sebenarnya tidak disebutkan). Angka ini relevan karena beban kerja AI membutuhkan kepadatan daya per rak yang jauh lebih tinggi daripada server konvensional. Namun, siaran perusahaan tidak merinci kepadatan daya per rak maupun teknologi pendinginan yang dipakai, dua faktor yang menentukan apakah sebuah hall benar-benar siap untuk klaster GPU.</p><h3>Konektivitas sebagai nilai jual</h3><p>Keberadaan node IIX-JK2 milik APJII di lokasi dan model carrier-neutral menjadi daya tarik bagi perusahaan yang membutuhkan latensi rendah ke banyak operator dan penyedia cloud sekaligus. Bagi bank, perusahaan media, atau penyedia layanan digital, kombinasi ini memudahkan arsitektur hibrida, misalnya menempatkan inferensi AI dan data sensitif di colocation sambil tetap terhubung ke cloud publik. Kedua sumber tidak menyebut tarif, kontrak awal, atau pelanggan yang telah memesan kapasitas Fase 2.</p><h3>Yang tidak dijawab siaran pers</h3><p>Ada tiga hal yang perlu dicermati. Pertama, nilai investasi tidak diungkap, sehingga sulit membandingkan biaya per MW dengan proyek lain. Kedua, sumber tidak menjelaskan pasokan listrik untuk tambahan 27 MW, padahal ketersediaan daya kerap disebut sebagai kendala industri pusat data. Ketiga, target 2028 berarti kapasitas baru belum tersedia untuk kebutuhan AI yang mendesak pada 2027. Perusahaan yang merencanakan migrasi atau ekspansi tahun depan masih bergantung pada kapasitas yang sudah beroperasi.</p><h3>Apa artinya bagi pasar colocation Jakarta</h3><p>Ekspansi ini menambah pilihan colocation berskala menengah di Jakarta Timur, melengkapi CGK10 milik perusahaan yang sama di Jakarta Barat. Kemungkinan besar, persaingan antaroperator akan bergeser dari sekadar luas ruang ke kemampuan menampung rak berdaya tinggi dan kecepatan penyerahan kapasitas. Bagi pembeli, ini memberi daya tawar lebih besar bila kontrak dinegosiasikan sebelum kapasitas baru terisi.</p>",
+      "actionHtml": "<h3>Untuk CIO dan Kepala Infrastruktur</h3><ol><li>Petakan kebutuhan kapasitas AI dan HPC 2027–2029 dan pisahkan yang mendesak dari yang dapat menunggu kapasitas baru pada 2028.</li><li>Saat menilai colocation, minta data kepadatan daya per rak, opsi pendinginan cair, dan sumber pasokan listrik, bukan hanya luas ruang.</li><li>Pertimbangkan pemesanan kapasitas lebih awal untuk mendapatkan posisi tawar yang lebih baik.</li></ol><h3>Untuk CFO</h3><ol><li>Bandingkan total biaya colocation dengan cloud publik untuk beban kerja inferensi AI yang stabil dan berjangka panjang.</li></ol><h3>Untuk Penyedia Cloud dan Integrator</h3><ol><li>Manfaatkan fasilitas carrier-neutral dengan node pertukaran internet di lokasi untuk menawarkan arsitektur hibrida berlatensi rendah kepada klien.</li></ol>",
+      "faqHtml": "<h3>Berapa kapasitas pusat data CGK11 Digital Realty Bersama?</h3><p>CGK11 di Jakarta Timur saat ini berkapasitas 5 MW dan akan menjadi 32 MW setelah Fase 2 rampung, yang ditargetkan pada 2028.</p><h3>Kapan Fase 2 CGK11 selesai dibangun?</h3><p>Peletakan batu pertama dilakukan pada 8 Desember 2026 dan penyelesaian ditargetkan pada 2028.</p><h3>Apakah CGK11 cocok untuk beban kerja AI?</h3><p>Perusahaan menyebut Fase 2 ditujukan untuk komputasi berkinerja tinggi dan beban kerja AI, tetapi belum merinci kepadatan daya per rak atau teknologi pendinginannya.</p>",
+      "dataFigure": "32 MW",
+      "dataLabel": "kapasitas TI pusat data CGK11 Jakarta Timur setelah Fase 2, naik dari 5 MW",
+      "dataSource": "Digital Realty Bersama via Kontan dan Katadata, 8 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Saat ini",
+            "value": 5,
+            "display": "5 MW"
+          },
+          {
+            "label": "Target 2028",
+            "value": 32,
+            "display": "32 MW"
+          }
+        ]
+      },
+      "audience": [
+        "CIO",
+        "Kepala Infrastruktur",
+        "CFO",
+        "Penyedia Cloud"
+      ],
+      "tags": [
+        "Digital Realty Bersama",
+        "Pusat data",
+        "CGK11",
+        "Colocation",
+        "Beban kerja AI",
+        "APJII"
+      ],
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Digital Realty Bersama Tambah Kapasitas Data Center CGK11 Jadi 32 MW pada 2028",
+          "url": "https://industri.kontan.co.id/news/digital-realty-bersama-tambah-kapasitas-data-center-cgk11-jadi-32-mw-pada-2028",
+          "date": "2026-12-08"
+        },
+        {
+          "name": "Katadata",
+          "title": "Digital Realty Perbesar Data Center Jakarta, Antisipasi Lonjakan Kebutuhan AI",
+          "url": "https://katadata.co.id/digital/teknologi/6b17c4684d1bd/digital-realty-perbesar-data-center-jakarta-antisipasi-lonjakan-kebutuhan-ai",
+          "date": "2026-12-08"
+        }
+      ],
+      "seoTitle": "Digital Realty Bersama Perbesar CGK11 Jadi 32 MW pada 2028",
+      "seoDescription": "Digital Realty Bersama mulai bangun Fase 2 pusat data CGK11 Jakarta Timur: kapasitas naik dari 5 MW ke 32 MW, 16 data hall, rampung 2028.",
+      "publishAt": "2026-12-09T09:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Digital Realty Bersama Breaks Ground on CGK11 Phase 2 in East Jakarta, Lifting Capacity From 5 MW to 32 MW by 2028",
+        "dek": "Digital Realty Bersama broke ground on Phase 2 of its CGK11 data centre in East Jakarta on 8 December 2026. The additional 27 MW of IT capacity, in an eight-storey building with 16 data halls, is due for completion in 2028 and is aimed at high-performance computing and AI workloads.",
+        "summaryHtml": "<ul><li>Digital Realty Bersama began building Phase 2 of its CGK11 data centre in East Jakarta with a groundbreaking on Tuesday, 8 December 2026. Completion is targeted for 2028 (Kontan, Katadata).</li><li>CGK11's capacity will rise from 5 MW today to 32 MW, adding 27 MW of IT capacity. Phase 2 is an eight-storey building of more than 17,000 square metres with 16 data halls (Kontan, Katadata).</li><li>The facility is carrier-neutral, hosts an APJII IIX-JK2 internet exchange node on site and is LEED Gold certified. Its design draws on Tier IV certified facilities and targets high-performance computing and AI workloads (Kontan, Katadata).</li><li>Digital Realty Bersama President Director Raymond Yan said the plan to raise capacity to 32 MW is designed to provide additional scalability. The company also operates CGK10 in West Jakarta (Kontan).</li><li>Globally, Digital Realty has more than 300 data centres in more than 55 metro areas across more than 30 countries. Neither source gives an investment value or customer names (Kontan, Katadata).</li></ul>",
+        "analysisHtml": "<h3>A six-fold jump on one campus</h3><p>Going from 5 MW to 32 MW means CGK11's capacity becomes roughly 6.4 times larger. With 16 data halls for the additional 27 MW, average capacity per hall is about 1.7 MW (our calculation; the actual distribution is not disclosed). This matters because AI workloads need far higher power density per rack than conventional servers. However, the company's statement does not specify rack power density or cooling technology, the two factors that decide whether a hall is truly ready for GPU clusters.</p><h3>Connectivity as a selling point</h3><p>An on-site APJII IIX-JK2 node and a carrier-neutral model appeal to companies needing low latency to many carriers and cloud providers at once. For banks, media companies and digital service providers, the combination eases hybrid architectures, for example placing AI inference and sensitive data in colocation while staying connected to public cloud. Neither source mentions pricing, anchor contracts or customers that have reserved Phase 2 capacity.</p><h3>What the press release does not answer</h3><p>Three points deserve attention. First, the investment value is not disclosed, making it hard to compare cost per MW with other projects. Second, the sources do not explain the power supply for the additional 27 MW, even though power availability is often cited as a constraint for the data centre industry. Third, a 2028 target means the new capacity will not be available for urgent AI needs in 2027. Companies planning migrations or expansions next year still depend on capacity already in operation.</p><h3>What it means for Jakarta's colocation market</h3><p>The expansion adds a mid-scale colocation option in East Jakarta, complementing the same company's CGK10 in West Jakarta. Competition among operators is likely to shift from floor space to the ability to host high-power racks and the speed of capacity handover. For buyers, this offers more bargaining power if contracts are negotiated before the new capacity fills up.</p>",
+        "actionHtml": "<h3>For CIOs and Heads of Infrastructure</h3><ol><li>Map AI and HPC capacity needs for 2027–2029 and separate urgent needs from those that can wait for new capacity in 2028.</li><li>When assessing colocation, ask for rack power density, liquid-cooling options and power supply sources, not just floor space.</li><li>Consider reserving capacity early to secure a better negotiating position.</li></ol><h3>For CFOs</h3><ol><li>Compare the total cost of colocation with public cloud for stable, long-term AI inference workloads.</li></ol><h3>For Cloud Providers and Integrators</h3><ol><li>Use carrier-neutral facilities with on-site internet exchange nodes to offer clients low-latency hybrid architectures.</li></ol>",
+        "faqHtml": "<h3>What is the capacity of Digital Realty Bersama's CGK11 data centre?</h3><p>CGK11 in East Jakarta currently has 5 MW and will reach 32 MW once Phase 2 is completed, targeted for 2028.</p><h3>When will CGK11 Phase 2 be completed?</h3><p>Groundbreaking took place on 8 December 2026 and completion is targeted for 2028.</p><h3>Is CGK11 suitable for AI workloads?</h3><p>The company says Phase 2 targets high-performance computing and AI workloads, but has not detailed rack power density or cooling technology.</p>",
+        "dataFigure": "32 MW",
+        "dataLabel": "IT capacity of CGK11 in East Jakarta after Phase 2, up from 5 MW",
+        "dataSource": "Digital Realty Bersama via Kontan and Katadata, 8 December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "Current",
+              "value": 5,
+              "display": "5 MW"
+            },
+            {
+              "label": "2028 target",
+              "value": 32,
+              "display": "32 MW"
+            }
+          ]
+        },
+        "seoTitle": "Digital Realty Bersama Expands Jakarta CGK11 to 32 MW",
+        "seoDescription": "Digital Realty Bersama breaks ground on CGK11 Phase 2 in East Jakarta: capacity rises from 5 MW to 32 MW, 16 data halls, completion in 2028.",
+        "audience": [
+          "CIO",
+          "Head of Infrastructure",
+          "CFO",
+          "Cloud Providers"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/digital-realty-bersama-cgk11-fase-2-jakarta-timur-5-mw-ke-32-mw-2028-en.png"
+      },
+      "ja": {
+        "title": "Digital Realty Bersama、東ジャカルタのCGK11第2期に着工　容量を5MWから2028年に32MWへ",
+        "dek": "Digital Realty Bersamaは2026年12月8日、東ジャカルタのデータセンターCGK11第2期の起工式を行った。16のデータホールを備える8階建ての建屋でIT容量を27MW積み増し、2028年の完成を目指す。高性能計算とAIワークロードを想定している。",
+        "summaryHtml": "<ul><li>Digital Realty Bersamaは12月8日（火）、東ジャカルタのデータセンターCGK11第2期の起工式を行い、建設に着手した。完成は2028年を目標とする（Kontan、Katadata）。</li><li>CGK11の容量は現在の5MWから32MWに拡大し、IT容量は27MW増える。第2期は延べ床面積1万7000平方メートル超の8階建てで、データホールは16室（Kontan、Katadata）。</li><li>施設はキャリアニュートラルで、インドネシア・インターネットサービスプロバイダー協会（APJII）のIIX-JK2ノードを構内に持ち、LEEDゴールド認証を取得している。Tier IV認証施設の設計を踏まえ、高性能計算とAIワークロードを対象とする（Kontan、Katadata）。</li><li>Digital Realty Bersamaのレイモンド・ヤン社長は、32MWへの増強計画は拡張性を高めるためのものだと述べた。同社は西ジャカルタでCGK10も運営している（Kontan）。</li><li>Digital Realtyは世界30カ国超、55超の都市圏で300超のデータセンターを持つ。両情報源とも投資額や顧客名は示していない（Kontan、Katadata）。</li></ul>",
+        "analysisHtml": "<h3>1つのキャンパスで6倍超に</h3><p>5MWから32MWへの拡大で、CGK11の容量は約6.4倍になる。追加の27MWを16ホールで割ると1ホール当たり平均約1.7MW（編集部試算。実際の配分は非公表）。AIワークロードは従来型サーバーよりラック当たりの電力密度がはるかに高いため、この数字には意味がある。ただし同社の発表はラック当たりの電力密度も冷却技術も示しておらず、ホールが本当にGPUクラスターに対応できるかを左右する2つの要素が不明だ。</p><h3>接続性が売り物</h3><p>構内のIIX-JK2ノードとキャリアニュートラルの形態は、多数の通信事業者やクラウド事業者に同時に低遅延で接続したい企業に訴求する。銀行、メディア企業、デジタルサービス事業者にとっては、AI推論や機密データをコロケーションに置きつつパブリッククラウドとつなぐハイブリッド構成が組みやすくなる。両情報源とも料金、初期契約、第2期の容量を予約済みの顧客には触れていない。</p><h3>発表が答えていない点</h3><p>注視すべき点は3つある。第一に投資額が非公表で、1MW当たりのコストを他の案件と比べにくい。第二に、電力の確保がデータセンター業界の制約としてしばしば挙げられるにもかかわらず、追加27MW分の電力供給について情報源は説明していない。第三に、2028年の完成目標では、2027年の差し迫ったAI需要には間に合わない。来年に移行や拡張を計画する企業は、稼働済みの容量に頼るしかない。</p><h3>ジャカルタのコロケーション市場への意味</h3><p>今回の拡張は東ジャカルタに中規模のコロケーションの選択肢を加え、同社が西ジャカルタで運営するCGK10を補完する。事業者間の競争は、床面積から高電力ラックの収容能力と容量引き渡しの速さへと移る可能性が高い。購入側にとっては、新規容量が埋まる前に契約交渉すれば交渉力が増す。</p>",
+        "actionHtml": "<h3>CIO・インフラ責任者</h3><ol><li>2027〜2029年のAI・HPC容量の需要を洗い出し、急ぐものと2028年の新規容量を待てるものを分ける。</li><li>コロケーションの評価では、床面積だけでなく、ラック当たりの電力密度、液冷の選択肢、電力の供給源を確認する。</li><li>交渉で有利な立場を得るため、早期の容量予約を検討する。</li></ol><h3>CFO</h3><ol><li>安定的で長期のAI推論ワークロードについて、コロケーションとパブリッククラウドの総コストを比較する。</li></ol><h3>クラウド事業者・システムインテグレーター</h3><ol><li>構内にインターネットエクスチェンジのノードを持つキャリアニュートラル施設を活用し、低遅延のハイブリッド構成を顧客に提案する。</li></ol>",
+        "faqHtml": "<h3>Digital Realty BersamaのCGK11の容量はどれくらいか</h3><p>東ジャカルタのCGK11は現在5MWで、2028年に予定する第2期の完成後は32MWとなる。</p><h3>CGK11第2期はいつ完成するのか</h3><p>2026年12月8日に起工式を行い、2028年の完成を目指している。</p><h3>CGK11はAIワークロードに適しているか</h3><p>同社は第2期が高性能計算とAIワークロードを対象とすると説明しているが、ラック当たりの電力密度や冷却技術の詳細は示していない。</p>",
+        "dataFigure": "32MW",
+        "dataLabel": "第2期完成後の東ジャカルタCGK11のIT容量（現在5MW）",
+        "dataSource": "Digital Realty Bersama（Kontan、Katadata経由）、2026年12月8日",
+        "chart": {
+          "bars": [
+            {
+              "label": "現在",
+              "value": 5,
+              "display": "5MW"
+            },
+            {
+              "label": "2028年目標",
+              "value": 32,
+              "display": "32MW"
+            }
+          ]
+        },
+        "seoTitle": "ジャカルタCGK11、2028年に32MWへ拡張",
+        "seoDescription": "Digital Realty Bersamaが東ジャカルタのCGK11第2期に着工。容量を5MWから32MWへ拡大し、16データホールを2028年に完成させる。",
+        "audience": [
+          "CIO",
+          "インフラ責任者",
+          "CFO",
+          "クラウド事業者"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/digital-realty-bersama-cgk11-fase-2-jakarta-timur-5-mw-ke-32-mw-2028-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/digital-realty-bersama-cgk11-fase-2-jakarta-timur-5-mw-ke-32-mw-2028.png"
+    },
+    {
+      "slug": "komdigi-celah-regulasi-ai-otonom-belum-ada-standar-wajib-uji-keamanan",
+      "title": "Komdigi Akui Celah Regulasi AI Otonom: Belum Ada Standar Wajib Uji Ketahanan sebelum Masuk Jaringan Kritis",
+      "category": "AI & Automation",
+      "articleType": "analisis",
+      "dek": "Komdigi menyatakan Indonesia belum memiliki standar teknis wajib untuk menguji ketahanan sistem AI otonom sebelum diintegrasikan ke jaringan, termasuk di perbankan dan pertahanan. Pengaturan AI masih tersebar di Perpres 82/2022, UU ITE, dan UU PDP, sementara Komdigi mulai membahas label konten AI dan ambang daya komputasi.",
+      "summaryHtml": "<ul><li>Sekretaris Direktorat Jenderal Pengawasan Ruang Digital Komdigi Mediodecci Lustarini, dalam diskusi Data &amp; Democracy Dialogue 2026 di Jakarta, Senin, 7 Desember 2026, menyebut ada celah regulasi untuk model AI generasi terbaru yang bersifat otonom. Ia mengatakan, \"Saya masih melihat adanya celah struktural atau regulatory gap yang signifikan\" (NTVNews).</li><li>Menurut Mediodecci, belum ada standar teknis wajib untuk menguji ketahanan sistem AI otonom sebelum diintegrasikan ke jaringan. Kekhawatirannya adalah penggunaan di infrastruktur kritis, termasuk sektor perbankan dan pertahanan. \"Namun memang secara regulasinya belum ada standar teknis khusus yang wajib,\" ujarnya (Katadata, NTVNews).</li><li>Dasar hukum yang tersedia saat ini adalah Perpres 82/2022 tentang Pelindungan Infrastruktur Informasi Vital, yang tidak mengatur AI secara eksplisit tetapi dapat dipakai sebagai kerangka manajemen risiko siber, standar audit keamanan, dan pelaporan insiden; UU ITE, yang mewajibkan penyelenggara sistem elektronik menjamin keandalan dan keamanan termasuk pada sistem otomatis; serta UU 27/2022 tentang PDP (Katadata).</li><li>UU PDP memberi subjek data hak menolak keputusan yang semata-mata didasarkan pada pemrosesan otomatis, termasuk profiling. Komdigi juga mulai membahas kewajiban label konten buatan AI dan ambang daya komputasi untuk pengembangan AI (Katadata).</li><li>Mediodecci menilai Indonesia kemungkinan memerlukan kerangka seperti omnibus law untuk menyatukan aturan tata kelola AI yang tersebar di berbagai kementerian dan lembaga. Katadata mencatat, pada awal 2026 Komdigi merencanakan dua Perpres, yaitu peta jalan AI nasional serta pedoman keamanan dan etika AI (Katadata).</li></ul>",
+      "analysisHtml": "<h3>Yang diakui regulator: pengujian sebelum produksi belum diatur</h3><p>Pernyataan ini penting karena datang dari unit pengawasan ruang digital, bukan dari pengamat. Intinya bukan larangan atau izin penggunaan AI otonom, melainkan tidak adanya kewajiban menguji ketahanan sistem sebelum dihubungkan ke jaringan produksi. Di banyak organisasi, agen AI kini dapat menjalankan tindakan, misalnya memproses transaksi, mengubah konfigurasi, atau membalas pelanggan, bukan sekadar memberi rekomendasi. Tanpa standar wajib, kedalaman pengujian sepenuhnya bergantung pada kebijakan internal masing-masing perusahaan dan, untuk sektor tertentu, pada regulator sektoralnya.</p><h3>Aturan yang ada tetap berlaku bagi AI</h3><p>Celah regulasi tidak berarti kekosongan hukum. UU ITE sudah mewajibkan penyelenggara sistem elektronik menjamin keandalan, keamanan, dan akuntabilitas, termasuk saat memakai sistem otomatis. UU PDP memberi hak kepada subjek data untuk menolak keputusan otomatis, termasuk profiling. Artinya, bila agen AI menolak kredit, memblokir akun, atau menyasar konsumen dengan iklan mikro, perusahaan tetap memikul tanggung jawab hukum atas hasilnya. Yang belum ada adalah tolok ukur teknis bersama tentang seberapa jauh pengujian dianggap cukup.</p><h3>Arah regulasi yang mulai terlihat</h3><p>Tiga hal disebut sedang dibahas: label konten buatan AI, ambang daya komputasi, dan kemungkinan payung hukum bergaya omnibus. Ambang daya komputasi biasanya dipakai untuk membedakan model berskala besar yang dikenai kewajiban lebih berat, sehingga perlu dicermati apakah ambang itu nantinya menyasar pengembang model atau juga pengguna korporasi. Sumber tidak menyebut jadwal, sanksi, maupun instansi yang akan menyusun standar pengujian. Status dua Perpres yang direncanakan sejak awal 2026 juga tidak dijelaskan dalam pernyataan ini, sehingga belum jelas apakah keduanya akan memuat ketentuan pengujian AI otonom.</p><h3>Siapa yang paling terdampak</h3><p>Perbankan dan operator infrastruktur kritis kemungkinan menjadi sektor pertama yang dimintai standar pengujian, karena keduanya disebut langsung. Bagi perusahaan yang sudah menguji agen AI secara ketat, standar wajib justru dapat menjadi keunggulan karena memudahkan pembuktian kepatuhan. Bagi vendor, permintaan akan layanan red teaming, evaluasi model, dan pencatatan keputusan AI kemungkinan meningkat begitu standar mulai dirumuskan.</p>",
+      "actionHtml": "<h3>Untuk CTO dan Kepala AI</h3><ol><li>Inventarisasi agen AI yang dapat menjalankan tindakan langsung di sistem produksi, bukan hanya memberi rekomendasi.</li><li>Tetapkan prosedur uji ketahanan internal sebelum agen dihubungkan ke jaringan, termasuk uji input menyesatkan dan skenario kegagalan.</li><li>Simpan catatan keputusan agen AI agar perusahaan dapat menjelaskan hasilnya bila diminta subjek data atau regulator.</li></ol><h3>Untuk CISO dan Kepatuhan</h3><ol><li>Petakan sistem AI yang menyentuh infrastruktur informasi vital dan gunakan kerangka Perpres 82/2022 untuk manajemen risiko dan pelaporan insidennya.</li><li>Pastikan proses keberatan atas keputusan otomatis sesuai UU PDP tersedia bagi pelanggan.</li></ol><h3>Untuk Vendor AI</h3><ol><li>Siapkan dokumentasi hasil pengujian dan batasan model yang dapat diserahkan kepada klien sektor perbankan dan infrastruktur kritis.</li></ol>",
+      "faqHtml": "<h3>Apakah ada standar wajib uji keamanan AI di Indonesia?</h3><p>Menurut Komdigi, belum ada standar teknis wajib untuk menguji ketahanan sistem AI otonom sebelum diintegrasikan ke jaringan. Kewajiban umum tetap berlaku melalui UU ITE, UU PDP, dan Perpres 82/2022.</p><h3>Apa hak konsumen terhadap keputusan otomatis oleh AI?</h3><p>UU PDP memberi subjek data hak menolak keputusan yang semata-mata didasarkan pada pemrosesan otomatis, termasuk profiling.</p><h3>Aturan AI apa yang sedang dibahas Komdigi?</h3><p>Komdigi menyebut pembahasan kewajiban label konten buatan AI, ambang daya komputasi untuk pengembangan AI, dan kemungkinan kerangka omnibus untuk menyatukan tata kelola AI.</p>",
+      "dataFigure": "0",
+      "dataLabel": "standar teknis wajib untuk menguji ketahanan AI otonom sebelum diintegrasikan ke jaringan",
+      "dataSource": "Komdigi via Katadata dan NTVNews, 8 Desember 2026",
+      "audience": [
+        "CTO",
+        "CISO",
+        "Kepala Kepatuhan",
+        "Vendor AI"
+      ],
+      "tags": [
+        "Komdigi",
+        "AI otonom",
+        "Agentic AI",
+        "Regulasi AI",
+        "UU PDP",
+        "Perpres 82/2022",
+        "Tata kelola AI"
+      ],
+      "sources": [
+        {
+          "name": "Katadata",
+          "title": "Kementerian Komdigi Soroti Celah Regulasi dalam Pengawasan Model AI Otonom",
+          "url": "https://katadata.co.id/digital/teknologi/6b16f03db9871/kementerian-komdigi-soroti-celah-regulasi-dalam-pengawasan-model-ai-otonom",
+          "date": "2026-12-08"
+        },
+        {
+          "name": "NTVNews",
+          "title": "Komdigi Ungkap Belum Ada Standar Wajib Uji Keamanan AI Otonom",
+          "url": "https://www.ntvnews.id/news/01129658/komdigi-ungkap-belum-ada-standar-wajib-uji-keamanan-ai-otonom",
+          "date": "2026-12-08"
+        }
+      ],
+      "seoTitle": "Komdigi: Belum Ada Standar Wajib Uji Keamanan AI Otonom",
+      "seoDescription": "Komdigi akui celah regulasi AI otonom: belum ada standar wajib uji ketahanan sebelum masuk jaringan kritis. Yang perlu disiapkan CTO dan CISO.",
+      "publishAt": "2026-12-09T07:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Indonesia's Digital Ministry Admits Autonomous AI Regulatory Gap: No Mandatory Robustness Testing Before Critical Network Use",
+        "dek": "The Ministry of Communication and Digital Affairs (Komdigi) said Indonesia has no mandatory technical standard for testing the robustness of autonomous AI systems before they are integrated into networks, including in banking and defence. AI rules remain spread across Presidential Regulation 82/2022, the Electronic Information and Transactions Law and the Personal Data Protection Law, while Komdigi has begun discussing AI content labels and a computing-power threshold.",
+        "summaryHtml": "<ul><li>Mediodecci Lustarini, secretary of Komdigi's Directorate General of Digital Space Supervision, said at the Data &amp; Democracy Dialogue 2026 panel in Jakarta on Monday, 7 December 2026, that there is a regulatory gap for the latest generation of autonomous AI models. Mediodecci said there is still a significant structural or regulatory gap (NTVNews).</li><li>According to Mediodecci, there is no mandatory technical standard for testing the robustness of autonomous AI systems before they are integrated into networks. The concern is use in critical infrastructure, including banking and defence. Mediodecci added that, in regulatory terms, there is not yet a specific mandatory technical standard (Katadata, NTVNews).</li><li>The current legal bases are Presidential Regulation 82/2022 on Vital Information Infrastructure Protection, which does not explicitly regulate AI but can serve as a framework for cyber-risk management, security audit standards and incident reporting; the Electronic Information and Transactions (ITE) Law, which requires electronic system operators to ensure reliability and security, including for automated systems; and Law 27/2022 on Personal Data Protection (PDP) (Katadata).</li><li>The PDP Law gives data subjects the right to object to decisions based solely on automated processing, including profiling. Komdigi has also begun discussing mandatory labelling of AI-generated content and a computing-power threshold for AI development (Katadata).</li><li>Mediodecci said Indonesia may need an omnibus-style framework to bring together AI governance rules spread across ministries and agencies. Katadata noted that in early 2026 Komdigi planned two presidential regulations: a national AI roadmap and AI security and ethics guidance (Katadata).</li></ul>",
+        "analysisHtml": "<h3>What the regulator concedes: pre-production testing is unregulated</h3><p>The statement matters because it comes from the digital space supervision unit, not from an observer. Its core is not a ban on or licensing of autonomous AI, but the absence of any obligation to test a system's robustness before connecting it to production networks. In many organisations, AI agents can now take actions, such as processing transactions, changing configurations or replying to customers, rather than merely recommending. Without a mandatory standard, testing depth depends entirely on each company's internal policy and, in some sectors, on the sector regulator.</p><h3>Existing laws still apply to AI</h3><p>A regulatory gap is not a legal vacuum. The ITE Law already requires electronic system operators to ensure reliability, security and accountability, including when using automated systems. The PDP Law gives data subjects the right to object to automated decisions, including profiling. So if an AI agent rejects credit, blocks an account or targets consumers with micro-ads, the company still bears legal responsibility for the outcome. What is missing is a shared technical benchmark for how much testing is enough.</p><h3>The direction of regulation is emerging</h3><p>Three things are under discussion: labels for AI-generated content, a computing-power threshold and a possible omnibus-style legal umbrella. Computing thresholds are typically used to single out large-scale models for heavier obligations, so it is worth watching whether the threshold will target model developers only or corporate users as well. The sources give no timetable, sanctions or agency responsible for drafting testing standards. The status of the two presidential regulations planned since early 2026 is not explained in this statement either, so it is unclear whether they will contain provisions on testing autonomous AI.</p><h3>Who is most affected</h3><p>Banks and critical infrastructure operators are likely to be the first asked to meet testing standards, since both were named directly. For companies that already test AI agents rigorously, a mandatory standard could become an advantage by making compliance easier to prove. For vendors, demand for red teaming, model evaluation and AI decision logging is likely to rise once standards start to take shape.</p>",
+        "actionHtml": "<h3>For CTOs and Heads of AI</h3><ol><li>Inventory AI agents that can take actions directly in production systems, not just make recommendations.</li><li>Set an internal robustness-testing procedure before agents are connected to networks, including misleading-input tests and failure scenarios.</li><li>Keep records of AI agent decisions so the company can explain outcomes when asked by data subjects or regulators.</li></ol><h3>For CISOs and Compliance</h3><ol><li>Map AI systems that touch vital information infrastructure and use the Presidential Regulation 82/2022 framework for their risk management and incident reporting.</li><li>Make sure customers have a process to object to automated decisions as required by the PDP Law.</li></ol><h3>For AI Vendors</h3><ol><li>Prepare documentation of test results and model limitations that can be handed to clients in banking and critical infrastructure.</li></ol>",
+        "faqHtml": "<h3>Is there a mandatory AI security testing standard in Indonesia?</h3><p>According to Komdigi, there is no mandatory technical standard for testing the robustness of autonomous AI systems before they are integrated into networks. General obligations still apply under the ITE Law, the PDP Law and Presidential Regulation 82/2022.</p><h3>What rights do consumers have over automated AI decisions?</h3><p>The PDP Law gives data subjects the right to object to decisions based solely on automated processing, including profiling.</p><h3>Which AI rules is Komdigi discussing?</h3><p>Komdigi cited discussions on mandatory labelling of AI-generated content, a computing-power threshold for AI development and a possible omnibus framework to unify AI governance.</p>",
+        "dataFigure": "0",
+        "dataLabel": "mandatory technical standards for testing autonomous AI robustness before network integration",
+        "dataSource": "Komdigi via Katadata and NTVNews, 8 December 2026",
+        "seoTitle": "Indonesia Has No Mandatory Autonomous AI Safety Testing",
+        "seoDescription": "Komdigi admits an autonomous AI regulatory gap: no mandatory robustness testing before critical network use. What CTOs and CISOs should prepare.",
+        "audience": [
+          "CTO",
+          "CISO",
+          "Head of Compliance",
+          "AI Vendors"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/komdigi-celah-regulasi-ai-otonom-belum-ada-standar-wajib-uji-keamanan-en.png"
+      },
+      "ja": {
+        "title": "インドネシア通信デジタル省、自律型AIの規制空白を認める　重要インフラ接続前の耐性試験に義務基準なし",
+        "dek": "インドネシア通信デジタル省（Komdigi）は、自律型AIシステムをネットワークに組み込む前に耐性を試験する義務的な技術基準が国内にないと表明した。銀行や防衛での利用も含まれる。AI関連の規定は大統領令2022年第82号、電子情報取引法、個人データ保護法に分散しており、同省はAI生成コンテンツの表示や計算能力の閾値の議論を始めた。",
+        "summaryHtml": "<ul><li>Komdigiデジタル空間監督総局のメディオデッチ・ルスタリニ事務局長は12月7日（月）、ジャカルタで開かれた「Data &amp; Democracy Dialogue 2026」の討論で、最新世代の自律型AIモデルには規制の空白があると指摘した。重大な構造的な規制の空白がまだあると述べた（NTVNews）。</li><li>同氏によると、自律型AIシステムをネットワークに組み込む前に耐性を試験する義務的な技術基準は存在しない。懸念されるのは銀行や防衛を含む重要インフラでの利用だ。同氏は、規制上は特定の義務的な技術基準はまだないと述べた（Katadata、NTVNews）。</li><li>現在の法的根拠は、AIを明示的には規定しないがサイバーリスク管理、セキュリティ監査基準、インシデント報告の枠組みとして使える重要情報インフラ保護に関する大統領令2022年第82号、自動化システムを含め電子システム運営者に信頼性と安全性の確保を求める電子情報取引法（ITE法）、そして個人データ保護法（2022年第27号、PDP法）である（Katadata）。</li><li>PDP法はデータ主体に、プロファイリングを含む自動処理のみに基づく決定を拒否する権利を与えている。Komdigiは、AI生成コンテンツの表示義務とAI開発の計算能力の閾値についても議論を始めた（Katadata）。</li><li>同氏は、省庁や機関に分散するAIガバナンスの規定をまとめるため、オムニバス法のような枠組みが必要になる可能性があるとした。Katadataによると、Komdigiは2026年初めに国家AIロードマップとAIの安全・倫理指針という2本の大統領令を計画していた（Katadata）。</li></ul>",
+        "analysisHtml": "<h3>規制当局が認めたこと：本番前の試験は未規制</h3><p>この発言が重要なのは、外部の識者ではなくデジタル空間の監督部門から出たためだ。要点は自律型AIの禁止や許可制ではなく、本番ネットワークに接続する前にシステムの耐性を試験する義務がないことにある。多くの組織でAIエージェントは推奨にとどまらず、取引処理、設定変更、顧客への返信といった行動を実行できるようになった。義務基準がない以上、試験の深さは各社の内部方針と、一部業種では業種別の規制当局に完全に委ねられる。</p><h3>既存の法律はAIにも適用される</h3><p>規制の空白は法の空白を意味しない。ITE法はすでに、自動化システムを使う場合も含め、電子システム運営者に信頼性、安全性、説明責任の確保を求めている。PDP法はデータ主体に、プロファイリングを含む自動決定を拒否する権利を与える。AIエージェントが与信を拒否し、口座を凍結し、消費者にマイクロターゲティング広告を出した場合でも、結果の法的責任は企業が負う。欠けているのは、どこまで試験すれば十分かという共通の技術的な物差しである。</p><h3>見え始めた規制の方向性</h3><p>議論されているのは、AI生成コンテンツの表示、計算能力の閾値、オムニバス型の法的枠組みの可能性の3点だ。計算能力の閾値は通常、重い義務を課す大規模モデルを区別するために使われるため、対象がモデル開発者に限られるのか企業ユーザーにも及ぶのか注視が必要だ。情報源は日程、罰則、試験基準を策定する機関を示していない。2026年初めから計画されていた2本の大統領令の現状も今回の発言では説明されておらず、自律型AIの試験規定を含むかは不明だ。</p><h3>最も影響を受けるのは誰か</h3><p>名指しされた銀行と重要インフラ事業者が、最初に試験基準を求められる可能性が高い。すでにAIエージェントを厳格に試験している企業にとっては、義務基準は順守の証明を容易にし、むしろ強みになり得る。ベンダーにとっては、基準づくりが始まればレッドチーミング、モデル評価、AIの判断記録のサービス需要が高まるとみられる。</p>",
+        "actionHtml": "<h3>CTO・AI責任者</h3><ol><li>推奨にとどまらず、本番システムで直接行動を実行できるAIエージェントを洗い出す。</li><li>エージェントをネットワークに接続する前の社内の耐性試験手順を定め、誤誘導入力や障害シナリオの試験を含める。</li><li>データ主体や規制当局から求められた際に結果を説明できるよう、AIエージェントの判断記録を保存する。</li></ol><h3>CISO・コンプライアンス責任者</h3><ol><li>重要情報インフラに関わるAIシステムを把握し、大統領令2022年第82号の枠組みでリスク管理とインシデント報告を行う。</li><li>PDP法に沿い、顧客が自動決定に異議を申し立てる手続きを用意する。</li></ol><h3>AIベンダー</h3><ol><li>銀行や重要インフラの顧客に提出できる試験結果とモデルの限界に関する文書を準備する。</li></ol>",
+        "faqHtml": "<h3>インドネシアにAIの安全試験の義務基準はあるか</h3><p>Komdigiによると、自律型AIシステムをネットワークに組み込む前に耐性を試験する義務的な技術基準はない。ITE法、PDP法、大統領令2022年第82号による一般的な義務は適用される。</p><h3>AIによる自動決定に対し消費者にはどんな権利があるか</h3><p>PDP法はデータ主体に、プロファイリングを含む自動処理のみに基づく決定を拒否する権利を与えている。</p><h3>Komdigiが議論しているAI規制は何か</h3><p>AI生成コンテンツの表示義務、AI開発の計算能力の閾値、AIガバナンスを統合するオムニバス型枠組みの可能性を挙げている。</p>",
+        "dataFigure": "ゼロ",
+        "dataLabel": "自律型AIのネットワーク接続前の耐性試験に関する義務的技術基準",
+        "dataSource": "Komdigi（Katadata、NTVNews経由）、2026年12月8日",
+        "seoTitle": "インドネシア、自律型AIの安全試験に義務基準なし",
+        "seoDescription": "インドネシア通信デジタル省が自律型AIの規制空白を認めた。重要インフラ接続前の耐性試験に義務基準はない。CTOとCISOが備えるべき点。",
+        "audience": [
+          "CTO",
+          "CISO",
+          "コンプライアンス責任者",
+          "AIベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/komdigi-celah-regulasi-ai-otonom-belum-ada-standar-wajib-uji-keamanan-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/komdigi-celah-regulasi-ai-otonom-belum-ada-standar-wajib-uji-keamanan.png"
+    },
+    {
+      "slug": "pojk-20-2026-pengawasan-khusus-multifinance-pvml-rasio-permodalan",
+      "title": "POJK 20/2026 Perpanjang Pengawasan Khusus Multifinance Jadi 1 Tahun, Ambang Rasio Permodalan 5%–10%",
+      "category": "FinTech & Financial Operations",
+      "articleType": "analisis",
+      "dek": "OJK menerbitkan POJK 20/2026 yang mengubah cara perusahaan pembiayaan, modal ventura, lembaga keuangan mikro, dan lembaga jasa keuangan lainnya ditempatkan dalam pengawasan intensif atau khusus. Rasio permodalan kini menjadi parameter kuantitatif, masa pengawasan khusus diperpanjang menjadi paling lama satu tahun, dan perusahaan yang tidak dapat disehatkan dapat dicabut izinnya.",
+      "summaryHtml": "<ul><li>OJK menerbitkan POJK Nomor 20 Tahun 2026, perubahan kedua atas POJK 49/2024 tentang pengawasan, penetapan status pengawasan, dan tindak lanjut pengawasan lembaga pembiayaan, perusahaan modal ventura, lembaga keuangan mikro, dan lembaga jasa keuangan lainnya (PVML). Plt. Kepala Departemen Surveillance dan Kebijakan Sektor Jasa Keuangan Terintegrasi OJK Wahyu Budi Satriyo menyampaikannya dalam keterangan resmi di Jakarta, Selasa, 8 Desember 2026 (Antara, Liputan6).</li><li>Status ditentukan antara lain oleh rasio permodalan, yaitu modal yang disesuaikan dibagi aset yang disesuaikan. Perusahaan pembiayaan dan perusahaan pembiayaan infrastruktur masuk pengawasan intensif bila rasionya 5% hingga di bawah 10%, dan pengawasan khusus bila di bawah 5%. Untuk PVML lain, ambangnya 4% hingga di bawah 8% dan di bawah 4% (Antara).</li><li>Jangka waktu pengawasan khusus diperpanjang dari paling lama 6 bulan menjadi paling lama 1 tahun sejak surat pemberitahuan OJK, dan masih dapat diperpanjang. Rencana tindak wajib diserahkan paling lambat 15 hari kerja, atau 30 hari kerja bila memerlukan persetujuan RUPS atau Rapat Umum Anggota (Antara, Liputan6).</li><li>Langkah penyehatan yang dapat ditempuh meliputi penambahan modal, pembatasan kegiatan usaha, penghapusan piutang macet, pengalihan aset atau kewajiban, penggantian pengurus, serta penggabungan, peleburan, atau pengambilalihan. PVML yang tidak dapat disehatkan dapat dikenai pencabutan izin usaha (Antara).</li><li>OJK akan mengevaluasi dan menyesuaikan status pengawasan dalam 2 bulan sejak POJK diundangkan. Bila parameter baru memperburuk status, berlaku masa transisi 2 tahun; bila memperbaiki status, OJK memantau selama 6 bulan. Wahyu menyebut, \"Penilaian dilakukan dengan mempertimbangkan tingkat kesehatan perusahaan\" (Liputan6).</li></ul>",
+      "analysisHtml": "<h3>Dari penilaian kualitatif ke angka yang bisa dihitung sendiri</h3><p>Perubahan terpenting adalah masuknya rasio permodalan sebagai pemicu status pengawasan. Dengan rumus modal disesuaikan dibagi aset disesuaikan, direksi dan komisaris kini dapat memperkirakan sendiri seberapa dekat perusahaan dengan ambang pengawasan intensif atau khusus. Ini mengurangi ketidakpastian, tetapi juga membuat posisi perusahaan lebih mudah dibaca oleh pihak luar seperti bank pemberi pinjaman, mitra distribusi, dan investor. Ambang untuk perusahaan pembiayaan (5% dan 10%) lebih tinggi daripada PVML lain (4% dan 8%), yang mencerminkan skala dan eksposur perusahaan pembiayaan yang lebih besar terhadap konsumen dan dunia usaha.</p><h3>Waktu penyehatan lebih panjang, tetapi ujungnya lebih tegas</h3><p>Perpanjangan masa pengawasan khusus dari 6 bulan menjadi 1 tahun memberi ruang bagi pemegang saham untuk menyuntik modal atau mencari mitra merger. Proses semacam itu memang jarang selesai dalam enam bulan, apalagi bila memerlukan RUPS dan uji kelayakan calon investor. Di sisi lain, aturan ini juga merumuskan kriteria PVML yang tidak dapat disehatkan, termasuk bila perusahaan masih memenuhi kriteria pengawasan khusus setelah masa itu berakhir. Artinya, waktu tambahan datang bersama jalur keluar yang lebih jelas, termasuk pencabutan izin usaha.</p><h3>Masa transisi dua tahun dan apa yang belum diketahui</h3><p>Masa transisi 2 tahun bagi perusahaan yang statusnya memburuk karena parameter baru menunjukkan OJK tidak ingin memicu gelombang penurunan status sekaligus. Namun, sumber tidak menyebut tanggal POJK diundangkan dan tanggal berlakunya, sehingga tenggat evaluasi 2 bulan belum dapat dipastikan. OJK juga tidak menyebut berapa perusahaan yang saat ini berada di bawah ambang baru. Judul sebagian media yang menyebut perusahaan bermasalah terancam tutup perlu dibaca hati-hati: teks yang dikutip hanya menyatakan pencabutan izin dapat dikenakan bagi PVML yang tidak dapat disehatkan, tanpa menyebut nama perusahaan.</p><h3>Dampaknya bagi pengguna jasa pembiayaan</h3><p>Bagi korporasi, perusahaan pembiayaan bukan hanya pemberi kredit konsumen. Mereka membiayai pengadaan kendaraan operasional, alat berat, mesin, dan perangkat TI, serta menjadi mitra skema cicilan di kanal penjualan. Perusahaan pembiayaan yang masuk pengawasan intensif atau khusus kemungkinan akan membatasi penyaluran baru, sebagaimana tersirat dari opsi pembatasan kegiatan usaha. Bagi CFO dan tim pengadaan, kesehatan mitra pembiayaan kini menjadi risiko pihak ketiga yang perlu dipantau, bukan sekadar soal suku bunga.</p>",
+      "actionHtml": "<h3>Untuk CFO dan Treasury</h3><ol><li>Petakan perusahaan pembiayaan, modal ventura, dan lembaga keuangan lain yang menjadi mitra Anda, misalnya untuk sewa guna usaha armada, alat berat, atau perangkat TI.</li><li>Minta mitra utama menyampaikan posisi rasio permodalan terbaru dan rencana mereka menghadapi evaluasi status oleh OJK.</li><li>Siapkan sumber pembiayaan cadangan untuk pengadaan 2027 bila mitra utama membatasi penyaluran baru.</li></ol><h3>Untuk Direksi dan Manajemen Risiko Perusahaan Pembiayaan</h3><ol><li>Hitung ulang rasio modal disesuaikan terhadap aset disesuaikan dengan proyeksi beberapa kuartal ke depan, termasuk skenario kenaikan piutang macet.</li><li>Siapkan draf rencana tindak sejak sekarang, karena tenggat 15 hari kerja sangat pendek bila status berubah.</li><li>Jadwalkan komunikasi dengan pemegang saham terkait opsi penambahan modal sebelum evaluasi status oleh OJK selesai.</li></ol><h3>Untuk Vendor Teknologi</h3><ol><li>Sistem pelaporan regulasi dan manajemen risiko untuk PVML perlu dapat menghitung rasio permodalan sesuai definisi baru dan memberi peringatan dini saat mendekati ambang.</li></ol>",
+      "faqHtml": "<h3>Apa itu POJK 20 Tahun 2026?</h3><p>POJK 20/2026 adalah perubahan kedua atas POJK 49/2024 tentang pengawasan dan penetapan status pengawasan lembaga pembiayaan, modal ventura, lembaga keuangan mikro, dan lembaga jasa keuangan lainnya. Aturan ini menambahkan rasio permodalan sebagai parameter status dan memperpanjang masa pengawasan khusus.</p><h3>Berapa batas rasio permodalan perusahaan pembiayaan menurut POJK 20/2026?</h3><p>Perusahaan pembiayaan dan perusahaan pembiayaan infrastruktur masuk pengawasan intensif pada rasio 5% hingga di bawah 10%, dan pengawasan khusus di bawah 5%. Untuk PVML lain, batasnya 4% hingga di bawah 8% dan di bawah 4%.</p><h3>Berapa lama masa pengawasan khusus multifinance?</h3><p>Paling lama 1 tahun sejak surat pemberitahuan OJK, naik dari sebelumnya paling lama 6 bulan, dan dapat diperpanjang berdasarkan penilaian OJK.</p>",
+      "dataFigure": "1 tahun",
+      "dataLabel": "batas masa pengawasan khusus PVML menurut POJK 20/2026, naik dari 6 bulan",
+      "dataSource": "OJK via Antara dan Liputan6, 8 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "POJK 49/2024",
+            "value": 6,
+            "display": "6 bulan"
+          },
+          {
+            "label": "POJK 20/2026",
+            "value": 12,
+            "display": "12 bulan"
+          }
+        ]
+      },
+      "audience": [
+        "CFO",
+        "Direksi Perusahaan Pembiayaan",
+        "Manajemen Risiko",
+        "Treasury"
+      ],
+      "tags": [
+        "OJK",
+        "POJK 20/2026",
+        "Multifinance",
+        "PVML",
+        "Rasio permodalan",
+        "Pengawasan khusus"
+      ],
+      "sources": [
+        {
+          "name": "Antara",
+          "title": "OJK terbitkan aturan perkuat pengawasan dan penyehatan multifinance",
+          "url": "https://www.antaranews.com/berita/5907675/ojk-terbitkan-aturan-perkuat-pengawasan-dan-penyehatan-multifinance",
+          "date": "2026-12-08"
+        },
+        {
+          "name": "Liputan6",
+          "title": "OJK Perketat Pengawasan, Perusahaan Pembiayaan Bermasalah Terancam Tutup",
+          "url": "https://www.liputan6.com/bisnis/read/8350860/ojk-perketat-pengawasan-perusahaan-pembiayaan-bermasalah-terancam-tutup",
+          "date": "2026-12-08"
+        }
+      ],
+      "seoTitle": "POJK 20/2026: Pengawasan Khusus Multifinance Jadi 1 Tahun",
+      "seoDescription": "POJK 20/2026 pakai rasio permodalan 5%-10% untuk status pengawasan multifinance, masa pengawasan khusus jadi 1 tahun, transisi 2 tahun.",
+      "publishAt": "2026-12-09T06:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "OJK Regulation 20/2026 Extends Special Supervision of Multifinance Firms to 1 Year, Sets 5%–10% Capital Ratio Thresholds",
+        "dek": "Indonesia's Financial Services Authority (OJK) issued Regulation 20/2026, changing how finance companies, venture capital firms, microfinance institutions and other financial services institutions are placed under intensive or special supervision. The capital ratio is now a quantitative parameter, special supervision is extended to at most one year, and firms that cannot be rehabilitated may lose their licences.",
+        "summaryHtml": "<ul><li>OJK issued Regulation (POJK) No. 20 of 2026, the second amendment to POJK 49/2024 on supervision, supervisory status and supervisory follow-up of finance companies, venture capital firms, microfinance institutions and other financial services institutions (PVML). Wahyu Budi Satriyo, acting head of OJK's Department of Integrated Financial Sector Surveillance and Policy, announced it in an official statement in Jakarta on Tuesday, 8 December 2026 (Antara, Liputan6).</li><li>Status is determined in part by the capital ratio: adjusted capital divided by adjusted assets. Finance companies and infrastructure finance companies enter intensive supervision at a ratio of 5% to below 10%, and special supervision below 5%. For other PVML, the thresholds are 4% to below 8% and below 4% (Antara).</li><li>The special supervision period is extended from at most 6 months to at most 1 year from OJK's notice letter, and can be extended further. An action plan must be submitted within 15 working days, or 30 working days if it requires approval from a general meeting of shareholders or members (Antara, Liputan6).</li><li>Rehabilitation options include adding capital, restricting business activities, writing off bad receivables, transferring assets or liabilities, replacing management, and merger, consolidation or takeover. PVML that cannot be rehabilitated may have their business licence revoked (Antara).</li><li>OJK will evaluate and adjust supervisory status within 2 months of the regulation's promulgation. If the new parameter worsens a firm's status, a 2-year transition applies; if it improves it, OJK monitors for 6 months. Wahyu said the assessment takes the company's soundness into account (Liputan6).</li></ul>",
+        "analysisHtml": "<h3>From qualitative judgement to a number firms can calculate</h3><p>The most important change is the capital ratio as a trigger for supervisory status. With a formula of adjusted capital over adjusted assets, boards can now estimate how close their company is to the intensive or special supervision thresholds. This reduces uncertainty, but also makes a firm's position easier for outsiders to read, such as lending banks, distribution partners and investors. The thresholds for finance companies (5% and 10%) are higher than for other PVML (4% and 8%), reflecting finance companies' larger scale and exposure to consumers and businesses.</p><h3>More time to recover, but a firmer end point</h3><p>Extending special supervision from 6 months to 1 year gives shareholders room to inject capital or find a merger partner. Such processes rarely finish in six months, especially when they need a shareholders' meeting and due diligence by prospective investors. At the same time, the rule sets criteria for PVML that cannot be rehabilitated, including still meeting special supervision criteria after the period ends. The extra time therefore comes with a clearer exit path, including licence revocation.</p><h3>A two-year transition and what is still unknown</h3><p>The 2-year transition for firms whose status worsens under the new parameter suggests OJK does not want to trigger a wave of downgrades at once. However, the sources do not give the promulgation or effective date, so the 2-month evaluation deadline cannot yet be pinned down. OJK also does not say how many companies currently sit below the new thresholds. Headlines saying troubled finance companies face closure should be read with care: the text quoted only says licence revocation may apply to PVML that cannot be rehabilitated, and names no company.</p><h3>What it means for users of financing</h3><p>For corporates, finance companies are not only consumer lenders. They finance operational vehicles, heavy equipment, machinery and IT hardware, and partner in instalment schemes at the point of sale. A finance company placed under intensive or special supervision is likely to limit new lending, as implied by the option to restrict business activities. For CFOs and procurement teams, the health of financing partners is now a third-party risk to monitor, not just a question of interest rates.</p>",
+        "actionHtml": "<h3>For CFOs and Treasury</h3><ol><li>Map the finance companies, venture capital firms and other institutions you partner with, for example for fleet, heavy-equipment or IT leasing.</li><li>Ask key partners for their latest capital ratio and their plans ahead of OJK's status evaluation.</li><li>Line up back-up financing for 2027 procurement in case a key partner limits new lending.</li></ol><h3>For Boards and Risk Management at Finance Companies</h3><ol><li>Recalculate adjusted capital over adjusted assets with projections for the coming quarters, including a scenario of rising bad receivables.</li><li>Draft an action plan now, because a 15-working-day deadline is very short if your status changes.</li><li>Schedule talks with shareholders on capital options before OJK completes its status evaluation.</li></ol><h3>For Technology Vendors</h3><ol><li>Regulatory reporting and risk systems for PVML need to calculate the capital ratio under the new definition and give early warning when a firm nears a threshold.</li></ol>",
+        "faqHtml": "<h3>What is OJK Regulation 20 of 2026?</h3><p>POJK 20/2026 is the second amendment to POJK 49/2024 on supervision and supervisory status of finance companies, venture capital firms, microfinance institutions and other financial services institutions. It adds the capital ratio as a status parameter and extends special supervision.</p><h3>What capital ratio thresholds apply to finance companies under POJK 20/2026?</h3><p>Finance companies and infrastructure finance companies enter intensive supervision at 5% to below 10%, and special supervision below 5%. For other PVML, the limits are 4% to below 8% and below 4%.</p><h3>How long does special supervision of multifinance companies last?</h3><p>At most 1 year from OJK's notice letter, up from at most 6 months, and it can be extended based on OJK's assessment.</p>",
+        "dataFigure": "1 year",
+        "dataLabel": "maximum special supervision period for PVML under POJK 20/2026, up from 6 months",
+        "dataSource": "OJK via Antara and Liputan6, 8 December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "POJK 49/2024",
+              "value": 6,
+              "display": "6 months"
+            },
+            {
+              "label": "POJK 20/2026",
+              "value": 12,
+              "display": "12 months"
+            }
+          ]
+        },
+        "seoTitle": "OJK Rule 20/2026: Multifinance Special Supervision to 1 Year",
+        "seoDescription": "OJK Regulation 20/2026 uses 5%-10% capital ratio thresholds for multifinance supervision, extends special supervision to 1 year, 2-year transition.",
+        "audience": [
+          "CFO",
+          "Finance Company Directors",
+          "Risk Management",
+          "Treasury"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pojk-20-2026-pengawasan-khusus-multifinance-pvml-rasio-permodalan-en.png"
+      },
+      "ja": {
+        "title": "OJK規則2026年第20号、ノンバンクの特別監督期間を最長1年に延長　自己資本比率5〜10%を基準に",
+        "dek": "インドネシア金融庁（OJK）は2026年規則第20号を公布し、ファイナンス会社、ベンチャーキャピタル、マイクロファイナンス機関などを集中監督・特別監督の対象とする基準を改めた。自己資本比率を定量的な指標に加え、特別監督の期間を最長1年に延ばす一方、再建できない事業者は営業許可の取り消し対象となる。",
+        "summaryHtml": "<ul><li>OJKは、ファイナンス会社、ベンチャーキャピタル、マイクロファイナンス機関、その他の金融サービス機関（PVML）の監督、監督区分の決定とその後の措置を定めた規則2024年第49号の第2次改正として、2026年規則第20号を公布した。OJK統合金融セクター監視・政策局のワフユ・ブディ・サトリヨ局長代行が12月8日（火）、ジャカルタで公式に発表した（Antara、Liputan6）。</li><li>監督区分は自己資本比率（調整後資本÷調整後資産）などで決まる。ファイナンス会社とインフラファイナンス会社は同比率5%以上10%未満で集中監督、5%未満で特別監督となる。その他のPVMLは4%以上8%未満と4%未満が基準となる（Antara）。</li><li>特別監督の期間はOJKの通知から最長6カ月だったものが最長1年に延び、さらに延長もできる。改善計画は15営業日以内、株主総会または組合員総会の承認が必要な場合は30営業日以内に提出しなければならない（Antara、Liputan6）。</li><li>再建策には増資、事業活動の制限、不良債権の償却、資産・負債の移転、経営陣の交代、合併・新設合併・買収が含まれる。再建できないPVMLは営業許可を取り消される可能性がある（Antara）。</li><li>OJKは規則の公布から2カ月以内に監督区分を見直す。新基準で区分が悪化する場合は2年の移行期間を設け、改善する場合は6カ月間監視する。ワフユ氏は、評価は企業の健全性を考慮して行うと述べた（Liputan6）。</li></ul>",
+        "analysisHtml": "<h3>定性評価から自社で計算できる数値へ</h3><p>最大の変更点は、自己資本比率が監督区分の引き金になったことだ。調整後資本を調整後資産で割る算式により、取締役会は自社が集中監督や特別監督の基準にどれほど近いかを自ら見積もれる。不確実性は減るが、融資銀行、販売提携先、投資家など外部からも企業の立ち位置が読みやすくなる。ファイナンス会社の基準（5%と10%）がその他のPVML（4%と8%）より高いのは、消費者と企業に対する規模とエクスポージャーの大きさを反映している。</p><h3>再建の時間は延びるが、出口はより明確に</h3><p>特別監督期間を6カ月から1年に延ばすことで、株主には増資や合併相手を探す余地が生まれる。株主総会や投資候補によるデューデリジェンスが必要な場合、こうした手続きが6カ月で終わることはまれだ。一方で規則は、期間終了後も特別監督の基準に該当する場合などを再建不能の基準として定めた。延びた時間は、営業許可の取り消しを含むより明確な出口とセットになっている。</p><h3>2年の移行期間と未確定の点</h3><p>新基準で区分が悪化する事業者に2年の移行期間を設けたことは、OJKが一斉の格下げを避けたい意向を示す。ただし情報源は公布日と施行日を示しておらず、2カ月の見直し期限はまだ特定できない。現在どれだけの企業が新基準を下回っているかもOJKは明らかにしていない。問題のあるファイナンス会社が閉鎖の危機にあるとする一部報道の見出しには注意が必要で、引用された条文は再建不能なPVMLに許可取り消しがあり得るとするだけで、企業名は挙げていない。</p><h3>ファイナンス利用企業への影響</h3><p>企業にとってファイナンス会社は消費者金融だけの存在ではない。業務用車両、建機、機械、IT機器の調達を融資し、販売時の分割払いでも提携先となる。集中監督や特別監督の対象となったファイナンス会社は、事業活動の制限という選択肢が示すように、新規融資を絞る可能性が高い。CFOや調達部門にとって、提携先の健全性は金利だけでなく監視すべき第三者リスクになった。</p>",
+        "actionHtml": "<h3>CFO・財務責任者</h3><ol><li>車両、建機、IT機器のリースなどで取引しているファイナンス会社、ベンチャーキャピタル、その他の金融機関を洗い出す。</li><li>主要な提携先に最新の自己資本比率と、OJKの区分見直しへの対応方針を確認する。</li><li>主要提携先が新規融資を絞る場合に備え、2027年の調達向けに代替の資金調達手段を確保する。</li></ol><h3>ファイナンス会社の経営陣・リスク管理責任者</h3><ol><li>不良債権増加のシナリオを含め、今後数四半期の見通しで調整後資本÷調整後資産を再計算する。</li><li>区分が変わった場合の15営業日の期限は極めて短いため、改善計画の草案を今から準備する。</li><li>OJKの区分見直しが終わる前に、増資の選択肢について株主との協議日程を組む。</li></ol><h3>テクノロジーベンダー</h3><ol><li>PVML向けの規制報告・リスク管理システムは、新定義で自己資本比率を計算し、基準に近づいた際に早期警告を出せる必要がある。</li></ol>",
+        "faqHtml": "<h3>OJK規則2026年第20号とは何か</h3><p>ファイナンス会社、ベンチャーキャピタル、マイクロファイナンス機関、その他の金融サービス機関の監督と監督区分を定めた規則2024年第49号の第2次改正である。自己資本比率を区分の指標に加え、特別監督の期間を延長した。</p><h3>ファイナンス会社の自己資本比率の基準はいくらか</h3><p>ファイナンス会社とインフラファイナンス会社は5%以上10%未満で集中監督、5%未満で特別監督となる。その他のPVMLは4%以上8%未満と4%未満である。</p><h3>特別監督の期間はどれくらいか</h3><p>OJKの通知から最長1年で、従来の最長6カ月から延びた。OJKの判断でさらに延長できる。</p>",
+        "dataFigure": "最長1年",
+        "dataLabel": "規則第20号によるPVMLの特別監督期間の上限（従来6カ月）",
+        "dataSource": "OJK（Antara、Liputan6経由）、2026年12月8日",
+        "chart": {
+          "bars": [
+            {
+              "label": "2024年第49号",
+              "value": 6,
+              "display": "6カ月"
+            },
+            {
+              "label": "2026年第20号",
+              "value": 12,
+              "display": "12カ月"
+            }
+          ]
+        },
+        "seoTitle": "OJK新規則、ノンバンク特別監督を最長1年に",
+        "seoDescription": "OJK規則2026年第20号は自己資本比率5〜10%をノンバンクの監督区分の基準とし、特別監督を最長1年に延長、移行期間は2年。",
+        "audience": [
+          "CFO",
+          "ファイナンス会社経営陣",
+          "リスク管理責任者",
+          "財務責任者"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pojk-20-2026-pengawasan-khusus-multifinance-pvml-rasio-permodalan-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pojk-20-2026-pengawasan-khusus-multifinance-pvml-rasio-permodalan.png"
+    },
     {
       "slug": "redcomm-akuisisi-xander-creative-agensi-konten-viral-attention-to-conversion",
       "title": "Redcomm Akuisisi Agensi Konten Viral Xander Creative, Klaim 2 Miliar Tayangan Organik dalam Setahun",
