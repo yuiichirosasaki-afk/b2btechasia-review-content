@@ -1,0 +1,150 @@
+{
+  "slug": "twilio-73-persen-konsumen-indonesia-tinggalkan-agen-ai-layanan-pelanggan",
+  "title": "Twilio: 73% Konsumen Indonesia Tinggalkan Agen AI yang Tak Kenal Riwayat, Bisnis Bidik 69% Layanan Otomatis",
+  "category": "Customer Engagement & CX",
+  "articleType": "analisis",
+  "dek": "Survei Twilio menunjukkan 73% konsumen Indonesia pernah meninggalkan percakapan dengan agen AI sebelum masalahnya selesai karena agen tidak memiliki informasi dasar atau riwayat interaksi. Di saat yang sama, pemimpin bisnis memperkirakan porsi layanan pelanggan yang ditangani agen AI naik dari 55% menjadi 69%, sehingga kesenjangan konteks menjadi risiko utama bagi tim CX.",
+  "summaryHtml": "<ul><li>Twilio merilis data Indonesia dari Customer Insights Series 2026. Survei global melibatkan 7.652 konsumen dan 660 pemimpin bisnis di 18 pasar pada 9 April–1 Mei 2026, termasuk 352 konsumen dan 35 pemimpin bisnis di Indonesia (Kontan).</li><li>Sebanyak 73% konsumen Indonesia pernah meninggalkan percakapan dengan agen AI sebelum masalahnya terselesaikan karena agen tidak memiliki informasi dasar atau riwayat interaksi; 4% di antaranya tidak lagi ingin berinteraksi dengan merek tersebut. Sebanyak 49% harus mengulang informasi kepada AI dan 50% harus mengulang penjelasan setelah dialihkan dari bot ke agen manusia (Kontan, Majalah ICT).</li><li>Pemimpin bisnis Indonesia memperkirakan agen AI akan menangani 69% interaksi layanan pelanggan, naik dari 55% saat ini. Kontan menyebut target itu untuk 2027, sedangkan Majalah ICT menyebut dalam setahun ke depan. Rata-rata Asia Pasifik 52% dan diproyeksikan 65% pada 2027 (Majalah ICT).</li><li>Sebanyak 65% konsumen ingin AI menyatakan dirinya sebagai AI sejak awal percakapan, tetapi hanya 29% bisnis yang melakukannya. Sebanyak 66% ingin tindakan AI memerlukan persetujuan manusia dan 48% ingin opsi beralih ke agen manusia, sementara baru 37% bisnis yang memungkinkan pelanggan menolak AI dan langsung berbicara dengan manusia (Kontan, Majalah ICT).</li><li>Vice President Twilio untuk Asia Pasifik dan Jepang Robert Woolfrey menyatakan, “Seberapa bergunanya AI ditentukan oleh konteks yang Anda berikan padanya.” (Kontan)</li></ul>",
+  "analysisHtml": "<h3>Masalahnya bukan kecepatan, melainkan ingatan</h3><p>Angka 73% menunjukkan bahwa kegagalan agen AI di Indonesia lebih banyak bersumber dari data yang terputus daripada dari kemampuan bahasa. Agen yang menjawab cepat tetapi tidak tahu siapa pelanggannya memaksa pelanggan mengulang cerita, dan separuh responden mengalami hal yang sama ketika dialihkan ke agen manusia. Artinya, persoalan ada pada integrasi CRM, riwayat tiket, dan data transaksi ke dalam percakapan, bukan semata pada pemilihan model AI. Majalah ICT mencatat 88% merek di Indonesia yakin agen AI mereka mampu mengenali pelanggan setia dan mengakses riwayatnya. Keyakinan ini sulit disandingkan dengan pengalaman 73% konsumen, sehingga perlu dicermati apakah perusahaan mengukur kinerja agen AI dari sisi yang sama dengan pelanggan.</p><h3>Target otomatisasi 69% memperbesar taruhan</h3><p>Kenaikan dari 55% ke 69% berarti sekitar seperempat lebih banyak interaksi akan berpindah ke agen AI (perhitungan redaksi). Jika masalah konteks tidak dibenahi, kenaikan volume justru menggandakan jumlah percakapan yang berakhir dengan pelanggan pergi. Angka Indonesia juga lebih tinggi daripada rata-rata Asia Pasifik, baik untuk kondisi saat ini maupun proyeksi, yang menandakan perusahaan di Indonesia bergerak lebih agresif. Rilis global Twilio pada November memperlihatkan pola serupa: 86% perusahaan yakin pelanggan puas dengan layanan berbasis AI, tetapi hanya 51% konsumen yang setuju.</p><h3>Transparansi dan jalan keluar ke manusia</h3><p>Selisih antara 65% konsumen yang ingin AI mengaku sebagai AI dan 29% bisnis yang melakukannya adalah celah yang murah untuk ditutup: cukup satu kalimat pembuka. Yang lebih mahal adalah menyediakan jalur ke agen manusia tanpa memaksa pelanggan mengulang cerita, karena memerlukan serah terima konteks antar-sistem. Seiring penerapan Undang-Undang Pelindungan Data Pribadi, keinginan 54% konsumen untuk mengetahui data apa yang dapat diakses AI kemungkinan juga akan menjadi pertanyaan kepatuhan, bukan hanya pertanyaan pengalaman pelanggan.</p><h3>Yang tidak dijawab survei</h3><p>Sampel Indonesia relatif kecil, terutama 35 pemimpin bisnis, sehingga angka di sisi bisnis sebaiknya dibaca sebagai indikasi, bukan potret industri. Survei juga dilakukan oleh penyedia platform komunikasi pelanggan yang menjual solusi untuk masalah yang diukurnya. Data tidak dipecah per sektor, sehingga belum jelas apakah perbankan, telekomunikasi, atau e-commerce yang paling sering kehilangan pelanggan akibat agen AI yang tidak mengenali konteks.</p>",
+  "actionHtml": "<h3>Untuk Kepala CX dan Layanan Pelanggan</h3><ol><li>Ukur tingkat percakapan agen AI yang ditinggalkan sebelum selesai, bukan hanya waktu respons dan tingkat deflection.</li><li>Pastikan serah terima dari bot ke agen manusia membawa ringkasan percakapan dan riwayat pelanggan, sehingga pelanggan tidak perlu mengulang.</li><li>Tambahkan pernyataan bahwa pelanggan sedang berbicara dengan AI di awal percakapan, serta opsi jelas untuk beralih ke manusia.</li></ol><h3>Untuk CIO</h3><ol><li>Prioritaskan integrasi CRM, sistem tiket, dan data transaksi ke agen AI sebelum menambah porsi otomatisasi.</li><li>Petakan data pelanggan apa saja yang dapat diakses agen AI dan dokumentasikan dasar pemrosesannya untuk kebutuhan kepatuhan pelindungan data pribadi.</li></ol><h3>Untuk Vendor Platform CX</h3><ol><li>Tunjukkan kepada calon klien metrik retensi konteks dan kualitas serah terima ke agen manusia, bukan hanya akurasi jawaban.</li></ol>",
+  "faqHtml": "<h3>Mengapa konsumen Indonesia meninggalkan chatbot atau agen AI?</h3><p>Menurut survei Twilio, 73% konsumen Indonesia pernah meninggalkan percakapan dengan agen AI karena agen tidak memiliki informasi dasar atau riwayat interaksi mereka, sehingga mereka harus mengulang penjelasan.</p><h3>Berapa porsi layanan pelanggan yang akan ditangani AI di Indonesia?</h3><p>Pemimpin bisnis Indonesia dalam survei Twilio memperkirakan agen AI akan menangani 69% interaksi layanan pelanggan, naik dari 55% saat ini.</p><h3>Apakah konsumen ingin tahu bahwa mereka berbicara dengan AI?</h3><p>Ya. Sebanyak 65% konsumen Indonesia ingin AI menyatakan dirinya sebagai AI sejak awal, tetapi baru 29% bisnis yang melakukannya.</p>",
+  "dataFigure": "73%",
+  "dataLabel": "konsumen Indonesia pernah tinggalkan percakapan agen AI karena agen tak punya riwayat interaksi",
+  "dataSource": "Twilio Customer Insights Series 2026 via Kontan dan Majalah ICT, Desember 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "Ulangi ke AI",
+        "value": 49,
+        "display": "49%"
+      },
+      {
+        "label": "Ulangi ke CS",
+        "value": 50,
+        "display": "50%"
+      },
+      {
+        "label": "Tinggalkan",
+        "value": 73,
+        "display": "73%"
+      }
+    ]
+  },
+  "audience": [
+    "Kepala CX",
+    "Kepala Layanan Pelanggan",
+    "CIO",
+    "Vendor Platform CX"
+  ],
+  "tags": [
+    "Twilio",
+    "Agen AI",
+    "Chatbot",
+    "Layanan pelanggan",
+    "Customer experience",
+    "Transparansi AI"
+  ],
+  "sources": [
+    {
+      "name": "Kontan",
+      "title": "Twilio Bidik 69% Otomatisasi Layanan Pelanggan Berbasis AI pada 2027",
+      "url": "https://industri.kontan.co.id/news/twilio-bidik-69-otomatisasi-layanan-pelanggan-berbasis-ai-pada-2027",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Majalah ICT",
+      "title": "Twilio Ungkap Konsumen Indonesia Siap Sambut Interaksi AI-to-AI, Namun AI Dituntut Mampu Mengingat",
+      "url": "https://www.majalahict.com/twilio-ungkap-konsumen-indonesia-siap-sambut-interaksi-ai-to-ai-namun-ai-dituntut-mampu-mengingat/",
+      "date": "2026-12-08"
+    },
+    {
+      "name": "Twilio",
+      "title": "The AI Expectations Gap: Twilio's Report Finds Businesses Are Measuring AI Success on Metrics Customers Don't Care About",
+      "url": "https://www.twilio.com/en-us/press/releases/the-ai-expectations-gap--twilio-s-report-finds-businesses-are-me",
+      "date": "2026-11-09"
+    }
+  ],
+  "seoTitle": "Twilio: 73% Konsumen Indonesia Tinggalkan Agen AI",
+  "seoDescription": "Survei Twilio: 73% konsumen Indonesia tinggalkan agen AI yang tak kenal riwayat pelanggan, sementara bisnis bidik 69% layanan pelanggan ditangani AI.",
+  "publishAt": "2026-12-10T06:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Twilio: 73% of Indonesian Consumers Abandon AI Agents That Lack Their History, as Firms Target 69% Automation",
+    "dek": "A Twilio survey shows 73% of Indonesian consumers have abandoned a conversation with an AI agent before their issue was resolved because the agent lacked basic information or interaction history. At the same time, business leaders expect the share of customer service handled by AI agents to rise from 55% to 69%, making the context gap a key risk for CX teams.",
+    "summaryHtml": "<ul><li>Twilio released Indonesian data from its Customer Insights Series 2026. The global survey covered 7,652 consumers and 660 business leaders in 18 markets from 9 April to 1 May 2026, including 352 consumers and 35 business leaders in Indonesia (Kontan).</li><li>73% of Indonesian consumers have left a conversation with an AI agent before their issue was resolved because the agent lacked basic information or interaction history; 4% of them no longer want to interact with that brand. 49% had to repeat information to the AI and 50% had to repeat explanations after being handed from a bot to a human agent (Kontan, Majalah ICT).</li><li>Indonesian business leaders expect AI agents to handle 69% of customer service interactions, up from 55% today. Kontan places the target in 2027, while Majalah ICT says within the next year. The Asia Pacific average is 52% and is projected at 65% in 2027 (Majalah ICT).</li><li>65% of consumers want AI to identify itself as AI at the start of a conversation, but only 29% of businesses do so. 66% want AI actions to require human approval and 48% want the option to switch to a human agent, while only 37% of businesses let customers refuse AI and speak directly to a human (Kontan, Majalah ICT).</li><li>Robert Woolfrey, Twilio's Vice President for Asia Pacific and Japan, said the usefulness of AI is determined by the context it is given (Kontan).</li></ul>",
+    "analysisHtml": "<h3>The problem is memory, not speed</h3><p>The 73% figure shows that AI agent failures in Indonesia stem more from disconnected data than from language ability. An agent that answers quickly but does not know who the customer is forces customers to repeat their story, and half of respondents experience the same when handed to a human agent. The issue lies in integrating CRM, ticket history and transaction data into the conversation, not only in choosing an AI model. Majalah ICT notes that 88% of Indonesian brands believe their AI agents can recognise loyal customers and access their history. That confidence is hard to square with the experience of 73% of consumers, so it is worth asking whether companies measure AI agent performance the same way customers do.</p><h3>A 69% automation target raises the stakes</h3><p>Moving from 55% to 69% means roughly a quarter more interactions shifting to AI agents (our calculation). If the context problem is not fixed, higher volume will multiply the number of conversations that end with the customer leaving. Indonesia's figures are also above the Asia Pacific average, both today and in the projection, suggesting Indonesian companies are moving more aggressively. Twilio's global release in November showed a similar pattern: 86% of companies believe customers are satisfied with AI-powered service, but only 51% of consumers agree.</p><h3>Transparency and a way out to a human</h3><p>The gap between the 65% of consumers who want AI to disclose itself and the 29% of businesses that do so is cheap to close: a single opening sentence. More costly is providing a route to a human agent without forcing customers to repeat themselves, because it requires a context handover between systems. As Indonesia's Personal Data Protection Law is implemented, the wish of 54% of consumers to know what data AI can access is likely to become a compliance question as well as a customer experience one.</p><h3>What the survey does not answer</h3><p>The Indonesian sample is relatively small, especially the 35 business leaders, so business-side figures should be read as indicative rather than as a picture of the industry. The survey was also run by a customer communications platform provider that sells solutions to the problems it measures. The data is not broken down by sector, so it is unclear whether banking, telecoms or e-commerce loses the most customers to AI agents that miss context.</p>",
+    "actionHtml": "<h3>For Heads of CX and Customer Service</h3><ol><li>Measure the rate of AI agent conversations abandoned before resolution, not just response time and deflection rate.</li><li>Make sure bot-to-human handovers carry a conversation summary and customer history so customers do not have to repeat themselves.</li><li>Add a statement at the start of the conversation that the customer is talking to AI, plus a clear option to switch to a human.</li></ol><h3>For CIOs</h3><ol><li>Prioritise integrating CRM, ticketing and transaction data into AI agents before increasing the automation share.</li><li>Map which customer data AI agents can access and document the processing basis for personal data protection compliance.</li></ol><h3>For CX Platform Vendors</h3><ol><li>Show prospective clients metrics on context retention and human handover quality, not just answer accuracy.</li></ol>",
+    "faqHtml": "<h3>Why do Indonesian consumers abandon chatbots or AI agents?</h3><p>According to Twilio's survey, 73% of Indonesian consumers have abandoned a conversation with an AI agent because it lacked basic information or their interaction history, forcing them to repeat themselves.</p><h3>What share of customer service will AI handle in Indonesia?</h3><p>Indonesian business leaders in the Twilio survey expect AI agents to handle 69% of customer service interactions, up from 55% today.</p><h3>Do consumers want to know they are talking to AI?</h3><p>Yes. 65% of Indonesian consumers want AI to identify itself from the start, but only 29% of businesses do so.</p>",
+    "dataFigure": "73%",
+    "dataLabel": "of Indonesian consumers have abandoned an AI agent conversation because it lacked their history",
+    "dataSource": "Twilio Customer Insights Series 2026 via Kontan and Majalah ICT, December 2026",
+    "chart": {
+      "bars": [
+        {
+          "label": "Repeat to AI",
+          "value": 49,
+          "display": "49%"
+        },
+        {
+          "label": "Repeat to CS",
+          "value": 50,
+          "display": "50%"
+        },
+        {
+          "label": "Abandoned",
+          "value": 73,
+          "display": "73%"
+        }
+      ]
+    },
+    "seoTitle": "Twilio: 73% of Indonesians Abandon Context-Blind AI Agents",
+    "seoDescription": "Twilio survey: 73% of Indonesian consumers abandon AI agents that lack their history, while firms expect AI to handle 69% of customer service.",
+    "audience": [
+      "Head of CX",
+      "Head of Customer Service",
+      "CIO",
+      "CX Platform Vendor"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/twilio-73-persen-konsumen-indonesia-tinggalkan-agen-ai-layanan-pelanggan-en.png"
+  },
+  "ja": {
+    "title": "Twilio調査：インドネシア消費者の73%が履歴を知らないAIエージェントとの会話を中断、企業は自動化69%を想定",
+    "dek": "Twilioの調査によると、インドネシアの消費者の73%が、AIエージェントに基本情報や対応履歴がないため、問題が解決する前に会話を打ち切った経験がある。一方、企業幹部はAIエージェントが担う顧客対応の比率が55%から69%に高まると見込んでおり、文脈の欠落がCX部門にとって主要なリスクとなっている。",
+    "summaryHtml": "<ul><li>Twilioは「Customer Insights Series 2026」のインドネシアのデータを公表した。調査は2026年4月9日〜5月1日に18市場で消費者7652人と企業幹部660人を対象に実施し、うちインドネシアは消費者352人、企業幹部35人（Kontan）。</li><li>インドネシアの消費者の73%が、AIエージェントに基本情報や対応履歴がないため、問題解決前に会話を打ち切った経験がある。そのうち4%はそのブランドとの接点を持ちたくないと回答した。49%はAIに情報を繰り返し伝える必要があり、50%はボットから有人対応に切り替わった後に説明を繰り返す必要があった（Kontan、Majalah ICT）。</li><li>インドネシアの企業幹部は、AIエージェントが顧客対応の69%を担うようになると予想する。現在は55%。Kontanはこの目標を2027年としているが、Majalah ICTは今後1年以内としている。アジア太平洋平均は52%で、2027年に65%になると予測される（Majalah ICT）。</li><li>消費者の65%は会話の冒頭でAIであることを明示してほしいと考えるが、実施している企業は29%にとどまる。66%はAIの行動に人間の承認を求め、48%は有人対応に切り替える選択肢を望む。一方、顧客がAIを拒否して直接人間と話せるようにしている企業は37%だ（Kontan、Majalah ICT）。</li><li>Twilioのアジア太平洋・日本担当バイスプレジデント、Robert Woolfrey氏は、AIの有用性は与えられる文脈で決まると述べた（Kontan）。</li></ul>",
+    "analysisHtml": "<h3>問題は速さではなく記憶</h3><p>73%という数字は、インドネシアにおけるAIエージェントの失敗が言語能力よりもデータの分断に起因することを示す。速く答えても顧客が誰か分からないエージェントは顧客に説明の繰り返しを強い、回答者の半数は有人対応に引き継がれた際にも同じ経験をしている。問題はAIモデルの選定だけでなく、CRM、チケット履歴、取引データを会話に統合する部分にある。Majalah ICTによれば、インドネシアのブランドの88%は自社のAIエージェントが優良顧客を認識し履歴を参照できると考えている。この自信は消費者の73%の経験とかみ合わず、企業が顧客と同じ物差しでAIエージェントの成果を測っているかは注視する必要がある。</p><h3>自動化69%の目標で賭け金は増す</h3><p>55%から69%への上昇は、AIエージェントに移る対応件数が約4分の1増えることを意味する（編集部試算）。文脈の問題を解決しないまま件数を増やせば、顧客離れで終わる会話も増える。インドネシアの数字は現状・予測ともアジア太平洋平均を上回り、国内企業がより積極的に動いていることがうかがえる。Twilioが11月に発表した世界全体の結果も同様の傾向を示し、企業の86%が顧客はAIによる対応に満足していると考える一方、そう答えた消費者は51%だった。</p><h3>透明性と人間への出口</h3><p>AIであることの明示を望む消費者65%と、実施企業29%の差は低コストで埋められる。冒頭の一文で足りるからだ。より費用がかかるのは、顧客に説明を繰り返させずに有人対応へつなぐ仕組みで、システム間の文脈の引き継ぎが必要になる。個人データ保護法の運用が進むなか、AIがどのデータにアクセスできるかを知りたいという消費者54%の要望は、顧客体験だけでなくコンプライアンスの問題にもなる可能性が高い。</p><h3>調査が答えていないこと</h3><p>インドネシアのサンプルは小さく、特に企業幹部は35人にとどまるため、企業側の数字は業界の実態というより目安として読むべきだ。また調査を実施したのは、測定した課題の解決策を販売する顧客コミュニケーション基盤の提供企業である。業種別の内訳もないため、銀行、通信、Eコマースのどこが文脈を欠くAIエージェントで最も顧客を失っているかは分からない。</p>",
+    "actionHtml": "<h3>CX・カスタマーサービス責任者</h3><ol><li>応答時間や自己解決率だけでなく、解決前に打ち切られたAIエージェント会話の比率を測定する。</li><li>ボットから有人対応への引き継ぎで会話の要約と顧客履歴を渡し、顧客に説明を繰り返させない。</li><li>会話の冒頭でAIと話していることを明示し、人間に切り替える選択肢を分かりやすく示す。</li></ol><h3>CIO</h3><ol><li>自動化比率を引き上げる前に、CRM、チケット管理、取引データとAIエージェントの統合を優先する。</li><li>AIエージェントがアクセスできる顧客データを洗い出し、個人データ保護対応のため処理の根拠を文書化する。</li></ol><h3>CXプラットフォームベンダー</h3><ol><li>回答の正確さだけでなく、文脈の保持と有人対応への引き継ぎ品質の指標を顧客候補に示す。</li></ol>",
+    "faqHtml": "<h3>インドネシアの消費者はなぜチャットボットやAIエージェントとの会話をやめるのか</h3><p>Twilioの調査では、インドネシアの消費者の73%が、AIエージェントに基本情報や対応履歴がなく説明を繰り返す必要があったため会話を打ち切った経験がある。</p><h3>インドネシアでAIが担う顧客対応の比率はどの程度になるか</h3><p>Twilioの調査に答えたインドネシアの企業幹部は、AIエージェントが顧客対応の69%を担うと予想している。現在は55%だ。</p><h3>消費者はAIと話していることを知りたいのか</h3><p>知りたいと考えている。インドネシアの消費者の65%が冒頭でのAIの明示を望むが、実施している企業は29%にとどまる。</p>",
+    "dataFigure": "73%",
+    "dataLabel": "履歴不足のAIエージェントとの会話を打ち切った経験のあるインドネシア消費者の比率",
+    "dataSource": "Twilio Customer Insights Series 2026（Kontan、Majalah ICT経由）、2026年12月",
+    "chart": {
+      "bars": [
+        {
+          "label": "AIに再説明",
+          "value": 49,
+          "display": "49%"
+        },
+        {
+          "label": "有人に再説明",
+          "value": 50,
+          "display": "50%"
+        },
+        {
+          "label": "会話を中断",
+          "value": 73,
+          "display": "73%"
+        }
+      ]
+    },
+    "seoTitle": "インドネシア消費者73%がAI対応を中断",
+    "seoDescription": "Twilio調査で、インドネシア消費者の73%が履歴を知らないAIエージェントとの会話を中断。企業はAIによる顧客対応比率69%を想定。",
+    "audience": [
+      "CX責任者",
+      "カスタマーサービス責任者",
+      "CIO",
+      "CXプラットフォームベンダー"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/twilio-73-persen-konsumen-indonesia-tinggalkan-agen-ai-layanan-pelanggan-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/twilio-73-persen-konsumen-indonesia-tinggalkan-agen-ai-layanan-pelanggan.png"
+}

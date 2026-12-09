@@ -1,7 +1,721 @@
 {
-  "generatedAt": "2026-12-09T02:58:23+07:00",
+  "generatedAt": "2026-12-10T03:05:45+07:00",
   "site": "B2B Tech Asia Review",
   "articles": [
+    {
+      "slug": "ingram-micro-synnex-metrodata-adopsi-ai-perusahaan-dari-uji-coba-ke-produksi",
+      "title": "Ingram Micro dan Synnex Metrodata Bidik AI Tahap Produksi: Biaya dan Integrasi Jadi Penghambat Usai Pilot",
+      "category": "AI & Automation",
+      "articleType": "analisis",
+      "dek": "Dua distributor TI besar, Ingram Micro Indonesia dan PT Synnex Metrodata Indonesia, dalam dua hari berturut-turut menyoroti tantangan membawa AI dari tahap uji coba ke operasional perusahaan. Biaya, infrastruktur yang terfragmentasi, dan integrasi ke alur kerja inti disebut sebagai hambatan, sementara kanal distribusi bersiap menjual paket solusi siap pakai.",
+      "summaryHtml": "<ul><li>Ingram Micro Indonesia menggelar Ingram Micro Innovation Day 2026 di Jakarta pada Selasa, 8 Desember 2026. Perusahaan memetakan tantangan adopsi AI di perusahaan Indonesia: infrastruktur teknologi yang terfragmentasi, sulitnya mengintegrasikan AI generatif dan agentic AI ke alur kerja inti, kebutuhan menjaga data strategis dan kekayaan intelektual di internal, peralihan dari pilot ke penerapan menyeluruh, serta biaya dan pembuktian nilai (Katadata).</li><li>Senior Director Commercial Ingram Micro Indonesia Imelda Setijadi menyatakan, “Cost selalu menjadi isu, pada saat pilot biasanya no issue.” (Katadata)</li><li>Ingram Micro memperkenalkan tujuh solusi AI, antara lain Enterprise AI for Growth Forecasting, Predictive Maintenance AI berbasis sensor IoT, Enterprise AI Business Assistant, Document Fraud AI, AI Education, AI Healthcare, dan solusi ruang rapat dengan Microsoft 365 Copilot (Katadata).</li><li>Sehari kemudian, Rabu, 9 Desember 2026, PT Synnex Metrodata Indonesia (SMI) meluncurkan SMI AI Hub, forum kolaborasi bagi independent software vendor (ISV) lokal dan global, inovator AI, dan mitra bisnis yang mencakup infrastruktur, platform, aplikasi, dan solusi AI per sektor (JawaPos).</li><li>Chief Technology Officer SMI Lie Heng memaparkan lima fokus strategis: memperluas portofolio teknologi siap AI, memperkuat kolaborasi industri, meningkatkan keterampilan teknis, digitalisasi distribusi, serta adopsi AI yang bertanggung jawab dan berkelanjutan (JawaPos).</li></ul>",
+      "analysisHtml": "<h3>Hambatan bergeser dari minat ke ongkos</h3><p>Pernyataan bahwa biaya jarang menjadi masalah saat pilot tetapi selalu muncul saat skala diperbesar merangkum fase yang kini dihadapi banyak perusahaan. Pada tahap uji coba, anggaran berasal dari pos inovasi dan volume pemakaian kecil. Saat AI masuk ke operasional, biaya komputasi, lisensi, integrasi, dan tenaga kerja harus dibenarkan dengan hasil bisnis yang terukur. Perusahaan yang tidak menetapkan metrik nilai sejak pilot kemungkinan akan kesulitan memperoleh persetujuan anggaran untuk tahap berikutnya.</p><h3>Distributor menjual paket, bukan komponen</h3><p>Langkah kedua distributor menunjukkan perubahan model bisnis kanal TI. Alih-alih hanya menjual server, lisensi, atau perangkat jaringan, mereka mengemas solusi berbasis kasus penggunaan, seperti prakiraan pertumbuhan, pemeliharaan prediktif, dan deteksi pemalsuan dokumen, serta menghimpun ISV dalam satu forum. Bagi pembeli, ini dapat mempercepat waktu implementasi. Namun perlu dicermati bahwa paket siap pakai tetap memerlukan integrasi dengan data dan sistem internal, yang justru disebut sebagai hambatan utama.</p><h3>Kedaulatan data menjadi syarat</h3><p>Penekanan Ingram Micro pada kebutuhan menjaga data strategis dan kekayaan intelektual di internal mencerminkan kekhawatiran perusahaan terhadap model AI berbasis cloud publik. Hal ini kemungkinan mendorong permintaan infrastruktur AI di lokasi sendiri atau di pusat data lokal, yang menjadi area portofolio kedua distributor. Kedua sumber tidak memuat data jumlah pelanggan, nilai penjualan, atau tingkat keberhasilan peralihan dari pilot ke produksi.</p><h3>Yang tidak diungkap</h3><p>Tidak ada angka harga, target pendapatan, atau nama pelanggan yang disebutkan, sehingga sulit menilai seberapa besar permintaan nyata di balik peluncuran ini. Kedua acara juga merupakan forum pemasaran perusahaan, sehingga daftar tantangan yang disampaikan sebaiknya dibaca sebagai pandangan penjual, bukan hasil survei pembeli.</p>",
+      "actionHtml": "<h3>Untuk CIO dan CTO</h3><ol><li>Tetapkan metrik nilai bisnis dan perkiraan biaya operasional penuh sejak tahap pilot, termasuk komputasi, lisensi, dan integrasi.</li><li>Petakan sistem inti yang harus terhubung dengan AI sebelum membeli solusi paket, karena integrasi menentukan keberhasilan produksi.</li><li>Tentukan data dan kekayaan intelektual yang wajib tetap berada di infrastruktur internal atau pusat data lokal.</li></ol><h3>Untuk CFO</h3><ol><li>Minta perbandingan total biaya kepemilikan antara pilot dan penerapan penuh sebelum menyetujui perluasan.</li></ol><h3>Untuk ISV dan Integrator</h3><ol><li>Manfaatkan program distributor untuk menjangkau pelanggan, tetapi siapkan kemampuan integrasi dengan sistem ERP dan data pelanggan sebagai pembeda.</li></ol>",
+      "faqHtml": "<h3>Apa tantangan utama adopsi AI di perusahaan Indonesia?</h3><p>Menurut Ingram Micro Indonesia, tantangannya meliputi infrastruktur yang terfragmentasi, integrasi AI generatif dan agentic AI ke alur kerja inti, kebutuhan menjaga data strategis di internal, peralihan dari pilot ke penerapan menyeluruh, serta biaya dan pembuktian nilai.</p><h3>Apa itu SMI AI Hub?</h3><p>SMI AI Hub adalah forum kolaborasi yang diluncurkan PT Synnex Metrodata Indonesia pada 9 Desember 2026 bagi ISV lokal dan global, inovator AI, dan mitra bisnis, mencakup infrastruktur, platform, aplikasi, dan solusi AI per sektor.</p><h3>Mengapa biaya AI meningkat setelah tahap uji coba?</h3><p>Saat AI diperluas ke operasional, volume pemakaian, kebutuhan komputasi, lisensi, dan integrasi meningkat, sehingga biaya yang tidak terasa saat pilot harus dibenarkan dengan hasil bisnis.</p>",
+      "dataFigure": "7 solusi",
+      "dataLabel": "solusi AI yang diperkenalkan Ingram Micro Indonesia di Innovation Day 2026",
+      "dataSource": "Katadata, 9 Desember 2026; JawaPos, 9 Desember 2026",
+      "audience": [
+        "CIO",
+        "CTO",
+        "CFO",
+        "ISV dan Integrator"
+      ],
+      "tags": [
+        "Ingram Micro",
+        "Synnex Metrodata",
+        "Adopsi AI",
+        "Agentic AI",
+        "Distributor TI",
+        "ISV"
+      ],
+      "sources": [
+        {
+          "name": "Katadata",
+          "title": "Dari Uji Coba hingga Operasional, Ini Tantangan Adopsi AI di Perusahaan RI",
+          "url": "https://katadata.co.id/digital/teknologi/6b182db6f3eaf/dari-uji-coba-hingga-operasional-ini-tantangan-adopsi-ai-di-perusahaan-ri",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "JawaPos",
+          "title": "Adopsi AI di Dunia Usaha Masih Hadapi Tantangan, SMI Siapkan AI Hub",
+          "url": "https://www.jawapos.com/teknologi/2612090291/adopsi-ai-di-dunia-usaha-masih-hadapi-tantangan-smi-siapkan-ai-hub",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "Adopsi AI Perusahaan: Dari Uji Coba ke Produksi",
+      "seoDescription": "Ingram Micro dan Synnex Metrodata soroti hambatan AI perusahaan setelah pilot: biaya, integrasi, dan data. Apa yang perlu disiapkan CIO dan CFO.",
+      "publishAt": "2026-12-10T13:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Ingram Micro and Synnex Metrodata Target Enterprise AI in Production: Cost and Integration Are the Hurdles After Pilots",
+        "dek": "Two major IT distributors, Ingram Micro Indonesia and PT Synnex Metrodata Indonesia, highlighted on consecutive days the challenge of moving AI from pilots into enterprise operations. Cost, fragmented infrastructure and integration into core workflows are cited as obstacles, while the distribution channel prepares to sell ready-made solution bundles.",
+        "summaryHtml": "<ul><li>Ingram Micro Indonesia held Ingram Micro Innovation Day 2026 in Jakarta on Tuesday, 8 December 2026. The company mapped the challenges of AI adoption in Indonesian enterprises: fragmented technology infrastructure, difficulty integrating generative AI and agentic AI into core workflows, the need to keep strategic data and intellectual property in-house, moving from pilots to enterprise-wide deployment, and cost and proving value (Katadata).</li><li>Ingram Micro Indonesia Senior Director Commercial Imelda Setijadi said cost is always an issue, while during pilots it is usually not a problem (Katadata).</li><li>Ingram Micro introduced seven AI solutions, including Enterprise AI for Growth Forecasting, IoT sensor-based Predictive Maintenance AI, Enterprise AI Business Assistant, Document Fraud AI, AI Education, AI Healthcare and a meeting room solution with Microsoft 365 Copilot (Katadata).</li><li>A day later, on Wednesday, 9 December 2026, PT Synnex Metrodata Indonesia (SMI) launched SMI AI Hub, a collaboration forum for local and global independent software vendors (ISVs), AI innovators and business partners covering infrastructure, platforms, applications and sector-specific AI solutions (JawaPos).</li><li>SMI Chief Technology Officer Lie Heng set out five strategic focus areas: expanding the AI-ready technology portfolio, strengthening industry collaboration, raising technical skills, digitalising distribution, and responsible and sustainable AI adoption (JawaPos).</li></ul>",
+        "analysisHtml": "<h3>The barrier shifts from interest to cost</h3><p>The remark that cost is rarely a problem during pilots but always surfaces at scale sums up the phase many companies now face. At the trial stage, budgets come from innovation lines and usage is small. Once AI enters operations, compute, licences, integration and staff costs must be justified by measurable business results. Companies that do not set value metrics from the pilot stage are likely to struggle to secure budget approval for the next phase.</p><h3>Distributors sell bundles, not components</h3><p>Both distributors' moves show a change in the IT channel's business model. Rather than only selling servers, licences or network equipment, they are packaging use-case solutions such as growth forecasting, predictive maintenance and document fraud detection, and bringing ISVs together in one forum. For buyers, this can speed up implementation. It is worth noting, however, that ready-made bundles still require integration with internal data and systems, which is precisely what is cited as the main hurdle.</p><h3>Data sovereignty becomes a requirement</h3><p>Ingram Micro's emphasis on keeping strategic data and intellectual property in-house reflects companies' concerns about public cloud-based AI models. This is likely to drive demand for on-premises AI infrastructure or local data centres, an area in both distributors' portfolios. Neither source gives customer numbers, sales value or the success rate of moving from pilot to production.</p><h3>What is not disclosed</h3><p>No prices, revenue targets or customer names were given, making it hard to judge how much real demand lies behind these launches. Both events were also corporate marketing forums, so the list of challenges should be read as the sellers' view, not the result of a buyer survey.</p>",
+        "actionHtml": "<h3>For CIOs and CTOs</h3><ol><li>Set business value metrics and full operating cost estimates from the pilot stage, including compute, licences and integration.</li><li>Map the core systems that must connect to AI before buying bundled solutions, as integration determines production success.</li><li>Decide which data and intellectual property must stay on internal infrastructure or in local data centres.</li></ol><h3>For CFOs</h3><ol><li>Ask for a total cost of ownership comparison between pilot and full deployment before approving expansion.</li></ol><h3>For ISVs and Integrators</h3><ol><li>Use distributor programmes to reach customers, but build integration capability with ERP systems and customer data as a differentiator.</li></ol>",
+        "faqHtml": "<h3>What are the main challenges of AI adoption in Indonesian enterprises?</h3><p>According to Ingram Micro Indonesia, they include fragmented infrastructure, integrating generative AI and agentic AI into core workflows, the need to keep strategic data in-house, moving from pilots to full deployment, and cost and proving value.</p><h3>What is SMI AI Hub?</h3><p>SMI AI Hub is a collaboration forum launched by PT Synnex Metrodata Indonesia on 9 December 2026 for local and global ISVs, AI innovators and business partners, covering infrastructure, platforms, applications and sector-specific AI solutions.</p><h3>Why do AI costs rise after the pilot stage?</h3><p>When AI is extended into operations, usage volume, compute needs, licences and integration increase, so costs that were not felt during pilots must be justified by business results.</p>",
+        "dataFigure": "7 solutions",
+        "dataLabel": "AI solutions introduced by Ingram Micro Indonesia at Innovation Day 2026",
+        "dataSource": "Katadata, 9 December 2026; JawaPos, 9 December 2026",
+        "seoTitle": "Enterprise AI in Indonesia: From Pilot to Production",
+        "seoDescription": "Ingram Micro and Synnex Metrodata highlight enterprise AI hurdles after pilots: cost, integration and data. What CIOs and CFOs need to prepare.",
+        "audience": [
+          "CIO",
+          "CTO",
+          "CFO",
+          "ISVs and Integrators"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ingram-micro-synnex-metrodata-adopsi-ai-perusahaan-dari-uji-coba-ke-produksi-en.png"
+      },
+      "ja": {
+        "title": "Ingram MicroとSynnex Metrodata、企業AIの本番運用を狙う　実証後の壁はコストと統合",
+        "dek": "大手IT流通のIngram Micro IndonesiaとPT Synnex Metrodata Indonesiaは2日連続で、AIを実証実験から企業の本番運用に移す難しさを取り上げた。コスト、分断されたインフラ、中核業務への統合が障害とされ、流通チャネルはすぐに使えるソリューションのパッケージ販売に備えている。",
+        "summaryHtml": "<ul><li>Ingram Micro Indonesiaは2026年12月8日（火）、ジャカルタで「Ingram Micro Innovation Day 2026」を開いた。同社はインドネシア企業のAI導入の課題として、分断された技術インフラ、生成AIとエージェント型AIの中核業務への統合の難しさ、戦略データと知的財産を社内に保持する必要性、実証から全社展開への移行、コストと価値の証明を挙げた（Katadata）。</li><li>Ingram Micro IndonesiaのImelda Setijadiシニアディレクター（商務）は、コストは常に課題になるが、実証段階では通常問題にならないと述べた（Katadata）。</li><li>同社は7つのAIソリューションを紹介した。成長予測向けのEnterprise AI for Growth Forecasting、IoTセンサーを使うPredictive Maintenance AI、Enterprise AI Business Assistant、Document Fraud AI、AI Education、AI Healthcare、Microsoft 365 Copilotを使う会議室ソリューションなどだ（Katadata）。</li><li>翌9日（水）には、PT Synnex Metrodata Indonesia（SMI）が「SMI AI Hub」を立ち上げた。国内外の独立系ソフトウエアベンダー（ISV）、AIイノベーター、ビジネスパートナーの協業の場で、インフラ、プラットフォーム、アプリケーション、業種別AIソリューションを対象とする（JawaPos）。</li><li>SMIのLie Heng最高技術責任者（CTO）は、AI対応技術のポートフォリオ拡充、業界連携の強化、技術スキルの向上、流通のデジタル化、責任ある持続可能なAI導入の5つの戦略的重点を示した（JawaPos）。</li></ul>",
+        "analysisHtml": "<h3>障害は関心からコストへ</h3><p>コストは実証段階ではまず問題にならないが、規模を拡大すると必ず浮上するという発言は、多くの企業が直面する局面を端的に表している。実証段階では予算はイノベーション枠から出て、利用量も小さい。AIが本番業務に入ると、計算資源、ライセンス、統合、人件費を測定可能な事業成果で正当化しなければならない。実証段階から価値の指標を定めていない企業は、次の段階の予算承認を得るのに苦労する可能性が高い。</p><h3>流通は部品ではなくパッケージを売る</h3><p>両社の動きは、IT流通チャネルのビジネスモデルの変化を示している。サーバー、ライセンス、ネットワーク機器を売るだけでなく、成長予測、予知保全、書類偽造の検知といった用途別のソリューションをまとめ、ISVを一つの場に集めている。買い手にとっては導入期間の短縮につながり得る。ただし、パッケージ製品でも社内のデータやシステムとの統合は必要であり、それこそが主な障害とされている点は注意が必要だ。</p><h3>データ主権が条件に</h3><p>Ingram Microが戦略データと知的財産を社内に保持する必要性を強調したことは、パブリッククラウド型のAIモデルに対する企業の懸念を映している。これはオンプレミスや国内データセンターでのAIインフラ需要を押し上げる可能性が高く、両社のポートフォリオが扱う領域でもある。両情報源は、顧客数、販売額、実証から本番への移行の成功率を示していない。</p><h3>開示されていないこと</h3><p>価格、売上目標、顧客名は示されず、今回の発表の背後にある実需の大きさは判断しにくい。両イベントは企業のマーケティングの場でもあり、挙げられた課題は買い手への調査結果ではなく、売り手の見方として読むべきだ。</p>",
+        "actionHtml": "<h3>CIO・CTO</h3><ol><li>実証段階から、計算資源、ライセンス、統合を含む事業価値の指標と運用コストの全体見積もりを定める。</li><li>統合が本番運用の成否を決めるため、パッケージ製品を購入する前にAIと連携させる中核システムを洗い出す。</li><li>社内インフラや国内データセンターに残すべきデータと知的財産を決める。</li></ol><h3>CFO</h3><ol><li>拡大を承認する前に、実証と全面展開の総保有コストの比較を求める。</li></ol><h3>ISV・システムインテグレーター</h3><ol><li>流通各社のプログラムを顧客開拓に活用しつつ、ERPや顧客データとの統合力を差別化要因として備える。</li></ol>",
+        "faqHtml": "<h3>インドネシア企業のAI導入の主な課題は何か</h3><p>Ingram Micro Indonesiaによると、分断されたインフラ、生成AIとエージェント型AIの中核業務への統合、戦略データを社内に保持する必要性、実証から全面展開への移行、コストと価値の証明が挙げられる。</p><h3>SMI AI Hubとは何か</h3><p>PT Synnex Metrodata Indonesiaが2026年12月9日に立ち上げた協業の場で、国内外のISV、AIイノベーター、ビジネスパートナーを対象に、インフラ、プラットフォーム、アプリケーション、業種別AIソリューションを扱う。</p><h3>なぜ実証後にAIのコストが増えるのか</h3><p>AIを本番業務に広げると、利用量、計算資源、ライセンス、統合の需要が増え、実証段階では意識されなかったコストを事業成果で正当化する必要が出てくるためだ。</p>",
+        "dataFigure": "7種",
+        "dataLabel": "Ingram Micro IndonesiaがInnovation Day 2026で紹介したAIソリューション",
+        "dataSource": "Katadata、2026年12月9日。JawaPos、2026年12月9日",
+        "seoTitle": "インドネシア企業AI、実証から本番運用へ",
+        "seoDescription": "Ingram MicroとSynnex Metrodataが、実証後の企業AIの壁としてコスト、統合、データを指摘。CIOとCFOが備えるべき点を解説。",
+        "audience": [
+          "CIO",
+          "CTO",
+          "CFO",
+          "ISV・システムインテグレーター"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ingram-micro-synnex-metrodata-adopsi-ai-perusahaan-dari-uji-coba-ke-produksi-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ingram-micro-synnex-metrodata-adopsi-ai-perusahaan-dari-uji-coba-ke-produksi.png"
+    },
+    {
+      "slug": "telkom-bpjs-ketenagakerjaan-mou-digitalisasi-kepesertaan-layanan-pekerja",
+      "title": "Telkom–BPJS Ketenagakerjaan Teken MoU Digitalisasi Kepesertaan dan Analitik Data, Belum Ada Nilai dan Jadwal",
+      "category": "HR Tech & Workforce Management",
+      "articleType": "berita",
+      "dek": "Telkom Indonesia dan BPJS Ketenagakerjaan menandatangani nota kesepahaman pada 7 Desember 2026 untuk menjajaki digitalisasi proses kepesertaan, layanan digital, dan solusi berbasis analitik data. Bagi tim HR dan payroll, arah ini berpotensi mengubah cara perusahaan mendaftarkan dan melaporkan pekerja, meski nilai, produk, dan jadwalnya belum diungkap.",
+      "summaryHtml": "<ul><li>PT Telkom Indonesia (Persero) Tbk dan BPJS Ketenagakerjaan menandatangani nota kesepahaman pada 7 Desember 2026 sebagai langkah awal menjajaki kerja sama strategis. Penandatanganan dilakukan Direktur Utama Telkom Nanang Hendarno dan Direktur Utama BPJS Ketenagakerjaan Saiful Hidayat (CNBC Indonesia, Berita Kota Makassar).</li><li>Ruang lingkupnya mencakup digitalisasi proses kepesertaan, peningkatan akses dan kualitas layanan digital, serta pengembangan inovasi dan solusi berbasis teknologi dan analitik data. Kerja sama juga menyentuh kepatuhan kepesertaan, perluasan perlindungan pekerja, keamanan informasi, pelindungan data pribadi, dan ketahanan digital (CNBC Indonesia, Berita Kota Makassar).</li><li>Kerja sama dikaitkan dengan tiga sasaran strategis BPJS Ketenagakerjaan yang disebut 3C: Coverage, Care, dan Credibility. Saiful Hidayat menyatakan bahwa “transformasi digital bukan hanya tentang modernisasi teknologi” (Berita Kota Makassar).</li><li>Penandatanganan disaksikan empat direktur Telkom, termasuk Direktur Enterprise &amp; Business Service Veranita Yosephine dan Direktur IT Digital Kharim I. G. Siregar, serta tiga direktur BPJS Ketenagakerjaan, termasuk Direktur Kepesertaan Agung Nugroho dan Direktur Perencanaan Strategis dan Teknologi Informasi Ihsanudin (CNBC Indonesia).</li><li>Kedua sumber tidak menyebut nilai kerja sama, produk yang akan dikembangkan, maupun jadwal implementasi.</li></ul>",
+      "analysisHtml": "<h3>Kepatuhan kepesertaan sebagai sasaran yang paling terasa bagi pemberi kerja</h3><p>Dari daftar ruang lingkup, poin yang paling berdampak bagi perusahaan adalah kepatuhan kepesertaan. Bagi BPJS Ketenagakerjaan, analitik data dapat dipakai untuk mendeteksi pemberi kerja yang belum mendaftarkan seluruh pekerjanya atau melaporkan upah di bawah angka sebenarnya. Jika kerja sama ini berlanjut ke tahap implementasi, perusahaan kemungkinan akan menghadapi proses pendaftaran dan pelaporan yang lebih otomatis, tetapi juga pengawasan berbasis data yang lebih ketat. Sumber tidak merinci data apa yang akan diolah atau dari mana data tersebut berasal.</p><h3>Masih di tahap penjajakan</h3><p>Nota kesepahaman bukan kontrak. Kedua sumber menyebutnya sebagai langkah awal menjajaki kerja sama, tanpa nilai, produk, atau tenggat. Kehadiran direktur jaringan, IT digital, dan layanan enterprise dari pihak Telkom memberi petunjuk bahwa kerja sama dapat mencakup infrastruktur, aplikasi, dan layanan korporasi sekaligus, tetapi bentuk konkretnya perlu ditunggu. Bagi vendor HR tech dan payroll, ini berarti belum ada perubahan antarmuka atau kewajiban teknis yang perlu diantisipasi dalam waktu dekat.</p><h3>Data pekerja dan isu pelindungan data</h3><p>BPJS Ketenagakerjaan mengelola data identitas, upah, dan riwayat kerja para pesertanya, sehingga pencantuman keamanan informasi dan pelindungan data pribadi dalam ruang lingkup bukan hal sepele. Bagi pemberi kerja, setiap integrasi baru antara sistem HR perusahaan dan BPJS Ketenagakerjaan perlu dinilai dari sisi alur data pribadi karyawan: siapa yang memproses, di mana disimpan, dan untuk tujuan apa.</p><h3>Yang perlu dicermati berikutnya</h3><p>Perlu dipantau apakah MoU ini berlanjut ke perjanjian kerja sama yang lebih rinci, apakah ada layanan baru untuk pemberi kerja seperti pelaporan otomatis dari sistem payroll, dan bagaimana posisi vendor HR tech swasta dalam ekosistem tersebut.</p>",
+      "actionHtml": "<h3>Untuk HR Director dan Kepala Payroll</h3><ol><li>Pastikan seluruh pekerja telah terdaftar dan upah yang dilaporkan ke BPJS Ketenagakerjaan sesuai data payroll, karena arah kerja sama ini menekankan kepatuhan berbasis data.</li><li>Inventarisasi alur data karyawan ke BPJS Ketenagakerjaan saat ini sebagai bahan evaluasi bila muncul layanan integrasi baru.</li></ol><h3>Untuk CIO dan DPO</h3><ol><li>Siapkan kerangka penilaian dampak pelindungan data untuk setiap integrasi baru antara sistem HR dan lembaga jaminan sosial.</li></ol><h3>Untuk Vendor HR Tech dan Payroll</h3><ol><li>Pantau tindak lanjut MoU untuk peluang integrasi API pelaporan kepesertaan dan siapkan kemampuan sinkronisasi data upah.</li></ol>",
+      "faqHtml": "<h3>Apa isi MoU Telkom dan BPJS Ketenagakerjaan?</h3><p>MoU yang ditandatangani 7 Desember 2026 mencakup penjajakan digitalisasi proses kepesertaan, peningkatan layanan digital, pengembangan solusi berbasis analitik data, kepatuhan kepesertaan, serta keamanan informasi dan pelindungan data pribadi.</p><h3>Apakah MoU ini langsung mengubah kewajiban perusahaan?</h3><p>Tidak. MoU merupakan langkah awal penjajakan dan belum menyebut produk, nilai, maupun jadwal implementasi.</p><h3>Siapa yang menandatangani MoU tersebut?</h3><p>Direktur Utama Telkom Nanang Hendarno dan Direktur Utama BPJS Ketenagakerjaan Saiful Hidayat.</p>",
+      "dataFigure": "7 Des 2026",
+      "dataLabel": "tanggal penandatanganan MoU Telkom dan BPJS Ketenagakerjaan untuk layanan digital pekerja",
+      "dataSource": "CNBC Indonesia dan Berita Kota Makassar, 9 Desember 2026",
+      "audience": [
+        "HR Director",
+        "Kepala Payroll",
+        "CIO",
+        "Vendor HR Tech"
+      ],
+      "tags": [
+        "Enterprise Adoption",
+        "Deals",
+        "Telkom Indonesia",
+        "BPJS Ketenagakerjaan",
+        "Kepesertaan",
+        "Analitik data",
+        "Pelindungan data pribadi"
+      ],
+      "sources": [
+        {
+          "name": "CNBC Indonesia",
+          "title": "Telkom & BPJS Ketenagakerjaan Kembangkan Layanan Digital untuk Pekerja",
+          "url": "https://www.cnbcindonesia.com/tech/20261209110602-37-792313/telkom-bpjs-ketenagakerjaan-kembangkan-layanan-digital-untuk-pekerja",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Berita Kota Makassar",
+          "title": "Telkom dan BPJS Ketenagakerjaan Sepakat Kembangkan Layanan Digital untuk Pekerja",
+          "url": "https://beritakotamakassar.com/2026/12/09/telkom-dan-bpjs-ketenagakerjaan-sepakat-kembangkan-layanan-digital-untuk-pekerja/",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "MoU Telkom–BPJS Ketenagakerjaan: Digitalisasi Kepesertaan",
+      "seoDescription": "Telkom dan BPJS Ketenagakerjaan teken MoU digitalisasi kepesertaan, layanan digital, dan analitik data. Apa artinya bagi HR, payroll, dan vendor HR tech.",
+      "publishAt": "2026-12-10T12:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Telkom and BPJS Ketenagakerjaan Sign MoU on Membership Digitalisation and Data Analytics, No Value or Timeline Yet",
+        "dek": "Telkom Indonesia and BPJS Ketenagakerjaan, the workers' social security agency, signed a memorandum of understanding on 7 December 2026 to explore digitalising membership processes, digital services and data analytics-based solutions. For HR and payroll teams, this could change how companies register and report workers, though the value, products and timeline have not been disclosed.",
+        "summaryHtml": "<ul><li>PT Telkom Indonesia (Persero) Tbk and BPJS Ketenagakerjaan signed a memorandum of understanding on 7 December 2026 as a first step to explore strategic cooperation. It was signed by Telkom President Director Nanang Hendarno and BPJS Ketenagakerjaan President Director Saiful Hidayat (CNBC Indonesia, Berita Kota Makassar).</li><li>The scope covers digitalising membership processes, improving access to and quality of digital services, and developing technology and data analytics-based innovations and solutions. It also touches membership compliance, broader worker protection, information security, personal data protection and digital resilience (CNBC Indonesia, Berita Kota Makassar).</li><li>The cooperation is linked to BPJS Ketenagakerjaan's three strategic targets, called 3C: Coverage, Care and Credibility. Saiful Hidayat said digital transformation is not only about modernising technology (Berita Kota Makassar).</li><li>The signing was witnessed by four Telkom directors, including Enterprise &amp; Business Service Director Veranita Yosephine and IT Digital Director Kharim I. G. Siregar, and three BPJS Ketenagakerjaan directors, including Membership Director Agung Nugroho and Strategic Planning and IT Director Ihsanudin (CNBC Indonesia).</li><li>Neither source gives the value of the cooperation, the products to be developed or an implementation timeline.</li></ul>",
+        "analysisHtml": "<h3>Membership compliance as the target employers will feel most</h3><p>Of the items in scope, membership compliance has the greatest impact on companies. For BPJS Ketenagakerjaan, data analytics could be used to detect employers that have not registered all their workers or that report wages below actual levels. If the cooperation moves to implementation, companies are likely to see more automated registration and reporting, but also tighter data-driven supervision. The sources do not specify what data will be processed or where it comes from.</p><h3>Still at the exploration stage</h3><p>A memorandum of understanding is not a contract. Both sources describe it as a first step to explore cooperation, with no value, products or deadlines. The presence of Telkom's network, IT digital and enterprise service directors hints that the cooperation could span infrastructure, applications and corporate services, but its concrete form remains to be seen. For HR tech and payroll vendors, this means no interface changes or technical obligations need to be anticipated in the near term.</p><h3>Worker data and data protection</h3><p>BPJS Ketenagakerjaan manages identity, wage and employment history data for its members, so including information security and personal data protection in the scope is not trivial. For employers, any new integration between company HR systems and BPJS Ketenagakerjaan should be assessed in terms of employee personal data flows: who processes it, where it is stored and for what purpose.</p><h3>What to watch next</h3><p>It is worth watching whether this MoU leads to a more detailed cooperation agreement, whether new services for employers emerge, such as automated reporting from payroll systems, and where private HR tech vendors fit in that ecosystem.</p>",
+        "actionHtml": "<h3>For HR Directors and Heads of Payroll</h3><ol><li>Make sure all workers are registered and wages reported to BPJS Ketenagakerjaan match payroll data, since this cooperation emphasises data-driven compliance.</li><li>Map current employee data flows to BPJS Ketenagakerjaan as a basis for evaluating any new integration services.</li></ol><h3>For CIOs and DPOs</h3><ol><li>Prepare a data protection impact assessment framework for any new integration between HR systems and social security institutions.</li></ol><h3>For HR Tech and Payroll Vendors</h3><ol><li>Monitor follow-up to the MoU for API integration opportunities in membership reporting and prepare wage data synchronisation capabilities.</li></ol>",
+        "faqHtml": "<h3>What does the Telkom and BPJS Ketenagakerjaan MoU cover?</h3><p>The MoU signed on 7 December 2026 covers exploring the digitalisation of membership processes, better digital services, data analytics-based solutions, membership compliance, and information security and personal data protection.</p><h3>Does the MoU immediately change company obligations?</h3><p>No. The MoU is a first exploratory step and does not specify products, value or an implementation timeline.</p><h3>Who signed the MoU?</h3><p>Telkom President Director Nanang Hendarno and BPJS Ketenagakerjaan President Director Saiful Hidayat.</p>",
+        "dataFigure": "7 Dec 2026",
+        "dataLabel": "date Telkom and BPJS Ketenagakerjaan signed their MoU on digital services for workers",
+        "dataSource": "CNBC Indonesia and Berita Kota Makassar, 9 December 2026",
+        "seoTitle": "Telkom–BPJS Ketenagakerjaan MoU: Membership Digitalisation",
+        "seoDescription": "Telkom and BPJS Ketenagakerjaan sign an MoU on membership digitalisation, digital services and data analytics. What it means for HR, payroll and vendors.",
+        "audience": [
+          "HR Director",
+          "Head of Payroll",
+          "CIO",
+          "HR Tech Vendor"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/telkom-bpjs-ketenagakerjaan-mou-digitalisasi-kepesertaan-layanan-pekerja-en.png"
+      },
+      "ja": {
+        "title": "テルコムと労働者社会保障機関BPJSケテナガケルジャアンが加入手続きのデジタル化で覚書、金額・日程は未定",
+        "dek": "テルコム・インドネシアと労働者社会保障機関BPJSケテナガケルジャアンは2026年12月7日、加入手続きのデジタル化、デジタルサービス、データ分析に基づくソリューションを検討する覚書（MoU）に署名した。人事・給与部門にとっては、企業による従業員の登録や報告の方法が変わる可能性があるが、金額、製品、日程は明らかにされていない。",
+        "summaryHtml": "<ul><li>PT Telkom Indonesia (Persero) TbkとBPJSケテナガケルジャアンは2026年12月7日、戦略的協力を検討する第一歩として覚書に署名した。署名したのはテルコムのNanang Hendarno社長とBPJSケテナガケルジャアンのSaiful Hidayat総裁（CNBC Indonesia、Berita Kota Makassar）。</li><li>対象範囲は、加入手続きのデジタル化、デジタルサービスの利便性と質の向上、技術とデータ分析に基づくイノベーションとソリューションの開発。加入義務の順守、労働者保護の拡大、情報セキュリティ、個人データ保護、デジタルレジリエンスも含む（CNBC Indonesia、Berita Kota Makassar）。</li><li>協力はBPJSケテナガケルジャアンが掲げる「3C」（Coverage、Care、Credibility）の戦略目標と結びつけられている。Saiful Hidayat総裁は、デジタル変革は技術の近代化だけではないと述べた（Berita Kota Makassar）。</li><li>署名にはテルコム側から、エンタープライズ・ビジネスサービス担当のVeranita Yosephine取締役、ITデジタル担当のKharim I. G. Siregar取締役ら4人、BPJSケテナガケルジャアン側から加入担当のAgung Nugroho理事、戦略計画・IT担当のIhsanudin理事ら3人が立ち会った（CNBC Indonesia）。</li><li>両情報源とも、協力の金額、開発する製品、実施日程には触れていない。</li></ul>",
+        "analysisHtml": "<h3>雇用主が最も実感するのは加入義務の順守</h3><p>対象範囲のうち企業への影響が最も大きいのは加入義務の順守だ。BPJSケテナガケルジャアンにとって、データ分析は従業員を全員加入させていない雇用主や、賃金を実際より低く報告している雇用主の把握に使える。協力が実施段階に進めば、企業は登録や報告の自動化が進む一方で、データに基づく監督の強化にも直面する可能性が高い。情報源は、どのデータをどこから取得して処理するのかを明らかにしていない。</p><h3>まだ検討段階</h3><p>覚書は契約ではない。両情報源とも協力を検討する第一歩と位置づけ、金額、製品、期限は示していない。テルコム側からネットワーク、ITデジタル、法人サービスの担当取締役が出席したことは、インフラ、アプリケーション、法人向けサービスにまたがる協力となる可能性を示唆するが、具体的な形は今後を待つ必要がある。HRテックや給与計算のベンダーにとって、当面対応すべきインターフェースの変更や技術的な義務はまだない。</p><h3>従業員データと個人データ保護</h3><p>BPJSケテナガケルジャアンは加入者の身元、賃金、職歴のデータを管理しており、情報セキュリティと個人データ保護が対象範囲に含まれたことは軽視できない。雇用主は、自社の人事システムとBPJSケテナガケルジャアンを新たに連携させる際、誰が処理し、どこに保存し、何の目的で使うのかという従業員の個人データの流れの観点から評価すべきだ。</p><h3>今後の注目点</h3><p>覚書がより詳細な協力協定に発展するか、給与システムからの自動報告など雇用主向けの新サービスが生まれるか、そして民間のHRテックベンダーがその生態系でどう位置づけられるかが注目される。</p>",
+        "actionHtml": "<h3>人事責任者・給与計算責任者</h3><ol><li>今回の協力はデータに基づく順守を重視しているため、全従業員が加入済みで、BPJSケテナガケルジャアンに報告する賃金が給与データと一致しているか確認する。</li><li>新たな連携サービスが出てきた際の評価材料として、現在のBPJSケテナガケルジャアンへの従業員データの流れを整理する。</li></ol><h3>CIO・データ保護責任者</h3><ol><li>人事システムと社会保障機関との新たな連携に備え、データ保護影響評価の枠組みを用意する。</li></ol><h3>HRテック・給与計算ベンダー</h3><ol><li>覚書の進展を注視し、加入報告のAPI連携の機会に備えて賃金データの同期機能を準備する。</li></ol>",
+        "faqHtml": "<h3>テルコムとBPJSケテナガケルジャアンの覚書の内容は</h3><p>2026年12月7日に署名された覚書は、加入手続きのデジタル化、デジタルサービスの向上、データ分析に基づくソリューション、加入義務の順守、情報セキュリティと個人データ保護の検討を対象としている。</p><h3>覚書で企業の義務はすぐに変わるのか</h3><p>変わらない。覚書は検討の第一歩であり、製品、金額、実施日程は示されていない。</p><h3>覚書に署名したのは誰か</h3><p>テルコムのNanang Hendarno社長とBPJSケテナガケルジャアンのSaiful Hidayat総裁。</p>",
+        "dataFigure": "12月7日",
+        "dataLabel": "テルコムとBPJSケテナガケルジャアンが労働者向けデジタルサービスの覚書に署名した日（2026年）",
+        "dataSource": "CNBC Indonesia、Berita Kota Makassar、2026年12月9日",
+        "seoTitle": "テルコムとBPJS、加入手続きデジタル化で覚書",
+        "seoDescription": "テルコムとインドネシアの労働者社会保障機関BPJSケテナガケルジャアンが、加入手続きのデジタル化とデータ分析で覚書。人事・給与部門への影響を解説。",
+        "audience": [
+          "人事責任者",
+          "給与計算責任者",
+          "CIO",
+          "HRテックベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/telkom-bpjs-ketenagakerjaan-mou-digitalisasi-kepesertaan-layanan-pekerja-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/telkom-bpjs-ketenagakerjaan-mou-digitalisasi-kepesertaan-layanan-pekerja.png"
+    },
+    {
+      "slug": "airlangga-isrm-digitalisasi-rantai-pasok-biaya-logistik-14-persen-pdb",
+      "title": "Airlangga Dorong ISRM dan Digitalisasi Rantai Pasok, Biaya Logistik 14,29% PDB Dibidik Turun ke 12,5% pada 2029",
+      "category": "Logistics & Supply Chain Tech",
+      "articleType": "analisis",
+      "dek": "Menko Perekonomian Airlangga Hartarto mendorong Indonesia Single Risk Management (ISRM) dan digitalisasi rantai pasok untuk menekan biaya logistik yang tercatat 14,29% dari PDB. Sistem ini memakai rekam jejak kepatuhan pelaku usaha untuk memangkas waktu tunggu dan biaya, sehingga kualitas data kepatuhan perusahaan mulai bernilai uang.",
+      "summaryHtml": "<ul><li>Menteri Koordinator Bidang Perekonomian Airlangga Hartarto mendorong efisiensi logistik nasional melalui Indonesia Single Risk Management (ISRM) dan digitalisasi rantai pasok dalam forum Economic Review 2026 & Outlook 2027 Asosiasi Perusahaan Jalur Prioritas (APJP) di Gedung Dhanapala, Kementerian Keuangan, Jakarta, Selasa, 8 Desember 2026 (Okezone).</li><li>Airlangga menyebut biaya logistik nasional pada pengukuran 2022 sebesar 14,29% dari PDB, dan Incremental Capital Output Ratio (ICOR) 2025 sebesar 6,24, sementara sejumlah negara ASEAN berada di kisaran 3,7–4,6. Pemerintah mengembangkan National Logistics Ecosystem (NLE), termasuk ISRM lintas kementerian dan lembaga, di bawah Perpres Nomor 41 Tahun 2026 tentang Penguatan Logistik Nasional (Okezone).</li><li>ISRM dirancang memakai rekam jejak kepatuhan pelaku usaha untuk memangkas waktu tunggu, biaya penyimpanan, dan biaya modal kerja, “tanpa mengurangi efektivitas pengawasan”, kata Airlangga (Okezone).</li><li>Ketua Umum APJP Bob Azam sebelumnya meminta pemerintah menerapkan ISRM. Anggota APJP sudah mendapat jalur hijau dari Ditjen Bea dan Cukai, tetapi masih menghadapi pemeriksaan dan perizinan di kementerian dan lembaga lain. Ia menyebut penurunan biaya logistik 2% setara tax holiday bagi seluruh pelaku usaha; target biaya logistik 12,5% dari PDB pada 2029 (DDTCNews).</li><li>Dalam rapat koordinasi Dewan Pengarah INSW pada 8 September 2026, Sekretaris Kemenko Perekonomian Susiwijono Moegiarso menyebut baru tujuh kementerian dan lembaga yang menerapkan ISRM. Single Submission Pabean Karantina berjalan di 23 pelabuhan dan SSm Ekspor di 41 pelabuhan serta 21 bandara (Akurat).</li></ul>",
+      "analysisHtml": "<h3>Kepatuhan menjadi aset yang bisa dimonetisasi</h3><p>Logika ISRM sederhana: pelaku usaha dengan rekam jejak patuh diperiksa lebih ringan di semua instansi, bukan hanya di Bea Cukai. Keluhan APJP menunjukkan masalahnya saat ini: jalur hijau di kepabeanan kehilangan nilainya jika barang tetap tertahan oleh pemeriksaan karantina atau perizinan kementerian teknis. Jika profil risiko benar-benar terintegrasi, perusahaan dengan data kepatuhan yang rapi akan menikmati waktu tunggu dan biaya penimbunan yang lebih rendah. Sebaliknya, perusahaan dengan catatan pelanggaran atau data yang tidak konsisten antarinstansi kemungkinan menghadapi pemeriksaan lebih ketat di seluruh rantai.</p><h3>Menghitung besaran taruhannya</h3><p>Selisih antara 14,29% dan target 12,5% sekitar 1,8 poin persentase PDB (perhitungan redaksi). Bob Azam menyamakan penurunan 2 poin dengan tax holiday bagi seluruh dunia usaha, yang memberi gambaran skala manfaat bila target tercapai. Angka ICOR 6,24 yang disebut Airlangga, lebih tinggi dari kisaran 3,7–4,6 di sejumlah negara ASEAN, berarti Indonesia membutuhkan modal lebih besar untuk setiap tambahan output; Airlangga menyampaikannya dalam konteks dorongan efisiensi logistik. Perlu dicatat, angka 14,29% merupakan pengukuran 2022, sehingga belum mencerminkan dampak kebijakan yang berjalan sejak itu.</p><h3>Hambatan utama: tujuh dari banyak instansi</h3><p>Pada September, baru tujuh kementerian dan lembaga yang menerapkan ISRM, dan pemerintah masih meminta seluruh instansi ikut. Ini menunjukkan tantangan terbesar bukan teknologi, melainkan kesediaan instansi berbagi data profil risiko dan menerima penilaian risiko bersama. Sumber tidak menyebut tenggat penerapan ISRM di seluruh kementerian dan lembaga, sehingga pelaku usaha sebaiknya memperlakukan manfaatnya sebagai bertahap.</p><h3>Apa yang perlu dicermati berikutnya</h3><p>Ada tiga hal yang perlu dipantau: daftar instansi yang bergabung berikutnya, kriteria pemberian profil risiko rendah, serta apakah data kepatuhan perpajakan dan ketenagakerjaan ikut dihitung. Bagi penyedia perangkat lunak kepabeanan, ERP, dan visibilitas rantai pasok, integrasi dengan INSW dan NLE kemungkinan menjadi fitur yang dicari pembeli.</p>",
+      "actionHtml": "<h3>Untuk Kepala Supply Chain dan Logistik</h3><ol><li>Audit konsistensi data perusahaan di berbagai instansi, mulai dari kepabeanan, karantina, hingga perizinan teknis, karena profil risiko akan dibaca lintas lembaga.</li><li>Hitung biaya waktu tunggu dan penimbunan per pengiriman saat ini sebagai acuan untuk mengukur manfaat ISRM.</li></ol><h3>Untuk CFO dan Kepala Kepatuhan</h3><ol><li>Perlakukan rekam jejak kepatuhan sebagai aset operasional dan tetapkan pemiliknya di tingkat manajemen.</li><li>Pertimbangkan status jalur prioritas kepabeanan bila volume ekspor-impor cukup besar.</li></ol><h3>Untuk Vendor Software Logistik dan ERP</h3><ol><li>Siapkan integrasi dengan INSW dan NLE serta modul pelacakan kepatuhan lintas instansi.</li></ol>",
+      "faqHtml": "<h3>Apa itu Indonesia Single Risk Management (ISRM)?</h3><p>ISRM adalah sistem yang mengintegrasikan profil risiko dan identitas pelaku usaha lintas kementerian dan lembaga, sehingga pelaku usaha yang patuh dapat dilayani lebih cepat dengan waktu tunggu dan biaya yang lebih rendah.</p><h3>Berapa biaya logistik Indonesia terhadap PDB?</h3><p>Menurut Menko Perekonomian Airlangga Hartarto, biaya logistik nasional pada pengukuran 2022 sebesar 14,29% dari PDB. Targetnya turun menjadi 12,5% pada 2029.</p><h3>Berapa instansi yang sudah menerapkan ISRM?</h3><p>Per September 2026, Kemenko Perekonomian menyebut tujuh kementerian dan lembaga telah menerapkan ISRM.</p>",
+      "dataFigure": "14,29%",
+      "dataLabel": "biaya logistik nasional terhadap PDB (pengukuran 2022), target 12,5% pada 2029",
+      "dataSource": "Kemenko Perekonomian via Okezone, 8 Desember 2026; target via DDTCNews",
+      "chart": {
+        "bars": [
+          {
+            "label": "Target 2029",
+            "value": 12.5,
+            "display": "12,5%"
+          },
+          {
+            "label": "2022",
+            "value": 14.29,
+            "display": "14,29%"
+          }
+        ]
+      },
+      "audience": [
+        "Kepala Supply Chain",
+        "Kepala Logistik",
+        "CFO",
+        "Vendor Software Logistik"
+      ],
+      "tags": [
+        "ISRM",
+        "Biaya logistik",
+        "Airlangga Hartarto",
+        "APJP",
+        "INSW",
+        "National Logistics Ecosystem",
+        "Perpres 41/2026"
+      ],
+      "sources": [
+        {
+          "name": "Okezone",
+          "title": "Airlangga Bidik Penurunan Biaya Logistik Lewat Digitalisasi Rantai Pasok",
+          "url": "https://economy.okezone.com/read/2026/12/08/320/3258609/airlangga-bidik-penurunan-biaya-logistik-lewat-digitalisasi-rantai-pasok",
+          "date": "2026-12-08"
+        },
+        {
+          "name": "DDTCNews",
+          "title": "Tekan Biaya Logistik, Pengusaha Dorong Integrasi Profil Risiko",
+          "url": "https://news.ddtc.co.id/berita/nasional/1824600/tekan-biaya-logistik-pengusaha-dorong-integrasi-profil-risiko",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Akurat",
+          "title": "ISRM Diperkuat, Pemerintah Ingin Arus Ekspor-Impor Lebih Cepat",
+          "url": "https://akurat.co/keuangan/889218/isrm-diperkuat-pemerintah-ingin-arus-ekspor-impor-lebih-cepat",
+          "date": "2026-09-09"
+        }
+      ],
+      "seoTitle": "ISRM dan Biaya Logistik 14,29% PDB: Dorongan Airlangga",
+      "seoDescription": "Airlangga dorong ISRM dan digitalisasi rantai pasok untuk tekan biaya logistik 14,29% PDB. Rekam jejak kepatuhan jadi kunci jalur cepat lintas instansi.",
+      "publishAt": "2026-12-10T10:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Airlangga Pushes ISRM and Supply Chain Digitalisation as Logistics Costs Stand at 14.29% of GDP, Target 12.5% by 2029",
+        "dek": "Coordinating Minister for Economic Affairs Airlangga Hartarto is pushing Indonesia Single Risk Management (ISRM) and supply chain digitalisation to cut logistics costs recorded at 14.29% of GDP. The system uses businesses' compliance track records to reduce waiting times and costs, which means the quality of a company's compliance data is starting to carry a monetary value.",
+        "summaryHtml": "<ul><li>Coordinating Minister for Economic Affairs Airlangga Hartarto pushed for national logistics efficiency through Indonesia Single Risk Management (ISRM) and supply chain digitalisation at the Economic Review 2026 & Outlook 2027 forum of the Priority Lane Companies Association (APJP) at the Dhanapala Building, Ministry of Finance, Jakarta, on Tuesday, 8 December 2026 (Okezone).</li><li>Airlangga said national logistics costs in the 2022 measurement were 14.29% of GDP, and the 2025 Incremental Capital Output Ratio (ICOR) was 6.24, while several ASEAN countries are in the 3.7–4.6 range. The government is developing the National Logistics Ecosystem (NLE), including cross-ministry ISRM, under Presidential Regulation No. 41 of 2026 on Strengthening National Logistics (Okezone).</li><li>ISRM is designed to use businesses' compliance track records to cut waiting time, storage costs and working capital costs without reducing the effectiveness of supervision, Airlangga said (Okezone).</li><li>APJP Chairman Bob Azam had earlier urged the government to implement ISRM. APJP members already get the green lane from the Directorate General of Customs and Excise, but still face inspections and permits at other ministries and agencies. He said a 2% cut in logistics costs would be equivalent to a tax holiday for all businesses; the target is logistics costs of 12.5% of GDP by 2029 (DDTCNews).</li><li>At the INSW Steering Committee coordination meeting on 8 September 2026, Coordinating Ministry Secretary Susiwijono Moegiarso said only seven ministries and agencies apply ISRM. Single Submission for customs and quarantine runs at 23 ports, and export Single Submission at 41 ports and 21 airports (Akurat).</li></ul>",
+        "analysisHtml": "<h3>Compliance becomes a monetisable asset</h3><p>The logic of ISRM is simple: businesses with a compliant track record face lighter checks at all agencies, not just customs. APJP's complaint shows today's problem: a customs green lane loses its value if goods are still held up by quarantine inspections or technical ministry permits. If risk profiles are truly integrated, companies with clean compliance data will enjoy lower waiting and storage costs. Conversely, companies with violation records or data that is inconsistent across agencies are likely to face stricter checks along the entire chain.</p><h3>Sizing the stakes</h3><p>The gap between 14.29% and the 12.5% target is about 1.8 percentage points of GDP (our calculation). Bob Azam equated a 2-point cut with a tax holiday for the whole business community, which gives a sense of the scale of benefit if the target is met. The ICOR of 6.24 cited by Airlangga, higher than the 3.7–4.6 range of several ASEAN countries, means Indonesia needs more capital for each unit of additional output; Airlangga raised it in the context of his push for logistics efficiency. Note that the 14.29% figure is a 2022 measurement, so it does not yet reflect the effect of policies since then.</p><h3>The main obstacle: seven out of many agencies</h3><p>In September, only seven ministries and agencies applied ISRM, and the government was still asking all agencies to join. This suggests the biggest challenge is not technology but agencies' willingness to share risk profile data and accept a joint risk assessment. The sources give no deadline for ISRM adoption across all ministries and agencies, so businesses should treat the benefits as gradual.</p><h3>What to watch next</h3><p>Three things are worth monitoring: which agencies join next, the criteria for a low-risk profile, and whether tax and labour compliance data will be counted. For providers of customs, ERP and supply chain visibility software, integration with INSW and NLE is likely to become a feature buyers look for.</p>",
+        "actionHtml": "<h3>For Heads of Supply Chain and Logistics</h3><ol><li>Audit the consistency of company data across agencies, from customs and quarantine to technical permits, because risk profiles will be read across institutions.</li><li>Calculate current waiting and storage costs per shipment as a baseline to measure ISRM's benefits.</li></ol><h3>For CFOs and Heads of Compliance</h3><ol><li>Treat the compliance track record as an operational asset and assign an owner at management level.</li><li>Consider customs priority lane status if export-import volumes are large enough.</li></ol><h3>For Logistics and ERP Software Vendors</h3><ol><li>Prepare integration with INSW and NLE and modules to track compliance across agencies.</li></ol>",
+        "faqHtml": "<h3>What is Indonesia Single Risk Management (ISRM)?</h3><p>ISRM is a system that integrates the risk profiles and identities of businesses across ministries and agencies, so compliant businesses can be served faster with lower waiting times and costs.</p><h3>What are Indonesia's logistics costs as a share of GDP?</h3><p>According to Coordinating Minister for Economic Affairs Airlangga Hartarto, national logistics costs in the 2022 measurement were 14.29% of GDP. The target is to reduce them to 12.5% by 2029.</p><h3>How many agencies have adopted ISRM?</h3><p>As of September 2026, the Coordinating Ministry for Economic Affairs said seven ministries and agencies had implemented ISRM.</p>",
+        "dataFigure": "14.29%",
+        "dataLabel": "national logistics costs as a share of GDP (2022 measurement), target 12.5% by 2029",
+        "dataSource": "Coordinating Ministry for Economic Affairs via Okezone, 8 December 2026; target via DDTCNews",
+        "chart": {
+          "bars": [
+            {
+              "label": "2029 target",
+              "value": 12.5,
+              "display": "12.5%"
+            },
+            {
+              "label": "2022",
+              "value": 14.29,
+              "display": "14.29%"
+            }
+          ]
+        },
+        "seoTitle": "ISRM and Logistics Costs at 14.29% of GDP: Airlangga's Push",
+        "seoDescription": "Airlangga pushes ISRM and supply chain digitalisation to cut logistics costs of 14.29% of GDP. Compliance records become the key to faster clearance.",
+        "audience": [
+          "Head of Supply Chain",
+          "Head of Logistics",
+          "CFO",
+          "Logistics Software Vendor"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/airlangga-isrm-digitalisasi-rantai-pasok-biaya-logistik-14-persen-pdb-en.png"
+      },
+      "ja": {
+        "title": "アイルランガ経済担当調整相、ISRMとサプライチェーンのデジタル化を推進　物流コストはGDP比14.29%",
+        "dek": "アイルランガ・ハルタルト経済担当調整相は、GDP比14.29%とされる物流コストを引き下げるため、インドネシア・シングル・リスク・マネジメント（ISRM）とサプライチェーンのデジタル化を推進している。この仕組みは事業者の法令順守の実績を使って待ち時間とコストを減らすもので、企業のコンプライアンスデータの質が金銭的価値を持ち始めている。",
+        "summaryHtml": "<ul><li>アイルランガ・ハルタルト経済担当調整相は2026年12月8日（火）、ジャカルタの財務省ダナパラ・ビルで開かれた優先通関企業協会（APJP）の「Economic Review 2026 & Outlook 2027」で、ISRMとサプライチェーンのデジタル化による物流効率化を訴えた（Okezone）。</li><li>同氏によると、2022年の測定で国内の物流コストはGDP比14.29%、2025年の限界資本係数（ICOR）は6.24で、ASEANの一部の国は3.7〜4.6の範囲にある。政府は、省庁横断のISRMを含む国家物流エコシステム（NLE）を、国家物流強化に関する大統領令2026年第41号に基づいて整備している（Okezone）。</li><li>ISRMは事業者の法令順守の実績を活用し、監督の実効性を損なわずに待ち時間、保管費用、運転資金コストを減らすよう設計されている、と同氏は説明した（Okezone）。</li><li>APJPのBob Azam会長はこれに先立ち、政府にISRMの導入を求めていた。APJP会員は関税総局からグリーンレーンの扱いを受けているが、他の省庁・機関では引き続き検査や許認可に直面している。同氏は物流コストを2%下げれば全事業者へのタックスホリデーに相当すると述べた。物流コストの目標は2029年にGDP比12.5%（DDTCNews）。</li><li>2026年9月8日のINSW運営委員会の調整会議で、経済担当調整省のSusiwijono Moegiarso事務局長は、ISRMを導入しているのは7省庁・機関にとどまると述べた。税関・検疫のシングル・サブミッションは23港で、輸出のシングル・サブミッションは41港と21空港で運用されている（Akurat）。</li></ul>",
+        "analysisHtml": "<h3>コンプライアンスが収益化できる資産に</h3><p>ISRMの考え方は単純だ。法令順守の実績がある事業者は、税関だけでなくすべての機関で検査が軽くなる。APJPの不満は現状の問題を示している。税関でグリーンレーンを得ても、検疫検査や所管省庁の許認可で貨物が止まれば価値は失われる。リスクプロファイルが本当に統合されれば、コンプライアンスデータが整っている企業は待ち時間と保管コストの削減を享受できる。逆に違反歴があったり、機関ごとにデータが食い違ったりする企業は、チェーン全体でより厳しい検査を受ける可能性が高い。</p><h3>規模を見積もる</h3><p>14.29%と目標の12.5%の差は、GDP比で約1.8ポイントだ（編集部試算）。Bob Azam氏は2ポイントの引き下げを全事業者へのタックスホリデーに例えており、目標達成時の効果の大きさがうかがえる。アイルランガ氏が挙げたICOR 6.24は、ASEANの一部の国の3.7〜4.6より高く、インドネシアは追加の産出1単位に多くの資本を要することを意味する。同氏はこの数字を物流効率化を訴える文脈で示した。なお14.29%は2022年の測定値であり、その後の政策の効果は反映されていない。</p><h3>最大の障害：多数の機関のうち7つ</h3><p>9月時点でISRMを導入していたのは7省庁・機関にとどまり、政府は全機関の参加をなお求めていた。最大の課題は技術ではなく、各機関がリスクプロファイルのデータを共有し、共通のリスク評価を受け入れる意思にあることがうかがえる。情報源は全省庁・機関への導入期限を示しておらず、事業者は効果が段階的に表れるものと考えるべきだ。</p><h3>今後の注目点</h3><p>注視すべきは3点ある。次に参加する機関、低リスクと判定される基準、そして税務や労務のコンプライアンスデータが評価に含まれるかどうかだ。通関、ERP、サプライチェーン可視化のソフトウエア事業者にとって、INSWやNLEとの連携は買い手が求める機能になる可能性が高い。</p>",
+        "actionHtml": "<h3>サプライチェーン・物流責任者</h3><ol><li>リスクプロファイルは機関横断で参照されるため、税関、検疫、所管省庁の許認可まで、機関ごとの自社データの整合性を点検する。</li><li>ISRMの効果を測る基準として、現在の出荷1件当たりの待ち時間と保管コストを算出する。</li></ol><h3>CFO・コンプライアンス責任者</h3><ol><li>法令順守の実績を事業上の資産と位置づけ、経営レベルで責任者を決める。</li><li>輸出入の量が十分大きければ、税関の優先通関資格の取得を検討する。</li></ol><h3>物流・ERPソフトウエアベンダー</h3><ol><li>INSWやNLEとの連携と、機関横断でコンプライアンスを管理する機能を用意する。</li></ol>",
+        "faqHtml": "<h3>インドネシア・シングル・リスク・マネジメント（ISRM）とは何か</h3><p>省庁・機関横断で事業者のリスクプロファイルと識別情報を統合する仕組み。法令を順守する事業者は、より短い待ち時間と低いコストで迅速に手続きを受けられる。</p><h3>インドネシアの物流コストはGDP比でどの程度か</h3><p>アイルランガ経済担当調整相によると、2022年の測定でGDP比14.29%。2029年に12.5%へ引き下げる目標がある。</p><h3>ISRMを導入した機関はいくつあるか</h3><p>経済担当調整省によると、2026年9月時点で7省庁・機関が導入している。</p>",
+        "dataFigure": "14.29%",
+        "dataLabel": "国内物流コストのGDP比（2022年測定）、2029年目標は12.5%",
+        "dataSource": "経済担当調整省（Okezone経由）、2026年12月8日。目標はDDTCNews",
+        "chart": {
+          "bars": [
+            {
+              "label": "2029年目標",
+              "value": 12.5,
+              "display": "12.5%"
+            },
+            {
+              "label": "2022年",
+              "value": 14.29,
+              "display": "14.29%"
+            }
+          ]
+        },
+        "seoTitle": "ISRMで物流コスト削減、GDP比14.29%",
+        "seoDescription": "インドネシアのアイルランガ調整相がISRMとサプライチェーンのデジタル化を推進。物流コストGDP比14.29%を2029年に12.5%へ。",
+        "audience": [
+          "サプライチェーン責任者",
+          "物流責任者",
+          "CFO",
+          "物流ソフトウエアベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/airlangga-isrm-digitalisasi-rantai-pasok-biaya-logistik-14-persen-pdb-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/airlangga-isrm-digitalisasi-rantai-pasok-biaya-logistik-14-persen-pdb.png"
+    },
+    {
+      "slug": "riset-grabads-nielseniq-81-persen-konsumen-tambah-belanja-ramadan-2027",
+      "title": "Riset GrabAds–NielsenIQ: 81% Konsumen Rencanakan Tambah Belanja Ramadan 2027, 73% Mudah Berpindah Pilihan",
+      "category": "Marketing Technology",
+      "articleType": "analisis",
+      "dek": "Survei GrabAds dan NielsenIQ terhadap 1.510 responden di enam kota menunjukkan 81% konsumen berencana menambah belanja pada Ramadan 2027 dan 89% sudah mulai berbelanja sejak periode pra-Ramadan. Bagi pemasar, temuan bahwa 73% konsumen mudah berpindah pilihan berarti anggaran kampanye perlu dimulai lebih awal dan disebar ke lebih banyak momen.",
+      "summaryHtml": "<ul><li>GrabAds dan NielsenIQ merilis riset perilaku konsumen Ramadan 2027 pada 8 Desember 2026 di Jakarta. Survei daring melibatkan 1.510 responden berusia 18–55 tahun di Jabodetabek, Bandung, Medan, Makassar, Yogyakarta, dan Surabaya. Jakarta Globe dan SWA menyebut periode survei 25 September–6 Oktober 2026, sedangkan Infobank menyebut mulai 24 September (Jakarta Globe, SWA, Infobank).</li><li>Sebanyak 81% responden berencana menambah belanja dibanding Ramadan 2026 dan 89% sudah mulai berbelanja sejak periode pra-Ramadan. Sebanyak 73% kerap mengganti pilihan produk menjelang pembelian, dengan promosi dan paket bundling sebagai faktor utama; SWA menempatkan angka ini pada kategori makanan dan minuman, termasuk pilihan tempat berbuka (Jakarta Globe, SWA).</li><li>Sebanyak 71% berencana lebih sering membeli kebutuhan harian secara daring, 68% menambah penggunaan layanan pesan-antar makanan, 66% menambah pengiriman barang, 57% menambah penggunaan transportasi daring, dan 49% lebih sering makan di restoran (SWA, Infobank).</li><li>Grab memetakan sembilan momen Ramadan bagi merek, dari persiapan pra-Ramadan, sahur, ngabuburit, hingga mudik dan Idulfitri. Data internal Grab menunjukkan nilai transaksi GrabFood saat sahur pada Ramadan 2026 naik hingga 2,4 kali dibanding hari biasa (Jakarta Globe).</li><li>Commercial Director Grab Indonesia Roy Nugroho menyatakan, “Ramadan tidak lagi dimenangkan dalam satu pekan menjelang Lebaran.” Direktur NielsenIQ Indonesia Rusdy Sumantri mengatakan survei tidak menanyakan soal kenaikan harga maupun PHK (SWA, Infobank).</li></ul>",
+      "analysisHtml": "<h3>Rencana belanja, bukan bukti daya beli</h3><p>Angka 81% adalah niat, bukan realisasi. NielsenIQ sendiri mengakui survei tidak mengukur dampak kenaikan harga atau PHK, dua faktor yang paling menentukan apakah niat tersebut terwujud. Survei juga dilakukan sebelum akhir tahun, sekitar empat bulan sebelum Ramadan yang diperkirakan dimulai awal Februari 2027. Bagi pemasar, data ini paling berguna untuk memahami pola waktu dan kanal, bukan untuk memproyeksikan besaran penjualan.</p><h3>Pertarungan bergeser ke depan dan ke banyak titik</h3><p>Temuan bahwa 89% konsumen mulai berbelanja sejak pra-Ramadan dan sembilan momen konsumsi yang dipetakan Grab menunjukkan musim Ramadan kini berlangsung lebih panjang dan terfragmentasi. Strategi lama yang memusatkan belanja iklan pada pekan menjelang Lebaran berisiko kehilangan konsumen yang sudah memutuskan lebih awal. Di sisi lain, 73% konsumen yang mudah berpindah pilihan berarti loyalitas merek selama Ramadan rapuh dan promosi di titik pembelian sangat menentukan. Kombinasi keduanya kemungkinan mendorong pemasar memecah anggaran menjadi beberapa gelombang kampanye yang lebih kecil dan lebih tepat waktu.</p><h3>Retail media diuntungkan</h3><p>Proporsi konsumen yang berencana menambah belanja daring, pesan-antar makanan, dan pengiriman barang menguatkan posisi platform yang memiliki data transaksi langsung, termasuk aplikasi super dan marketplace. Iklan yang tampil di aplikasi saat konsumen hendak membeli dapat menangkap konsumen yang belum menentukan merek. Namun perlu dicermati bahwa riset ini dirilis oleh unit periklanan Grab, yang menjual inventaris iklan di momen-momen tersebut, sehingga pemasar sebaiknya membandingkannya dengan data penjualan dan riset independen.</p><h3>Yang tidak dijawab riset</h3><p>Rilis tidak merinci perbedaan perilaku antarkota, kelompok pendapatan, atau kategori produk di luar makanan dan minuman. Angka kenaikan juga tidak disertai besaran rupiah, sehingga belum jelas apakah konsumen berencana menambah belanja secara signifikan atau hanya sedikit di atas tahun lalu.</p>",
+      "actionHtml": "<h3>Untuk CMO dan Brand Manager</h3><ol><li>Mulai kampanye Ramadan 2027 sejak periode pra-Ramadan dan pecah anggaran ke beberapa momen, bukan hanya pekan menjelang Lebaran.</li><li>Siapkan promosi dan paket bundling di titik pembelian, karena sebagian besar konsumen dapat berganti pilihan menjelang membayar.</li><li>Uji klaim riset dengan data penjualan sendiri dari Ramadan 2026 per pekan dan per kanal.</li></ol><h3>Untuk Kepala E-Commerce dan Growth</h3><ol><li>Siapkan stok, kapasitas pengiriman, dan materi iklan untuk lonjakan permintaan daring sejak awal Februari 2027.</li><li>Evaluasi retail media di aplikasi pesan-antar dan marketplace untuk menjangkau konsumen yang belum menentukan merek.</li></ol>",
+      "faqHtml": "<h3>Berapa persen konsumen yang berencana menambah belanja saat Ramadan 2027?</h3><p>Menurut riset GrabAds dan NielsenIQ terhadap 1.510 responden, 81% berencana menambah belanja dibanding Ramadan 2026.</p><h3>Kapan konsumen mulai berbelanja untuk Ramadan?</h3><p>Sebanyak 89% responden mengaku sudah mulai berbelanja sejak periode pra-Ramadan.</p><h3>Apakah riset ini mencerminkan daya beli?</h3><p>Tidak sepenuhnya. Angka tersebut adalah rencana belanja, dan NielsenIQ menyatakan survei tidak menanyakan soal kenaikan harga maupun PHK.</p>",
+      "dataFigure": "81%",
+      "dataLabel": "responden berencana menambah belanja pada Ramadan 2027 dibanding Ramadan 2026",
+      "dataSource": "GrabAds dan NielsenIQ via Jakarta Globe, SWA, dan Infobank, 8 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Antar makan",
+            "value": 68,
+            "display": "68%"
+          },
+          {
+            "label": "Belanja daring",
+            "value": 71,
+            "display": "71%"
+          },
+          {
+            "label": "Pra-Ramadan",
+            "value": 89,
+            "display": "89%"
+          },
+          {
+            "label": "Tambah belanja",
+            "value": 81,
+            "display": "81%"
+          }
+        ]
+      },
+      "audience": [
+        "CMO",
+        "Brand Manager",
+        "Kepala E-Commerce",
+        "Growth Lead"
+      ],
+      "tags": [
+        "GrabAds",
+        "NielsenIQ",
+        "Ramadan 2027",
+        "Perilaku konsumen",
+        "Retail media",
+        "Grab"
+      ],
+      "sources": [
+        {
+          "name": "Jakarta Globe",
+          "title": "GrabAds-NielsenIQ Study: 81% of Indonesians Plan to Spend More During Ramadan 2027",
+          "url": "https://jakartaglobe.id/business/grabadsnielseniq-study-81-of-indonesians-plan-to-spend-more-during-ramadan-2027",
+          "date": "2026-12-08"
+        },
+        {
+          "name": "SWA",
+          "title": "Riset GrabAds–NielsenIQ: 81% Responden Berencana Tambah Belanja Ramadan 2027",
+          "url": "https://swa.co.id/read/480504/riset-grabadsnielseniq-81-responden-berencana-tambah-belanja-ramadan-2027",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Infobank",
+          "title": "Riset Grab-NielsenIQ: 81 Persen Konsumen Bakal Belanja Lebih Banyak saat Ramadan 2027",
+          "url": "https://infobanknews.com/riset-grab-nielseniq-81-persen-konsumen-bakal-belanja-lebih-banyak-saat-ramadan-2027",
+          "date": "2026-12-08"
+        }
+      ],
+      "seoTitle": "Riset GrabAds: 81% Konsumen Tambah Belanja Ramadan 2027",
+      "seoDescription": "Riset GrabAds–NielsenIQ: 81% konsumen rencanakan tambah belanja Ramadan 2027, 89% mulai sejak pra-Ramadan, 73% mudah berpindah pilihan produk.",
+      "publishAt": "2026-12-10T09:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "GrabAds–NielsenIQ Study: 81% of Consumers Plan to Spend More in Ramadan 2027, 73% Switch Choices Easily",
+        "dek": "A GrabAds and NielsenIQ survey of 1,510 respondents in six cities shows 81% of consumers plan to spend more during Ramadan 2027 and 89% start shopping in the pre-Ramadan period. For marketers, the finding that 73% of consumers switch choices easily means campaign budgets need to start earlier and be spread across more moments.",
+        "summaryHtml": "<ul><li>GrabAds and NielsenIQ released a Ramadan 2027 consumer behaviour study on 8 December 2026 in Jakarta. The online survey covered 1,510 respondents aged 18–55 in Greater Jakarta, Bandung, Medan, Makassar, Yogyakarta and Surabaya. Jakarta Globe and SWA give the survey period as 25 September–6 October 2026, while Infobank says it began on 24 September (Jakarta Globe, SWA, Infobank).</li><li>81% of respondents plan to spend more than in Ramadan 2026, and 89% have already started shopping in the pre-Ramadan period. 73% often change product choices shortly before purchase, with promotions and bundled offers as the main factors; SWA places this figure in the food and beverage category, including where to break the fast (Jakarta Globe, SWA).</li><li>71% plan to buy daily necessities online more often, 68% to use food delivery more, 66% to send goods more often, 57% to use ride-hailing more and 49% to eat at restaurants more often (SWA, Infobank).</li><li>Grab mapped nine Ramadan moments for brands, from pre-Ramadan preparation, suhoor and ngabuburit to mudik and Eid al-Fitr. Grab's internal data shows GrabFood transaction value at suhoor during Ramadan 2026 rose up to 2.4 times compared with regular days (Jakarta Globe).</li><li>Grab Indonesia Commercial Director Roy Nugroho said Ramadan is no longer won in the single week before Lebaran. NielsenIQ Indonesia Director Rusdy Sumantri said the survey did not ask about price increases or layoffs (SWA, Infobank).</li></ul>",
+        "analysisHtml": "<h3>Spending plans, not proof of purchasing power</h3><p>The 81% figure is intent, not realisation. NielsenIQ itself acknowledges the survey did not measure the impact of price rises or layoffs, the two factors that most determine whether that intent materialises. The survey was also run before year-end, about four months before Ramadan, which is expected to begin in early February 2027. For marketers, the data is most useful for understanding timing and channel patterns, not for projecting sales volumes.</p><h3>The battle moves earlier and to more touchpoints</h3><p>The finding that 89% of consumers start shopping pre-Ramadan, together with the nine consumption moments Grab mapped, shows the Ramadan season is now longer and more fragmented. The old strategy of concentrating ad spend in the week before Lebaran risks missing consumers who decided earlier. At the same time, 73% of consumers switching choices easily means brand loyalty during Ramadan is fragile and point-of-purchase promotion is decisive. Together, these are likely to push marketers to split budgets into several smaller, better-timed campaign waves.</p><h3>Retail media benefits</h3><p>The share of consumers planning to increase online shopping, food delivery and goods delivery strengthens the position of platforms with direct transaction data, including super apps and marketplaces. In-app ads shown as consumers are about to buy can capture those who have not yet chosen a brand. It is worth noting, however, that the study was released by Grab's advertising unit, which sells ad inventory in these very moments, so marketers should compare it with their own sales data and independent research.</p><h3>What the study does not answer</h3><p>The release does not detail differences between cities, income groups or product categories beyond food and beverage. The increase figures also come without rupiah amounts, so it is unclear whether consumers plan to spend significantly more or only slightly above last year.</p>",
+        "actionHtml": "<h3>For CMOs and Brand Managers</h3><ol><li>Start Ramadan 2027 campaigns in the pre-Ramadan period and split budgets across several moments, not just the week before Lebaran.</li><li>Prepare promotions and bundles at the point of purchase, since most consumers may switch choices just before paying.</li><li>Test the study's claims against your own Ramadan 2026 sales data by week and channel.</li></ol><h3>For Heads of E-Commerce and Growth</h3><ol><li>Prepare stock, delivery capacity and ad creative for a rise in online demand from early February 2027.</li><li>Evaluate retail media on delivery apps and marketplaces to reach consumers who have not chosen a brand.</li></ol>",
+        "faqHtml": "<h3>What share of consumers plan to spend more during Ramadan 2027?</h3><p>According to a GrabAds and NielsenIQ study of 1,510 respondents, 81% plan to spend more than in Ramadan 2026.</p><h3>When do consumers start shopping for Ramadan?</h3><p>89% of respondents say they have already started shopping in the pre-Ramadan period.</p><h3>Does the study reflect purchasing power?</h3><p>Not fully. The figures are spending plans, and NielsenIQ said the survey did not ask about price increases or layoffs.</p>",
+        "dataFigure": "81%",
+        "dataLabel": "of respondents plan to spend more in Ramadan 2027 than in Ramadan 2026",
+        "dataSource": "GrabAds and NielsenIQ via Jakarta Globe, SWA and Infobank, 8 December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "Food deliv.",
+              "value": 68,
+              "display": "68%"
+            },
+            {
+              "label": "Shop online",
+              "value": 71,
+              "display": "71%"
+            },
+            {
+              "label": "Pre-Ramadan",
+              "value": 89,
+              "display": "89%"
+            },
+            {
+              "label": "Spend more",
+              "value": 81,
+              "display": "81%"
+            }
+          ]
+        },
+        "seoTitle": "GrabAds Study: 81% to Spend More in Ramadan 2027",
+        "seoDescription": "GrabAds–NielsenIQ study: 81% of Indonesian consumers plan to spend more in Ramadan 2027, 89% start pre-Ramadan and 73% switch product choices easily.",
+        "audience": [
+          "CMO",
+          "Brand Manager",
+          "Head of E-Commerce",
+          "Growth Lead"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/riset-grabads-nielseniq-81-persen-konsumen-tambah-belanja-ramadan-2027-en.png"
+      },
+      "ja": {
+        "title": "GrabAds・NielsenIQ調査：消費者の81%がラマダン2027で支出増を計画、73%は選択を変えやすい",
+        "dek": "GrabAdsとNielsenIQが6都市の1510人を対象に行った調査で、消費者の81%が2027年のラマダンに支出を増やす計画で、89%がラマダン前から買い物を始めていることが分かった。73%が選択を変えやすいという結果は、マーケターにとってキャンペーン予算をより早く始め、より多くの場面に配分する必要があることを意味する。",
+        "summaryHtml": "<ul><li>GrabAdsとNielsenIQは2026年12月8日、ジャカルタでラマダン2027の消費者行動調査を発表した。オンライン調査で、ジャボデタベック（首都圏）、バンドン、メダン、マカッサル、ジョグジャカルタ、スラバヤの18〜55歳の1510人が回答した。Jakarta GlobeとSWAは調査期間を2026年9月25日〜10月6日としているが、Infobankは9月24日開始としている（Jakarta Globe、SWA、Infobank）。</li><li>回答者の81%がラマダン2026より支出を増やす計画で、89%はラマダン前の期間から買い物を始めている。73%は購入直前に製品の選択をよく変え、主な要因は販促とセット販売だ。SWAはこの数字を、断食明けの食事場所の選択を含む飲食カテゴリーの結果として伝えている（Jakarta Globe、SWA）。</li><li>71%が日用品のオンライン購入を増やし、68%がフードデリバリー、66%が荷物配送、57%が配車サービスの利用を増やし、49%が外食を増やす計画だ（SWA、Infobank）。</li><li>Grabはブランド向けにラマダン期間の9つの消費場面を示した。ラマダン前の準備、サフール（夜明け前の食事）、ンガブブリット（日没前の時間）から帰省、レバラン（断食明け大祭）までを含む。Grabの社内データでは、ラマダン2026のサフール時のGrabFood取引額は通常日の最大2.4倍に増えた（Jakarta Globe）。</li><li>Grab IndonesiaのRoy Nugroho商務担当ディレクターは、ラマダンはもはやレバラン前の1週間だけで勝負が決まるものではないと述べた。NielsenIQ IndonesiaのRusdy Sumantriディレクターは、調査では物価上昇や解雇については尋ねていないと説明した（SWA、Infobank）。</li></ul>",
+        "analysisHtml": "<h3>購買力の証拠ではなく支出計画</h3><p>81%という数字は意向であり、実績ではない。NielsenIQ自身、意向が実現するかを最も左右する物価上昇と解雇の影響は調査していないと認めている。調査は2027年2月初めに始まると見込まれるラマダンの約4カ月前に実施された。マーケターにとってこのデータは販売規模の予測よりも、時期とチャネルのパターンを理解するのに役立つ。</p><h3>勝負は前倒しになり、接点は増える</h3><p>89%がラマダン前から買い物を始めるという結果と、Grabが示した9つの消費場面は、ラマダン商戦が長期化し分散していることを示す。レバラン前の週に広告費を集中させる従来の戦略では、早めに決める消費者を取りこぼすおそれがある。一方、73%が選択を変えやすいことは、ラマダン中のブランドロイヤルティがもろく、購入時点での販促が決め手になることを意味する。両者が重なり、マーケターは予算を小規模で時宜を得た複数のキャンペーンに分割する可能性が高い。</p><h3>リテールメディアに追い風</h3><p>オンライン購入、フードデリバリー、配送の利用を増やす消費者の比率は、スーパーアプリやマーケットプレイスなど直接の取引データを持つプラットフォームの立場を強める。購入直前にアプリ内に表示される広告は、ブランドを決めていない消費者を取り込める。ただし、この調査はそうした場面の広告枠を販売するGrabの広告部門が発表したものであり、マーケターは自社の販売データや独立系の調査と照らし合わせるべきだ。</p><h3>調査が答えていないこと</h3><p>発表は都市別、所得層別、飲食以外の製品カテゴリー別の違いを示していない。増加の数字には金額も伴わず、消費者が大幅に支出を増やすのか、前年をわずかに上回る程度なのかは分からない。</p>",
+        "actionHtml": "<h3>CMO・ブランドマネージャー</h3><ol><li>ラマダン2027のキャンペーンはラマダン前から始め、レバラン前の週だけでなく複数の場面に予算を配分する。</li><li>多くの消費者が支払い直前に選択を変え得るため、購入時点の販促とセット商品を用意する。</li><li>調査結果を、自社のラマダン2026の週別・チャネル別販売データで検証する。</li></ol><h3>Eコマース・グロース責任者</h3><ol><li>2027年2月初めからのオンライン需要増に備え、在庫、配送能力、広告素材を準備する。</li><li>ブランドを決めていない消費者に届くよう、デリバリーアプリやマーケットプレイスのリテールメディアを評価する。</li></ol>",
+        "faqHtml": "<h3>ラマダン2027で支出を増やす予定の消費者はどのくらいか</h3><p>GrabAdsとNielsenIQの1510人調査では、81%がラマダン2026より支出を増やす計画だ。</p><h3>消費者はいつラマダンの買い物を始めるのか</h3><p>回答者の89%が、ラマダン前の期間から買い物を始めていると答えた。</p><h3>この調査は購買力を反映しているか</h3><p>完全には反映していない。数字は支出計画であり、NielsenIQは物価上昇や解雇については尋ねていないとしている。</p>",
+        "dataFigure": "81%",
+        "dataLabel": "ラマダン2027にラマダン2026より支出を増やす計画の回答者",
+        "dataSource": "GrabAds・NielsenIQ（Jakarta Globe、SWA、Infobank経由）、2026年12月8日",
+        "chart": {
+          "bars": [
+            {
+              "label": "宅配食",
+              "value": 68,
+              "display": "68%"
+            },
+            {
+              "label": "ネット購入",
+              "value": 71,
+              "display": "71%"
+            },
+            {
+              "label": "ラマダン前",
+              "value": 89,
+              "display": "89%"
+            },
+            {
+              "label": "支出増",
+              "value": 81,
+              "display": "81%"
+            }
+          ]
+        },
+        "seoTitle": "ラマダン2027、消費者81%が支出増を計画",
+        "seoDescription": "GrabAds・NielsenIQ調査で、インドネシア消費者の81%がラマダン2027の支出増を計画。89%はラマダン前から購入、73%は選択を変えやすい。",
+        "audience": [
+          "CMO",
+          "ブランドマネージャー",
+          "Eコマース責任者",
+          "グロース責任者"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/riset-grabads-nielseniq-81-persen-konsumen-tambah-belanja-ramadan-2027-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/riset-grabads-nielseniq-81-persen-konsumen-tambah-belanja-ramadan-2027.png"
+    },
+    {
+      "slug": "bssn-5-5-miliar-anomali-trafik-internet-2025-perusahaan-diminta-bentuk-csirt",
+      "title": "BSSN Pantau 5,5 Miliar Anomali Trafik Internet Sepanjang 2025, Perusahaan Diminta Bentuk CSIRT Sendiri",
+      "category": "Cybersecurity & Data Protection",
+      "articleType": "analisis",
+      "dek": "BSSN mencatat sekitar 5,5 miliar anomali trafik internet di Indonesia sepanjang 2025 dan meminta perusahaan membentuk tim tanggap insiden siber (CSIRT) sebagai jembatan koordinasi. Pesan ini terutama ditujukan kepada sektor keuangan dan TIK, yang tergolong infrastruktur informasi vital.",
+      "summaryHtml": "<ul><li>Badan Siber dan Sandi Negara (BSSN) memantau sekitar 5,5 miliar anomali lalu lintas internet di Indonesia sepanjang 2025. Angka ini disampaikan Deputi Bidang Keamanan Siber dan Sandi Perekonomian BSSN Slamet Aji Pamungkas dalam Gerakan Nasional Ketahanan Siber (GNKS) 2026 Edisi Semarang pada Selasa, 8 Desember 2026 (Industry.co.id, Warta Ekonomi).</li><li>Slamet merekomendasikan perusahaan membentuk CSIRT sebagai jembatan koordinasi dengan BSSN, memperlakukan keamanan sebagai investasi, dan membangunnya sejak tahap desain sistem. Ia menegaskan sektor keuangan serta TIK termasuk Infrastruktur Informasi Vital (IIV). Menurutnya, “Anomali traffic itu belum tentu insiden siber, tapi sangat berpotensi menjadi insiden siber.” (Industry.co.id)</li><li>Kegiatan diselenggarakan PT ITSEC Asia Tbk (CYBR) bersama ADIGSI, Asosiasi FinTech Indonesia (AFTECH), dan Asosiasi Penyelenggara Jasa Internet Indonesia (APJII). Presiden Direktur ITSEC Asia Patrick Dannacher menyebut ancaman siber kini menjadi risiko bisnis yang harus ditangani pimpinan perusahaan, bukan hanya urusan TI (Industry.co.id, Warta Ekonomi).</li><li>Ketua Departemen Keamanan Siber AFTECH Genesha Nara Saputra menyoroti risiko pencurian dana, kebocoran data keuangan, dan penyalahgunaan data pribadi, serta mendorong pengujian keamanan berkala, peninjauan risiko pihak ketiga, dan pertukaran informasi ancaman antarperusahaan (Industry.co.id, Warta Ekonomi).</li><li>Tim Tanggap Insiden Siber APJII memberi pembekalan kepada penyedia jasa internet tentang respons insiden dan kesiapan infrastruktur. GNKS 2026 sebelumnya digelar di Banten pada 30 April dan Makassar pada 25 Juni 2026 (Industry.co.id).</li></ul>",
+      "analysisHtml": "<h3>Anomali bukan insiden, tetapi bukan pula angka kosong</h3><p>Angka 5,5 miliar mudah dibaca sebagai 5,5 miliar serangan, padahal BSSN sendiri membedakannya: anomali adalah lalu lintas yang menyimpang dari pola normal dan baru berpotensi menjadi insiden. Bagi direksi, angka ini lebih tepat dipahami sebagai ukuran tekanan latar yang terus-menerus, bukan jumlah pembobolan. Yang menentukan dampak bisnis adalah berapa banyak anomali yang lolos menjadi insiden di sistem masing-masing perusahaan, dan data itu hanya bisa diketahui jika perusahaan memiliki kemampuan deteksi dan pelaporan sendiri. Sumber tidak merinci sebaran anomali per sektor maupun jenisnya untuk 2025.</p><h3>CSIRT sebagai pintu koordinasi</h3><p>Rekomendasi membentuk CSIRT pada dasarnya meminta perusahaan memiliki satu titik kontak yang jelas ketika terjadi insiden, baik untuk koordinasi teknis dengan BSSN maupun untuk keputusan internal. Dalam penanganan insiden, kecepatan pelaporan resmi dan komunikasi kepada pelanggan sama pentingnya dengan pemulihan teknis. Perusahaan menengah yang belum mampu membangun tim penuh kemungkinan akan menempuh model gabungan, yakni koordinator internal yang didukung penyedia layanan keamanan terkelola.</p><h3>Sektor keuangan dan ISP di garis depan</h3><p>Penegasan bahwa keuangan dan TIK termasuk infrastruktur informasi vital berarti kedua sektor ini diharapkan memiliki standar lebih tinggi. Kehadiran AFTECH dan APJII dalam acara yang sama mencerminkan ketergantungan bersama: fintech bergantung pada jaringan ISP, sementara ISP menjadi jalur pertama yang dilewati anomali. Penekanan AFTECH pada risiko pihak ketiga relevan karena banyak fintech memakai vendor untuk verifikasi identitas, pembayaran, dan infrastruktur cloud.</p><h3>Perlu dicermati: siapa yang berbicara</h3><p>Acara ini digagas perusahaan penyedia jasa keamanan siber yang tercatat di bursa dan sekaligus memperkenalkan platform penilaian kerentanan miliknya, IntelliBron Orion. Hal ini tidak mengurangi bobot pernyataan BSSN, tetapi pembaca sebaiknya memisahkan rekomendasi regulator dari promosi produk. Langkah berikutnya yang perlu dipantau adalah apakah BSSN menerbitkan rincian anomali 2025 per sektor dan pedoman pembentukan CSIRT yang lebih operasional bagi korporasi.</p>",
+      "actionHtml": "<h3>Untuk CISO</h3><ol><li>Tetapkan CSIRT atau setidaknya satu koordinator insiden dengan prosedur kontak ke BSSN yang terdokumentasi dan diuji.</li><li>Bedakan metrik anomali dan insiden dalam laporan ke direksi agar keputusan anggaran berbasis risiko nyata.</li><li>Lakukan pengujian keamanan berkala dan tinjau ulang kontrol keamanan vendor pihak ketiga.</li></ol><h3>Untuk Direksi dan CFO</h3><ol><li>Masukkan risiko siber ke dalam register risiko perusahaan dan tetapkan pemilik risiko di tingkat direksi.</li><li>Perlakukan anggaran keamanan sebagai investasi yang dirancang sejak awal proyek digital, bukan tambahan setelah sistem berjalan.</li></ol><h3>Untuk Fintech dan ISP</h3><ol><li>Ikut serta dalam forum pertukaran informasi ancaman di asosiasi masing-masing dan siapkan prosedur respons bersama untuk insiden lintas jaringan.</li></ol>",
+      "faqHtml": "<h3>Berapa anomali trafik internet yang dicatat BSSN pada 2025?</h3><p>BSSN memantau sekitar 5,5 miliar anomali lalu lintas internet di Indonesia sepanjang 2025, menurut Deputi Bidang Keamanan Siber dan Sandi Perekonomian BSSN Slamet Aji Pamungkas.</p><h3>Apakah anomali trafik sama dengan serangan siber?</h3><p>Tidak. BSSN menyatakan anomali belum tentu insiden siber, tetapi berpotensi menjadi insiden.</p><h3>Apa itu CSIRT dan mengapa perusahaan diminta membentuknya?</h3><p>CSIRT adalah tim tanggap insiden siber. BSSN merekomendasikan perusahaan membentuknya sebagai jembatan koordinasi dengan BSSN saat terjadi insiden.</p>",
+      "dataFigure": "5,5 miliar",
+      "dataLabel": "anomali lalu lintas internet di Indonesia yang dipantau BSSN sepanjang 2025",
+      "dataSource": "BSSN dalam GNKS 2026 Semarang via Industry.co.id dan Warta Ekonomi, 9 Desember 2026",
+      "audience": [
+        "CISO",
+        "Direksi",
+        "CFO",
+        "Fintech dan ISP"
+      ],
+      "tags": [
+        "BSSN",
+        "CSIRT",
+        "Anomali trafik",
+        "ITSEC Asia",
+        "AFTECH",
+        "APJII",
+        "Infrastruktur Informasi Vital"
+      ],
+      "sources": [
+        {
+          "name": "Industry.co.id",
+          "title": "ITSEC Asia Soroti 5,5 Miliar Anomali Internet, Industri Fintech dan ISP Diminta Waspada",
+          "url": "https://www.industry.co.id/read/160517/itsec-asia-soroti-55-miliar-anomali-internet-industri-fintech-dan-isp-diminta-waspada",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Warta Ekonomi",
+          "title": "Ancaman Siber Mengintai, ITSEC Gandeng AFTECH dan APJII, Perkuat Keamanan Ekosistem Digital",
+          "url": "https://wartaekonomi.co.id/read653615/ancaman-siber-mengintai-itsec-gandeng-aftech-dan-apjii-perkuat-keamanan-ekosistem-digital",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "BSSN: 5,5 Miliar Anomali Trafik 2025, Bentuk CSIRT",
+      "seoDescription": "BSSN pantau 5,5 miliar anomali trafik internet Indonesia sepanjang 2025 dan minta perusahaan bentuk CSIRT. Keuangan dan TIK jadi infrastruktur vital.",
+      "publishAt": "2026-12-10T07:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "BSSN Tracked 5.5 Billion Internet Traffic Anomalies in 2025, Urges Companies to Set Up Their Own CSIRTs",
+        "dek": "Indonesia's National Cyber and Crypto Agency (BSSN) recorded about 5.5 billion internet traffic anomalies in Indonesia during 2025 and is asking companies to set up cyber incident response teams (CSIRTs) as a coordination bridge. The message is aimed mainly at the financial and ICT sectors, which are classed as vital information infrastructure.",
+        "summaryHtml": "<ul><li>BSSN monitored about 5.5 billion internet traffic anomalies in Indonesia during 2025. The figure was given by Slamet Aji Pamungkas, BSSN Deputy for Economic Cyber Security and Cryptography, at the National Cyber Resilience Movement (GNKS) 2026 Semarang edition on Tuesday, 8 December 2026 (Industry.co.id, Warta Ekonomi).</li><li>Slamet recommended that companies form a CSIRT as a coordination bridge with BSSN, treat security as an investment and build it in from the system design stage. He stressed that finance and ICT are Vital Information Infrastructure (IIV). He said traffic anomalies are not necessarily cyber incidents but have strong potential to become them (Industry.co.id).</li><li>The event was organised by PT ITSEC Asia Tbk (CYBR) with ADIGSI, the Indonesian FinTech Association (AFTECH) and the Indonesian Internet Service Providers Association (APJII). ITSEC Asia President Director Patrick Dannacher said cyber threats are now a business risk for company leadership, not only an IT matter (Industry.co.id, Warta Ekonomi).</li><li>Genesha Nara Saputra, head of AFTECH's cyber security department, highlighted the risks of fund theft, financial data leaks and personal data misuse, and urged regular security testing, third-party risk reviews and threat information sharing between companies (Industry.co.id, Warta Ekonomi).</li><li>APJII's cyber incident response team briefed internet service providers on incident response and infrastructure readiness. GNKS 2026 was previously held in Banten on 30 April and Makassar on 25 June 2026 (Industry.co.id).</li></ul>",
+        "analysisHtml": "<h3>Anomalies are not incidents, but not empty numbers either</h3><p>The 5.5 billion figure is easily read as 5.5 billion attacks, but BSSN itself draws a distinction: anomalies are traffic that deviates from normal patterns and only has the potential to become an incident. For boards, the figure is better understood as a measure of constant background pressure, not a count of breaches. What determines business impact is how many anomalies turn into incidents in each company's own systems, and that can only be known if companies have their own detection and reporting capability. The sources do not break down 2025 anomalies by sector or type.</p><h3>CSIRT as a coordination gateway</h3><p>The recommendation to form a CSIRT essentially asks companies to have one clear point of contact when an incident occurs, both for technical coordination with BSSN and for internal decisions. In handling an incident, the speed of official reporting and customer communication matters as much as technical recovery. Mid-sized companies that cannot yet build a full team are likely to adopt a hybrid model: an internal coordinator supported by a managed security service provider.</p><h3>Finance and ISPs on the front line</h3><p>Confirming that finance and ICT are vital information infrastructure means both sectors are expected to meet higher standards. The presence of AFTECH and APJII at the same event reflects mutual dependence: fintechs rely on ISP networks, while ISPs are the first path anomalies travel through. AFTECH's emphasis on third-party risk is relevant because many fintechs use vendors for identity verification, payments and cloud infrastructure.</p><h3>Worth noting: who is speaking</h3><p>The event was initiated by a listed cyber security services company, which also showcased its own vulnerability assessment platform, IntelliBron Orion. This does not lessen the weight of BSSN's statements, but readers should separate the regulator's recommendations from product promotion. The next step to watch is whether BSSN publishes a sector breakdown of 2025 anomalies and more operational guidance on setting up corporate CSIRTs.</p>",
+        "actionHtml": "<h3>For CISOs</h3><ol><li>Establish a CSIRT, or at least an incident coordinator, with a documented and tested contact procedure for BSSN.</li><li>Separate anomaly and incident metrics in board reports so budget decisions are based on real risk.</li><li>Run regular security testing and review the security controls of third-party vendors.</li></ol><h3>For Boards and CFOs</h3><ol><li>Put cyber risk in the corporate risk register and assign a risk owner at board level.</li><li>Treat security budgets as an investment designed in from the start of digital projects, not an add-on after systems go live.</li></ol><h3>For Fintechs and ISPs</h3><ol><li>Join threat information sharing forums in your associations and prepare joint response procedures for cross-network incidents.</li></ol>",
+        "faqHtml": "<h3>How many internet traffic anomalies did BSSN record in 2025?</h3><p>BSSN monitored about 5.5 billion internet traffic anomalies in Indonesia during 2025, according to BSSN Deputy for Economic Cyber Security and Cryptography Slamet Aji Pamungkas.</p><h3>Is a traffic anomaly the same as a cyber attack?</h3><p>No. BSSN says anomalies are not necessarily cyber incidents, but they can become incidents.</p><h3>What is a CSIRT and why are companies asked to set one up?</h3><p>A CSIRT is a cyber incident response team. BSSN recommends companies form one as a coordination bridge with BSSN when incidents occur.</p>",
+        "dataFigure": "5.5 billion",
+        "dataLabel": "internet traffic anomalies in Indonesia monitored by BSSN during 2025",
+        "dataSource": "BSSN at GNKS 2026 Semarang via Industry.co.id and Warta Ekonomi, 9 December 2026",
+        "seoTitle": "BSSN: 5.5 Billion Traffic Anomalies in 2025, Set Up CSIRTs",
+        "seoDescription": "BSSN tracked 5.5 billion internet traffic anomalies in Indonesia in 2025 and urges companies to set up CSIRTs. Finance and ICT are vital infrastructure.",
+        "audience": [
+          "CISO",
+          "Board of Directors",
+          "CFO",
+          "Fintechs and ISPs"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bssn-5-5-miliar-anomali-trafik-internet-2025-perusahaan-diminta-bentuk-csirt-en.png"
+      },
+      "ja": {
+        "title": "インドネシア国家サイバー暗号庁（BSSN）、2025年の通信異常55億件を観測　企業にCSIRT設置を要請",
+        "dek": "インドネシア国家サイバー暗号庁（BSSN）は、2025年に国内で約55億件のインターネット通信の異常を観測したとし、企業に連携窓口としてサイバーインシデント対応チーム（CSIRT）の設置を求めた。重要情報インフラに分類される金融とICT分野が主な対象となる。",
+        "summaryHtml": "<ul><li>BSSNは2025年、インドネシア国内で約55億件のインターネット通信の異常を観測した。2026年12月8日（火）にスマランで開かれた「国家サイバーレジリエンス運動（GNKS）2026」で、BSSNの経済サイバーセキュリティ・暗号担当次官Slamet Aji Pamungkas氏が明らかにした（Industry.co.id、Warta Ekonomi）。</li><li>同氏は、企業がBSSNとの連携窓口としてCSIRTを設置し、セキュリティを投資と捉え、システム設計段階から組み込むよう勧めた。金融とICTは重要情報インフラ（IIV）に当たると強調し、通信の異常は必ずしもサイバーインシデントではないが、インシデントになる可能性が非常に高いと述べた（Industry.co.id）。</li><li>催しはPT ITSEC Asia Tbk（CYBR）が、ADIGSI、インドネシア・フィンテック協会（AFTECH）、インドネシア・インターネットサービスプロバイダー協会（APJII）と共同で開いた。ITSEC AsiaのPatrick Dannacher社長は、サイバー脅威はIT部門だけでなく経営陣が扱うべき事業リスクになったと述べた（Industry.co.id、Warta Ekonomi）。</li><li>AFTECHサイバーセキュリティ部門長のGenesha Nara Saputra氏は、資金の窃取、金融データの漏えい、個人情報の悪用のリスクを指摘し、定期的なセキュリティ検査、第三者リスクの見直し、企業間の脅威情報共有を促した（Industry.co.id、Warta Ekonomi）。</li><li>APJIIのサイバーインシデント対応チームは、インターネットサービス事業者にインシデント対応とインフラの備えについて説明した。GNKS 2026はこれまで4月30日にバンテン、6月25日にマカッサルで開催された（Industry.co.id）。</li></ul>",
+        "analysisHtml": "<h3>異常はインシデントではないが、空虚な数字でもない</h3><p>55億件という数字は55億件の攻撃と読まれやすいが、BSSN自身が区別している。異常とは通常のパターンから外れた通信であり、インシデントになり得るものにすぎない。経営陣にとってこの数字は、侵害の件数ではなく、絶え間ない背景的な圧力の大きさと理解するのが適切だ。事業への影響を左右するのは、各社のシステムで異常のうちどれだけがインシデントに発展するかであり、それは企業が自ら検知・報告の能力を持って初めて把握できる。情報源は2025年の異常の分野別・種類別の内訳を示していない。</p><h3>連携窓口としてのCSIRT</h3><p>CSIRT設置の勧告は、インシデント発生時にBSSNとの技術的な連携と社内の意思決定の双方で、明確な窓口を1つ持つよう企業に求めるものだ。インシデント対応では、公式報告と顧客への説明の速さが技術的な復旧と同じくらい重要になる。フルの体制を構築できない中堅企業は、社内の調整役をマネージドセキュリティサービス事業者が支える混合型を採る可能性が高い。</p><h3>最前線に立つ金融とISP</h3><p>金融とICTが重要情報インフラに当たると明言されたことは、両分野により高い水準が求められることを意味する。AFTECHとAPJIIが同じ場に参加したことは相互依存を映す。フィンテックはISPの回線に依存し、ISPは異常が最初に通過する経路だからだ。AFTECHが第三者リスクを強調したのは、多くのフィンテックが本人確認、決済、クラウド基盤でベンダーを使っているためで、妥当な指摘である。</p><h3>注視点：誰が語っているか</h3><p>この催しは上場するサイバーセキュリティサービス企業が主導し、自社の脆弱性評価基盤IntelliBron Orionも紹介した。BSSNの発言の重みが減るわけではないが、読者は規制当局の勧告と製品の宣伝を分けて受け止めるべきだ。今後の注目点は、BSSNが2025年の異常の分野別内訳や、企業向けCSIRT設置のより実務的な指針を公表するかどうかである。</p>",
+        "actionHtml": "<h3>CISO</h3><ol><li>CSIRT、少なくともインシデント調整役を置き、BSSNへの連絡手順を文書化して訓練する。</li><li>経営陣への報告では異常とインシデントの指標を分け、実際のリスクに基づいて予算を判断できるようにする。</li><li>定期的なセキュリティ検査を行い、外部ベンダーのセキュリティ管理を見直す。</li></ol><h3>経営陣・CFO</h3><ol><li>サイバーリスクを全社リスク登録簿に載せ、取締役レベルでリスクオーナーを決める。</li><li>セキュリティ予算を、システム稼働後の追加費用ではなく、デジタル案件の初期段階から組み込む投資として扱う。</li></ol><h3>フィンテック・ISP</h3><ol><li>各業界団体の脅威情報共有の場に参加し、ネットワークをまたぐインシデントへの共同対応手順を用意する。</li></ol>",
+        "faqHtml": "<h3>BSSNは2025年に何件の通信の異常を観測したか</h3><p>BSSNの経済サイバーセキュリティ・暗号担当次官Slamet Aji Pamungkas氏によると、2025年にインドネシア国内で約55億件のインターネット通信の異常を観測した。</p><h3>通信の異常はサイバー攻撃と同じか</h3><p>同じではない。BSSNは、異常は必ずしもサイバーインシデントではないが、インシデントになる可能性があるとしている。</p><h3>CSIRTとは何か、なぜ企業に設置が求められるのか</h3><p>CSIRTはサイバーインシデント対応チームのこと。BSSNは、インシデント発生時の連携窓口として企業に設置を勧めている。</p>",
+        "dataFigure": "55億件",
+        "dataLabel": "BSSNが2025年に観測したインドネシア国内のインターネット通信の異常",
+        "dataSource": "BSSN（GNKS 2026スマラン、Industry.co.id・Warta Ekonomi経由）、2026年12月9日",
+        "seoTitle": "BSSN、通信異常55億件　企業にCSIRT要請",
+        "seoDescription": "インドネシアBSSNが2025年に国内で約55億件の通信異常を観測。企業にCSIRT設置を要請し、金融とICTを重要情報インフラと位置づけた。",
+        "audience": [
+          "CISO",
+          "経営陣",
+          "CFO",
+          "フィンテック・ISP"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bssn-5-5-miliar-anomali-trafik-internet-2025-perusahaan-diminta-bentuk-csirt-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bssn-5-5-miliar-anomali-trafik-internet-2025-perusahaan-diminta-bentuk-csirt.png"
+    },
+    {
+      "slug": "twilio-73-persen-konsumen-indonesia-tinggalkan-agen-ai-layanan-pelanggan",
+      "title": "Twilio: 73% Konsumen Indonesia Tinggalkan Agen AI yang Tak Kenal Riwayat, Bisnis Bidik 69% Layanan Otomatis",
+      "category": "Customer Engagement & CX",
+      "articleType": "analisis",
+      "dek": "Survei Twilio menunjukkan 73% konsumen Indonesia pernah meninggalkan percakapan dengan agen AI sebelum masalahnya selesai karena agen tidak memiliki informasi dasar atau riwayat interaksi. Di saat yang sama, pemimpin bisnis memperkirakan porsi layanan pelanggan yang ditangani agen AI naik dari 55% menjadi 69%, sehingga kesenjangan konteks menjadi risiko utama bagi tim CX.",
+      "summaryHtml": "<ul><li>Twilio merilis data Indonesia dari Customer Insights Series 2026. Survei global melibatkan 7.652 konsumen dan 660 pemimpin bisnis di 18 pasar pada 9 April–1 Mei 2026, termasuk 352 konsumen dan 35 pemimpin bisnis di Indonesia (Kontan).</li><li>Sebanyak 73% konsumen Indonesia pernah meninggalkan percakapan dengan agen AI sebelum masalahnya terselesaikan karena agen tidak memiliki informasi dasar atau riwayat interaksi; 4% di antaranya tidak lagi ingin berinteraksi dengan merek tersebut. Sebanyak 49% harus mengulang informasi kepada AI dan 50% harus mengulang penjelasan setelah dialihkan dari bot ke agen manusia (Kontan, Majalah ICT).</li><li>Pemimpin bisnis Indonesia memperkirakan agen AI akan menangani 69% interaksi layanan pelanggan, naik dari 55% saat ini. Kontan menyebut target itu untuk 2027, sedangkan Majalah ICT menyebut dalam setahun ke depan. Rata-rata Asia Pasifik 52% dan diproyeksikan 65% pada 2027 (Majalah ICT).</li><li>Sebanyak 65% konsumen ingin AI menyatakan dirinya sebagai AI sejak awal percakapan, tetapi hanya 29% bisnis yang melakukannya. Sebanyak 66% ingin tindakan AI memerlukan persetujuan manusia dan 48% ingin opsi beralih ke agen manusia, sementara baru 37% bisnis yang memungkinkan pelanggan menolak AI dan langsung berbicara dengan manusia (Kontan, Majalah ICT).</li><li>Vice President Twilio untuk Asia Pasifik dan Jepang Robert Woolfrey menyatakan, “Seberapa bergunanya AI ditentukan oleh konteks yang Anda berikan padanya.” (Kontan)</li></ul>",
+      "analysisHtml": "<h3>Masalahnya bukan kecepatan, melainkan ingatan</h3><p>Angka 73% menunjukkan bahwa kegagalan agen AI di Indonesia lebih banyak bersumber dari data yang terputus daripada dari kemampuan bahasa. Agen yang menjawab cepat tetapi tidak tahu siapa pelanggannya memaksa pelanggan mengulang cerita, dan separuh responden mengalami hal yang sama ketika dialihkan ke agen manusia. Artinya, persoalan ada pada integrasi CRM, riwayat tiket, dan data transaksi ke dalam percakapan, bukan semata pada pemilihan model AI. Majalah ICT mencatat 88% merek di Indonesia yakin agen AI mereka mampu mengenali pelanggan setia dan mengakses riwayatnya. Keyakinan ini sulit disandingkan dengan pengalaman 73% konsumen, sehingga perlu dicermati apakah perusahaan mengukur kinerja agen AI dari sisi yang sama dengan pelanggan.</p><h3>Target otomatisasi 69% memperbesar taruhan</h3><p>Kenaikan dari 55% ke 69% berarti sekitar seperempat lebih banyak interaksi akan berpindah ke agen AI (perhitungan redaksi). Jika masalah konteks tidak dibenahi, kenaikan volume justru menggandakan jumlah percakapan yang berakhir dengan pelanggan pergi. Angka Indonesia juga lebih tinggi daripada rata-rata Asia Pasifik, baik untuk kondisi saat ini maupun proyeksi, yang menandakan perusahaan di Indonesia bergerak lebih agresif. Rilis global Twilio pada November memperlihatkan pola serupa: 86% perusahaan yakin pelanggan puas dengan layanan berbasis AI, tetapi hanya 51% konsumen yang setuju.</p><h3>Transparansi dan jalan keluar ke manusia</h3><p>Selisih antara 65% konsumen yang ingin AI mengaku sebagai AI dan 29% bisnis yang melakukannya adalah celah yang murah untuk ditutup: cukup satu kalimat pembuka. Yang lebih mahal adalah menyediakan jalur ke agen manusia tanpa memaksa pelanggan mengulang cerita, karena memerlukan serah terima konteks antar-sistem. Seiring penerapan Undang-Undang Pelindungan Data Pribadi, keinginan 54% konsumen untuk mengetahui data apa yang dapat diakses AI kemungkinan juga akan menjadi pertanyaan kepatuhan, bukan hanya pertanyaan pengalaman pelanggan.</p><h3>Yang tidak dijawab survei</h3><p>Sampel Indonesia relatif kecil, terutama 35 pemimpin bisnis, sehingga angka di sisi bisnis sebaiknya dibaca sebagai indikasi, bukan potret industri. Survei juga dilakukan oleh penyedia platform komunikasi pelanggan yang menjual solusi untuk masalah yang diukurnya. Data tidak dipecah per sektor, sehingga belum jelas apakah perbankan, telekomunikasi, atau e-commerce yang paling sering kehilangan pelanggan akibat agen AI yang tidak mengenali konteks.</p>",
+      "actionHtml": "<h3>Untuk Kepala CX dan Layanan Pelanggan</h3><ol><li>Ukur tingkat percakapan agen AI yang ditinggalkan sebelum selesai, bukan hanya waktu respons dan tingkat deflection.</li><li>Pastikan serah terima dari bot ke agen manusia membawa ringkasan percakapan dan riwayat pelanggan, sehingga pelanggan tidak perlu mengulang.</li><li>Tambahkan pernyataan bahwa pelanggan sedang berbicara dengan AI di awal percakapan, serta opsi jelas untuk beralih ke manusia.</li></ol><h3>Untuk CIO</h3><ol><li>Prioritaskan integrasi CRM, sistem tiket, dan data transaksi ke agen AI sebelum menambah porsi otomatisasi.</li><li>Petakan data pelanggan apa saja yang dapat diakses agen AI dan dokumentasikan dasar pemrosesannya untuk kebutuhan kepatuhan pelindungan data pribadi.</li></ol><h3>Untuk Vendor Platform CX</h3><ol><li>Tunjukkan kepada calon klien metrik retensi konteks dan kualitas serah terima ke agen manusia, bukan hanya akurasi jawaban.</li></ol>",
+      "faqHtml": "<h3>Mengapa konsumen Indonesia meninggalkan chatbot atau agen AI?</h3><p>Menurut survei Twilio, 73% konsumen Indonesia pernah meninggalkan percakapan dengan agen AI karena agen tidak memiliki informasi dasar atau riwayat interaksi mereka, sehingga mereka harus mengulang penjelasan.</p><h3>Berapa porsi layanan pelanggan yang akan ditangani AI di Indonesia?</h3><p>Pemimpin bisnis Indonesia dalam survei Twilio memperkirakan agen AI akan menangani 69% interaksi layanan pelanggan, naik dari 55% saat ini.</p><h3>Apakah konsumen ingin tahu bahwa mereka berbicara dengan AI?</h3><p>Ya. Sebanyak 65% konsumen Indonesia ingin AI menyatakan dirinya sebagai AI sejak awal, tetapi baru 29% bisnis yang melakukannya.</p>",
+      "dataFigure": "73%",
+      "dataLabel": "konsumen Indonesia pernah tinggalkan percakapan agen AI karena agen tak punya riwayat interaksi",
+      "dataSource": "Twilio Customer Insights Series 2026 via Kontan dan Majalah ICT, Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Ulangi ke AI",
+            "value": 49,
+            "display": "49%"
+          },
+          {
+            "label": "Ulangi ke CS",
+            "value": 50,
+            "display": "50%"
+          },
+          {
+            "label": "Tinggalkan",
+            "value": 73,
+            "display": "73%"
+          }
+        ]
+      },
+      "audience": [
+        "Kepala CX",
+        "Kepala Layanan Pelanggan",
+        "CIO",
+        "Vendor Platform CX"
+      ],
+      "tags": [
+        "Twilio",
+        "Agen AI",
+        "Chatbot",
+        "Layanan pelanggan",
+        "Customer experience",
+        "Transparansi AI"
+      ],
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Twilio Bidik 69% Otomatisasi Layanan Pelanggan Berbasis AI pada 2027",
+          "url": "https://industri.kontan.co.id/news/twilio-bidik-69-otomatisasi-layanan-pelanggan-berbasis-ai-pada-2027",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Majalah ICT",
+          "title": "Twilio Ungkap Konsumen Indonesia Siap Sambut Interaksi AI-to-AI, Namun AI Dituntut Mampu Mengingat",
+          "url": "https://www.majalahict.com/twilio-ungkap-konsumen-indonesia-siap-sambut-interaksi-ai-to-ai-namun-ai-dituntut-mampu-mengingat/",
+          "date": "2026-12-08"
+        },
+        {
+          "name": "Twilio",
+          "title": "The AI Expectations Gap: Twilio's Report Finds Businesses Are Measuring AI Success on Metrics Customers Don't Care About",
+          "url": "https://www.twilio.com/en-us/press/releases/the-ai-expectations-gap--twilio-s-report-finds-businesses-are-me",
+          "date": "2026-11-09"
+        }
+      ],
+      "seoTitle": "Twilio: 73% Konsumen Indonesia Tinggalkan Agen AI",
+      "seoDescription": "Survei Twilio: 73% konsumen Indonesia tinggalkan agen AI yang tak kenal riwayat pelanggan, sementara bisnis bidik 69% layanan pelanggan ditangani AI.",
+      "publishAt": "2026-12-10T06:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Twilio: 73% of Indonesian Consumers Abandon AI Agents That Lack Their History, as Firms Target 69% Automation",
+        "dek": "A Twilio survey shows 73% of Indonesian consumers have abandoned a conversation with an AI agent before their issue was resolved because the agent lacked basic information or interaction history. At the same time, business leaders expect the share of customer service handled by AI agents to rise from 55% to 69%, making the context gap a key risk for CX teams.",
+        "summaryHtml": "<ul><li>Twilio released Indonesian data from its Customer Insights Series 2026. The global survey covered 7,652 consumers and 660 business leaders in 18 markets from 9 April to 1 May 2026, including 352 consumers and 35 business leaders in Indonesia (Kontan).</li><li>73% of Indonesian consumers have left a conversation with an AI agent before their issue was resolved because the agent lacked basic information or interaction history; 4% of them no longer want to interact with that brand. 49% had to repeat information to the AI and 50% had to repeat explanations after being handed from a bot to a human agent (Kontan, Majalah ICT).</li><li>Indonesian business leaders expect AI agents to handle 69% of customer service interactions, up from 55% today. Kontan places the target in 2027, while Majalah ICT says within the next year. The Asia Pacific average is 52% and is projected at 65% in 2027 (Majalah ICT).</li><li>65% of consumers want AI to identify itself as AI at the start of a conversation, but only 29% of businesses do so. 66% want AI actions to require human approval and 48% want the option to switch to a human agent, while only 37% of businesses let customers refuse AI and speak directly to a human (Kontan, Majalah ICT).</li><li>Robert Woolfrey, Twilio's Vice President for Asia Pacific and Japan, said the usefulness of AI is determined by the context it is given (Kontan).</li></ul>",
+        "analysisHtml": "<h3>The problem is memory, not speed</h3><p>The 73% figure shows that AI agent failures in Indonesia stem more from disconnected data than from language ability. An agent that answers quickly but does not know who the customer is forces customers to repeat their story, and half of respondents experience the same when handed to a human agent. The issue lies in integrating CRM, ticket history and transaction data into the conversation, not only in choosing an AI model. Majalah ICT notes that 88% of Indonesian brands believe their AI agents can recognise loyal customers and access their history. That confidence is hard to square with the experience of 73% of consumers, so it is worth asking whether companies measure AI agent performance the same way customers do.</p><h3>A 69% automation target raises the stakes</h3><p>Moving from 55% to 69% means roughly a quarter more interactions shifting to AI agents (our calculation). If the context problem is not fixed, higher volume will multiply the number of conversations that end with the customer leaving. Indonesia's figures are also above the Asia Pacific average, both today and in the projection, suggesting Indonesian companies are moving more aggressively. Twilio's global release in November showed a similar pattern: 86% of companies believe customers are satisfied with AI-powered service, but only 51% of consumers agree.</p><h3>Transparency and a way out to a human</h3><p>The gap between the 65% of consumers who want AI to disclose itself and the 29% of businesses that do so is cheap to close: a single opening sentence. More costly is providing a route to a human agent without forcing customers to repeat themselves, because it requires a context handover between systems. As Indonesia's Personal Data Protection Law is implemented, the wish of 54% of consumers to know what data AI can access is likely to become a compliance question as well as a customer experience one.</p><h3>What the survey does not answer</h3><p>The Indonesian sample is relatively small, especially the 35 business leaders, so business-side figures should be read as indicative rather than as a picture of the industry. The survey was also run by a customer communications platform provider that sells solutions to the problems it measures. The data is not broken down by sector, so it is unclear whether banking, telecoms or e-commerce loses the most customers to AI agents that miss context.</p>",
+        "actionHtml": "<h3>For Heads of CX and Customer Service</h3><ol><li>Measure the rate of AI agent conversations abandoned before resolution, not just response time and deflection rate.</li><li>Make sure bot-to-human handovers carry a conversation summary and customer history so customers do not have to repeat themselves.</li><li>Add a statement at the start of the conversation that the customer is talking to AI, plus a clear option to switch to a human.</li></ol><h3>For CIOs</h3><ol><li>Prioritise integrating CRM, ticketing and transaction data into AI agents before increasing the automation share.</li><li>Map which customer data AI agents can access and document the processing basis for personal data protection compliance.</li></ol><h3>For CX Platform Vendors</h3><ol><li>Show prospective clients metrics on context retention and human handover quality, not just answer accuracy.</li></ol>",
+        "faqHtml": "<h3>Why do Indonesian consumers abandon chatbots or AI agents?</h3><p>According to Twilio's survey, 73% of Indonesian consumers have abandoned a conversation with an AI agent because it lacked basic information or their interaction history, forcing them to repeat themselves.</p><h3>What share of customer service will AI handle in Indonesia?</h3><p>Indonesian business leaders in the Twilio survey expect AI agents to handle 69% of customer service interactions, up from 55% today.</p><h3>Do consumers want to know they are talking to AI?</h3><p>Yes. 65% of Indonesian consumers want AI to identify itself from the start, but only 29% of businesses do so.</p>",
+        "dataFigure": "73%",
+        "dataLabel": "of Indonesian consumers have abandoned an AI agent conversation because it lacked their history",
+        "dataSource": "Twilio Customer Insights Series 2026 via Kontan and Majalah ICT, December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "Repeat to AI",
+              "value": 49,
+              "display": "49%"
+            },
+            {
+              "label": "Repeat to CS",
+              "value": 50,
+              "display": "50%"
+            },
+            {
+              "label": "Abandoned",
+              "value": 73,
+              "display": "73%"
+            }
+          ]
+        },
+        "seoTitle": "Twilio: 73% of Indonesians Abandon Context-Blind AI Agents",
+        "seoDescription": "Twilio survey: 73% of Indonesian consumers abandon AI agents that lack their history, while firms expect AI to handle 69% of customer service.",
+        "audience": [
+          "Head of CX",
+          "Head of Customer Service",
+          "CIO",
+          "CX Platform Vendor"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/twilio-73-persen-konsumen-indonesia-tinggalkan-agen-ai-layanan-pelanggan-en.png"
+      },
+      "ja": {
+        "title": "Twilio調査：インドネシア消費者の73%が履歴を知らないAIエージェントとの会話を中断、企業は自動化69%を想定",
+        "dek": "Twilioの調査によると、インドネシアの消費者の73%が、AIエージェントに基本情報や対応履歴がないため、問題が解決する前に会話を打ち切った経験がある。一方、企業幹部はAIエージェントが担う顧客対応の比率が55%から69%に高まると見込んでおり、文脈の欠落がCX部門にとって主要なリスクとなっている。",
+        "summaryHtml": "<ul><li>Twilioは「Customer Insights Series 2026」のインドネシアのデータを公表した。調査は2026年4月9日〜5月1日に18市場で消費者7652人と企業幹部660人を対象に実施し、うちインドネシアは消費者352人、企業幹部35人（Kontan）。</li><li>インドネシアの消費者の73%が、AIエージェントに基本情報や対応履歴がないため、問題解決前に会話を打ち切った経験がある。そのうち4%はそのブランドとの接点を持ちたくないと回答した。49%はAIに情報を繰り返し伝える必要があり、50%はボットから有人対応に切り替わった後に説明を繰り返す必要があった（Kontan、Majalah ICT）。</li><li>インドネシアの企業幹部は、AIエージェントが顧客対応の69%を担うようになると予想する。現在は55%。Kontanはこの目標を2027年としているが、Majalah ICTは今後1年以内としている。アジア太平洋平均は52%で、2027年に65%になると予測される（Majalah ICT）。</li><li>消費者の65%は会話の冒頭でAIであることを明示してほしいと考えるが、実施している企業は29%にとどまる。66%はAIの行動に人間の承認を求め、48%は有人対応に切り替える選択肢を望む。一方、顧客がAIを拒否して直接人間と話せるようにしている企業は37%だ（Kontan、Majalah ICT）。</li><li>Twilioのアジア太平洋・日本担当バイスプレジデント、Robert Woolfrey氏は、AIの有用性は与えられる文脈で決まると述べた（Kontan）。</li></ul>",
+        "analysisHtml": "<h3>問題は速さではなく記憶</h3><p>73%という数字は、インドネシアにおけるAIエージェントの失敗が言語能力よりもデータの分断に起因することを示す。速く答えても顧客が誰か分からないエージェントは顧客に説明の繰り返しを強い、回答者の半数は有人対応に引き継がれた際にも同じ経験をしている。問題はAIモデルの選定だけでなく、CRM、チケット履歴、取引データを会話に統合する部分にある。Majalah ICTによれば、インドネシアのブランドの88%は自社のAIエージェントが優良顧客を認識し履歴を参照できると考えている。この自信は消費者の73%の経験とかみ合わず、企業が顧客と同じ物差しでAIエージェントの成果を測っているかは注視する必要がある。</p><h3>自動化69%の目標で賭け金は増す</h3><p>55%から69%への上昇は、AIエージェントに移る対応件数が約4分の1増えることを意味する（編集部試算）。文脈の問題を解決しないまま件数を増やせば、顧客離れで終わる会話も増える。インドネシアの数字は現状・予測ともアジア太平洋平均を上回り、国内企業がより積極的に動いていることがうかがえる。Twilioが11月に発表した世界全体の結果も同様の傾向を示し、企業の86%が顧客はAIによる対応に満足していると考える一方、そう答えた消費者は51%だった。</p><h3>透明性と人間への出口</h3><p>AIであることの明示を望む消費者65%と、実施企業29%の差は低コストで埋められる。冒頭の一文で足りるからだ。より費用がかかるのは、顧客に説明を繰り返させずに有人対応へつなぐ仕組みで、システム間の文脈の引き継ぎが必要になる。個人データ保護法の運用が進むなか、AIがどのデータにアクセスできるかを知りたいという消費者54%の要望は、顧客体験だけでなくコンプライアンスの問題にもなる可能性が高い。</p><h3>調査が答えていないこと</h3><p>インドネシアのサンプルは小さく、特に企業幹部は35人にとどまるため、企業側の数字は業界の実態というより目安として読むべきだ。また調査を実施したのは、測定した課題の解決策を販売する顧客コミュニケーション基盤の提供企業である。業種別の内訳もないため、銀行、通信、Eコマースのどこが文脈を欠くAIエージェントで最も顧客を失っているかは分からない。</p>",
+        "actionHtml": "<h3>CX・カスタマーサービス責任者</h3><ol><li>応答時間や自己解決率だけでなく、解決前に打ち切られたAIエージェント会話の比率を測定する。</li><li>ボットから有人対応への引き継ぎで会話の要約と顧客履歴を渡し、顧客に説明を繰り返させない。</li><li>会話の冒頭でAIと話していることを明示し、人間に切り替える選択肢を分かりやすく示す。</li></ol><h3>CIO</h3><ol><li>自動化比率を引き上げる前に、CRM、チケット管理、取引データとAIエージェントの統合を優先する。</li><li>AIエージェントがアクセスできる顧客データを洗い出し、個人データ保護対応のため処理の根拠を文書化する。</li></ol><h3>CXプラットフォームベンダー</h3><ol><li>回答の正確さだけでなく、文脈の保持と有人対応への引き継ぎ品質の指標を顧客候補に示す。</li></ol>",
+        "faqHtml": "<h3>インドネシアの消費者はなぜチャットボットやAIエージェントとの会話をやめるのか</h3><p>Twilioの調査では、インドネシアの消費者の73%が、AIエージェントに基本情報や対応履歴がなく説明を繰り返す必要があったため会話を打ち切った経験がある。</p><h3>インドネシアでAIが担う顧客対応の比率はどの程度になるか</h3><p>Twilioの調査に答えたインドネシアの企業幹部は、AIエージェントが顧客対応の69%を担うと予想している。現在は55%だ。</p><h3>消費者はAIと話していることを知りたいのか</h3><p>知りたいと考えている。インドネシアの消費者の65%が冒頭でのAIの明示を望むが、実施している企業は29%にとどまる。</p>",
+        "dataFigure": "73%",
+        "dataLabel": "履歴不足のAIエージェントとの会話を打ち切った経験のあるインドネシア消費者の比率",
+        "dataSource": "Twilio Customer Insights Series 2026（Kontan、Majalah ICT経由）、2026年12月",
+        "chart": {
+          "bars": [
+            {
+              "label": "AIに再説明",
+              "value": 49,
+              "display": "49%"
+            },
+            {
+              "label": "有人に再説明",
+              "value": 50,
+              "display": "50%"
+            },
+            {
+              "label": "会話を中断",
+              "value": 73,
+              "display": "73%"
+            }
+          ]
+        },
+        "seoTitle": "インドネシア消費者73%がAI対応を中断",
+        "seoDescription": "Twilio調査で、インドネシア消費者の73%が履歴を知らないAIエージェントとの会話を中断。企業はAIによる顧客対応比率69%を想定。",
+        "audience": [
+          "CX責任者",
+          "カスタマーサービス責任者",
+          "CIO",
+          "CXプラットフォームベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/twilio-73-persen-konsumen-indonesia-tinggalkan-agen-ai-layanan-pelanggan-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/twilio-73-persen-konsumen-indonesia-tinggalkan-agen-ai-layanan-pelanggan.png"
+    },
     {
       "slug": "permenaker-18-2026-bsu-rp600-ribu-sekaligus-upah-lapor-bpjs-agustus",
       "title": "Permenaker 18/2026: BSU Jadi Rp600.000 Dibayar Sekaligus, Upah yang Dilaporkan ke BPJS Agustus Jadi Penentu",

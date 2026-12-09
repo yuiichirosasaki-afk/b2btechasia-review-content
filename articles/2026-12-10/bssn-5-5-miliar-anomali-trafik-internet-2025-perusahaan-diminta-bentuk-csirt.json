@@ -1,0 +1,88 @@
+{
+  "slug": "bssn-5-5-miliar-anomali-trafik-internet-2025-perusahaan-diminta-bentuk-csirt",
+  "title": "BSSN Pantau 5,5 Miliar Anomali Trafik Internet Sepanjang 2025, Perusahaan Diminta Bentuk CSIRT Sendiri",
+  "category": "Cybersecurity & Data Protection",
+  "articleType": "analisis",
+  "dek": "BSSN mencatat sekitar 5,5 miliar anomali trafik internet di Indonesia sepanjang 2025 dan meminta perusahaan membentuk tim tanggap insiden siber (CSIRT) sebagai jembatan koordinasi. Pesan ini terutama ditujukan kepada sektor keuangan dan TIK, yang tergolong infrastruktur informasi vital.",
+  "summaryHtml": "<ul><li>Badan Siber dan Sandi Negara (BSSN) memantau sekitar 5,5 miliar anomali lalu lintas internet di Indonesia sepanjang 2025. Angka ini disampaikan Deputi Bidang Keamanan Siber dan Sandi Perekonomian BSSN Slamet Aji Pamungkas dalam Gerakan Nasional Ketahanan Siber (GNKS) 2026 Edisi Semarang pada Selasa, 8 Desember 2026 (Industry.co.id, Warta Ekonomi).</li><li>Slamet merekomendasikan perusahaan membentuk CSIRT sebagai jembatan koordinasi dengan BSSN, memperlakukan keamanan sebagai investasi, dan membangunnya sejak tahap desain sistem. Ia menegaskan sektor keuangan serta TIK termasuk Infrastruktur Informasi Vital (IIV). Menurutnya, “Anomali traffic itu belum tentu insiden siber, tapi sangat berpotensi menjadi insiden siber.” (Industry.co.id)</li><li>Kegiatan diselenggarakan PT ITSEC Asia Tbk (CYBR) bersama ADIGSI, Asosiasi FinTech Indonesia (AFTECH), dan Asosiasi Penyelenggara Jasa Internet Indonesia (APJII). Presiden Direktur ITSEC Asia Patrick Dannacher menyebut ancaman siber kini menjadi risiko bisnis yang harus ditangani pimpinan perusahaan, bukan hanya urusan TI (Industry.co.id, Warta Ekonomi).</li><li>Ketua Departemen Keamanan Siber AFTECH Genesha Nara Saputra menyoroti risiko pencurian dana, kebocoran data keuangan, dan penyalahgunaan data pribadi, serta mendorong pengujian keamanan berkala, peninjauan risiko pihak ketiga, dan pertukaran informasi ancaman antarperusahaan (Industry.co.id, Warta Ekonomi).</li><li>Tim Tanggap Insiden Siber APJII memberi pembekalan kepada penyedia jasa internet tentang respons insiden dan kesiapan infrastruktur. GNKS 2026 sebelumnya digelar di Banten pada 30 April dan Makassar pada 25 Juni 2026 (Industry.co.id).</li></ul>",
+  "analysisHtml": "<h3>Anomali bukan insiden, tetapi bukan pula angka kosong</h3><p>Angka 5,5 miliar mudah dibaca sebagai 5,5 miliar serangan, padahal BSSN sendiri membedakannya: anomali adalah lalu lintas yang menyimpang dari pola normal dan baru berpotensi menjadi insiden. Bagi direksi, angka ini lebih tepat dipahami sebagai ukuran tekanan latar yang terus-menerus, bukan jumlah pembobolan. Yang menentukan dampak bisnis adalah berapa banyak anomali yang lolos menjadi insiden di sistem masing-masing perusahaan, dan data itu hanya bisa diketahui jika perusahaan memiliki kemampuan deteksi dan pelaporan sendiri. Sumber tidak merinci sebaran anomali per sektor maupun jenisnya untuk 2025.</p><h3>CSIRT sebagai pintu koordinasi</h3><p>Rekomendasi membentuk CSIRT pada dasarnya meminta perusahaan memiliki satu titik kontak yang jelas ketika terjadi insiden, baik untuk koordinasi teknis dengan BSSN maupun untuk keputusan internal. Dalam penanganan insiden, kecepatan pelaporan resmi dan komunikasi kepada pelanggan sama pentingnya dengan pemulihan teknis. Perusahaan menengah yang belum mampu membangun tim penuh kemungkinan akan menempuh model gabungan, yakni koordinator internal yang didukung penyedia layanan keamanan terkelola.</p><h3>Sektor keuangan dan ISP di garis depan</h3><p>Penegasan bahwa keuangan dan TIK termasuk infrastruktur informasi vital berarti kedua sektor ini diharapkan memiliki standar lebih tinggi. Kehadiran AFTECH dan APJII dalam acara yang sama mencerminkan ketergantungan bersama: fintech bergantung pada jaringan ISP, sementara ISP menjadi jalur pertama yang dilewati anomali. Penekanan AFTECH pada risiko pihak ketiga relevan karena banyak fintech memakai vendor untuk verifikasi identitas, pembayaran, dan infrastruktur cloud.</p><h3>Perlu dicermati: siapa yang berbicara</h3><p>Acara ini digagas perusahaan penyedia jasa keamanan siber yang tercatat di bursa dan sekaligus memperkenalkan platform penilaian kerentanan miliknya, IntelliBron Orion. Hal ini tidak mengurangi bobot pernyataan BSSN, tetapi pembaca sebaiknya memisahkan rekomendasi regulator dari promosi produk. Langkah berikutnya yang perlu dipantau adalah apakah BSSN menerbitkan rincian anomali 2025 per sektor dan pedoman pembentukan CSIRT yang lebih operasional bagi korporasi.</p>",
+  "actionHtml": "<h3>Untuk CISO</h3><ol><li>Tetapkan CSIRT atau setidaknya satu koordinator insiden dengan prosedur kontak ke BSSN yang terdokumentasi dan diuji.</li><li>Bedakan metrik anomali dan insiden dalam laporan ke direksi agar keputusan anggaran berbasis risiko nyata.</li><li>Lakukan pengujian keamanan berkala dan tinjau ulang kontrol keamanan vendor pihak ketiga.</li></ol><h3>Untuk Direksi dan CFO</h3><ol><li>Masukkan risiko siber ke dalam register risiko perusahaan dan tetapkan pemilik risiko di tingkat direksi.</li><li>Perlakukan anggaran keamanan sebagai investasi yang dirancang sejak awal proyek digital, bukan tambahan setelah sistem berjalan.</li></ol><h3>Untuk Fintech dan ISP</h3><ol><li>Ikut serta dalam forum pertukaran informasi ancaman di asosiasi masing-masing dan siapkan prosedur respons bersama untuk insiden lintas jaringan.</li></ol>",
+  "faqHtml": "<h3>Berapa anomali trafik internet yang dicatat BSSN pada 2025?</h3><p>BSSN memantau sekitar 5,5 miliar anomali lalu lintas internet di Indonesia sepanjang 2025, menurut Deputi Bidang Keamanan Siber dan Sandi Perekonomian BSSN Slamet Aji Pamungkas.</p><h3>Apakah anomali trafik sama dengan serangan siber?</h3><p>Tidak. BSSN menyatakan anomali belum tentu insiden siber, tetapi berpotensi menjadi insiden.</p><h3>Apa itu CSIRT dan mengapa perusahaan diminta membentuknya?</h3><p>CSIRT adalah tim tanggap insiden siber. BSSN merekomendasikan perusahaan membentuknya sebagai jembatan koordinasi dengan BSSN saat terjadi insiden.</p>",
+  "dataFigure": "5,5 miliar",
+  "dataLabel": "anomali lalu lintas internet di Indonesia yang dipantau BSSN sepanjang 2025",
+  "dataSource": "BSSN dalam GNKS 2026 Semarang via Industry.co.id dan Warta Ekonomi, 9 Desember 2026",
+  "audience": [
+    "CISO",
+    "Direksi",
+    "CFO",
+    "Fintech dan ISP"
+  ],
+  "tags": [
+    "BSSN",
+    "CSIRT",
+    "Anomali trafik",
+    "ITSEC Asia",
+    "AFTECH",
+    "APJII",
+    "Infrastruktur Informasi Vital"
+  ],
+  "sources": [
+    {
+      "name": "Industry.co.id",
+      "title": "ITSEC Asia Soroti 5,5 Miliar Anomali Internet, Industri Fintech dan ISP Diminta Waspada",
+      "url": "https://www.industry.co.id/read/160517/itsec-asia-soroti-55-miliar-anomali-internet-industri-fintech-dan-isp-diminta-waspada",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Warta Ekonomi",
+      "title": "Ancaman Siber Mengintai, ITSEC Gandeng AFTECH dan APJII, Perkuat Keamanan Ekosistem Digital",
+      "url": "https://wartaekonomi.co.id/read653615/ancaman-siber-mengintai-itsec-gandeng-aftech-dan-apjii-perkuat-keamanan-ekosistem-digital",
+      "date": "2026-12-09"
+    }
+  ],
+  "seoTitle": "BSSN: 5,5 Miliar Anomali Trafik 2025, Bentuk CSIRT",
+  "seoDescription": "BSSN pantau 5,5 miliar anomali trafik internet Indonesia sepanjang 2025 dan minta perusahaan bentuk CSIRT. Keuangan dan TIK jadi infrastruktur vital.",
+  "publishAt": "2026-12-10T07:30:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "BSSN Tracked 5.5 Billion Internet Traffic Anomalies in 2025, Urges Companies to Set Up Their Own CSIRTs",
+    "dek": "Indonesia's National Cyber and Crypto Agency (BSSN) recorded about 5.5 billion internet traffic anomalies in Indonesia during 2025 and is asking companies to set up cyber incident response teams (CSIRTs) as a coordination bridge. The message is aimed mainly at the financial and ICT sectors, which are classed as vital information infrastructure.",
+    "summaryHtml": "<ul><li>BSSN monitored about 5.5 billion internet traffic anomalies in Indonesia during 2025. The figure was given by Slamet Aji Pamungkas, BSSN Deputy for Economic Cyber Security and Cryptography, at the National Cyber Resilience Movement (GNKS) 2026 Semarang edition on Tuesday, 8 December 2026 (Industry.co.id, Warta Ekonomi).</li><li>Slamet recommended that companies form a CSIRT as a coordination bridge with BSSN, treat security as an investment and build it in from the system design stage. He stressed that finance and ICT are Vital Information Infrastructure (IIV). He said traffic anomalies are not necessarily cyber incidents but have strong potential to become them (Industry.co.id).</li><li>The event was organised by PT ITSEC Asia Tbk (CYBR) with ADIGSI, the Indonesian FinTech Association (AFTECH) and the Indonesian Internet Service Providers Association (APJII). ITSEC Asia President Director Patrick Dannacher said cyber threats are now a business risk for company leadership, not only an IT matter (Industry.co.id, Warta Ekonomi).</li><li>Genesha Nara Saputra, head of AFTECH's cyber security department, highlighted the risks of fund theft, financial data leaks and personal data misuse, and urged regular security testing, third-party risk reviews and threat information sharing between companies (Industry.co.id, Warta Ekonomi).</li><li>APJII's cyber incident response team briefed internet service providers on incident response and infrastructure readiness. GNKS 2026 was previously held in Banten on 30 April and Makassar on 25 June 2026 (Industry.co.id).</li></ul>",
+    "analysisHtml": "<h3>Anomalies are not incidents, but not empty numbers either</h3><p>The 5.5 billion figure is easily read as 5.5 billion attacks, but BSSN itself draws a distinction: anomalies are traffic that deviates from normal patterns and only has the potential to become an incident. For boards, the figure is better understood as a measure of constant background pressure, not a count of breaches. What determines business impact is how many anomalies turn into incidents in each company's own systems, and that can only be known if companies have their own detection and reporting capability. The sources do not break down 2025 anomalies by sector or type.</p><h3>CSIRT as a coordination gateway</h3><p>The recommendation to form a CSIRT essentially asks companies to have one clear point of contact when an incident occurs, both for technical coordination with BSSN and for internal decisions. In handling an incident, the speed of official reporting and customer communication matters as much as technical recovery. Mid-sized companies that cannot yet build a full team are likely to adopt a hybrid model: an internal coordinator supported by a managed security service provider.</p><h3>Finance and ISPs on the front line</h3><p>Confirming that finance and ICT are vital information infrastructure means both sectors are expected to meet higher standards. The presence of AFTECH and APJII at the same event reflects mutual dependence: fintechs rely on ISP networks, while ISPs are the first path anomalies travel through. AFTECH's emphasis on third-party risk is relevant because many fintechs use vendors for identity verification, payments and cloud infrastructure.</p><h3>Worth noting: who is speaking</h3><p>The event was initiated by a listed cyber security services company, which also showcased its own vulnerability assessment platform, IntelliBron Orion. This does not lessen the weight of BSSN's statements, but readers should separate the regulator's recommendations from product promotion. The next step to watch is whether BSSN publishes a sector breakdown of 2025 anomalies and more operational guidance on setting up corporate CSIRTs.</p>",
+    "actionHtml": "<h3>For CISOs</h3><ol><li>Establish a CSIRT, or at least an incident coordinator, with a documented and tested contact procedure for BSSN.</li><li>Separate anomaly and incident metrics in board reports so budget decisions are based on real risk.</li><li>Run regular security testing and review the security controls of third-party vendors.</li></ol><h3>For Boards and CFOs</h3><ol><li>Put cyber risk in the corporate risk register and assign a risk owner at board level.</li><li>Treat security budgets as an investment designed in from the start of digital projects, not an add-on after systems go live.</li></ol><h3>For Fintechs and ISPs</h3><ol><li>Join threat information sharing forums in your associations and prepare joint response procedures for cross-network incidents.</li></ol>",
+    "faqHtml": "<h3>How many internet traffic anomalies did BSSN record in 2025?</h3><p>BSSN monitored about 5.5 billion internet traffic anomalies in Indonesia during 2025, according to BSSN Deputy for Economic Cyber Security and Cryptography Slamet Aji Pamungkas.</p><h3>Is a traffic anomaly the same as a cyber attack?</h3><p>No. BSSN says anomalies are not necessarily cyber incidents, but they can become incidents.</p><h3>What is a CSIRT and why are companies asked to set one up?</h3><p>A CSIRT is a cyber incident response team. BSSN recommends companies form one as a coordination bridge with BSSN when incidents occur.</p>",
+    "dataFigure": "5.5 billion",
+    "dataLabel": "internet traffic anomalies in Indonesia monitored by BSSN during 2025",
+    "dataSource": "BSSN at GNKS 2026 Semarang via Industry.co.id and Warta Ekonomi, 9 December 2026",
+    "seoTitle": "BSSN: 5.5 Billion Traffic Anomalies in 2025, Set Up CSIRTs",
+    "seoDescription": "BSSN tracked 5.5 billion internet traffic anomalies in Indonesia in 2025 and urges companies to set up CSIRTs. Finance and ICT are vital infrastructure.",
+    "audience": [
+      "CISO",
+      "Board of Directors",
+      "CFO",
+      "Fintechs and ISPs"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bssn-5-5-miliar-anomali-trafik-internet-2025-perusahaan-diminta-bentuk-csirt-en.png"
+  },
+  "ja": {
+    "title": "インドネシア国家サイバー暗号庁（BSSN）、2025年の通信異常55億件を観測　企業にCSIRT設置を要請",
+    "dek": "インドネシア国家サイバー暗号庁（BSSN）は、2025年に国内で約55億件のインターネット通信の異常を観測したとし、企業に連携窓口としてサイバーインシデント対応チーム（CSIRT）の設置を求めた。重要情報インフラに分類される金融とICT分野が主な対象となる。",
+    "summaryHtml": "<ul><li>BSSNは2025年、インドネシア国内で約55億件のインターネット通信の異常を観測した。2026年12月8日（火）にスマランで開かれた「国家サイバーレジリエンス運動（GNKS）2026」で、BSSNの経済サイバーセキュリティ・暗号担当次官Slamet Aji Pamungkas氏が明らかにした（Industry.co.id、Warta Ekonomi）。</li><li>同氏は、企業がBSSNとの連携窓口としてCSIRTを設置し、セキュリティを投資と捉え、システム設計段階から組み込むよう勧めた。金融とICTは重要情報インフラ（IIV）に当たると強調し、通信の異常は必ずしもサイバーインシデントではないが、インシデントになる可能性が非常に高いと述べた（Industry.co.id）。</li><li>催しはPT ITSEC Asia Tbk（CYBR）が、ADIGSI、インドネシア・フィンテック協会（AFTECH）、インドネシア・インターネットサービスプロバイダー協会（APJII）と共同で開いた。ITSEC AsiaのPatrick Dannacher社長は、サイバー脅威はIT部門だけでなく経営陣が扱うべき事業リスクになったと述べた（Industry.co.id、Warta Ekonomi）。</li><li>AFTECHサイバーセキュリティ部門長のGenesha Nara Saputra氏は、資金の窃取、金融データの漏えい、個人情報の悪用のリスクを指摘し、定期的なセキュリティ検査、第三者リスクの見直し、企業間の脅威情報共有を促した（Industry.co.id、Warta Ekonomi）。</li><li>APJIIのサイバーインシデント対応チームは、インターネットサービス事業者にインシデント対応とインフラの備えについて説明した。GNKS 2026はこれまで4月30日にバンテン、6月25日にマカッサルで開催された（Industry.co.id）。</li></ul>",
+    "analysisHtml": "<h3>異常はインシデントではないが、空虚な数字でもない</h3><p>55億件という数字は55億件の攻撃と読まれやすいが、BSSN自身が区別している。異常とは通常のパターンから外れた通信であり、インシデントになり得るものにすぎない。経営陣にとってこの数字は、侵害の件数ではなく、絶え間ない背景的な圧力の大きさと理解するのが適切だ。事業への影響を左右するのは、各社のシステムで異常のうちどれだけがインシデントに発展するかであり、それは企業が自ら検知・報告の能力を持って初めて把握できる。情報源は2025年の異常の分野別・種類別の内訳を示していない。</p><h3>連携窓口としてのCSIRT</h3><p>CSIRT設置の勧告は、インシデント発生時にBSSNとの技術的な連携と社内の意思決定の双方で、明確な窓口を1つ持つよう企業に求めるものだ。インシデント対応では、公式報告と顧客への説明の速さが技術的な復旧と同じくらい重要になる。フルの体制を構築できない中堅企業は、社内の調整役をマネージドセキュリティサービス事業者が支える混合型を採る可能性が高い。</p><h3>最前線に立つ金融とISP</h3><p>金融とICTが重要情報インフラに当たると明言されたことは、両分野により高い水準が求められることを意味する。AFTECHとAPJIIが同じ場に参加したことは相互依存を映す。フィンテックはISPの回線に依存し、ISPは異常が最初に通過する経路だからだ。AFTECHが第三者リスクを強調したのは、多くのフィンテックが本人確認、決済、クラウド基盤でベンダーを使っているためで、妥当な指摘である。</p><h3>注視点：誰が語っているか</h3><p>この催しは上場するサイバーセキュリティサービス企業が主導し、自社の脆弱性評価基盤IntelliBron Orionも紹介した。BSSNの発言の重みが減るわけではないが、読者は規制当局の勧告と製品の宣伝を分けて受け止めるべきだ。今後の注目点は、BSSNが2025年の異常の分野別内訳や、企業向けCSIRT設置のより実務的な指針を公表するかどうかである。</p>",
+    "actionHtml": "<h3>CISO</h3><ol><li>CSIRT、少なくともインシデント調整役を置き、BSSNへの連絡手順を文書化して訓練する。</li><li>経営陣への報告では異常とインシデントの指標を分け、実際のリスクに基づいて予算を判断できるようにする。</li><li>定期的なセキュリティ検査を行い、外部ベンダーのセキュリティ管理を見直す。</li></ol><h3>経営陣・CFO</h3><ol><li>サイバーリスクを全社リスク登録簿に載せ、取締役レベルでリスクオーナーを決める。</li><li>セキュリティ予算を、システム稼働後の追加費用ではなく、デジタル案件の初期段階から組み込む投資として扱う。</li></ol><h3>フィンテック・ISP</h3><ol><li>各業界団体の脅威情報共有の場に参加し、ネットワークをまたぐインシデントへの共同対応手順を用意する。</li></ol>",
+    "faqHtml": "<h3>BSSNは2025年に何件の通信の異常を観測したか</h3><p>BSSNの経済サイバーセキュリティ・暗号担当次官Slamet Aji Pamungkas氏によると、2025年にインドネシア国内で約55億件のインターネット通信の異常を観測した。</p><h3>通信の異常はサイバー攻撃と同じか</h3><p>同じではない。BSSNは、異常は必ずしもサイバーインシデントではないが、インシデントになる可能性があるとしている。</p><h3>CSIRTとは何か、なぜ企業に設置が求められるのか</h3><p>CSIRTはサイバーインシデント対応チームのこと。BSSNは、インシデント発生時の連携窓口として企業に設置を勧めている。</p>",
+    "dataFigure": "55億件",
+    "dataLabel": "BSSNが2025年に観測したインドネシア国内のインターネット通信の異常",
+    "dataSource": "BSSN（GNKS 2026スマラン、Industry.co.id・Warta Ekonomi経由）、2026年12月9日",
+    "seoTitle": "BSSN、通信異常55億件　企業にCSIRT要請",
+    "seoDescription": "インドネシアBSSNが2025年に国内で約55億件の通信異常を観測。企業にCSIRT設置を要請し、金融とICTを重要情報インフラと位置づけた。",
+    "audience": [
+      "CISO",
+      "経営陣",
+      "CFO",
+      "フィンテック・ISP"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bssn-5-5-miliar-anomali-trafik-internet-2025-perusahaan-diminta-bentuk-csirt-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bssn-5-5-miliar-anomali-trafik-internet-2025-perusahaan-diminta-bentuk-csirt.png"
+}

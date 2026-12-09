@@ -1,0 +1,87 @@
+{
+  "slug": "ingram-micro-synnex-metrodata-adopsi-ai-perusahaan-dari-uji-coba-ke-produksi",
+  "title": "Ingram Micro dan Synnex Metrodata Bidik AI Tahap Produksi: Biaya dan Integrasi Jadi Penghambat Usai Pilot",
+  "category": "AI & Automation",
+  "articleType": "analisis",
+  "dek": "Dua distributor TI besar, Ingram Micro Indonesia dan PT Synnex Metrodata Indonesia, dalam dua hari berturut-turut menyoroti tantangan membawa AI dari tahap uji coba ke operasional perusahaan. Biaya, infrastruktur yang terfragmentasi, dan integrasi ke alur kerja inti disebut sebagai hambatan, sementara kanal distribusi bersiap menjual paket solusi siap pakai.",
+  "summaryHtml": "<ul><li>Ingram Micro Indonesia menggelar Ingram Micro Innovation Day 2026 di Jakarta pada Selasa, 8 Desember 2026. Perusahaan memetakan tantangan adopsi AI di perusahaan Indonesia: infrastruktur teknologi yang terfragmentasi, sulitnya mengintegrasikan AI generatif dan agentic AI ke alur kerja inti, kebutuhan menjaga data strategis dan kekayaan intelektual di internal, peralihan dari pilot ke penerapan menyeluruh, serta biaya dan pembuktian nilai (Katadata).</li><li>Senior Director Commercial Ingram Micro Indonesia Imelda Setijadi menyatakan, “Cost selalu menjadi isu, pada saat pilot biasanya no issue.” (Katadata)</li><li>Ingram Micro memperkenalkan tujuh solusi AI, antara lain Enterprise AI for Growth Forecasting, Predictive Maintenance AI berbasis sensor IoT, Enterprise AI Business Assistant, Document Fraud AI, AI Education, AI Healthcare, dan solusi ruang rapat dengan Microsoft 365 Copilot (Katadata).</li><li>Sehari kemudian, Rabu, 9 Desember 2026, PT Synnex Metrodata Indonesia (SMI) meluncurkan SMI AI Hub, forum kolaborasi bagi independent software vendor (ISV) lokal dan global, inovator AI, dan mitra bisnis yang mencakup infrastruktur, platform, aplikasi, dan solusi AI per sektor (JawaPos).</li><li>Chief Technology Officer SMI Lie Heng memaparkan lima fokus strategis: memperluas portofolio teknologi siap AI, memperkuat kolaborasi industri, meningkatkan keterampilan teknis, digitalisasi distribusi, serta adopsi AI yang bertanggung jawab dan berkelanjutan (JawaPos).</li></ul>",
+  "analysisHtml": "<h3>Hambatan bergeser dari minat ke ongkos</h3><p>Pernyataan bahwa biaya jarang menjadi masalah saat pilot tetapi selalu muncul saat skala diperbesar merangkum fase yang kini dihadapi banyak perusahaan. Pada tahap uji coba, anggaran berasal dari pos inovasi dan volume pemakaian kecil. Saat AI masuk ke operasional, biaya komputasi, lisensi, integrasi, dan tenaga kerja harus dibenarkan dengan hasil bisnis yang terukur. Perusahaan yang tidak menetapkan metrik nilai sejak pilot kemungkinan akan kesulitan memperoleh persetujuan anggaran untuk tahap berikutnya.</p><h3>Distributor menjual paket, bukan komponen</h3><p>Langkah kedua distributor menunjukkan perubahan model bisnis kanal TI. Alih-alih hanya menjual server, lisensi, atau perangkat jaringan, mereka mengemas solusi berbasis kasus penggunaan, seperti prakiraan pertumbuhan, pemeliharaan prediktif, dan deteksi pemalsuan dokumen, serta menghimpun ISV dalam satu forum. Bagi pembeli, ini dapat mempercepat waktu implementasi. Namun perlu dicermati bahwa paket siap pakai tetap memerlukan integrasi dengan data dan sistem internal, yang justru disebut sebagai hambatan utama.</p><h3>Kedaulatan data menjadi syarat</h3><p>Penekanan Ingram Micro pada kebutuhan menjaga data strategis dan kekayaan intelektual di internal mencerminkan kekhawatiran perusahaan terhadap model AI berbasis cloud publik. Hal ini kemungkinan mendorong permintaan infrastruktur AI di lokasi sendiri atau di pusat data lokal, yang menjadi area portofolio kedua distributor. Kedua sumber tidak memuat data jumlah pelanggan, nilai penjualan, atau tingkat keberhasilan peralihan dari pilot ke produksi.</p><h3>Yang tidak diungkap</h3><p>Tidak ada angka harga, target pendapatan, atau nama pelanggan yang disebutkan, sehingga sulit menilai seberapa besar permintaan nyata di balik peluncuran ini. Kedua acara juga merupakan forum pemasaran perusahaan, sehingga daftar tantangan yang disampaikan sebaiknya dibaca sebagai pandangan penjual, bukan hasil survei pembeli.</p>",
+  "actionHtml": "<h3>Untuk CIO dan CTO</h3><ol><li>Tetapkan metrik nilai bisnis dan perkiraan biaya operasional penuh sejak tahap pilot, termasuk komputasi, lisensi, dan integrasi.</li><li>Petakan sistem inti yang harus terhubung dengan AI sebelum membeli solusi paket, karena integrasi menentukan keberhasilan produksi.</li><li>Tentukan data dan kekayaan intelektual yang wajib tetap berada di infrastruktur internal atau pusat data lokal.</li></ol><h3>Untuk CFO</h3><ol><li>Minta perbandingan total biaya kepemilikan antara pilot dan penerapan penuh sebelum menyetujui perluasan.</li></ol><h3>Untuk ISV dan Integrator</h3><ol><li>Manfaatkan program distributor untuk menjangkau pelanggan, tetapi siapkan kemampuan integrasi dengan sistem ERP dan data pelanggan sebagai pembeda.</li></ol>",
+  "faqHtml": "<h3>Apa tantangan utama adopsi AI di perusahaan Indonesia?</h3><p>Menurut Ingram Micro Indonesia, tantangannya meliputi infrastruktur yang terfragmentasi, integrasi AI generatif dan agentic AI ke alur kerja inti, kebutuhan menjaga data strategis di internal, peralihan dari pilot ke penerapan menyeluruh, serta biaya dan pembuktian nilai.</p><h3>Apa itu SMI AI Hub?</h3><p>SMI AI Hub adalah forum kolaborasi yang diluncurkan PT Synnex Metrodata Indonesia pada 9 Desember 2026 bagi ISV lokal dan global, inovator AI, dan mitra bisnis, mencakup infrastruktur, platform, aplikasi, dan solusi AI per sektor.</p><h3>Mengapa biaya AI meningkat setelah tahap uji coba?</h3><p>Saat AI diperluas ke operasional, volume pemakaian, kebutuhan komputasi, lisensi, dan integrasi meningkat, sehingga biaya yang tidak terasa saat pilot harus dibenarkan dengan hasil bisnis.</p>",
+  "dataFigure": "7 solusi",
+  "dataLabel": "solusi AI yang diperkenalkan Ingram Micro Indonesia di Innovation Day 2026",
+  "dataSource": "Katadata, 9 Desember 2026; JawaPos, 9 Desember 2026",
+  "audience": [
+    "CIO",
+    "CTO",
+    "CFO",
+    "ISV dan Integrator"
+  ],
+  "tags": [
+    "Ingram Micro",
+    "Synnex Metrodata",
+    "Adopsi AI",
+    "Agentic AI",
+    "Distributor TI",
+    "ISV"
+  ],
+  "sources": [
+    {
+      "name": "Katadata",
+      "title": "Dari Uji Coba hingga Operasional, Ini Tantangan Adopsi AI di Perusahaan RI",
+      "url": "https://katadata.co.id/digital/teknologi/6b182db6f3eaf/dari-uji-coba-hingga-operasional-ini-tantangan-adopsi-ai-di-perusahaan-ri",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "JawaPos",
+      "title": "Adopsi AI di Dunia Usaha Masih Hadapi Tantangan, SMI Siapkan AI Hub",
+      "url": "https://www.jawapos.com/teknologi/2612090291/adopsi-ai-di-dunia-usaha-masih-hadapi-tantangan-smi-siapkan-ai-hub",
+      "date": "2026-12-09"
+    }
+  ],
+  "seoTitle": "Adopsi AI Perusahaan: Dari Uji Coba ke Produksi",
+  "seoDescription": "Ingram Micro dan Synnex Metrodata soroti hambatan AI perusahaan setelah pilot: biaya, integrasi, dan data. Apa yang perlu disiapkan CIO dan CFO.",
+  "publishAt": "2026-12-10T13:30:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Ingram Micro and Synnex Metrodata Target Enterprise AI in Production: Cost and Integration Are the Hurdles After Pilots",
+    "dek": "Two major IT distributors, Ingram Micro Indonesia and PT Synnex Metrodata Indonesia, highlighted on consecutive days the challenge of moving AI from pilots into enterprise operations. Cost, fragmented infrastructure and integration into core workflows are cited as obstacles, while the distribution channel prepares to sell ready-made solution bundles.",
+    "summaryHtml": "<ul><li>Ingram Micro Indonesia held Ingram Micro Innovation Day 2026 in Jakarta on Tuesday, 8 December 2026. The company mapped the challenges of AI adoption in Indonesian enterprises: fragmented technology infrastructure, difficulty integrating generative AI and agentic AI into core workflows, the need to keep strategic data and intellectual property in-house, moving from pilots to enterprise-wide deployment, and cost and proving value (Katadata).</li><li>Ingram Micro Indonesia Senior Director Commercial Imelda Setijadi said cost is always an issue, while during pilots it is usually not a problem (Katadata).</li><li>Ingram Micro introduced seven AI solutions, including Enterprise AI for Growth Forecasting, IoT sensor-based Predictive Maintenance AI, Enterprise AI Business Assistant, Document Fraud AI, AI Education, AI Healthcare and a meeting room solution with Microsoft 365 Copilot (Katadata).</li><li>A day later, on Wednesday, 9 December 2026, PT Synnex Metrodata Indonesia (SMI) launched SMI AI Hub, a collaboration forum for local and global independent software vendors (ISVs), AI innovators and business partners covering infrastructure, platforms, applications and sector-specific AI solutions (JawaPos).</li><li>SMI Chief Technology Officer Lie Heng set out five strategic focus areas: expanding the AI-ready technology portfolio, strengthening industry collaboration, raising technical skills, digitalising distribution, and responsible and sustainable AI adoption (JawaPos).</li></ul>",
+    "analysisHtml": "<h3>The barrier shifts from interest to cost</h3><p>The remark that cost is rarely a problem during pilots but always surfaces at scale sums up the phase many companies now face. At the trial stage, budgets come from innovation lines and usage is small. Once AI enters operations, compute, licences, integration and staff costs must be justified by measurable business results. Companies that do not set value metrics from the pilot stage are likely to struggle to secure budget approval for the next phase.</p><h3>Distributors sell bundles, not components</h3><p>Both distributors' moves show a change in the IT channel's business model. Rather than only selling servers, licences or network equipment, they are packaging use-case solutions such as growth forecasting, predictive maintenance and document fraud detection, and bringing ISVs together in one forum. For buyers, this can speed up implementation. It is worth noting, however, that ready-made bundles still require integration with internal data and systems, which is precisely what is cited as the main hurdle.</p><h3>Data sovereignty becomes a requirement</h3><p>Ingram Micro's emphasis on keeping strategic data and intellectual property in-house reflects companies' concerns about public cloud-based AI models. This is likely to drive demand for on-premises AI infrastructure or local data centres, an area in both distributors' portfolios. Neither source gives customer numbers, sales value or the success rate of moving from pilot to production.</p><h3>What is not disclosed</h3><p>No prices, revenue targets or customer names were given, making it hard to judge how much real demand lies behind these launches. Both events were also corporate marketing forums, so the list of challenges should be read as the sellers' view, not the result of a buyer survey.</p>",
+    "actionHtml": "<h3>For CIOs and CTOs</h3><ol><li>Set business value metrics and full operating cost estimates from the pilot stage, including compute, licences and integration.</li><li>Map the core systems that must connect to AI before buying bundled solutions, as integration determines production success.</li><li>Decide which data and intellectual property must stay on internal infrastructure or in local data centres.</li></ol><h3>For CFOs</h3><ol><li>Ask for a total cost of ownership comparison between pilot and full deployment before approving expansion.</li></ol><h3>For ISVs and Integrators</h3><ol><li>Use distributor programmes to reach customers, but build integration capability with ERP systems and customer data as a differentiator.</li></ol>",
+    "faqHtml": "<h3>What are the main challenges of AI adoption in Indonesian enterprises?</h3><p>According to Ingram Micro Indonesia, they include fragmented infrastructure, integrating generative AI and agentic AI into core workflows, the need to keep strategic data in-house, moving from pilots to full deployment, and cost and proving value.</p><h3>What is SMI AI Hub?</h3><p>SMI AI Hub is a collaboration forum launched by PT Synnex Metrodata Indonesia on 9 December 2026 for local and global ISVs, AI innovators and business partners, covering infrastructure, platforms, applications and sector-specific AI solutions.</p><h3>Why do AI costs rise after the pilot stage?</h3><p>When AI is extended into operations, usage volume, compute needs, licences and integration increase, so costs that were not felt during pilots must be justified by business results.</p>",
+    "dataFigure": "7 solutions",
+    "dataLabel": "AI solutions introduced by Ingram Micro Indonesia at Innovation Day 2026",
+    "dataSource": "Katadata, 9 December 2026; JawaPos, 9 December 2026",
+    "seoTitle": "Enterprise AI in Indonesia: From Pilot to Production",
+    "seoDescription": "Ingram Micro and Synnex Metrodata highlight enterprise AI hurdles after pilots: cost, integration and data. What CIOs and CFOs need to prepare.",
+    "audience": [
+      "CIO",
+      "CTO",
+      "CFO",
+      "ISVs and Integrators"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ingram-micro-synnex-metrodata-adopsi-ai-perusahaan-dari-uji-coba-ke-produksi-en.png"
+  },
+  "ja": {
+    "title": "Ingram MicroとSynnex Metrodata、企業AIの本番運用を狙う　実証後の壁はコストと統合",
+    "dek": "大手IT流通のIngram Micro IndonesiaとPT Synnex Metrodata Indonesiaは2日連続で、AIを実証実験から企業の本番運用に移す難しさを取り上げた。コスト、分断されたインフラ、中核業務への統合が障害とされ、流通チャネルはすぐに使えるソリューションのパッケージ販売に備えている。",
+    "summaryHtml": "<ul><li>Ingram Micro Indonesiaは2026年12月8日（火）、ジャカルタで「Ingram Micro Innovation Day 2026」を開いた。同社はインドネシア企業のAI導入の課題として、分断された技術インフラ、生成AIとエージェント型AIの中核業務への統合の難しさ、戦略データと知的財産を社内に保持する必要性、実証から全社展開への移行、コストと価値の証明を挙げた（Katadata）。</li><li>Ingram Micro IndonesiaのImelda Setijadiシニアディレクター（商務）は、コストは常に課題になるが、実証段階では通常問題にならないと述べた（Katadata）。</li><li>同社は7つのAIソリューションを紹介した。成長予測向けのEnterprise AI for Growth Forecasting、IoTセンサーを使うPredictive Maintenance AI、Enterprise AI Business Assistant、Document Fraud AI、AI Education、AI Healthcare、Microsoft 365 Copilotを使う会議室ソリューションなどだ（Katadata）。</li><li>翌9日（水）には、PT Synnex Metrodata Indonesia（SMI）が「SMI AI Hub」を立ち上げた。国内外の独立系ソフトウエアベンダー（ISV）、AIイノベーター、ビジネスパートナーの協業の場で、インフラ、プラットフォーム、アプリケーション、業種別AIソリューションを対象とする（JawaPos）。</li><li>SMIのLie Heng最高技術責任者（CTO）は、AI対応技術のポートフォリオ拡充、業界連携の強化、技術スキルの向上、流通のデジタル化、責任ある持続可能なAI導入の5つの戦略的重点を示した（JawaPos）。</li></ul>",
+    "analysisHtml": "<h3>障害は関心からコストへ</h3><p>コストは実証段階ではまず問題にならないが、規模を拡大すると必ず浮上するという発言は、多くの企業が直面する局面を端的に表している。実証段階では予算はイノベーション枠から出て、利用量も小さい。AIが本番業務に入ると、計算資源、ライセンス、統合、人件費を測定可能な事業成果で正当化しなければならない。実証段階から価値の指標を定めていない企業は、次の段階の予算承認を得るのに苦労する可能性が高い。</p><h3>流通は部品ではなくパッケージを売る</h3><p>両社の動きは、IT流通チャネルのビジネスモデルの変化を示している。サーバー、ライセンス、ネットワーク機器を売るだけでなく、成長予測、予知保全、書類偽造の検知といった用途別のソリューションをまとめ、ISVを一つの場に集めている。買い手にとっては導入期間の短縮につながり得る。ただし、パッケージ製品でも社内のデータやシステムとの統合は必要であり、それこそが主な障害とされている点は注意が必要だ。</p><h3>データ主権が条件に</h3><p>Ingram Microが戦略データと知的財産を社内に保持する必要性を強調したことは、パブリッククラウド型のAIモデルに対する企業の懸念を映している。これはオンプレミスや国内データセンターでのAIインフラ需要を押し上げる可能性が高く、両社のポートフォリオが扱う領域でもある。両情報源は、顧客数、販売額、実証から本番への移行の成功率を示していない。</p><h3>開示されていないこと</h3><p>価格、売上目標、顧客名は示されず、今回の発表の背後にある実需の大きさは判断しにくい。両イベントは企業のマーケティングの場でもあり、挙げられた課題は買い手への調査結果ではなく、売り手の見方として読むべきだ。</p>",
+    "actionHtml": "<h3>CIO・CTO</h3><ol><li>実証段階から、計算資源、ライセンス、統合を含む事業価値の指標と運用コストの全体見積もりを定める。</li><li>統合が本番運用の成否を決めるため、パッケージ製品を購入する前にAIと連携させる中核システムを洗い出す。</li><li>社内インフラや国内データセンターに残すべきデータと知的財産を決める。</li></ol><h3>CFO</h3><ol><li>拡大を承認する前に、実証と全面展開の総保有コストの比較を求める。</li></ol><h3>ISV・システムインテグレーター</h3><ol><li>流通各社のプログラムを顧客開拓に活用しつつ、ERPや顧客データとの統合力を差別化要因として備える。</li></ol>",
+    "faqHtml": "<h3>インドネシア企業のAI導入の主な課題は何か</h3><p>Ingram Micro Indonesiaによると、分断されたインフラ、生成AIとエージェント型AIの中核業務への統合、戦略データを社内に保持する必要性、実証から全面展開への移行、コストと価値の証明が挙げられる。</p><h3>SMI AI Hubとは何か</h3><p>PT Synnex Metrodata Indonesiaが2026年12月9日に立ち上げた協業の場で、国内外のISV、AIイノベーター、ビジネスパートナーを対象に、インフラ、プラットフォーム、アプリケーション、業種別AIソリューションを扱う。</p><h3>なぜ実証後にAIのコストが増えるのか</h3><p>AIを本番業務に広げると、利用量、計算資源、ライセンス、統合の需要が増え、実証段階では意識されなかったコストを事業成果で正当化する必要が出てくるためだ。</p>",
+    "dataFigure": "7種",
+    "dataLabel": "Ingram Micro IndonesiaがInnovation Day 2026で紹介したAIソリューション",
+    "dataSource": "Katadata、2026年12月9日。JawaPos、2026年12月9日",
+    "seoTitle": "インドネシア企業AI、実証から本番運用へ",
+    "seoDescription": "Ingram MicroとSynnex Metrodataが、実証後の企業AIの壁としてコスト、統合、データを指摘。CIOとCFOが備えるべき点を解説。",
+    "audience": [
+      "CIO",
+      "CTO",
+      "CFO",
+      "ISV・システムインテグレーター"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ingram-micro-synnex-metrodata-adopsi-ai-perusahaan-dari-uji-coba-ke-produksi-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ingram-micro-synnex-metrodata-adopsi-ai-perusahaan-dari-uji-coba-ke-produksi.png"
+}
