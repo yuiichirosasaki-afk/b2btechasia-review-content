@@ -1,0 +1,136 @@
+{
+  "slug": "ajaib-icex-kaji-tokenisasi-saham-indonesia-investor-global",
+  "title": "Ajaib Sekuritas dan ICEx Kaji Tokenisasi Saham Indonesia, Nilai Saham Tertokenisasi Global US$3,88 Miliar",
+  "category": "FinTech & Financial Operations",
+  "articleType": "analisis",
+  "dek": "Ajaib Sekuritas dan bursa aset digital ICEx menandatangani MoU untuk mengkaji tokenisasi saham Indonesia agar bisa diakses investor global. Kerja sama masih di tahap kajian dan produk baru akan ditawarkan setelah izin regulator, tetapi langkah ini menguji bagaimana pasar modal dan aset digital akan bertemu.",
+  "summaryHtml": "<ul><li>Ajaib Sekuritas dan Indonesia Crypto Exchange (ICEx) menandatangani nota kesepahaman (MoU) untuk menjajaki tokenisasi saham Indonesia bagi investor global pada Kamis, 10 Desember 2026. MoU diteken Direktur Utama Ajaib Sekuritas Juliana dan Direktur Keuangan, Legal, dan Manajemen Risiko ICEx Group Rizky Indraprasto. ICEx disebut sebagai bursa aset keuangan digital berizin OJK (Katadata, Kontan).</li><li>Kajian mencakup model produk, kesiapan infrastruktur, koordinasi dengan regulator, dan edukasi investor (Fortune Indonesia). Produk hanya akan ditawarkan setelah memperoleh izin dan seluruh persetujuan dari otoritas berwenang (Katadata).</li><li>Juliana menilai “Indonesia punya fundamental yang kuat, tetapi aksesnya bagi investor ritel global masih terbatas” (Kontan).</li><li>Mengutip rwa.xyz, nilai saham tertokenisasi global mencapai US$3,88 miliar per 11 November 2026, naik dari sekitar US$678 juta pada Januari 2026, dengan jumlah dompet pemegang mendekati 4,8 juta. Mengutip data Aftech, ICEx Group menyebut sekitar 70% transaksi aset digital masyarakat Indonesia masih terjadi di bursa luar negeri (Katadata, Fortune Indonesia).</li><li>Ajaib menyebut memiliki sekitar 8 juta pengguna dan sekitar 740–750 aset kripto di platformnya, termasuk saham tertokenisasi (Kontan).</li></ul>",
+  "analysisHtml": "<h3>Saham lokal sebagai produk ekspor</h3><p>MoU ini menyasar saham emiten Indonesia yang dibungkus sebagai token agar bisa dibeli investor ritel global. Jika berhasil, ini menjadi kanal distribusi baru bagi pasar modal Indonesia di luar jalur broker internasional konvensional. Namun keberhasilannya bergantung pada pertanyaan yang belum dijawab sumber: siapa yang menyimpan saham dasar, bagaimana penyelesaian transaksi dilakukan, dan bagaimana hak pemegang token terhadap dividen atau aksi korporasi.</p><h3>Pertumbuhan pesat dari basis kecil</h3><p>Kenaikan dari sekitar US$678 juta ke US$3,88 miliar dalam kurang dari setahun setara sekitar 5,7 kali lipat (perhitungan redaksi). Angka itu menunjukkan minat yang tumbuh cepat, tetapi tetap kecil dibanding pasar saham konvensional. Data 70% transaksi aset digital yang lari ke bursa luar negeri memberi motif lain: pelaku domestik berusaha menarik aktivitas kembali ke platform berizin di dalam negeri.</p><h3>Titik temu dua rezim regulasi</h3><p>Saham adalah instrumen pasar modal, sedangkan token diperdagangkan di bursa aset keuangan digital. Produk yang menggabungkan keduanya akan menuntut kejelasan aturan dari regulator tentang perlindungan investor, keterbukaan informasi, dan pengawasan transaksi lintas negara. Sumber tidak menyebut keterlibatan Bursa Efek Indonesia atau lembaga kustodian dalam kajian ini, dan tidak ada jadwal peluncuran. Pernyataan para pihak bahwa kerja sama masih tahap kajian perlu dibaca harfiah.</p><h3>Yang perlu dicermati</h3><p>Hal yang patut dipantau: sikap regulator terhadap tokenisasi efek domestik, apakah emiten perlu memberi persetujuan agar sahamnya ditokenisasi, serta apakah pihak lain akan mengajukan inisiatif serupa. Artikel ini bukan rekomendasi investasi.</p>",
+  "actionHtml": "<h3>Untuk CFO dan Sekretaris Perusahaan Emiten</h3><ol><li>Pantau perkembangan kajian ini dan siapkan posisi perusahaan bila saham Anda menjadi aset dasar token, termasuk soal keterbukaan informasi kepada pemegang token.</li><li>Diskusikan dengan penasihat hukum implikasi hak pemegang saham bila saham dimiliki melalui struktur tokenisasi.</li></ol><h3>Untuk Direksi Perusahaan Efek dan Fintech</h3><ol><li>Kaji kebutuhan infrastruktur kustodian, rekonsiliasi, dan pemantauan transaksi lintas negara sebelum masuk ke produk aset dunia nyata (RWA).</li><li>Libatkan tim kepatuhan sejak awal, karena produk baru ditawarkan setelah seluruh persetujuan otoritas.</li></ol><h3>Untuk Vendor Teknologi Keuangan</h3><ol><li>Siapkan solusi KYC lintas negara, pelaporan, dan pemantauan transaksi yang sesuai kebutuhan bursa aset digital berizin.</li></ol>",
+  "faqHtml": "<h3>Apa itu tokenisasi saham?</h3><p>Tokenisasi saham adalah representasi saham dalam bentuk token digital berbasis blockchain yang dapat diperdagangkan. Ajaib Sekuritas dan ICEx mengkaji model ini untuk saham Indonesia agar dapat diakses investor global.</p><h3>Apakah saham Indonesia tertokenisasi sudah bisa dibeli?</h3><p>Belum. Kerja sama Ajaib Sekuritas dan ICEx masih tahap kajian, dan produk baru akan ditawarkan setelah memperoleh izin dan persetujuan otoritas berwenang.</p><h3>Berapa nilai pasar saham tertokenisasi global?</h3><p>Menurut rwa.xyz, nilainya US$3,88 miliar per 11 November 2026, naik dari sekitar US$678 juta pada Januari 2026.</p>",
+  "dataFigure": "US$3,88 M",
+  "dataLabel": "nilai saham tertokenisasi global per 11 November 2026, dari sekitar US$678 juta pada Januari",
+  "dataSource": "rwa.xyz via Katadata dan Kontan, 10 Desember 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "Jan 2026",
+        "value": 678,
+        "display": "US$678 jt"
+      },
+      {
+        "label": "11 Nov 2026",
+        "value": 3880,
+        "display": "US$3,88 M"
+      }
+    ]
+  },
+  "audience": [
+    "CFO",
+    "Sekretaris Perusahaan",
+    "Direksi Perusahaan Efek",
+    "Vendor Fintech"
+  ],
+  "tags": [
+    "Deals",
+    "Ajaib Sekuritas",
+    "ICEx",
+    "Tokenisasi saham",
+    "Aset digital",
+    "Real world asset",
+    "Pasar modal"
+  ],
+  "sources": [
+    {
+      "name": "Katadata",
+      "title": "Ajaib dan ICEx Jajaki Tokenisasi Saham Indonesia, Buka Akses ke Investor Global",
+      "url": "https://katadata.co.id/finansial/bursa/6b1a9a4f8cd03/ajaib-dan-icex-jajaki-tokenisasi-saham-indonesia-buka-akses-ke-investor-global",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Kontan",
+      "title": "Ajaib dan ICEx Jajaki Tokenisasi Saham Indonesia, Bidik Investor Global",
+      "url": "https://investasi.kontan.co.id/news/ajaib-dan-icex-jajaki-tokenisasi-saham-indonesia-bidik-investor-global",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Fortune Indonesia",
+      "title": "Bidik Perluasan Investor Global, Ajaib Sekuritas-ICEx Kaji Tokenisasi Saham RI",
+      "url": "https://www.fortuneidn.com/market/ajaib-sekuritas-menjajaki-model-tokenisasi-saham-00-5mjpg-8v2nfk",
+      "date": "2026-12-10"
+    }
+  ],
+  "seoTitle": "Ajaib dan ICEx Kaji Tokenisasi Saham Indonesia",
+  "seoDescription": "Ajaib Sekuritas dan ICEx teken MoU kaji tokenisasi saham Indonesia untuk investor global. Saham tertokenisasi global US$3,88 miliar. Dampaknya bagi emiten.",
+  "publishAt": "2026-12-11T12:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Ajaib Sekuritas and ICEx Sign MoU to Study Tokenising Indonesian Stocks as Global Tokenised Stock Market Hits US$3.88 Billion",
+    "dek": "Ajaib Sekuritas and digital asset exchange ICEx have signed an MoU to study tokenising Indonesian stocks so they can be accessed by global investors. The partnership is still at the study stage and products will only be offered after regulatory approval, but the move tests how capital markets and digital assets will meet.",
+    "summaryHtml": "<ul><li>Ajaib Sekuritas and Indonesia Crypto Exchange (ICEx) signed a memorandum of understanding (MoU) to explore tokenising Indonesian stocks for global investors on Thursday, 10 December 2026. The MoU was signed by Ajaib Sekuritas President Director Juliana and ICEx Group Director of Finance, Legal and Risk Management Rizky Indraprasto. ICEx is described as an OJK-licensed digital financial asset exchange (Katadata, Kontan).</li><li>The study covers product model, infrastructure readiness, coordination with regulators and investor education (Fortune Indonesia). Products will only be offered after obtaining permits and all approvals from the competent authorities (Katadata).</li><li>Juliana said Indonesia has strong fundamentals, but access for global retail investors remains limited (Kontan).</li><li>Citing rwa.xyz, the value of tokenised stocks globally reached US$3.88 billion as of 11 November 2026, up from about US$678 million in January 2026, with nearly 4.8 million holder wallets. Citing Aftech data, ICEx Group said about 70% of Indonesians' digital asset transactions still take place on overseas exchanges (Katadata, Fortune Indonesia).</li><li>Ajaib says it has about 8 million users and about 740–750 crypto assets on its platform, including tokenised stocks (Kontan).</li></ul>",
+    "analysisHtml": "<h3>Local stocks as an export product</h3><p>This MoU targets shares of Indonesian issuers wrapped as tokens so global retail investors can buy them. If it works, it would become a new distribution channel for Indonesia's capital market beyond conventional international brokers. But its success depends on questions the sources do not answer: who holds the underlying shares, how settlement works, and what rights token holders have to dividends or corporate actions.</p><h3>Rapid growth from a small base</h3><p>The rise from about US$678 million to US$3.88 billion in less than a year is roughly 5.7 times (our calculation). That shows fast-growing interest, but the market remains small compared with conventional equity markets. The figure of 70% of digital asset transactions going to overseas exchanges supplies another motive: domestic players want to bring activity back to licensed platforms at home.</p><h3>Where two regulatory regimes meet</h3><p>Stocks are capital market instruments, while tokens trade on digital financial asset exchanges. A product combining the two will require clear rules from regulators on investor protection, disclosure and oversight of cross-border transactions. The sources do not mention any involvement of the Indonesia Stock Exchange or a custodian in this study, and there is no launch date. The parties' statement that the partnership is still at the study stage should be taken literally.</p><h3>What to watch</h3><p>Points to monitor: the regulator's stance on tokenising domestic securities, whether issuers must consent to their shares being tokenised, and whether others will propose similar initiatives. This article is not investment advice.</p>",
+    "actionHtml": "<h3>For CFOs and Corporate Secretaries of Listed Companies</h3><ol><li>Follow this study and prepare your company's position should your shares become the underlying asset of a token, including disclosure to token holders.</li><li>Discuss with legal advisers the implications for shareholder rights when shares are held through a tokenisation structure.</li></ol><h3>For Boards of Securities Firms and Fintechs</h3><ol><li>Assess custody, reconciliation and cross-border transaction monitoring infrastructure before entering real-world asset (RWA) products.</li><li>Involve compliance teams from the start, as products will only be offered after all regulatory approvals.</li></ol><h3>For Financial Technology Vendors</h3><ol><li>Prepare cross-border KYC, reporting and transaction monitoring solutions suited to licensed digital asset exchanges.</li></ol>",
+    "faqHtml": "<h3>What is stock tokenisation?</h3><p>Stock tokenisation is the representation of shares as tradable blockchain-based digital tokens. Ajaib Sekuritas and ICEx are studying this model for Indonesian stocks so global investors can access them.</p><h3>Can tokenised Indonesian stocks be bought yet?</h3><p>No. The Ajaib Sekuritas and ICEx partnership is still at the study stage, and products will only be offered after obtaining permits and approvals from the competent authorities.</p><h3>How large is the global tokenised stock market?</h3><p>According to rwa.xyz, it was worth US$3.88 billion as of 11 November 2026, up from about US$678 million in January 2026.</p>",
+    "dataFigure": "US$3.88B",
+    "dataLabel": "global tokenised stock value as of 11 November 2026, up from about US$678 million in January",
+    "dataSource": "rwa.xyz via Katadata and Kontan, 10 December 2026",
+    "chart": {
+      "bars": [
+        {
+          "label": "Jan 2026",
+          "value": 678,
+          "display": "US$678M"
+        },
+        {
+          "label": "11 Nov 2026",
+          "value": 3880,
+          "display": "US$3.88B"
+        }
+      ]
+    },
+    "seoTitle": "Ajaib and ICEx Study Tokenising Indonesian Stocks",
+    "seoDescription": "Ajaib Sekuritas and ICEx sign an MoU to study tokenising Indonesian stocks for global investors as tokenised stocks reach US$3.88 billion.",
+    "audience": [
+      "CFO",
+      "Corporate Secretary",
+      "Securities Firm Board",
+      "Fintech Vendor"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ajaib-icex-kaji-tokenisasi-saham-indonesia-investor-global-en.png"
+  },
+  "ja": {
+    "title": "Ajaib SekuritasとICEx、インドネシア株のトークン化検討で覚書　世界のトークン化株式は38億8000万ドル",
+    "dek": "Ajaib Sekuritasとデジタル資産取引所ICExは、海外投資家がインドネシア株にアクセスできるよう、株式のトークン化を検討する覚書を結んだ。協力は検討段階で、商品の提供は規制当局の承認後となるが、資本市場とデジタル資産がどう交わるかを試す動きとなる。",
+    "summaryHtml": "<ul><li>Ajaib SekuritasとIndonesia Crypto Exchange（ICEx）は2026年12月10日（木）、海外投資家向けにインドネシア株のトークン化を検討する覚書（MoU）を締結した。署名したのはAjaib SekuritasのJuliana社長とICEx GroupのRizky Indraprasto財務・法務・リスク管理担当取締役。ICExはインドネシア金融庁（OJK）の認可を受けたデジタル金融資産取引所とされる（Katadata、Kontan）。</li><li>検討対象は商品モデル、インフラの準備、規制当局との調整、投資家教育（Fortune Indonesia）。商品は当局から許可とすべての承認を得た後にのみ提供される（Katadata）。</li><li>Juliana社長は、インドネシアは堅固なファンダメンタルズを持つが、海外の個人投資家のアクセスは限られていると述べた（Kontan）。</li><li>rwa.xyzによると、世界のトークン化株式の価値は2026年11月11日時点で38億8000万ドルと、同年1月の約6億7800万ドルから増加し、保有ウォレット数は480万に迫る。ICEx Groupはインドネシアフィンテック協会（Aftech）のデータを引用し、インドネシア人のデジタル資産取引の約70%が依然として海外の取引所で行われていると述べた（Katadata、Fortune Indonesia）。</li><li>Ajaibは利用者が約800万人で、トークン化株式を含め約740〜750の暗号資産を扱っているとしている（Kontan）。</li></ul>",
+    "analysisHtml": "<h3>輸出商品としての国内株</h3><p>今回の覚書は、インドネシアの上場企業の株式をトークンにして海外の個人投資家が購入できるようにすることを狙う。実現すれば、従来の国際的な証券会社経由とは別の、インドネシア資本市場の新たな販売経路となる。ただし成否は情報源が答えていない問いにかかっている。原資産の株式を誰が保管するのか、決済をどう行うのか、トークン保有者が配当やコーポレートアクションにどのような権利を持つのか、である。</p><h3>小さな基盤からの急成長</h3><p>約6億7800万ドルから38億8000万ドルへの増加は、1年足らずで約5.7倍に相当する（編集部試算）。関心が急速に高まっていることを示すが、従来の株式市場に比べればなお小さい。デジタル資産取引の70%が海外の取引所に流れているというデータは、もう一つの動機を示す。国内事業者は取引を国内の認可プラットフォームに呼び戻したいのだ。</p><h3>2つの規制体系の接点</h3><p>株式は資本市場の商品であり、トークンはデジタル金融資産取引所で取引される。両者を組み合わせた商品には、投資家保護、情報開示、越境取引の監督について当局による明確なルールが必要になる。情報源はインドネシア証券取引所やカストディアンの関与に触れておらず、開始時期も示していない。協力はまだ検討段階だという当事者の説明は、文字通りに受け止めるべきだ。</p><h3>注目点</h3><p>注視すべきは、国内証券のトークン化に対する規制当局の姿勢、自社株のトークン化に発行体の同意が必要か、そして他社が同様の構想を打ち出すかどうかだ。本記事は投資を推奨するものではない。</p>",
+    "actionHtml": "<h3>上場企業のCFO・総務責任者</h3><ol><li>この検討の進展を注視し、自社株がトークンの原資産となった場合の方針を準備する。トークン保有者への情報開示も含める。</li><li>株式がトークン化の仕組みを通じて保有される場合の株主の権利への影響を、法律顧問と協議する。</li></ol><h3>証券会社・フィンテック企業の経営陣</h3><ol><li>現実資産（RWA）商品に参入する前に、カストディ、照合、越境取引の監視に必要なインフラを検討する。</li><li>商品はすべての当局承認を得た後にのみ提供されるため、初期段階からコンプライアンス部門を関与させる。</li></ol><h3>金融テクノロジーベンダー</h3><ol><li>認可を受けたデジタル資産取引所の要件に合う、越境KYC、報告、取引監視のソリューションを準備する。</li></ol>",
+    "faqHtml": "<h3>株式のトークン化とは何か</h3><p>株式をブロックチェーン上で取引可能なデジタルトークンとして表すこと。Ajaib SekuritasとICExは、海外投資家がインドネシア株にアクセスできるよう、このモデルを検討している。</p><h3>トークン化されたインドネシア株はもう買えるのか</h3><p>まだ買えない。両社の協力は検討段階にあり、商品は当局から許可と承認を得た後に提供される。</p><h3>世界のトークン化株式市場の規模は</h3><p>rwa.xyzによると、2026年11月11日時点で38億8000万ドル。同年1月の約6億7800万ドルから増えた。</p>",
+    "dataFigure": "38.8億ドル",
+    "dataLabel": "世界のトークン化株式の価値（2026年11月11日時点）、1月は約6億7800万ドル",
+    "dataSource": "rwa.xyz（Katadata、Kontan経由）、2026年12月10日",
+    "chart": {
+      "bars": [
+        {
+          "label": "2026年1月",
+          "value": 678,
+          "display": "6.78億ドル"
+        },
+        {
+          "label": "11月11日",
+          "value": 3880,
+          "display": "38.8億ドル"
+        }
+      ]
+    },
+    "seoTitle": "インドネシア株のトークン化、AjaibとICExが検討",
+    "seoDescription": "Ajaib SekuritasとICExがインドネシア株のトークン化検討で覚書。世界のトークン化株式は38億8000万ドル。上場企業と金融機関への影響を分析。",
+    "audience": [
+      "CFO",
+      "総務責任者",
+      "証券会社経営陣",
+      "フィンテックベンダー"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ajaib-icex-kaji-tokenisasi-saham-indonesia-investor-global-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ajaib-icex-kaji-tokenisasi-saham-indonesia-investor-global.png"
+}

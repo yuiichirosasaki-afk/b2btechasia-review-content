@@ -1,0 +1,142 @@
+{
+  "slug": "apindo-ai-generatif-54-persen-usia-produktif-adopsi-perusahaan-terbatas",
+  "title": "Apindo: AI Generatif Jangkau 54% Usia Produktif, tetapi Penerapan di Perusahaan Masih Sangat Terbatas",
+  "category": "AI & Automation",
+  "articleType": "analisis",
+  "dek": "Apindo mencatat AI generatif sudah menjangkau 54% penduduk usia produktif, tetapi penerapannya di perusahaan masih sangat terbatas. Pada hari yang sama IBM menyebut jasa keuangan, pemerintahan, telekomunikasi, dan manufaktur sebagai sektor dengan adopsi AI tercepat, sehingga jurang antara pemakaian individu dan perusahaan menjadi agenda 2027.",
+  "summaryHtml": "<ul><li>Ketua Umum Apindo Shinta W. Kamdani dalam konferensi pers Outlook Ekonomi dan Bisnis Apindo 2027 di Jakarta, Kamis, 10 Desember 2026, menyebut AI generatif telah menjangkau 54% penduduk usia produktif, sementara “penerapannya di perusahaan masih sangat terbatas”. Apindo menilai hal ini menjadi tantangan bagi produktivitas dan daya saing (Kontan).</li><li>Di acara yang sama, Apindo menyebut setiap Rp1 triliun investasi kini hanya menyerap sekitar 1.426 tenaga kerja, dibanding lebih dari 4.500 tenaga kerja pada 2013, yang menurut Shinta mencerminkan pergeseran dari padat karya ke padat modal (Kontan).</li><li>Apindo memproyeksikan pertumbuhan ekonomi 2027 berada di rentang 5,1–5,5%, dengan alasan masih banyak ketidakpastian (ANTARA).</li><li>General Manager dan Technology Leader IBM ASEAN Catherine Lian dalam IBM 2027 Tech Outlook Virtual Roundtable, Kamis, 10 Desember 2026, menyebut empat sektor dengan adopsi AI tercepat di Indonesia berdasarkan pengamatan IBM: jasa keuangan, pemerintahan, telekomunikasi, dan manufaktur. Menurutnya, fokus perusahaan kini bergeser dari eksperimen ke nilai bisnis yang terukur, dan kedaulatan digital akan makin penting (Kontan).</li></ul>",
+  "analysisHtml": "<h3>Karyawan sudah memakai, perusahaan belum mengatur</h3><p>Jika lebih dari separuh penduduk usia produktif sudah memakai AI generatif sementara penerapan di tingkat perusahaan masih terbatas, besar kemungkinan banyak karyawan memakai alat AI pribadi untuk pekerjaan kantor tanpa kebijakan resmi. Ini analisis redaksi, bukan temuan Apindo. Risikonya nyata: data pelanggan, dokumen internal, atau kode sumber bisa masuk ke layanan pihak ketiga tanpa kontrol. Dengan kata lain, angka 54% bukan hanya peluang produktivitas, tetapi juga indikator paparan risiko tata kelola data.</p><h3>Membaca angka 1.426 dengan hati-hati</h3><p>Apindo tidak mengaitkan turunnya serapan tenaga kerja per Rp1 triliun investasi secara langsung dengan AI; penyebab yang disebut adalah pergeseran ke investasi padat modal. Namun kedua angka disampaikan di forum yang sama dan relevan satu sama lain: jika perusahaan mempercepat otomatisasi dan AI, tekanan pada penciptaan lapangan kerja berpotensi bertambah. Penurunan dari lebih dari 4.500 ke sekitar 1.426 berarti serapan tenaga kerja per unit investasi kini kurang dari sepertiga level 2013 (perhitungan redaksi). Bagi direksi, ini berarti keputusan adopsi AI akan makin dilihat dari sisi dampak sosial dan hubungan industrial, bukan hanya efisiensi.</p><h3>Peta sektor IBM: arah, bukan ukuran</h3><p>Daftar empat sektor dari IBM berbasis pengamatan internal tanpa angka pendukung yang dipublikasikan, sehingga lebih tepat dibaca sebagai arah pasar daripada peringkat terukur. Lian sendiri menegaskan sektor lain tidak berarti belum mengadopsi. Yang menarik, pemerintahan masuk daftar, sejalan dengan dorongan digitalisasi layanan publik. Bagi vendor, ini menandakan permintaan akan solusi AI yang memenuhi syarat tata kelola dan kedaulatan data.</p><h3>Yang tidak dijelaskan</h3><p>Sumber tidak menyebut metodologi, survei, atau periode di balik angka 54% maupun 1.426. Tidak ada pula data proporsi perusahaan yang sudah menerapkan AI. Perlu dicermati apakah Apindo akan merilis data rinci, karena angka ini kemungkinan akan sering dikutip dalam perdebatan kebijakan AI dan ketenagakerjaan pada 2027.</p>",
+  "actionHtml": "<h3>Untuk CIO dan CISO</h3><ol><li>Petakan alat AI generatif yang dipakai karyawan saat ini, termasuk akun pribadi, dan tetapkan daftar alat yang diizinkan.</li><li>Terbitkan kebijakan penggunaan AI yang mengatur jenis data yang boleh dan tidak boleh dimasukkan ke layanan AI.</li></ol><h3>Untuk Direksi dan Direktur SDM</h3><ol><li>Ubah pemakaian individu menjadi program resmi: pilih dua atau tiga proses dengan nilai bisnis terukur, lalu ukur hasilnya.</li><li>Sertakan rencana pelatihan ulang dan komunikasi dengan karyawan dalam setiap proyek otomatisasi.</li></ol><h3>Untuk Vendor AI</h3><ol><li>Tonjolkan fitur tata kelola, kontrol data, dan opsi penyimpanan data di dalam negeri, terutama untuk sektor keuangan dan pemerintahan.</li></ol>",
+  "faqHtml": "<h3>Berapa persen penduduk Indonesia yang memakai AI generatif?</h3><p>Apindo mencatat AI generatif telah menjangkau 54% penduduk usia produktif, menurut Ketua Umum Apindo Shinta W. Kamdani pada 10 Desember 2026.</p><h3>Sektor apa yang paling cepat mengadopsi AI di Indonesia?</h3><p>Berdasarkan pengamatan IBM, sektor jasa keuangan, pemerintahan, telekomunikasi, dan manufaktur menunjukkan adopsi AI tercepat.</p><h3>Berapa tenaga kerja yang diserap setiap Rp1 triliun investasi?</h3><p>Menurut Apindo, sekitar 1.426 tenaga kerja, turun dari lebih dari 4.500 tenaga kerja pada 2013.</p>",
+  "dataFigure": "54%",
+  "dataLabel": "penduduk usia produktif yang sudah terjangkau AI generatif, sementara penerapan di perusahaan masih terbatas",
+  "dataSource": "Apindo via Kontan, 10 Desember 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "2013",
+        "value": 4500,
+        "display": ">4.500"
+      },
+      {
+        "label": "Kini",
+        "value": 1426,
+        "display": "1.426"
+      }
+    ]
+  },
+  "audience": [
+    "CIO",
+    "CISO",
+    "Direktur SDM",
+    "Vendor AI"
+  ],
+  "tags": [
+    "Apindo",
+    "AI generatif",
+    "Adopsi AI",
+    "IBM",
+    "Tata kelola AI",
+    "Shinta Kamdani",
+    "Tenaga kerja"
+  ],
+  "sources": [
+    {
+      "name": "Kontan",
+      "title": "AI Generatif Jangkau 54% Usia Produktif, Adopsi di Perusahaan Masih Terbatas",
+      "url": "https://industri.kontan.co.id/news/ai-generatif-jangkau-54-usia-produktif-adopsi-di-perusahaan-masih-terbatas",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Kontan",
+      "title": "Apindo: Investasi Rp 1 Triliun Kini Hanya Serap 1.426 Tenaga Kerja",
+      "url": "https://industri.kontan.co.id/news/apindo-investasi-rp-1-triliun-kini-hanya-serap-1426-tenaga-kerja",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "ANTARA",
+      "title": "Apindo proyeksikan ekonomi RI 2027 tumbuh dalam rentang 5,1-5,5 persen",
+      "url": "https://www.antaranews.com/berita/5913027/apindo-proyeksikan-ekonomi-ri-2027-tumbuh-dalam-rentang-51-55-persen",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Kontan",
+      "title": "IBM Ungkap 4 Sektor dengan Adopsi AI Tercepat di Indonesia, Apa Saja?",
+      "url": "https://industri.kontan.co.id/news/ibm-ungkap-4-sektor-dengan-adopsi-ai-tercepat-di-indonesia-apa-saja",
+      "date": "2026-12-10"
+    }
+  ],
+  "seoTitle": "Apindo: AI Generatif Jangkau 54%, Adopsi Perusahaan Minim",
+  "seoDescription": "Apindo: AI generatif jangkau 54% usia produktif, adopsi di perusahaan masih terbatas. IBM sebut 4 sektor adopsi AI tercepat. Langkah bagi CIO dan HR.",
+  "publishAt": "2026-12-11T09:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Apindo: Generative AI Reaches 54% of Working-Age Indonesians, but Company Adoption Remains Very Limited",
+    "dek": "Apindo says generative AI has reached 54% of the working-age population, but its implementation in companies is still very limited. On the same day IBM named financial services, government, telecoms and manufacturing as the sectors adopting AI fastest, making the gap between individual and enterprise use an agenda item for 2027.",
+    "summaryHtml": "<ul><li>Apindo Chair Shinta W. Kamdani told the Apindo 2027 Economic and Business Outlook press conference in Jakarta on Thursday, 10 December 2026, that generative AI has reached 54% of the working-age population, while its implementation in companies is still very limited. Apindo sees this as a challenge for productivity and competitiveness (Kontan).</li><li>At the same event, Apindo said every Rp1 trillion of investment now absorbs only about 1,426 workers, compared with more than 4,500 in 2013, which Shinta said reflects a shift from labour-intensive to capital-intensive investment (Kontan).</li><li>Apindo projects 2027 economic growth in a range of 5.1–5.5%, citing considerable uncertainty (ANTARA).</li><li>Catherine Lian, General Manager and Technology Leader of IBM ASEAN, said at the IBM 2027 Tech Outlook Virtual Roundtable on Thursday, 10 December 2026, that based on IBM's observation the four sectors with the fastest AI adoption in Indonesia are financial services, government, telecommunications and manufacturing. She said companies' focus is shifting from experimentation to measurable business value, and digital sovereignty will matter more (Kontan).</li></ul>",
+    "analysisHtml": "<h3>Employees already use it; companies have not governed it</h3><p>If more than half of the working-age population already uses generative AI while company-level implementation remains limited, many employees are likely using personal AI tools for office work without an official policy. This is our analysis, not an Apindo finding. The risk is real: customer data, internal documents or source code can flow into third-party services without control. In other words, the 54% figure is not only a productivity opportunity but also an indicator of data governance exposure.</p><h3>Reading the 1,426 figure carefully</h3><p>Apindo did not directly link the decline in jobs per Rp1 trillion of investment to AI; the cause it cited is the shift to capital-intensive investment. But both numbers were presented at the same forum and are relevant to each other: if companies accelerate automation and AI, pressure on job creation could increase. The fall from more than 4,500 to about 1,426 means job absorption per unit of investment is now less than a third of the 2013 level (our calculation). For boards, AI adoption decisions will increasingly be judged on social and industrial-relations impact, not only efficiency.</p><h3>IBM's sector map: direction, not measurement</h3><p>IBM's list of four sectors is based on internal observation without published supporting figures, so it is better read as market direction than as a measured ranking. Lian herself stressed that other sectors are not non-adopters. Notably, government is on the list, in line with the push to digitise public services. For vendors, this signals demand for AI solutions that meet governance and data sovereignty requirements.</p><h3>What is not explained</h3><p>The sources give no methodology, survey or period behind either the 54% or the 1,426 figure. Nor is there data on the share of companies that have implemented AI. It is worth watching whether Apindo releases detailed data, as these numbers are likely to be cited often in AI and employment policy debates in 2027.</p>",
+    "actionHtml": "<h3>For CIOs and CISOs</h3><ol><li>Map the generative AI tools employees currently use, including personal accounts, and set a list of approved tools.</li><li>Issue an AI use policy that defines which types of data may and may not be entered into AI services.</li></ol><h3>For Boards and HR Directors</h3><ol><li>Turn individual use into an official programme: choose two or three processes with measurable business value, then measure the results.</li><li>Include reskilling plans and employee communication in every automation project.</li></ol><h3>For AI Vendors</h3><ol><li>Highlight governance features, data controls and in-country data storage options, especially for financial services and government.</li></ol>",
+    "faqHtml": "<h3>What share of Indonesians use generative AI?</h3><p>Apindo says generative AI has reached 54% of the working-age population, according to Apindo Chair Shinta W. Kamdani on 10 December 2026.</p><h3>Which sectors are adopting AI fastest in Indonesia?</h3><p>Based on IBM's observation, financial services, government, telecommunications and manufacturing show the fastest AI adoption.</p><h3>How many jobs does each Rp1 trillion of investment create?</h3><p>According to Apindo, about 1,426 jobs, down from more than 4,500 in 2013.</p>",
+    "dataFigure": "54%",
+    "dataLabel": "of the working-age population reached by generative AI, while company implementation remains limited",
+    "dataSource": "Apindo via Kontan, 10 December 2026",
+    "chart": {
+      "bars": [
+        {
+          "label": "2013",
+          "value": 4500,
+          "display": ">4,500"
+        },
+        {
+          "label": "Now",
+          "value": 1426,
+          "display": "1,426"
+        }
+      ]
+    },
+    "seoTitle": "Apindo: Generative AI Reaches 54%, Company Adoption Lags",
+    "seoDescription": "Apindo says generative AI reaches 54% of working-age Indonesians but company adoption is limited. IBM names 4 fastest-adopting sectors.",
+    "audience": [
+      "CIO",
+      "CISO",
+      "HR Director",
+      "AI Vendor"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/apindo-ai-generatif-54-persen-usia-produktif-adopsi-perusahaan-terbatas-en.png"
+  },
+  "ja": {
+    "title": "インドネシア経営者協会「生成AIは生産年齢人口の54%に浸透、企業での導入は極めて限定的」",
+    "dek": "インドネシア経営者協会（Apindo）は、生成AIが生産年齢人口の54%に浸透した一方、企業での導入は極めて限られていると指摘した。同日、IBMは金融、政府、通信、製造をAI導入が最も速い分野に挙げており、個人利用と企業利用の差が2027年の課題となる。",
+    "summaryHtml": "<ul><li>Apindoのシンタ・W・カムダニ会長は2026年12月10日（木）、ジャカルタで開いた「Apindo経済・ビジネス見通し2027」の記者会見で、生成AIは生産年齢人口の54%に浸透したが、企業での導入は極めて限定的だと述べた。Apindoはこれを生産性と競争力の課題と位置づけている（Kontan）。</li><li>同じ場でApindoは、1兆ルピアの投資が吸収する雇用は現在約1426人で、2013年の4500人超から減ったと指摘した。同会長は労働集約型から資本集約型への転換を反映していると説明した（Kontan）。</li><li>Apindoは2027年の経済成長率を5.1〜5.5%と予測した。不確実性が大きいことを理由に幅を持たせた（ANTARA）。</li><li>IBM ASEANのゼネラルマネジャー兼テクノロジーリーダー、キャサリン・リエン氏は2026年12月10日（木）の「IBM 2027 Tech Outlook」オンライン円卓会議で、IBMの観察に基づき、インドネシアでAI導入が最も速い分野として金融、政府、通信、製造の4つを挙げた。企業の関心は実験から測定可能な事業価値へ移り、デジタル主権の重要性が増すと述べた（Kontan）。</li></ul>",
+    "analysisHtml": "<h3>社員は使っているが、企業は統制していない</h3><p>生産年齢人口の半数超がすでに生成AIを使い、企業レベルの導入が限られているとすれば、多くの社員が正式な方針なしに個人のAIツールを業務に使っている可能性が高い。これは編集部の分析であり、Apindoの調査結果ではない。リスクは現実的だ。顧客データ、社内文書、ソースコードが管理されないまま第三者のサービスに流れ得る。つまり54%という数字は生産性向上の機会であると同時に、データガバナンス上のリスクの大きさを示す指標でもある。</p><h3>1426人という数字は慎重に読む</h3><p>Apindoは投資1兆ルピア当たりの雇用吸収の減少をAIと直接結びつけてはいない。挙げた要因は資本集約型投資への移行だ。しかし2つの数字は同じ場で示され、互いに関連する。企業が自動化とAIを加速すれば、雇用創出への圧力は強まる可能性がある。4500人超から約1426人への減少は、投資単位当たりの雇用吸収が2013年の3分の1未満になったことを意味する（編集部試算）。経営陣にとって、AI導入の判断は効率だけでなく、社会的影響や労使関係の観点からも評価されるようになる。</p><h3>IBMの分野別地図：方向性であり、計測ではない</h3><p>IBMの4分野のリストは社内の観察に基づくもので、裏付けとなる数字は公表されていない。測定された順位ではなく市場の方向性として読むのが適切だ。リエン氏自身も、他の分野が導入していないわけではないと強調した。注目すべきは政府が含まれている点で、公共サービスのデジタル化の流れと一致する。ベンダーにとっては、ガバナンスとデータ主権の要件を満たすAIソリューションへの需要を示している。</p><h3>説明されていない点</h3><p>情報源は54%と1426人のいずれについても、算出方法、調査、期間を示していない。AIを導入済みの企業の割合に関するデータもない。これらの数字は2027年のAIと雇用を巡る政策議論で頻繁に引用されるとみられ、Apindoが詳細なデータを公表するかが注目される。</p>",
+    "actionHtml": "<h3>CIO・CISO</h3><ol><li>個人アカウントを含め、社員が現在使っている生成AIツールを把握し、利用を認めるツールの一覧を定める。</li><li>AIサービスに入力してよいデータと入力してはならないデータを定めたAI利用方針を出す。</li></ol><h3>経営陣・人事責任者</h3><ol><li>個人利用を正式なプログラムに切り替える。測定可能な事業価値を持つ業務を2〜3件選び、成果を測る。</li><li>すべての自動化プロジェクトに、再教育の計画と社員とのコミュニケーションを組み込む。</li></ol><h3>AIベンダー</h3><ol><li>特に金融と政府向けに、ガバナンス機能、データ管理、国内でのデータ保管の選択肢を前面に出す。</li></ol>",
+    "faqHtml": "<h3>インドネシアで生成AIを使っている人の割合は</h3><p>Apindoのシンタ・W・カムダニ会長は2026年12月10日、生成AIが生産年齢人口の54%に浸透していると述べた。</p><h3>インドネシアでAI導入が最も速い分野はどこか</h3><p>IBMの観察では、金融、政府、通信、製造の4分野でAI導入が最も速い。</p><h3>投資1兆ルピア当たりの雇用はどれくらいか</h3><p>Apindoによると約1426人で、2013年の4500人超から減少した。</p>",
+    "dataFigure": "54%",
+    "dataLabel": "生成AIが浸透した生産年齢人口の割合。企業での導入は限定的",
+    "dataSource": "Apindo（Kontan経由）、2026年12月10日",
+    "chart": {
+      "bars": [
+        {
+          "label": "2013年",
+          "value": 4500,
+          "display": "4500超"
+        },
+        {
+          "label": "現在",
+          "value": 1426,
+          "display": "1426人"
+        }
+      ]
+    },
+    "seoTitle": "生成AI浸透54%、企業導入は限定的",
+    "seoDescription": "インドネシア経営者協会、生成AIは生産年齢人口の54%に浸透も企業導入は限定的と指摘。IBMはAI導入が速い4分野を挙げた。",
+    "audience": [
+      "CIO",
+      "CISO",
+      "人事責任者",
+      "AIベンダー"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/apindo-ai-generatif-54-persen-usia-produktif-adopsi-perusahaan-terbatas-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/apindo-ai-generatif-54-persen-usia-produktif-adopsi-perusahaan-terbatas.png"
+}

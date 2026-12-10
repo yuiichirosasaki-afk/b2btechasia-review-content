@@ -1,7 +1,684 @@
 {
-  "generatedAt": "2026-12-10T03:05:45+07:00",
+  "generatedAt": "2026-12-11T02:59:54+07:00",
   "site": "B2B Tech Asia Review",
   "articles": [
+    {
+      "slug": "ajaib-icex-kaji-tokenisasi-saham-indonesia-investor-global",
+      "title": "Ajaib Sekuritas dan ICEx Kaji Tokenisasi Saham Indonesia, Nilai Saham Tertokenisasi Global US$3,88 Miliar",
+      "category": "FinTech & Financial Operations",
+      "articleType": "analisis",
+      "dek": "Ajaib Sekuritas dan bursa aset digital ICEx menandatangani MoU untuk mengkaji tokenisasi saham Indonesia agar bisa diakses investor global. Kerja sama masih di tahap kajian dan produk baru akan ditawarkan setelah izin regulator, tetapi langkah ini menguji bagaimana pasar modal dan aset digital akan bertemu.",
+      "summaryHtml": "<ul><li>Ajaib Sekuritas dan Indonesia Crypto Exchange (ICEx) menandatangani nota kesepahaman (MoU) untuk menjajaki tokenisasi saham Indonesia bagi investor global pada Kamis, 10 Desember 2026. MoU diteken Direktur Utama Ajaib Sekuritas Juliana dan Direktur Keuangan, Legal, dan Manajemen Risiko ICEx Group Rizky Indraprasto. ICEx disebut sebagai bursa aset keuangan digital berizin OJK (Katadata, Kontan).</li><li>Kajian mencakup model produk, kesiapan infrastruktur, koordinasi dengan regulator, dan edukasi investor (Fortune Indonesia). Produk hanya akan ditawarkan setelah memperoleh izin dan seluruh persetujuan dari otoritas berwenang (Katadata).</li><li>Juliana menilai “Indonesia punya fundamental yang kuat, tetapi aksesnya bagi investor ritel global masih terbatas” (Kontan).</li><li>Mengutip rwa.xyz, nilai saham tertokenisasi global mencapai US$3,88 miliar per 11 November 2026, naik dari sekitar US$678 juta pada Januari 2026, dengan jumlah dompet pemegang mendekati 4,8 juta. Mengutip data Aftech, ICEx Group menyebut sekitar 70% transaksi aset digital masyarakat Indonesia masih terjadi di bursa luar negeri (Katadata, Fortune Indonesia).</li><li>Ajaib menyebut memiliki sekitar 8 juta pengguna dan sekitar 740–750 aset kripto di platformnya, termasuk saham tertokenisasi (Kontan).</li></ul>",
+      "analysisHtml": "<h3>Saham lokal sebagai produk ekspor</h3><p>MoU ini menyasar saham emiten Indonesia yang dibungkus sebagai token agar bisa dibeli investor ritel global. Jika berhasil, ini menjadi kanal distribusi baru bagi pasar modal Indonesia di luar jalur broker internasional konvensional. Namun keberhasilannya bergantung pada pertanyaan yang belum dijawab sumber: siapa yang menyimpan saham dasar, bagaimana penyelesaian transaksi dilakukan, dan bagaimana hak pemegang token terhadap dividen atau aksi korporasi.</p><h3>Pertumbuhan pesat dari basis kecil</h3><p>Kenaikan dari sekitar US$678 juta ke US$3,88 miliar dalam kurang dari setahun setara sekitar 5,7 kali lipat (perhitungan redaksi). Angka itu menunjukkan minat yang tumbuh cepat, tetapi tetap kecil dibanding pasar saham konvensional. Data 70% transaksi aset digital yang lari ke bursa luar negeri memberi motif lain: pelaku domestik berusaha menarik aktivitas kembali ke platform berizin di dalam negeri.</p><h3>Titik temu dua rezim regulasi</h3><p>Saham adalah instrumen pasar modal, sedangkan token diperdagangkan di bursa aset keuangan digital. Produk yang menggabungkan keduanya akan menuntut kejelasan aturan dari regulator tentang perlindungan investor, keterbukaan informasi, dan pengawasan transaksi lintas negara. Sumber tidak menyebut keterlibatan Bursa Efek Indonesia atau lembaga kustodian dalam kajian ini, dan tidak ada jadwal peluncuran. Pernyataan para pihak bahwa kerja sama masih tahap kajian perlu dibaca harfiah.</p><h3>Yang perlu dicermati</h3><p>Hal yang patut dipantau: sikap regulator terhadap tokenisasi efek domestik, apakah emiten perlu memberi persetujuan agar sahamnya ditokenisasi, serta apakah pihak lain akan mengajukan inisiatif serupa. Artikel ini bukan rekomendasi investasi.</p>",
+      "actionHtml": "<h3>Untuk CFO dan Sekretaris Perusahaan Emiten</h3><ol><li>Pantau perkembangan kajian ini dan siapkan posisi perusahaan bila saham Anda menjadi aset dasar token, termasuk soal keterbukaan informasi kepada pemegang token.</li><li>Diskusikan dengan penasihat hukum implikasi hak pemegang saham bila saham dimiliki melalui struktur tokenisasi.</li></ol><h3>Untuk Direksi Perusahaan Efek dan Fintech</h3><ol><li>Kaji kebutuhan infrastruktur kustodian, rekonsiliasi, dan pemantauan transaksi lintas negara sebelum masuk ke produk aset dunia nyata (RWA).</li><li>Libatkan tim kepatuhan sejak awal, karena produk baru ditawarkan setelah seluruh persetujuan otoritas.</li></ol><h3>Untuk Vendor Teknologi Keuangan</h3><ol><li>Siapkan solusi KYC lintas negara, pelaporan, dan pemantauan transaksi yang sesuai kebutuhan bursa aset digital berizin.</li></ol>",
+      "faqHtml": "<h3>Apa itu tokenisasi saham?</h3><p>Tokenisasi saham adalah representasi saham dalam bentuk token digital berbasis blockchain yang dapat diperdagangkan. Ajaib Sekuritas dan ICEx mengkaji model ini untuk saham Indonesia agar dapat diakses investor global.</p><h3>Apakah saham Indonesia tertokenisasi sudah bisa dibeli?</h3><p>Belum. Kerja sama Ajaib Sekuritas dan ICEx masih tahap kajian, dan produk baru akan ditawarkan setelah memperoleh izin dan persetujuan otoritas berwenang.</p><h3>Berapa nilai pasar saham tertokenisasi global?</h3><p>Menurut rwa.xyz, nilainya US$3,88 miliar per 11 November 2026, naik dari sekitar US$678 juta pada Januari 2026.</p>",
+      "dataFigure": "US$3,88 M",
+      "dataLabel": "nilai saham tertokenisasi global per 11 November 2026, dari sekitar US$678 juta pada Januari",
+      "dataSource": "rwa.xyz via Katadata dan Kontan, 10 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Jan 2026",
+            "value": 678,
+            "display": "US$678 jt"
+          },
+          {
+            "label": "11 Nov 2026",
+            "value": 3880,
+            "display": "US$3,88 M"
+          }
+        ]
+      },
+      "audience": [
+        "CFO",
+        "Sekretaris Perusahaan",
+        "Direksi Perusahaan Efek",
+        "Vendor Fintech"
+      ],
+      "tags": [
+        "Deals",
+        "Ajaib Sekuritas",
+        "ICEx",
+        "Tokenisasi saham",
+        "Aset digital",
+        "Real world asset",
+        "Pasar modal"
+      ],
+      "sources": [
+        {
+          "name": "Katadata",
+          "title": "Ajaib dan ICEx Jajaki Tokenisasi Saham Indonesia, Buka Akses ke Investor Global",
+          "url": "https://katadata.co.id/finansial/bursa/6b1a9a4f8cd03/ajaib-dan-icex-jajaki-tokenisasi-saham-indonesia-buka-akses-ke-investor-global",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Kontan",
+          "title": "Ajaib dan ICEx Jajaki Tokenisasi Saham Indonesia, Bidik Investor Global",
+          "url": "https://investasi.kontan.co.id/news/ajaib-dan-icex-jajaki-tokenisasi-saham-indonesia-bidik-investor-global",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Fortune Indonesia",
+          "title": "Bidik Perluasan Investor Global, Ajaib Sekuritas-ICEx Kaji Tokenisasi Saham RI",
+          "url": "https://www.fortuneidn.com/market/ajaib-sekuritas-menjajaki-model-tokenisasi-saham-00-5mjpg-8v2nfk",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "Ajaib dan ICEx Kaji Tokenisasi Saham Indonesia",
+      "seoDescription": "Ajaib Sekuritas dan ICEx teken MoU kaji tokenisasi saham Indonesia untuk investor global. Saham tertokenisasi global US$3,88 miliar. Dampaknya bagi emiten.",
+      "publishAt": "2026-12-11T12:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Ajaib Sekuritas and ICEx Sign MoU to Study Tokenising Indonesian Stocks as Global Tokenised Stock Market Hits US$3.88 Billion",
+        "dek": "Ajaib Sekuritas and digital asset exchange ICEx have signed an MoU to study tokenising Indonesian stocks so they can be accessed by global investors. The partnership is still at the study stage and products will only be offered after regulatory approval, but the move tests how capital markets and digital assets will meet.",
+        "summaryHtml": "<ul><li>Ajaib Sekuritas and Indonesia Crypto Exchange (ICEx) signed a memorandum of understanding (MoU) to explore tokenising Indonesian stocks for global investors on Thursday, 10 December 2026. The MoU was signed by Ajaib Sekuritas President Director Juliana and ICEx Group Director of Finance, Legal and Risk Management Rizky Indraprasto. ICEx is described as an OJK-licensed digital financial asset exchange (Katadata, Kontan).</li><li>The study covers product model, infrastructure readiness, coordination with regulators and investor education (Fortune Indonesia). Products will only be offered after obtaining permits and all approvals from the competent authorities (Katadata).</li><li>Juliana said Indonesia has strong fundamentals, but access for global retail investors remains limited (Kontan).</li><li>Citing rwa.xyz, the value of tokenised stocks globally reached US$3.88 billion as of 11 November 2026, up from about US$678 million in January 2026, with nearly 4.8 million holder wallets. Citing Aftech data, ICEx Group said about 70% of Indonesians' digital asset transactions still take place on overseas exchanges (Katadata, Fortune Indonesia).</li><li>Ajaib says it has about 8 million users and about 740–750 crypto assets on its platform, including tokenised stocks (Kontan).</li></ul>",
+        "analysisHtml": "<h3>Local stocks as an export product</h3><p>This MoU targets shares of Indonesian issuers wrapped as tokens so global retail investors can buy them. If it works, it would become a new distribution channel for Indonesia's capital market beyond conventional international brokers. But its success depends on questions the sources do not answer: who holds the underlying shares, how settlement works, and what rights token holders have to dividends or corporate actions.</p><h3>Rapid growth from a small base</h3><p>The rise from about US$678 million to US$3.88 billion in less than a year is roughly 5.7 times (our calculation). That shows fast-growing interest, but the market remains small compared with conventional equity markets. The figure of 70% of digital asset transactions going to overseas exchanges supplies another motive: domestic players want to bring activity back to licensed platforms at home.</p><h3>Where two regulatory regimes meet</h3><p>Stocks are capital market instruments, while tokens trade on digital financial asset exchanges. A product combining the two will require clear rules from regulators on investor protection, disclosure and oversight of cross-border transactions. The sources do not mention any involvement of the Indonesia Stock Exchange or a custodian in this study, and there is no launch date. The parties' statement that the partnership is still at the study stage should be taken literally.</p><h3>What to watch</h3><p>Points to monitor: the regulator's stance on tokenising domestic securities, whether issuers must consent to their shares being tokenised, and whether others will propose similar initiatives. This article is not investment advice.</p>",
+        "actionHtml": "<h3>For CFOs and Corporate Secretaries of Listed Companies</h3><ol><li>Follow this study and prepare your company's position should your shares become the underlying asset of a token, including disclosure to token holders.</li><li>Discuss with legal advisers the implications for shareholder rights when shares are held through a tokenisation structure.</li></ol><h3>For Boards of Securities Firms and Fintechs</h3><ol><li>Assess custody, reconciliation and cross-border transaction monitoring infrastructure before entering real-world asset (RWA) products.</li><li>Involve compliance teams from the start, as products will only be offered after all regulatory approvals.</li></ol><h3>For Financial Technology Vendors</h3><ol><li>Prepare cross-border KYC, reporting and transaction monitoring solutions suited to licensed digital asset exchanges.</li></ol>",
+        "faqHtml": "<h3>What is stock tokenisation?</h3><p>Stock tokenisation is the representation of shares as tradable blockchain-based digital tokens. Ajaib Sekuritas and ICEx are studying this model for Indonesian stocks so global investors can access them.</p><h3>Can tokenised Indonesian stocks be bought yet?</h3><p>No. The Ajaib Sekuritas and ICEx partnership is still at the study stage, and products will only be offered after obtaining permits and approvals from the competent authorities.</p><h3>How large is the global tokenised stock market?</h3><p>According to rwa.xyz, it was worth US$3.88 billion as of 11 November 2026, up from about US$678 million in January 2026.</p>",
+        "dataFigure": "US$3.88B",
+        "dataLabel": "global tokenised stock value as of 11 November 2026, up from about US$678 million in January",
+        "dataSource": "rwa.xyz via Katadata and Kontan, 10 December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "Jan 2026",
+              "value": 678,
+              "display": "US$678M"
+            },
+            {
+              "label": "11 Nov 2026",
+              "value": 3880,
+              "display": "US$3.88B"
+            }
+          ]
+        },
+        "seoTitle": "Ajaib and ICEx Study Tokenising Indonesian Stocks",
+        "seoDescription": "Ajaib Sekuritas and ICEx sign an MoU to study tokenising Indonesian stocks for global investors as tokenised stocks reach US$3.88 billion.",
+        "audience": [
+          "CFO",
+          "Corporate Secretary",
+          "Securities Firm Board",
+          "Fintech Vendor"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ajaib-icex-kaji-tokenisasi-saham-indonesia-investor-global-en.png"
+      },
+      "ja": {
+        "title": "Ajaib SekuritasとICEx、インドネシア株のトークン化検討で覚書　世界のトークン化株式は38億8000万ドル",
+        "dek": "Ajaib Sekuritasとデジタル資産取引所ICExは、海外投資家がインドネシア株にアクセスできるよう、株式のトークン化を検討する覚書を結んだ。協力は検討段階で、商品の提供は規制当局の承認後となるが、資本市場とデジタル資産がどう交わるかを試す動きとなる。",
+        "summaryHtml": "<ul><li>Ajaib SekuritasとIndonesia Crypto Exchange（ICEx）は2026年12月10日（木）、海外投資家向けにインドネシア株のトークン化を検討する覚書（MoU）を締結した。署名したのはAjaib SekuritasのJuliana社長とICEx GroupのRizky Indraprasto財務・法務・リスク管理担当取締役。ICExはインドネシア金融庁（OJK）の認可を受けたデジタル金融資産取引所とされる（Katadata、Kontan）。</li><li>検討対象は商品モデル、インフラの準備、規制当局との調整、投資家教育（Fortune Indonesia）。商品は当局から許可とすべての承認を得た後にのみ提供される（Katadata）。</li><li>Juliana社長は、インドネシアは堅固なファンダメンタルズを持つが、海外の個人投資家のアクセスは限られていると述べた（Kontan）。</li><li>rwa.xyzによると、世界のトークン化株式の価値は2026年11月11日時点で38億8000万ドルと、同年1月の約6億7800万ドルから増加し、保有ウォレット数は480万に迫る。ICEx Groupはインドネシアフィンテック協会（Aftech）のデータを引用し、インドネシア人のデジタル資産取引の約70%が依然として海外の取引所で行われていると述べた（Katadata、Fortune Indonesia）。</li><li>Ajaibは利用者が約800万人で、トークン化株式を含め約740〜750の暗号資産を扱っているとしている（Kontan）。</li></ul>",
+        "analysisHtml": "<h3>輸出商品としての国内株</h3><p>今回の覚書は、インドネシアの上場企業の株式をトークンにして海外の個人投資家が購入できるようにすることを狙う。実現すれば、従来の国際的な証券会社経由とは別の、インドネシア資本市場の新たな販売経路となる。ただし成否は情報源が答えていない問いにかかっている。原資産の株式を誰が保管するのか、決済をどう行うのか、トークン保有者が配当やコーポレートアクションにどのような権利を持つのか、である。</p><h3>小さな基盤からの急成長</h3><p>約6億7800万ドルから38億8000万ドルへの増加は、1年足らずで約5.7倍に相当する（編集部試算）。関心が急速に高まっていることを示すが、従来の株式市場に比べればなお小さい。デジタル資産取引の70%が海外の取引所に流れているというデータは、もう一つの動機を示す。国内事業者は取引を国内の認可プラットフォームに呼び戻したいのだ。</p><h3>2つの規制体系の接点</h3><p>株式は資本市場の商品であり、トークンはデジタル金融資産取引所で取引される。両者を組み合わせた商品には、投資家保護、情報開示、越境取引の監督について当局による明確なルールが必要になる。情報源はインドネシア証券取引所やカストディアンの関与に触れておらず、開始時期も示していない。協力はまだ検討段階だという当事者の説明は、文字通りに受け止めるべきだ。</p><h3>注目点</h3><p>注視すべきは、国内証券のトークン化に対する規制当局の姿勢、自社株のトークン化に発行体の同意が必要か、そして他社が同様の構想を打ち出すかどうかだ。本記事は投資を推奨するものではない。</p>",
+        "actionHtml": "<h3>上場企業のCFO・総務責任者</h3><ol><li>この検討の進展を注視し、自社株がトークンの原資産となった場合の方針を準備する。トークン保有者への情報開示も含める。</li><li>株式がトークン化の仕組みを通じて保有される場合の株主の権利への影響を、法律顧問と協議する。</li></ol><h3>証券会社・フィンテック企業の経営陣</h3><ol><li>現実資産（RWA）商品に参入する前に、カストディ、照合、越境取引の監視に必要なインフラを検討する。</li><li>商品はすべての当局承認を得た後にのみ提供されるため、初期段階からコンプライアンス部門を関与させる。</li></ol><h3>金融テクノロジーベンダー</h3><ol><li>認可を受けたデジタル資産取引所の要件に合う、越境KYC、報告、取引監視のソリューションを準備する。</li></ol>",
+        "faqHtml": "<h3>株式のトークン化とは何か</h3><p>株式をブロックチェーン上で取引可能なデジタルトークンとして表すこと。Ajaib SekuritasとICExは、海外投資家がインドネシア株にアクセスできるよう、このモデルを検討している。</p><h3>トークン化されたインドネシア株はもう買えるのか</h3><p>まだ買えない。両社の協力は検討段階にあり、商品は当局から許可と承認を得た後に提供される。</p><h3>世界のトークン化株式市場の規模は</h3><p>rwa.xyzによると、2026年11月11日時点で38億8000万ドル。同年1月の約6億7800万ドルから増えた。</p>",
+        "dataFigure": "38.8億ドル",
+        "dataLabel": "世界のトークン化株式の価値（2026年11月11日時点）、1月は約6億7800万ドル",
+        "dataSource": "rwa.xyz（Katadata、Kontan経由）、2026年12月10日",
+        "chart": {
+          "bars": [
+            {
+              "label": "2026年1月",
+              "value": 678,
+              "display": "6.78億ドル"
+            },
+            {
+              "label": "11月11日",
+              "value": 3880,
+              "display": "38.8億ドル"
+            }
+          ]
+        },
+        "seoTitle": "インドネシア株のトークン化、AjaibとICExが検討",
+        "seoDescription": "Ajaib SekuritasとICExがインドネシア株のトークン化検討で覚書。世界のトークン化株式は38億8000万ドル。上場企業と金融機関への影響を分析。",
+        "audience": [
+          "CFO",
+          "総務責任者",
+          "証券会社経営陣",
+          "フィンテックベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ajaib-icex-kaji-tokenisasi-saham-indonesia-investor-global-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ajaib-icex-kaji-tokenisasi-saham-indonesia-investor-global.png"
+    },
+    {
+      "slug": "kemendag-buka-peluang-revisi-permendag-19-2026-e-commerce-umkm",
+      "title": "Kemendag Buka Peluang Revisi Permendag 19/2026 soal E-Commerce, Shopee Bina 100 UMKM Desa hingga 2027",
+      "category": "E-Commerce & Retail Tech",
+      "articleType": "analisis",
+      "dek": "Kementerian Perdagangan menyatakan terbuka mengevaluasi dan mengubah Permendag 19/2026 tentang e-commerce bila ada ketentuan yang menghambat UMKM. Pernyataan itu muncul saat peluncuran program Shopee untuk 100 UMKM desa, di tengah data BPS bahwa 58% pelaku usaha belum berjualan daring.",
+      "summaryHtml": "<ul><li>Direktur Jenderal Perdagangan Dalam Negeri Kemendag Iqbal Shoffan Shofwan menyatakan Kemendag terbuka untuk mengevaluasi dan merevisi Permendag Nomor 19 Tahun 2026 tentang e-commerce jika ada ketentuan yang menghambat pertumbuhan UMKM. Ia meminta pelaku usaha menyampaikan poin yang dianggap menghambat: “Kalau ada poin yang dirasa justru menghambat kepentingan usaha, sampaikan kepada kami.” Pernyataan disampaikan di Jakarta, Kamis, 10 Desember 2026 (ANTARA).</li><li>Acara tersebut adalah peluncuran program Kampung Jagoan Shopee Pilih Lokal oleh Kemendag dan Shopee, yang menargetkan pendampingan 100 UMKM di tiga desa hingga 2027, dimulai dari 10 UMKM di Desa Jatimulyo, Kabupaten Bantul, DI Yogyakarta, dengan pendampingan intensif 12 bulan dan program ekspor ke sembilan negara (ANTARA, CNBC Indonesia).</li><li>Dua desa berikutnya dijadwalkan pada 2027 dengan tambahan 90 UMKM binaan. Peserta mendapat Gratis Ongkir XTRA untuk 500 pesanan pertama atau enam bulan, serta pembebasan biaya untuk 50 pesanan pertama atau enam bulan sejak bergabung (CNBC Indonesia).</li><li>Mengutip data BPS, 58% pelaku usaha nasional belum memasarkan produknya secara daring (ANTARA). Iqbal menyebut Indonesia terikat 25 perjanjian dagang; tanpa perjanjian dagang, tarif bisa 30% sampai 60% (Katadata).</li><li>Menurut Shopee, program ekspornya telah menjangkau 130 juta produk di Asia Tenggara dan Amerika Latin sejak 2019, dan produk Shopee Pilih Lokal terjual hingga 10 miliar produk sejak 2022 (Katadata).</li></ul>",
+      "analysisHtml": "<h3>Sinyal fleksibilitas, belum rencana revisi</h3><p>Pernyataan Dirjen PDN penting karena datang dari regulator yang menerbitkan aturan, bukan dari asosiasi industri. Namun yang disampaikan adalah keterbukaan, bukan rencana revisi: sumber tidak menyebut pasal mana yang dipersoalkan, jadwal evaluasi, atau mekanisme resmi penyampaian masukan. Bagi platform dan penjual, ini berarti jendela untuk memberi masukan terbuka, tetapi beban pembuktian ada pada pelaku usaha: mereka perlu menunjukkan dengan data bahwa sebuah ketentuan benar-benar menghambat UMKM.</p><h3>Program pemerintah sebagai arena persaingan platform</h3><p>Kemitraan Kemendag dengan satu marketplace untuk program UMKM desa menunjukkan bahwa label produk lokal dan dukungan ekspor kini menjadi aset reputasi bagi platform. Insentif ongkir dan pembebasan biaya untuk peserta adalah biaya yang ditanggung platform demi kedekatan dengan regulator dan basis penjual baru. Perlu dicermati apakah platform lain akan mengikuti dengan program serupa, karena kedekatan semacam ini bisa ikut membentuk arah evaluasi aturan.</p><h3>Skala program versus skala masalah</h3><p>Seratus UMKM hingga 2027 adalah angka kecil dibanding fakta bahwa 58% pelaku usaha belum berjualan daring. Nilai program ini lebih sebagai model percontohan: bagaimana desa dengan jangkauan pemasaran terbatas bisa masuk ke rantai ekspor lewat platform. Angka 130 juta produk ekspor dan 10 miliar produk Pilih Lokal adalah klaim Shopee yang tidak diverifikasi pihak independen dalam sumber.</p><h3>Peran perjanjian dagang</h3><p>Penegasan Iqbal soal 25 perjanjian dagang dan tarif 30% sampai 60% tanpa perjanjian menunjukkan bahwa keunggulan ekspor UMKM tidak hanya ditentukan oleh platform, tetapi juga oleh kepatuhan pada aturan asal barang. Kemungkinan, penjual yang memahami dokumen asal barang akan lebih diuntungkan dari program ekspor lintas negara.</p>",
+      "actionHtml": "<h3>Untuk Kepala E-Commerce dan Direktur Penjualan</h3><ol><li>Kumpulkan data konkret tentang ketentuan Permendag 19/2026 yang berdampak pada biaya, waktu, atau penjualan Anda, lalu salurkan melalui asosiasi atau langsung ke Kemendag.</li><li>Tinjau apakah produk Anda memenuhi syarat label produk lokal di marketplace yang Anda gunakan.</li></ol><h3>Untuk Kepala Ekspor dan Supply Chain</h3><ol><li>Petakan negara tujuan yang memiliki perjanjian dagang dengan Indonesia dan siapkan dokumen asal barang untuk memanfaatkan tarif preferensial.</li></ol><h3>Untuk Platform dan Vendor Teknologi Ritel</h3><ol><li>Siapkan data dampak kebijakan terhadap penjual UMKM sebagai bahan dialog dengan regulator selama jendela evaluasi terbuka.</li></ol>",
+      "faqHtml": "<h3>Apakah Permendag 19/2026 akan direvisi?</h3><p>Kemendag menyatakan terbuka untuk mengevaluasi dan merevisi Permendag 19/2026 jika ada ketentuan yang menghambat UMKM, tetapi belum ada jadwal atau pasal yang disebut.</p><h3>Apa itu program Kampung Jagoan Shopee Pilih Lokal?</h3><p>Program Kemendag dan Shopee untuk mendampingi 100 UMKM di tiga desa hingga 2027, dimulai dari 10 UMKM di Desa Jatimulyo, Bantul, dengan pendampingan 12 bulan dan program ekspor ke sembilan negara.</p><h3>Berapa banyak pelaku usaha yang belum berjualan online?</h3><p>Mengutip data BPS, 58% pelaku usaha nasional belum memasarkan produknya secara daring.</p>",
+      "dataFigure": "58%",
+      "dataLabel": "pelaku usaha nasional yang belum memasarkan produknya secara daring",
+      "dataSource": "Data BPS via ANTARA, 10 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Jatimulyo",
+            "value": 10,
+            "display": "10"
+          },
+          {
+            "label": "Tambah 2027",
+            "value": 90,
+            "display": "90"
+          },
+          {
+            "label": "Target",
+            "value": 100,
+            "display": "100 UMKM"
+          }
+        ]
+      },
+      "audience": [
+        "Kepala E-Commerce",
+        "Direktur Penjualan",
+        "Kepala Ekspor",
+        "Platform E-Commerce"
+      ],
+      "tags": [
+        "Permendag 19/2026",
+        "Kemendag",
+        "Shopee",
+        "UMKM",
+        "Produk lokal",
+        "Ekspor",
+        "E-commerce"
+      ],
+      "sources": [
+        {
+          "name": "ANTARA",
+          "title": "Kemendag buka peluang perubahan aturan e-commerce demi UMKM",
+          "url": "https://www.antaranews.com/berita/5912103/kemendag-buka-peluang-perubahan-aturan-e-commerce-demi-umkm",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "ANTARA",
+          "title": "Kemendag dan Shopee luncurkan program digitalisasi 100 UMKM Desa",
+          "url": "https://www.antaranews.com/berita/5912019/kemendag-dan-shopee-luncurkan-program-digitalisasi-100-umkm-desa",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Genjot Ekspor Produk Desa, Shopee-Kemendag Mau Cetak 100 UMKM Jagoan",
+          "url": "https://www.cnbcindonesia.com/lifestyle/20261210145122-33-792941/genjot-ekspor-produk-desa-shopee-kemendag-mau-cetak-100-umkm-jagoan",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Katadata",
+          "title": "Shopee Dorong UMKM Desa Terpencil Bisa Ekspor, Targetkan Tiga Desa Ekspor 2027",
+          "url": "https://katadata.co.id/digital/e-commerce/6b1a4ecd09190/shopee-dorong-umkm-desa-terpencil-bisa-ekspor-targetkan-tiga-desa-ekspor-2027",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "Kemendag Buka Peluang Revisi Permendag 19/2026 E-Commerce",
+      "seoDescription": "Kemendag terbuka revisi Permendag 19/2026 bila hambat UMKM. Shopee bina 100 UMKM desa hingga 2027, 58% usaha belum jualan daring. Langkah bagi penjual.",
+      "publishAt": "2026-12-11T10:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Trade Ministry Opens Door to Revising E-Commerce Rule Permendag 19/2026; Shopee to Coach 100 Village MSMEs by 2027",
+        "dek": "The Ministry of Trade says it is open to evaluating and amending Permendag 19/2026 on e-commerce if any provision hinders MSMEs. The statement came at the launch of a Shopee programme for 100 village MSMEs, amid Statistics Indonesia (BPS) data showing 58% of businesses do not yet sell online.",
+        "summaryHtml": "<ul><li>Ministry of Trade Director General of Domestic Trade Iqbal Shoffan Shofwan said the ministry is open to evaluating and revising Trade Minister Regulation No. 19 of 2026 on e-commerce if any provision hinders MSME growth. He asked businesses to tell the ministry about any points they feel hinder business interests. He spoke in Jakarta on Thursday, 10 December 2026 (ANTARA).</li><li>The occasion was the launch of the Kampung Jagoan Shopee Pilih Lokal programme by the ministry and Shopee, which aims to coach 100 MSMEs in three villages through 2027, starting with 10 MSMEs in Jatimulyo Village, Bantul Regency, Yogyakarta, with 12 months of intensive coaching and an export programme to nine countries (ANTARA, CNBC Indonesia).</li><li>Two more villages are scheduled for 2027 with an additional 90 MSMEs. Participants receive Gratis Ongkir XTRA free shipping for their first 500 orders or six months, and waived fees for their first 50 orders or six months after joining (CNBC Indonesia).</li><li>Citing BPS data, 58% of businesses nationwide do not yet market their products online (ANTARA). Iqbal said Indonesia is bound by 25 trade agreements; without a trade agreement, tariffs can be 30% to 60% (Katadata).</li><li>According to Shopee, its export programme has reached 130 million products in Southeast Asia and Latin America since 2019, and Shopee Pilih Lokal products have sold up to 10 billion units since 2022 (Katadata).</li></ul>",
+        "analysisHtml": "<h3>A signal of flexibility, not yet a revision plan</h3><p>The Director General's statement matters because it comes from the regulator that issued the rule, not from an industry association. But what he expressed is openness, not a revision plan: the sources name no contested article, evaluation timeline or formal channel for input. For platforms and sellers, a window for feedback is open, but the burden of proof lies with businesses: they need to show with data that a provision really hinders MSMEs.</p><h3>Government programmes as an arena for platform competition</h3><p>The ministry's partnership with a single marketplace for a village MSME programme shows that local-product labels and export support are now reputational assets for platforms. Shipping incentives and fee waivers for participants are costs the platform bears in exchange for proximity to the regulator and a new seller base. It is worth watching whether other platforms follow with similar programmes, as such proximity could help shape the direction of the rule's evaluation.</p><h3>Programme scale versus problem scale</h3><p>One hundred MSMEs by 2027 is small next to the fact that 58% of businesses do not yet sell online. The programme's value lies more in being a pilot model: how villages with limited market reach can join export chains through a platform. The figures of 130 million export products and 10 billion Pilih Lokal products are Shopee claims not independently verified in the sources.</p><h3>The role of trade agreements</h3><p>Iqbal's point about 25 trade agreements and 30% to 60% tariffs without one shows that MSME export advantage depends not only on platforms but also on compliance with rules of origin. Sellers who understand certificate-of-origin documents are likely to benefit more from cross-border export programmes.</p>",
+        "actionHtml": "<h3>For Heads of E-Commerce and Sales Directors</h3><ol><li>Gather concrete data on provisions of Permendag 19/2026 that affect your costs, timelines or sales, and submit it through your association or directly to the ministry.</li><li>Check whether your products qualify for local-product labels on the marketplaces you use.</li></ol><h3>For Heads of Export and Supply Chain</h3><ol><li>Map destination countries that have trade agreements with Indonesia and prepare certificate-of-origin documents to use preferential tariffs.</li></ol><h3>For Platforms and Retail Technology Vendors</h3><ol><li>Prepare data on the policy's impact on MSME sellers as input for dialogue with the regulator while the evaluation window is open.</li></ol>",
+        "faqHtml": "<h3>Will Permendag 19/2026 be revised?</h3><p>The Ministry of Trade says it is open to evaluating and revising Permendag 19/2026 if any provision hinders MSMEs, but no schedule or specific article has been named.</p><h3>What is the Kampung Jagoan Shopee Pilih Lokal programme?</h3><p>A Ministry of Trade and Shopee programme to coach 100 MSMEs in three villages through 2027, starting with 10 MSMEs in Jatimulyo Village, Bantul, with 12 months of coaching and an export programme to nine countries.</p><h3>How many businesses do not yet sell online?</h3><p>Citing BPS data, 58% of businesses nationwide do not yet market their products online.</p>",
+        "dataFigure": "58%",
+        "dataLabel": "of Indonesian businesses do not yet market their products online",
+        "dataSource": "BPS data via ANTARA, 10 December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "Jatimulyo",
+              "value": 10,
+              "display": "10"
+            },
+            {
+              "label": "2027 add",
+              "value": 90,
+              "display": "90"
+            },
+            {
+              "label": "Target",
+              "value": 100,
+              "display": "100 MSMEs"
+            }
+          ]
+        },
+        "seoTitle": "Indonesia Open to Revising E-Commerce Rule Permendag 19/2026",
+        "seoDescription": "Indonesia's trade ministry is open to revising Permendag 19/2026 if it hinders MSMEs. Shopee to coach 100 village MSMEs; 58% of firms not yet online.",
+        "audience": [
+          "Head of E-Commerce",
+          "Sales Director",
+          "Head of Export",
+          "E-Commerce Platform"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/kemendag-buka-peluang-revisi-permendag-19-2026-e-commerce-umkm-en.png"
+      },
+      "ja": {
+        "title": "インドネシア商業省、EC規則「商業相令2026年第19号」の見直しに含み　Shopeeは2027年までに村落の中小企業100社を支援",
+        "dek": "インドネシア商業省は、電子商取引に関する商業相令2026年第19号について、中小零細企業（UMKM）の妨げとなる規定があれば評価・改正する用意があると表明した。発言はShopeeによる村落UMKM100社支援プログラムの発足式で出たもので、中央統計局（BPS）によると事業者の58%はまだオンライン販売をしていない。",
+        "summaryHtml": "<ul><li>商業省のイクバル・ショファン・ショフワン国内商業総局長は、電子商取引に関する商業相令2026年第19号にUMKMの成長を妨げる規定があれば、評価・改正する用意があると述べた。事業の妨げになると感じる点があれば同省に伝えるよう求めた。発言は2026年12月10日（木）、ジャカルタで行われた（ANTARA）。</li><li>この場は商業省とShopeeによる「Kampung Jagoan Shopee Pilih Lokal」プログラムの発足式だった。2027年までに3つの村でUMKM100社を支援する計画で、まずジョグジャカルタ特別州バントゥル県ジャティムリョ村の10社から始め、12カ月の集中支援と9カ国への輸出プログラムを提供する（ANTARA、CNBC Indonesia）。</li><li>2027年にはさらに2つの村で90社を追加する予定。参加者は最初の500件の注文または6カ月間、送料無料「Gratis Ongkir XTRA」の対象となり、最初の50件の注文または参加から6カ月間は手数料が免除される（CNBC Indonesia）。</li><li>BPSのデータによると、国内事業者の58%はまだ製品をオンラインで販売していない（ANTARA）。イクバル氏は、インドネシアは25の貿易協定を結んでおり、協定がなければ関税は30〜60%になり得ると述べた（Katadata）。</li><li>Shopeeによると、同社の輸出プログラムは2019年以降、東南アジアと中南米で1億3000万点の商品に達し、「Shopee Pilih Lokal」の商品は2022年以降で最大100億点が売れた（Katadata）。</li></ul>",
+        "analysisHtml": "<h3>柔軟性のシグナルだが、改正計画ではない</h3><p>総局長の発言が重要なのは、業界団体ではなく規則を出した当局から出たためだ。ただし示されたのは改正の用意であって改正計画ではない。情報源は、問題とされる条項、評価の日程、意見提出の正式な経路を示していない。プラットフォームと出店者にとって意見を出す窓は開いたが、立証責任は事業者側にある。規定が実際にUMKMの妨げになっていることをデータで示す必要がある。</p><h3>政府プログラムはプラットフォーム競争の場</h3><p>商業省が村落UMKMのプログラムで1社のマーケットプレイスと組んだことは、国産品ラベルや輸出支援がプラットフォームの評判上の資産になっていることを示す。送料や手数料の優遇は、規制当局との距離の近さと新たな出店者基盤を得るためにプラットフォームが負担するコストだ。他のプラットフォームが同様のプログラムで追随するかは注目に値する。こうした距離の近さが規則見直しの方向に影響し得るためだ。</p><h3>プログラムの規模と課題の規模</h3><p>2027年までに100社という数は、事業者の58%がオンライン販売をしていない現実に比べれば小さい。このプログラムの価値は、販路が限られた村がプラットフォームを通じて輸出の流れに加わるモデル事業という点にある。輸出1億3000万点、Pilih Lokal商品100億点という数字はShopeeの主張であり、情報源では第三者による検証はない。</p><h3>貿易協定の役割</h3><p>25の貿易協定と、協定がない場合の30〜60%の関税に関するイクバル氏の指摘は、UMKMの輸出の優位性がプラットフォームだけでなく原産地規則の順守にも左右されることを示す。原産地証明の書類を理解している出店者ほど、越境輸出プログラムの恩恵を受けやすいとみられる。</p>",
+        "actionHtml": "<h3>EC責任者・営業責任者</h3><ol><li>商業相令2026年第19号のうち、自社のコスト、期間、売上に影響する規定について具体的なデータを集め、業界団体経由または直接商業省に伝える。</li><li>利用しているマーケットプレイスで、自社製品が国産品ラベルの要件を満たすか確認する。</li></ol><h3>輸出・サプライチェーン責任者</h3><ol><li>インドネシアと貿易協定を結ぶ輸出先国を洗い出し、特恵関税を使うための原産地証明書類を準備する。</li></ol><h3>プラットフォーム・小売テック企業</h3><ol><li>見直しの窓が開いているうちに、規則がUMKM出店者に与える影響のデータを当局との対話用に整える。</li></ol>",
+        "faqHtml": "<h3>商業相令2026年第19号は改正されるのか</h3><p>商業省はUMKMの妨げとなる規定があれば評価・改正する用意があるとしているが、日程や対象条項は示されていない。</p><h3>「Kampung Jagoan Shopee Pilih Lokal」とは何か</h3><p>商業省とShopeeが2027年までに3つの村でUMKM100社を支援するプログラム。バントゥル県ジャティムリョ村の10社から始め、12カ月の支援と9カ国への輸出プログラムを提供する。</p><h3>オンライン販売をしていない事業者はどれくらいか</h3><p>BPSのデータによると、国内事業者の58%が製品をオンラインで販売していない。</p>",
+        "dataFigure": "58%",
+        "dataLabel": "製品をオンラインで販売していない国内事業者の割合",
+        "dataSource": "BPSデータ（ANTARA経由）、2026年12月10日",
+        "chart": {
+          "bars": [
+            {
+              "label": "ジャティムリョ",
+              "value": 10,
+              "display": "10社"
+            },
+            {
+              "label": "2027年追加",
+              "value": 90,
+              "display": "90社"
+            },
+            {
+              "label": "目標",
+              "value": 100,
+              "display": "100社"
+            }
+          ]
+        },
+        "seoTitle": "インドネシアEC規則、商業省が見直しに含み",
+        "seoDescription": "インドネシア商業省、EC規則（商業相令2026年第19号）の改正に含み。Shopeeは村落の中小企業100社を支援。事業者の58%はオンライン未対応。",
+        "audience": [
+          "EC責任者",
+          "営業責任者",
+          "輸出責任者",
+          "ECプラットフォーム"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/kemendag-buka-peluang-revisi-permendag-19-2026-e-commerce-umkm-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/kemendag-buka-peluang-revisi-permendag-19-2026-e-commerce-umkm.png"
+    },
+    {
+      "slug": "apindo-ai-generatif-54-persen-usia-produktif-adopsi-perusahaan-terbatas",
+      "title": "Apindo: AI Generatif Jangkau 54% Usia Produktif, tetapi Penerapan di Perusahaan Masih Sangat Terbatas",
+      "category": "AI & Automation",
+      "articleType": "analisis",
+      "dek": "Apindo mencatat AI generatif sudah menjangkau 54% penduduk usia produktif, tetapi penerapannya di perusahaan masih sangat terbatas. Pada hari yang sama IBM menyebut jasa keuangan, pemerintahan, telekomunikasi, dan manufaktur sebagai sektor dengan adopsi AI tercepat, sehingga jurang antara pemakaian individu dan perusahaan menjadi agenda 2027.",
+      "summaryHtml": "<ul><li>Ketua Umum Apindo Shinta W. Kamdani dalam konferensi pers Outlook Ekonomi dan Bisnis Apindo 2027 di Jakarta, Kamis, 10 Desember 2026, menyebut AI generatif telah menjangkau 54% penduduk usia produktif, sementara “penerapannya di perusahaan masih sangat terbatas”. Apindo menilai hal ini menjadi tantangan bagi produktivitas dan daya saing (Kontan).</li><li>Di acara yang sama, Apindo menyebut setiap Rp1 triliun investasi kini hanya menyerap sekitar 1.426 tenaga kerja, dibanding lebih dari 4.500 tenaga kerja pada 2013, yang menurut Shinta mencerminkan pergeseran dari padat karya ke padat modal (Kontan).</li><li>Apindo memproyeksikan pertumbuhan ekonomi 2027 berada di rentang 5,1–5,5%, dengan alasan masih banyak ketidakpastian (ANTARA).</li><li>General Manager dan Technology Leader IBM ASEAN Catherine Lian dalam IBM 2027 Tech Outlook Virtual Roundtable, Kamis, 10 Desember 2026, menyebut empat sektor dengan adopsi AI tercepat di Indonesia berdasarkan pengamatan IBM: jasa keuangan, pemerintahan, telekomunikasi, dan manufaktur. Menurutnya, fokus perusahaan kini bergeser dari eksperimen ke nilai bisnis yang terukur, dan kedaulatan digital akan makin penting (Kontan).</li></ul>",
+      "analysisHtml": "<h3>Karyawan sudah memakai, perusahaan belum mengatur</h3><p>Jika lebih dari separuh penduduk usia produktif sudah memakai AI generatif sementara penerapan di tingkat perusahaan masih terbatas, besar kemungkinan banyak karyawan memakai alat AI pribadi untuk pekerjaan kantor tanpa kebijakan resmi. Ini analisis redaksi, bukan temuan Apindo. Risikonya nyata: data pelanggan, dokumen internal, atau kode sumber bisa masuk ke layanan pihak ketiga tanpa kontrol. Dengan kata lain, angka 54% bukan hanya peluang produktivitas, tetapi juga indikator paparan risiko tata kelola data.</p><h3>Membaca angka 1.426 dengan hati-hati</h3><p>Apindo tidak mengaitkan turunnya serapan tenaga kerja per Rp1 triliun investasi secara langsung dengan AI; penyebab yang disebut adalah pergeseran ke investasi padat modal. Namun kedua angka disampaikan di forum yang sama dan relevan satu sama lain: jika perusahaan mempercepat otomatisasi dan AI, tekanan pada penciptaan lapangan kerja berpotensi bertambah. Penurunan dari lebih dari 4.500 ke sekitar 1.426 berarti serapan tenaga kerja per unit investasi kini kurang dari sepertiga level 2013 (perhitungan redaksi). Bagi direksi, ini berarti keputusan adopsi AI akan makin dilihat dari sisi dampak sosial dan hubungan industrial, bukan hanya efisiensi.</p><h3>Peta sektor IBM: arah, bukan ukuran</h3><p>Daftar empat sektor dari IBM berbasis pengamatan internal tanpa angka pendukung yang dipublikasikan, sehingga lebih tepat dibaca sebagai arah pasar daripada peringkat terukur. Lian sendiri menegaskan sektor lain tidak berarti belum mengadopsi. Yang menarik, pemerintahan masuk daftar, sejalan dengan dorongan digitalisasi layanan publik. Bagi vendor, ini menandakan permintaan akan solusi AI yang memenuhi syarat tata kelola dan kedaulatan data.</p><h3>Yang tidak dijelaskan</h3><p>Sumber tidak menyebut metodologi, survei, atau periode di balik angka 54% maupun 1.426. Tidak ada pula data proporsi perusahaan yang sudah menerapkan AI. Perlu dicermati apakah Apindo akan merilis data rinci, karena angka ini kemungkinan akan sering dikutip dalam perdebatan kebijakan AI dan ketenagakerjaan pada 2027.</p>",
+      "actionHtml": "<h3>Untuk CIO dan CISO</h3><ol><li>Petakan alat AI generatif yang dipakai karyawan saat ini, termasuk akun pribadi, dan tetapkan daftar alat yang diizinkan.</li><li>Terbitkan kebijakan penggunaan AI yang mengatur jenis data yang boleh dan tidak boleh dimasukkan ke layanan AI.</li></ol><h3>Untuk Direksi dan Direktur SDM</h3><ol><li>Ubah pemakaian individu menjadi program resmi: pilih dua atau tiga proses dengan nilai bisnis terukur, lalu ukur hasilnya.</li><li>Sertakan rencana pelatihan ulang dan komunikasi dengan karyawan dalam setiap proyek otomatisasi.</li></ol><h3>Untuk Vendor AI</h3><ol><li>Tonjolkan fitur tata kelola, kontrol data, dan opsi penyimpanan data di dalam negeri, terutama untuk sektor keuangan dan pemerintahan.</li></ol>",
+      "faqHtml": "<h3>Berapa persen penduduk Indonesia yang memakai AI generatif?</h3><p>Apindo mencatat AI generatif telah menjangkau 54% penduduk usia produktif, menurut Ketua Umum Apindo Shinta W. Kamdani pada 10 Desember 2026.</p><h3>Sektor apa yang paling cepat mengadopsi AI di Indonesia?</h3><p>Berdasarkan pengamatan IBM, sektor jasa keuangan, pemerintahan, telekomunikasi, dan manufaktur menunjukkan adopsi AI tercepat.</p><h3>Berapa tenaga kerja yang diserap setiap Rp1 triliun investasi?</h3><p>Menurut Apindo, sekitar 1.426 tenaga kerja, turun dari lebih dari 4.500 tenaga kerja pada 2013.</p>",
+      "dataFigure": "54%",
+      "dataLabel": "penduduk usia produktif yang sudah terjangkau AI generatif, sementara penerapan di perusahaan masih terbatas",
+      "dataSource": "Apindo via Kontan, 10 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "2013",
+            "value": 4500,
+            "display": ">4.500"
+          },
+          {
+            "label": "Kini",
+            "value": 1426,
+            "display": "1.426"
+          }
+        ]
+      },
+      "audience": [
+        "CIO",
+        "CISO",
+        "Direktur SDM",
+        "Vendor AI"
+      ],
+      "tags": [
+        "Apindo",
+        "AI generatif",
+        "Adopsi AI",
+        "IBM",
+        "Tata kelola AI",
+        "Shinta Kamdani",
+        "Tenaga kerja"
+      ],
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "AI Generatif Jangkau 54% Usia Produktif, Adopsi di Perusahaan Masih Terbatas",
+          "url": "https://industri.kontan.co.id/news/ai-generatif-jangkau-54-usia-produktif-adopsi-di-perusahaan-masih-terbatas",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Kontan",
+          "title": "Apindo: Investasi Rp 1 Triliun Kini Hanya Serap 1.426 Tenaga Kerja",
+          "url": "https://industri.kontan.co.id/news/apindo-investasi-rp-1-triliun-kini-hanya-serap-1426-tenaga-kerja",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "ANTARA",
+          "title": "Apindo proyeksikan ekonomi RI 2027 tumbuh dalam rentang 5,1-5,5 persen",
+          "url": "https://www.antaranews.com/berita/5913027/apindo-proyeksikan-ekonomi-ri-2027-tumbuh-dalam-rentang-51-55-persen",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Kontan",
+          "title": "IBM Ungkap 4 Sektor dengan Adopsi AI Tercepat di Indonesia, Apa Saja?",
+          "url": "https://industri.kontan.co.id/news/ibm-ungkap-4-sektor-dengan-adopsi-ai-tercepat-di-indonesia-apa-saja",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "Apindo: AI Generatif Jangkau 54%, Adopsi Perusahaan Minim",
+      "seoDescription": "Apindo: AI generatif jangkau 54% usia produktif, adopsi di perusahaan masih terbatas. IBM sebut 4 sektor adopsi AI tercepat. Langkah bagi CIO dan HR.",
+      "publishAt": "2026-12-11T09:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Apindo: Generative AI Reaches 54% of Working-Age Indonesians, but Company Adoption Remains Very Limited",
+        "dek": "Apindo says generative AI has reached 54% of the working-age population, but its implementation in companies is still very limited. On the same day IBM named financial services, government, telecoms and manufacturing as the sectors adopting AI fastest, making the gap between individual and enterprise use an agenda item for 2027.",
+        "summaryHtml": "<ul><li>Apindo Chair Shinta W. Kamdani told the Apindo 2027 Economic and Business Outlook press conference in Jakarta on Thursday, 10 December 2026, that generative AI has reached 54% of the working-age population, while its implementation in companies is still very limited. Apindo sees this as a challenge for productivity and competitiveness (Kontan).</li><li>At the same event, Apindo said every Rp1 trillion of investment now absorbs only about 1,426 workers, compared with more than 4,500 in 2013, which Shinta said reflects a shift from labour-intensive to capital-intensive investment (Kontan).</li><li>Apindo projects 2027 economic growth in a range of 5.1–5.5%, citing considerable uncertainty (ANTARA).</li><li>Catherine Lian, General Manager and Technology Leader of IBM ASEAN, said at the IBM 2027 Tech Outlook Virtual Roundtable on Thursday, 10 December 2026, that based on IBM's observation the four sectors with the fastest AI adoption in Indonesia are financial services, government, telecommunications and manufacturing. She said companies' focus is shifting from experimentation to measurable business value, and digital sovereignty will matter more (Kontan).</li></ul>",
+        "analysisHtml": "<h3>Employees already use it; companies have not governed it</h3><p>If more than half of the working-age population already uses generative AI while company-level implementation remains limited, many employees are likely using personal AI tools for office work without an official policy. This is our analysis, not an Apindo finding. The risk is real: customer data, internal documents or source code can flow into third-party services without control. In other words, the 54% figure is not only a productivity opportunity but also an indicator of data governance exposure.</p><h3>Reading the 1,426 figure carefully</h3><p>Apindo did not directly link the decline in jobs per Rp1 trillion of investment to AI; the cause it cited is the shift to capital-intensive investment. But both numbers were presented at the same forum and are relevant to each other: if companies accelerate automation and AI, pressure on job creation could increase. The fall from more than 4,500 to about 1,426 means job absorption per unit of investment is now less than a third of the 2013 level (our calculation). For boards, AI adoption decisions will increasingly be judged on social and industrial-relations impact, not only efficiency.</p><h3>IBM's sector map: direction, not measurement</h3><p>IBM's list of four sectors is based on internal observation without published supporting figures, so it is better read as market direction than as a measured ranking. Lian herself stressed that other sectors are not non-adopters. Notably, government is on the list, in line with the push to digitise public services. For vendors, this signals demand for AI solutions that meet governance and data sovereignty requirements.</p><h3>What is not explained</h3><p>The sources give no methodology, survey or period behind either the 54% or the 1,426 figure. Nor is there data on the share of companies that have implemented AI. It is worth watching whether Apindo releases detailed data, as these numbers are likely to be cited often in AI and employment policy debates in 2027.</p>",
+        "actionHtml": "<h3>For CIOs and CISOs</h3><ol><li>Map the generative AI tools employees currently use, including personal accounts, and set a list of approved tools.</li><li>Issue an AI use policy that defines which types of data may and may not be entered into AI services.</li></ol><h3>For Boards and HR Directors</h3><ol><li>Turn individual use into an official programme: choose two or three processes with measurable business value, then measure the results.</li><li>Include reskilling plans and employee communication in every automation project.</li></ol><h3>For AI Vendors</h3><ol><li>Highlight governance features, data controls and in-country data storage options, especially for financial services and government.</li></ol>",
+        "faqHtml": "<h3>What share of Indonesians use generative AI?</h3><p>Apindo says generative AI has reached 54% of the working-age population, according to Apindo Chair Shinta W. Kamdani on 10 December 2026.</p><h3>Which sectors are adopting AI fastest in Indonesia?</h3><p>Based on IBM's observation, financial services, government, telecommunications and manufacturing show the fastest AI adoption.</p><h3>How many jobs does each Rp1 trillion of investment create?</h3><p>According to Apindo, about 1,426 jobs, down from more than 4,500 in 2013.</p>",
+        "dataFigure": "54%",
+        "dataLabel": "of the working-age population reached by generative AI, while company implementation remains limited",
+        "dataSource": "Apindo via Kontan, 10 December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "2013",
+              "value": 4500,
+              "display": ">4,500"
+            },
+            {
+              "label": "Now",
+              "value": 1426,
+              "display": "1,426"
+            }
+          ]
+        },
+        "seoTitle": "Apindo: Generative AI Reaches 54%, Company Adoption Lags",
+        "seoDescription": "Apindo says generative AI reaches 54% of working-age Indonesians but company adoption is limited. IBM names 4 fastest-adopting sectors.",
+        "audience": [
+          "CIO",
+          "CISO",
+          "HR Director",
+          "AI Vendor"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/apindo-ai-generatif-54-persen-usia-produktif-adopsi-perusahaan-terbatas-en.png"
+      },
+      "ja": {
+        "title": "インドネシア経営者協会「生成AIは生産年齢人口の54%に浸透、企業での導入は極めて限定的」",
+        "dek": "インドネシア経営者協会（Apindo）は、生成AIが生産年齢人口の54%に浸透した一方、企業での導入は極めて限られていると指摘した。同日、IBMは金融、政府、通信、製造をAI導入が最も速い分野に挙げており、個人利用と企業利用の差が2027年の課題となる。",
+        "summaryHtml": "<ul><li>Apindoのシンタ・W・カムダニ会長は2026年12月10日（木）、ジャカルタで開いた「Apindo経済・ビジネス見通し2027」の記者会見で、生成AIは生産年齢人口の54%に浸透したが、企業での導入は極めて限定的だと述べた。Apindoはこれを生産性と競争力の課題と位置づけている（Kontan）。</li><li>同じ場でApindoは、1兆ルピアの投資が吸収する雇用は現在約1426人で、2013年の4500人超から減ったと指摘した。同会長は労働集約型から資本集約型への転換を反映していると説明した（Kontan）。</li><li>Apindoは2027年の経済成長率を5.1〜5.5%と予測した。不確実性が大きいことを理由に幅を持たせた（ANTARA）。</li><li>IBM ASEANのゼネラルマネジャー兼テクノロジーリーダー、キャサリン・リエン氏は2026年12月10日（木）の「IBM 2027 Tech Outlook」オンライン円卓会議で、IBMの観察に基づき、インドネシアでAI導入が最も速い分野として金融、政府、通信、製造の4つを挙げた。企業の関心は実験から測定可能な事業価値へ移り、デジタル主権の重要性が増すと述べた（Kontan）。</li></ul>",
+        "analysisHtml": "<h3>社員は使っているが、企業は統制していない</h3><p>生産年齢人口の半数超がすでに生成AIを使い、企業レベルの導入が限られているとすれば、多くの社員が正式な方針なしに個人のAIツールを業務に使っている可能性が高い。これは編集部の分析であり、Apindoの調査結果ではない。リスクは現実的だ。顧客データ、社内文書、ソースコードが管理されないまま第三者のサービスに流れ得る。つまり54%という数字は生産性向上の機会であると同時に、データガバナンス上のリスクの大きさを示す指標でもある。</p><h3>1426人という数字は慎重に読む</h3><p>Apindoは投資1兆ルピア当たりの雇用吸収の減少をAIと直接結びつけてはいない。挙げた要因は資本集約型投資への移行だ。しかし2つの数字は同じ場で示され、互いに関連する。企業が自動化とAIを加速すれば、雇用創出への圧力は強まる可能性がある。4500人超から約1426人への減少は、投資単位当たりの雇用吸収が2013年の3分の1未満になったことを意味する（編集部試算）。経営陣にとって、AI導入の判断は効率だけでなく、社会的影響や労使関係の観点からも評価されるようになる。</p><h3>IBMの分野別地図：方向性であり、計測ではない</h3><p>IBMの4分野のリストは社内の観察に基づくもので、裏付けとなる数字は公表されていない。測定された順位ではなく市場の方向性として読むのが適切だ。リエン氏自身も、他の分野が導入していないわけではないと強調した。注目すべきは政府が含まれている点で、公共サービスのデジタル化の流れと一致する。ベンダーにとっては、ガバナンスとデータ主権の要件を満たすAIソリューションへの需要を示している。</p><h3>説明されていない点</h3><p>情報源は54%と1426人のいずれについても、算出方法、調査、期間を示していない。AIを導入済みの企業の割合に関するデータもない。これらの数字は2027年のAIと雇用を巡る政策議論で頻繁に引用されるとみられ、Apindoが詳細なデータを公表するかが注目される。</p>",
+        "actionHtml": "<h3>CIO・CISO</h3><ol><li>個人アカウントを含め、社員が現在使っている生成AIツールを把握し、利用を認めるツールの一覧を定める。</li><li>AIサービスに入力してよいデータと入力してはならないデータを定めたAI利用方針を出す。</li></ol><h3>経営陣・人事責任者</h3><ol><li>個人利用を正式なプログラムに切り替える。測定可能な事業価値を持つ業務を2〜3件選び、成果を測る。</li><li>すべての自動化プロジェクトに、再教育の計画と社員とのコミュニケーションを組み込む。</li></ol><h3>AIベンダー</h3><ol><li>特に金融と政府向けに、ガバナンス機能、データ管理、国内でのデータ保管の選択肢を前面に出す。</li></ol>",
+        "faqHtml": "<h3>インドネシアで生成AIを使っている人の割合は</h3><p>Apindoのシンタ・W・カムダニ会長は2026年12月10日、生成AIが生産年齢人口の54%に浸透していると述べた。</p><h3>インドネシアでAI導入が最も速い分野はどこか</h3><p>IBMの観察では、金融、政府、通信、製造の4分野でAI導入が最も速い。</p><h3>投資1兆ルピア当たりの雇用はどれくらいか</h3><p>Apindoによると約1426人で、2013年の4500人超から減少した。</p>",
+        "dataFigure": "54%",
+        "dataLabel": "生成AIが浸透した生産年齢人口の割合。企業での導入は限定的",
+        "dataSource": "Apindo（Kontan経由）、2026年12月10日",
+        "chart": {
+          "bars": [
+            {
+              "label": "2013年",
+              "value": 4500,
+              "display": "4500超"
+            },
+            {
+              "label": "現在",
+              "value": 1426,
+              "display": "1426人"
+            }
+          ]
+        },
+        "seoTitle": "生成AI浸透54%、企業導入は限定的",
+        "seoDescription": "インドネシア経営者協会、生成AIは生産年齢人口の54%に浸透も企業導入は限定的と指摘。IBMはAI導入が速い4分野を挙げた。",
+        "audience": [
+          "CIO",
+          "CISO",
+          "人事責任者",
+          "AIベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/apindo-ai-generatif-54-persen-usia-produktif-adopsi-perusahaan-terbatas-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/apindo-ai-generatif-54-persen-usia-produktif-adopsi-perusahaan-terbatas.png"
+    },
+    {
+      "slug": "bappenas-air-daya-tarik-data-center-batam-us165-miliar",
+      "title": "Bappenas Sebut Air Jadi Daya Tarik Data Center, Saat MoU US$16,5 Miliar di Batam Belum Sampai ke BP Batam",
+      "category": "Cloud & IT Infrastructure",
+      "articleType": "analisis",
+      "dek": "Bappenas menilai ketersediaan air menjadi keunggulan Indonesia dalam menarik investasi pusat data, beberapa hari setelah Danantara mengumumkan MoU investasi data center US$16,5 miliar di Batam. BP Batam mengaku belum menerima informasi resmi, menandakan jalan panjang dari nota kesepahaman ke kapasitas yang siap disewa.",
+      "summaryHtml": "<ul><li>Deputi Bidang Infrastruktur Kementerian PPN/Bappenas Abdul Malik Sadat Idris menyebut ketersediaan air sebagai daya tarik investasi pusat data di Indonesia dalam Indonesia Climate Change Forum (ICCF) 2026 di Jakarta, Selasa, 8 Desember 2026. Ia menilai investasi itu “jangan ditolak, tetapi harus benar” pengelolaannya, dan juga menyinggung PLTA serta skema pembiayaan campuran (Bisnis.com).</li><li>CEO Danantara Rosan Roeslani mengatakan di sela New Asia Forum (NAF) 2026 di Nusa Dua, Bali, Jumat, 4 Desember 2026, bahwa investor akan menanamkan US$16,5 miliar untuk pusat data di Batam dan kesepakatannya sudah dituangkan dalam MoU. Danantara juga menyebut proyek energi hijau 3 gigawatt dengan perusahaan Arab Saudi yang dijadwalkan groundbreaking pada Januari 2027 (Bisnis.com).</li><li>Menurut Batam Pos, investor tersebut adalah Blackstone, perusahaan investasi alternatif berbasis di New York, bersama mitra internasional termasuk perusahaan asal Australia. MoU diteken 3 Desember 2026 di Bali, dan nilainya setara sekitar Rp275 triliun (Batam Pos).</li><li>Deputi Bidang Pelayanan Umum BP Batam Ariastuty Sirait menyatakan, hingga Minggu, 6 Desember 2026, BP Batam belum mendapat informasi resmi dari Danantara. Kedeputian Investasi BP Batam akan berkoordinasi dengan pemerintah pusat (Batam Pos).</li></ul>",
+      "analysisHtml": "<h3>Air adalah kartu yang tidak dimiliki semua tetangga</h3><p>Pusat data membutuhkan listrik dan pendinginan dalam jumlah besar, dan pendinginan sering kali bergantung pada air. Pernyataan Bappenas bahwa Indonesia memiliki air lebih banyak dibanding negara ASEAN lain menempatkan sumber daya ini sebagai argumen jualan. Namun pesan yang sama mengandung syarat: investasi harus dikelola dengan benar. Bagi operator, kemungkinan ini berarti izin pemanfaatan air dan dampaknya terhadap kebutuhan warga akan semakin diperhatikan, terutama di wilayah dengan pasokan air yang terbatas.</p><h3>MoU bukan keputusan investasi final</h3><p>Angka US$16,5 miliar sangat besar, tetapi statusnya masih nota kesepahaman. Sumber tidak menyebut kapasitas dalam megawatt, lokasi lahan, jadwal konstruksi, maupun pemasok listrik. Fakta bahwa otoritas kawasan, BP Batam, belum menerima informasi resmi tiga hari setelah penandatanganan menunjukkan koordinasi pusat dan daerah belum berjalan. Pengalaman umum proyek infrastruktur menunjukkan jarak antara MoU dan realisasi bisa panjang, sehingga pembeli kapasitas sebaiknya tidak menjadikan pengumuman ini dasar perencanaan jangka pendek.</p><h3>Batam dan logika lintas batas</h3><p>Batam berada dekat Singapura, pasar pusat data yang padat. Investasi di Batam kemungkinan diarahkan untuk melayani permintaan regional, bukan hanya domestik. Ini perlu dicermati oleh perusahaan Indonesia: kapasitas baru belum tentu ditujukan untuk penyewa lokal, dan harga sewa akan mengikuti pasar regional. Di sisi lain, pasokan besar di satu lokasi bisa menambah pilihan bagi perusahaan yang membutuhkan lokasi cadangan di luar Jakarta.</p><h3>Yang perlu dipantau berikutnya</h3><p>Ada tiga hal: konfirmasi resmi nama investor dan struktur kemitraan dari Danantara, kepastian pasokan listrik termasuk keterkaitan dengan proyek energi hijau yang disebut, serta kebijakan pemanfaatan air untuk pendinginan pusat data. Bisnis.com dan Batam Pos juga berbeda dalam menyebut apakah pernyataan Rosan disampaikan di sela acara atau saat penutupan NAF, tetapi keduanya sepakat pada tanggal 4 Desember.</p>",
+      "actionHtml": "<h3>Untuk CIO dan Kepala Infrastruktur TI</h3><ol><li>Jangan mengubah rencana kapasitas 2027 berdasarkan MoU ini; tunggu kepastian kapasitas, jadwal, dan target penyewa.</li><li>Masukkan Batam sebagai opsi lokasi pemulihan bencana dalam kajian jangka menengah, dengan memperhitungkan latensi ke Jakarta dan aturan lokasi data yang berlaku bagi sektor Anda.</li></ol><h3>Untuk Kepala Keberlanjutan dan Pengadaan</h3><ol><li>Tambahkan pertanyaan soal sumber air dan efisiensi penggunaan air dalam evaluasi penyedia pusat data dan cloud.</li></ol><h3>Untuk Operator Pusat Data dan Vendor</h3><ol><li>Siapkan data penggunaan air dan teknologi pendinginan hemat air, karena isu pengelolaan air disorot langsung oleh perencana pembangunan nasional.</li></ol>",
+      "faqHtml": "<h3>Berapa nilai investasi data center di Batam?</h3><p>CEO Danantara Rosan Roeslani menyebut investasi US$16,5 miliar untuk pusat data di Batam yang sudah dituangkan dalam MoU. Batam Pos menyebut nilainya setara sekitar Rp275 triliun.</p><h3>Siapa investor data center Batam?</h3><p>Batam Pos menyebut Blackstone bersama mitra internasional, termasuk perusahaan asal Australia. Bisnis.com tidak menyebut nama investor.</p><h3>Mengapa air penting bagi pusat data?</h3><p>Pusat data memerlukan pendinginan untuk server. Bappenas menyebut ketersediaan air di Indonesia lebih banyak dibanding negara ASEAN lain sehingga menjadi daya tarik investasi, dengan catatan pengelolaannya harus benar.</p>",
+      "dataFigure": "US$16,5 M",
+      "dataLabel": "nilai investasi pusat data di Batam yang dituangkan dalam MoU dengan Danantara",
+      "dataSource": "CEO Danantara Rosan Roeslani via Bisnis.com, 4 Desember 2026",
+      "audience": [
+        "CIO",
+        "Kepala Infrastruktur TI",
+        "Operator Pusat Data",
+        "Kepala Keberlanjutan"
+      ],
+      "tags": [
+        "Deals",
+        "Pusat data",
+        "Danantara",
+        "Batam",
+        "Bappenas",
+        "Blackstone",
+        "Air"
+      ],
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "Bappenas: Ketersediaan Air Jadi Daya Tarik Investasi Data Center di Indonesia",
+          "url": "https://ekonomi.bisnis.com/read/20261209/45/2028010/bappenas-ketersediaan-air-jadi-daya-tarik-investasi-data-center-di-indonesia",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Bisnis.com",
+          "title": "Investor Global Incar Investasi Data Center US$16,5 Miliar di Batam",
+          "url": "https://market.bisnis.com/read/20261204/192/2026967/investor-global-incar-investasi-data-center-us165-miliar-di-batam",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "Batam Pos",
+          "title": "Blackstone Siapkan Investasi US$16,5 Miliar untuk Data Center di Batam",
+          "url": "https://batampos.jawapos.com/ekbis/2612070011/blackstone-siapkan-investasi-us165-miliar-untuk-data-center-di-batam-bp-batam-belum-terima-inform",
+          "date": "2026-12-07"
+        }
+      ],
+      "seoTitle": "Data Center Batam US$16,5 Miliar dan Faktor Air Bappenas",
+      "seoDescription": "Bappenas sebut air jadi daya tarik investasi data center. MoU US$16,5 miliar di Batam belum sampai ke BP Batam. Yang perlu dicermati CIO dan operator.",
+      "publishAt": "2026-12-11T07:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Bappenas Says Water Draws Data Centre Investment, as a US$16.5 Billion Batam MoU Has Not Yet Reached BP Batam",
+        "dek": "Bappenas sees water availability as an Indonesian advantage in attracting data centre investment, days after Danantara announced an MoU for a US$16.5 billion data centre investment in Batam. BP Batam says it has not received official information, a sign of the long road from a memorandum of understanding to capacity ready for lease.",
+        "summaryHtml": "<ul><li>Bappenas Deputy for Infrastructure Abdul Malik Sadat Idris named water availability as a draw for data centre investment in Indonesia at the Indonesia Climate Change Forum (ICCF) 2026 in Jakarta on Tuesday, 8 December 2026. He said such investment should not be rejected but must be managed properly, and also mentioned hydropower and blended financing (Bisnis.com).</li><li>Danantara CEO Rosan Roeslani said on the sidelines of the New Asia Forum (NAF) 2026 in Nusa Dua, Bali, on Friday, 4 December 2026, that investors will put US$16.5 billion into data centres in Batam and that the deal has been set out in an MoU. Danantara also cited a 3-gigawatt green energy project with a Saudi Arabian company, with groundbreaking scheduled for January 2027 (Bisnis.com).</li><li>According to Batam Pos, the investor is Blackstone, a New York-based alternative investment firm, together with international partners including an Australian company. The MoU was signed on 3 December 2026 in Bali, and its value is equivalent to about Rp275 trillion (Batam Pos).</li><li>BP Batam Deputy for Public Services Ariastuty Sirait said that as of Sunday, 6 December 2026, BP Batam had not received official information from Danantara. BP Batam's Investment Deputy office will coordinate with the central government (Batam Pos).</li></ul>",
+        "analysisHtml": "<h3>Water is a card not every neighbour holds</h3><p>Data centres need large amounts of power and cooling, and cooling often depends on water. Bappenas's statement that Indonesia has more water than other ASEAN countries positions this resource as a selling point. But the same message carries a condition: the investment must be managed properly. For operators, this likely means water-use permits and their impact on residents' needs will receive more attention, especially in areas with limited supply.</p><h3>An MoU is not a final investment decision</h3><p>US$16.5 billion is a very large figure, but its status is still a memorandum of understanding. The sources give no capacity in megawatts, site, construction schedule or power supplier. The fact that the zone authority, BP Batam, had not received official information three days after signing shows that central-regional coordination has not started. General experience with infrastructure projects shows the gap between an MoU and realisation can be long, so capacity buyers should not base short-term planning on this announcement.</p><h3>Batam and cross-border logic</h3><p>Batam sits close to Singapore, a crowded data centre market. Investment in Batam is likely aimed at regional demand, not only domestic. Indonesian companies should note this: new capacity is not necessarily meant for local tenants, and lease prices will follow the regional market. On the other hand, large supply in one location could add options for companies that need a backup site outside Jakarta.</p><h3>What to watch next</h3><p>Three things: official confirmation from Danantara of the investor's name and partnership structure, certainty of power supply including any link to the green energy project mentioned, and policy on water use for data centre cooling. Bisnis.com and Batam Pos also differ on whether Rosan spoke on the sidelines of the event or at the NAF closing, but both agree on the date of 4 December.</p>",
+        "actionHtml": "<h3>For CIOs and Heads of IT Infrastructure</h3><ol><li>Do not change 2027 capacity plans based on this MoU; wait for certainty on capacity, schedule and target tenants.</li><li>Include Batam as a disaster recovery site option in medium-term studies, taking into account latency to Jakarta and the data location rules that apply to your sector.</li></ol><h3>For Heads of Sustainability and Procurement</h3><ol><li>Add questions on water sources and water-use efficiency to evaluations of data centre and cloud providers.</li></ol><h3>For Data Centre Operators and Vendors</h3><ol><li>Prepare water-use data and water-efficient cooling technology, as water management is being highlighted directly by national development planners.</li></ol>",
+        "faqHtml": "<h3>How large is the Batam data centre investment?</h3><p>Danantara CEO Rosan Roeslani cited a US$16.5 billion data centre investment in Batam set out in an MoU. Batam Pos put the value at about Rp275 trillion.</p><h3>Who is the investor in the Batam data centre?</h3><p>Batam Pos named Blackstone together with international partners, including an Australian company. Bisnis.com did not name the investor.</p><h3>Why does water matter for data centres?</h3><p>Data centres need cooling for servers. Bappenas said Indonesia has more water than other ASEAN countries, making it an investment draw, provided it is managed properly.</p>",
+        "dataFigure": "US$16.5B",
+        "dataLabel": "data centre investment in Batam set out in an MoU with Danantara",
+        "dataSource": "Danantara CEO Rosan Roeslani via Bisnis.com, 4 December 2026",
+        "seoTitle": "Batam's US$16.5B Data Centre MoU and Bappenas on Water",
+        "seoDescription": "Bappenas says water draws data centre investment. A US$16.5 billion Batam MoU has not yet reached BP Batam. What CIOs and operators should watch.",
+        "audience": [
+          "CIO",
+          "Head of IT Infrastructure",
+          "Data Centre Operator",
+          "Head of Sustainability"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bappenas-air-daya-tarik-data-center-batam-us165-miliar-en.png"
+      },
+      "ja": {
+        "title": "インドネシア国家開発企画庁「水資源がデータセンター誘致の強み」　バタムの165億ドル覚書はBPバタムに未通知",
+        "dek": "国家開発企画庁（Bappenas）は、水資源の豊富さがデータセンター投資を呼び込むインドネシアの強みだとの見方を示した。その数日前、ダナンタラはバタムでの165億ドルのデータセンター投資に関する覚書を発表したが、BPバタムは正式な情報を受け取っていないとしており、覚書から貸し出し可能な容量までの道のりは長い。",
+        "summaryHtml": "<ul><li>国家開発企画庁のAbdul Malik Sadat Idrisインフラ担当次官は2026年12月8日（火）、ジャカルタで開かれたインドネシア気候変動フォーラム（ICCF）2026で、水資源の豊富さがデータセンター投資の誘因になると述べた。投資は拒むべきではないが、適切に管理する必要があると指摘し、水力発電や混合金融にも言及した（Bisnis.com）。</li><li>ダナンタラのロサン・ルスラニCEOは2026年12月4日（金）、バリ島ヌサドゥアで開かれたニュー・アジア・フォーラム（NAF）2026の場で、投資家がバタムのデータセンターに165億ドルを投じ、覚書を締結済みだと述べた。ダナンタラはサウジアラビア企業との3ギガワットのグリーンエネルギー事業も挙げ、2027年1月の着工を予定している（Bisnis.com）。</li><li>Batam Posによると、投資家はニューヨークを拠点とするオルタナティブ投資会社ブラックストーンで、オーストラリア企業を含む国際的なパートナーと組む。覚書は2026年12月3日にバリで締結され、金額は約275兆ルピアに相当する（Batam Pos）。</li><li>BPバタム（バタム事業庁）のAriastuty Sirait公共サービス担当次長は、2026年12月6日（日）時点でダナンタラから正式な情報を受け取っていないと述べた。同庁の投資部門が中央政府と調整する（Batam Pos）。</li></ul>",
+        "analysisHtml": "<h3>水は近隣国すべてが持つカードではない</h3><p>データセンターは大量の電力と冷却を必要とし、冷却はしばしば水に依存する。インドネシアは他のASEAN諸国より水が豊富だとする国家開発企画庁の発言は、この資源を売り込みの材料に位置づけるものだ。ただし同じ発言には、投資を適切に管理すべきだという条件が付いている。事業者にとっては、水利用の許可や住民の需要への影響が今後一段と注目される可能性が高い。特に水の供給が限られる地域ではそうだ。</p><h3>覚書は最終投資決定ではない</h3><p>165億ドルは非常に大きな金額だが、位置づけはまだ覚書である。情報源はメガワット単位の容量、用地、建設日程、電力の供給元を示していない。締結から3日たっても地域当局のBPバタムが正式な情報を受け取っていないことは、中央と地方の調整が始まっていないことを示す。インフラ事業では一般に覚書から実現までに長い時間がかかる。容量の買い手はこの発表を短期計画の前提にすべきではない。</p><h3>バタムと越境の論理</h3><p>バタムはデータセンターが密集するシンガポールに近い。バタムへの投資は国内だけでなく域内の需要を狙ったものとみられる。インドネシア企業はこの点に注意が必要だ。新たな容量が国内のテナント向けとは限らず、賃料も域内市場に連動する。一方で、一つの場所に大きな供給が生まれれば、ジャカルタ以外にバックアップ拠点を求める企業の選択肢は広がる。</p><h3>今後の注目点</h3><p>注目すべきは3点ある。ダナンタラによる投資家名と提携構造の正式な確認、言及されたグリーンエネルギー事業との関係を含む電力供給の確実性、そしてデータセンター冷却への水利用に関する政策だ。ロサン氏の発言がフォーラムの合間か閉会時かについてBisnis.comとBatam Posの記述は異なるが、12月4日という日付は一致している。</p>",
+        "actionHtml": "<h3>CIO・ITインフラ責任者</h3><ol><li>この覚書を理由に2027年の容量計画を変えない。容量、日程、対象テナントが確定するのを待つ。</li><li>ジャカルタとの遅延や自社業種に適用されるデータ所在地ルールを考慮したうえで、中期的な検討にバタムを災害復旧拠点の候補として加える。</li></ol><h3>サステナビリティ・調達責任者</h3><ol><li>データセンターやクラウド事業者の評価項目に、水源と水使用効率に関する質問を加える。</li></ol><h3>データセンター事業者・ベンダー</h3><ol><li>国の開発計画当局が水管理を直接取り上げているため、水使用量のデータと節水型冷却技術を準備する。</li></ol>",
+        "faqHtml": "<h3>バタムのデータセンター投資額はいくらか</h3><p>ダナンタラのロサン・ルスラニCEOは、覚書を締結した165億ドルの投資と述べた。Batam Posは約275兆ルピアに相当するとしている。</p><h3>バタムのデータセンターの投資家は誰か</h3><p>Batam Posはブラックストーンとオーストラリア企業を含む国際的なパートナーだと報じた。Bisnis.comは投資家名を示していない。</p><h3>なぜデータセンターに水が重要なのか</h3><p>サーバーの冷却が必要なためだ。国家開発企画庁は、インドネシアの水資源は他のASEAN諸国より豊富で投資の誘因になるが、適切な管理が条件だとしている。</p>",
+        "dataFigure": "165億ドル",
+        "dataLabel": "ダナンタラとの覚書に盛り込まれたバタムのデータセンター投資額",
+        "dataSource": "ダナンタラのロサン・ルスラニCEO（Bisnis.com経由）、2026年12月4日",
+        "seoTitle": "バタムのデータセンター165億ドルと水資源",
+        "seoDescription": "インドネシア国家開発企画庁が水資源をデータセンター誘致の強みと指摘。バタムの165億ドル覚書はBPバタムに未通知。CIOと事業者の注目点を分析。",
+        "audience": [
+          "CIO",
+          "ITインフラ責任者",
+          "データセンター事業者",
+          "サステナビリティ責任者"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bappenas-air-daya-tarik-data-center-batam-us165-miliar-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bappenas-air-daya-tarik-data-center-batam-us165-miliar.png"
+    },
+    {
+      "slug": "luhut-digitalisasi-pengadaan-barang-jasa-hemat-rp100-triliun",
+      "title": "Luhut: Digitalisasi Pengadaan Pemerintah Bisa Hemat Rp100 Triliun, Margin Pemasok Dipangkas Rp83 Triliun",
+      "category": "Legal, Compliance & Governance Tech",
+      "articleType": "analisis",
+      "dek": "Luhut Binsar Pandjaitan menyebut reformasi pengadaan barang dan jasa pemerintah berbasis data tunggal, harga wajar, dan AI bisa menghemat belanja negara hingga Rp100 triliun. Sebagian besar penghematan itu berasal dari keuntungan pemasok yang berkurang lebih dari Rp83 triliun, sehingga vendor yang menjual ke pemerintah perlu bersiap menghadapi transparansi harga.",
+      "summaryHtml": "<ul><li>Luhut Binsar Pandjaitan memaparkan proyeksi penghematan belanja negara hingga Rp100 triliun dari transformasi pengadaan barang dan jasa pada peluncuran Perlindungan Sosial (Perlinsos) Digital oleh Presiden Prabowo Subianto di Kantor Kementerian Sosial, Jakarta, Kamis, 10 Desember 2026. Sumber menyebutnya sebagai Ketua Dewan Ekonomi Nasional (DEN) dan Ketua Komite Percepatan Transformasi Digital Pemerintah (KPTDP) (Kontan, ANTARA).</li><li>Reformasi yang diusulkan berupa sistem pengadaan terkonsolidasi dengan satu sumber data dan referensi harga wajar, didukung digitalisasi dan AI, sesuai arahan Presiden soal kewajaran harga barang dan jasa (VIVA, Kontan).</li><li>Dampak yang diproyeksikan: pengurangan keuntungan pemasok lebih dari Rp83 triliun, kandungan lokal hingga 45%, dan lebih dari 586.000 tenaga kerja terserap. Luhut menyebut “sejumlah dampak positif terukur bisa dihasilkan” (Kontan). Menurut VIVA, kajian awal KPTDP juga memperkirakan efisiensi dan optimalisasi penerimaan negara lebih dari Rp1.200 triliun serta tambahan pertumbuhan 1–1,4% PDB.</li><li>Luhut mengusulkan penguatan tim pendukung pemerintahan digital dari kalangan ahli muda perguruan tinggi, tanpa mengambil alih kewenangan kementerian, lembaga, pemerintah daerah, maupun BUMN (ANTARA). Ia berencana merekrut sekitar 100 talenta digital dengan usulan gaji Rp30–150 juta yang masih dihitung; saat ini tim berjumlah 50 orang (IDN Times).</li><li>Luhut menyatakan Perlinsos Digital dikembangkan oleh anak muda Indonesia tanpa konsultan asing, dan layanan pemerintah akan diintegrasikan ke infrastruktur publik digital berbasis AI, termasuk national single window yang terhubung dengan Coretax (detikcom).</li></ul>",
+      "analysisHtml": "<h3>Penghematan negara adalah pendapatan yang hilang bagi pemasok</h3><p>Angka yang paling penting bagi dunia usaha bukan Rp100 triliun, melainkan Rp83 triliun. Jika kedua proyeksi itu dibaca bersama, lebih dari empat perlima penghematan yang dibidik berasal dari menyusutnya keuntungan pemasok (perhitungan redaksi). Artinya, reformasi ini pada dasarnya adalah mekanisme penekanan harga: referensi harga wajar dan data tunggal membuat selisih harga antarinstansi untuk barang yang sama lebih mudah terlihat. Pemasok yang selama ini mengandalkan margin besar dari pasar pemerintah yang terfragmentasi kemungkinan paling terdampak, sementara pemasok yang efisien bisa diuntungkan oleh volume yang terkonsolidasi.</p><h3>Kandungan lokal 45% menggeser peta persaingan</h3><p>Target kandungan lokal hingga 45% memberi sinyal bahwa konsolidasi pengadaan tidak hanya soal harga termurah. Produsen dalam negeri yang mampu membuktikan kandungan lokal berpeluang mendapat porsi lebih besar, sedangkan importir dan distributor produk asing perlu menghitung ulang posisi mereka. Bagi vendor teknologi, ini relevan karena perangkat keras dan perangkat lunak termasuk kategori belanja pemerintah yang besar.</p><h3>Yang belum dijelaskan</h3><p>Semua angka yang disampaikan adalah proyeksi. Sumber tidak menyebut metodologi perhitungan, jadwal penerapan, bentuk regulasi, atau bagaimana sistem baru berhubungan dengan platform pengadaan elektronik yang sudah berjalan. Angka Rp1.200 triliun yang dikutip VIVA mencakup optimalisasi penerimaan, sehingga tidak bisa dibandingkan langsung dengan Rp100 triliun. Perlu dicermati juga skala tim: 50 orang saat ini dan rencana sekitar 100 talenta, relatif kecil untuk menjangkau pengadaan lintas kementerian, daerah, dan BUMN.</p><h3>Sinyal untuk konsultan dan integrator</h3><p>Penegasan bahwa Perlinsos Digital dibangun tanpa konsultan asing dan pengembangan berikutnya dikerjakan tim internal menunjukkan model yang mungkin diulang di proyek pengadaan. Kemungkinan peluang bagi vendor bergeser dari membangun sistem inti ke penyediaan infrastruktur, keamanan, dan integrasi data, termasuk keterhubungan dengan Coretax.</p>",
+      "actionHtml": "<h3>Untuk Direksi dan Kepala Penjualan Pemerintah (B2G)</h3><ol><li>Petakan produk yang dijual ke instansi pemerintah dan bandingkan harga Anda antarinstansi; selisih yang sulit dijelaskan akan terlihat begitu referensi harga wajar berlaku.</li><li>Siapkan dokumentasi struktur biaya dan justifikasi harga per produk sebelum diminta.</li><li>Hitung dan dokumentasikan kandungan lokal produk Anda, karena target 45% dapat menjadi faktor penentu.</li></ol><h3>Untuk CFO dan Kepala Kepatuhan</h3><ol><li>Uji skenario penurunan margin pada kontrak pemerintah dalam proyeksi pendapatan 2027.</li><li>Pastikan data perusahaan konsisten di sistem pemerintah, termasuk perpajakan, karena layanan akan diintegrasikan dalam satu jendela.</li></ol><h3>Untuk Vendor GovTech dan Integrator</h3><ol><li>Fokuskan penawaran pada keamanan, infrastruktur, dan integrasi data yang mendukung tim internal pemerintah, bukan pada pembangunan sistem dari nol.</li></ol>",
+      "faqHtml": "<h3>Berapa potensi penghematan dari digitalisasi pengadaan barang dan jasa pemerintah?</h3><p>Luhut Binsar Pandjaitan memproyeksikan penghematan belanja negara hingga Rp100 triliun, dengan pengurangan keuntungan pemasok lebih dari Rp83 triliun.</p><h3>Apa itu Perlinsos Digital?</h3><p>Perlinsos Digital adalah program digitalisasi perlindungan sosial yang diluncurkan Presiden Prabowo Subianto di Kementerian Sosial pada 10 Desember 2026. Menurut Luhut, sistemnya dikembangkan oleh anak muda Indonesia tanpa konsultan asing.</p><h3>Apakah aturan pengadaan baru sudah berlaku?</h3><p>Belum ada informasi soal regulasi atau jadwal penerapan. Angka yang disampaikan masih berupa proyeksi dan usulan.</p>",
+      "dataFigure": "Rp100 T",
+      "dataLabel": "proyeksi penghematan belanja negara dari transformasi pengadaan barang dan jasa",
+      "dataSource": "Luhut Binsar Pandjaitan via Kontan dan ANTARA, 10 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Margin",
+            "value": 83,
+            "display": "Rp83 T"
+          },
+          {
+            "label": "Total hemat",
+            "value": 100,
+            "display": "Rp100 T"
+          }
+        ]
+      },
+      "audience": [
+        "Direksi",
+        "Kepala Penjualan Pemerintah",
+        "CFO",
+        "Vendor GovTech"
+      ],
+      "tags": [
+        "Pengadaan barang dan jasa",
+        "Luhut Binsar Pandjaitan",
+        "KPTDP",
+        "Perlinsos Digital",
+        "GovTech",
+        "Kandungan lokal",
+        "Harga wajar"
+      ],
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Luhut: Digitalisasi Pengadaan Barang & Jasa Bisa Hemat Belanja Negara Rp 100 Triliun",
+          "url": "https://nasional.kontan.co.id/news/luhut-digitalisasi-pengadaan-barang-jasa-bisa-hemat-belanja-negara-rp-100-triliun",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "ANTARA",
+          "title": "KPTDP: Digitalisasi pengadaan barang-jasa hemat belanja Rp100 triliun",
+          "url": "https://www.antaranews.com/berita/5912783/kptdp-digitalisasi-pengadaan-barang-jasa-hemat-belanja-rp100-triliun",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "VIVA",
+          "title": "Digitalisasi Pengadaan Pemerintah Berpotensi Hemat Rp100 Triliun, Ini Strategi Luhut",
+          "url": "https://www.viva.co.id/bisnis/1949838-digitalisasi-pengadaan-pemerintah-berpotensi-hemat-rp100-triliun-ini-strategi-luhut",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "IDN Times",
+          "title": "Luhut Mau Rekrut 100 Talenta Digital, Gaji Diusulkan Rp30-150 Juta",
+          "url": "https://www.idntimes.com/business/economy/luhut-mau-rekrut-100-talenta-digital-gaji-diusulkan-rp30-150-juta-00-bvq5c-25z5dx",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "detikcom",
+          "title": "Luhut: Perlinsos Digital Buatan Anak Muda RI, Tak Pakai Konsultan Asing",
+          "url": "https://news.detik.com/berita/d-8792734/luhut-perlinsos-digital-buatan-anak-muda-ri-tak-pakai-konsultan-asing",
+          "date": "2026-12-11"
+        }
+      ],
+      "seoTitle": "Digitalisasi Pengadaan Pemerintah Hemat Rp100 Triliun",
+      "seoDescription": "Luhut proyeksikan digitalisasi pengadaan barang dan jasa hemat Rp100 triliun, margin pemasok turun Rp83 triliun. Dampaknya bagi vendor pemerintah.",
+      "publishAt": "2026-12-11T06:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Luhut: Digitising Government Procurement Could Save Rp100 Trillion, Cutting Supplier Margins by Rp83 Trillion",
+        "dek": "Luhut Binsar Pandjaitan said reforming government procurement around a single data source, fair-price references and AI could save up to Rp100 trillion in state spending. Most of that saving comes from supplier profits falling by more than Rp83 trillion, so vendors selling to government need to prepare for price transparency.",
+        "summaryHtml": "<ul><li>Luhut Binsar Pandjaitan presented a projected saving of up to Rp100 trillion in state spending from procurement transformation at the launch of Digital Social Protection (Perlinsos Digital) by President Prabowo Subianto at the Ministry of Social Affairs, Jakarta, on Thursday, 10 December 2026. The sources describe him as Chair of the National Economic Council (DEN) and Chair of the Committee for Accelerating Government Digital Transformation (KPTDP) (Kontan, ANTARA).</li><li>The proposed reform is a consolidated procurement system with one data source and fair-price references, supported by digitalisation and AI, in line with the President's direction on the fairness of goods and services prices (VIVA, Kontan).</li><li>Projected impacts: supplier profits reduced by more than Rp83 trillion, local content of up to 45%, and more than 586,000 jobs. Luhut said a number of measurable positive impacts could be achieved (Kontan). According to VIVA, an initial KPTDP study also estimates efficiency and state revenue optimisation of more than Rp1,200 trillion and additional growth of 1–1.4% of GDP.</li><li>Luhut proposed strengthening digital government support teams drawn from young university experts, without taking over the authority of ministries, agencies, regional governments or state-owned enterprises (ANTARA). He plans to recruit about 100 digital talents with proposed salaries of Rp30–150 million, still being calculated; the team now has 50 people (IDN Times).</li><li>Luhut said Perlinsos Digital was developed by young Indonesians without foreign consultants, and that government services will be integrated into AI-supported digital public infrastructure, including a national single window connected to Coretax (detikcom).</li></ul>",
+        "analysisHtml": "<h3>The state's saving is suppliers' lost revenue</h3><p>The most important number for business is not Rp100 trillion but Rp83 trillion. Read together, the two projections imply that more than four-fifths of the targeted saving comes from shrinking supplier profits (our calculation). In essence, this reform is a price-compression mechanism: fair-price references and a single data source make it easier to see price gaps between agencies for the same item. Suppliers that have relied on large margins from a fragmented government market are likely to be hit hardest, while efficient suppliers could benefit from consolidated volumes.</p><h3>45% local content reshapes competition</h3><p>The local content target of up to 45% signals that consolidated procurement is not only about the lowest price. Domestic producers that can prove local content may win a larger share, while importers and distributors of foreign products need to reassess their position. This matters for technology vendors because hardware and software are major categories of government spending.</p><h3>What has not been explained</h3><p>All the figures are projections. The sources give no calculation methodology, implementation timeline, regulatory form, or explanation of how the new system relates to existing e-procurement platforms. The Rp1,200 trillion figure reported by VIVA includes revenue optimisation, so it cannot be compared directly with Rp100 trillion. The team's scale is also worth watching: 50 people today and a plan for about 100 talents is small for procurement spanning ministries, regions and state-owned enterprises.</p><h3>A signal for consultants and integrators</h3><p>The emphasis that Perlinsos Digital was built without foreign consultants, with further development by the in-house team, points to a model that may be repeated in procurement projects. Opportunities for vendors are likely to shift from building core systems to providing infrastructure, security and data integration, including connections with Coretax.</p>",
+        "actionHtml": "<h3>For Boards and Heads of Government Sales (B2G)</h3><ol><li>Map the products you sell to government agencies and compare your prices across agencies; gaps that are hard to explain will become visible once fair-price references apply.</li><li>Prepare cost-structure documentation and price justification per product before you are asked.</li><li>Calculate and document the local content of your products, as the 45% target may become decisive.</li></ol><h3>For CFOs and Heads of Compliance</h3><ol><li>Stress-test margin reductions on government contracts in your 2027 revenue projections.</li><li>Make sure company data is consistent across government systems, including tax, as services will be integrated into a single window.</li></ol><h3>For GovTech Vendors and Integrators</h3><ol><li>Focus offerings on security, infrastructure and data integration that support in-house government teams rather than building systems from scratch.</li></ol>",
+        "faqHtml": "<h3>How much could digitising government procurement save?</h3><p>Luhut Binsar Pandjaitan projects state spending savings of up to Rp100 trillion, with supplier profits reduced by more than Rp83 trillion.</p><h3>What is Perlinsos Digital?</h3><p>Perlinsos Digital is a social protection digitalisation programme launched by President Prabowo Subianto at the Ministry of Social Affairs on 10 December 2026. According to Luhut, the system was developed by young Indonesians without foreign consultants.</p><h3>Are new procurement rules already in force?</h3><p>There is no information yet on regulations or an implementation schedule. The figures are still projections and proposals.</p>",
+        "dataFigure": "Rp100T",
+        "dataLabel": "projected state spending savings from procurement transformation",
+        "dataSource": "Luhut Binsar Pandjaitan via Kontan and ANTARA, 10 December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "Margins",
+              "value": 83,
+              "display": "Rp83T"
+            },
+            {
+              "label": "Total",
+              "value": 100,
+              "display": "Rp100T"
+            }
+          ]
+        },
+        "seoTitle": "Digital Government Procurement Could Save Rp100 Trillion",
+        "seoDescription": "Luhut projects digital procurement could save Rp100 trillion, cutting supplier margins by Rp83 trillion. What it means for government vendors.",
+        "audience": [
+          "Board of Directors",
+          "Head of Government Sales",
+          "CFO",
+          "GovTech Vendor"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/luhut-digitalisasi-pengadaan-barang-jasa-hemat-rp100-triliun-en.png"
+      },
+      "ja": {
+        "title": "ルフット氏、政府調達のデジタル化で100兆ルピア節減と試算　供給業者の利益は83兆ルピア超減少",
+        "dek": "ルフット・ビンサル・パンジャイタン氏は、単一データ、適正価格の参照値、AIを軸にした政府調達改革で、国家支出を最大100兆ルピア節減できると述べた。節減の大半は供給業者の利益の83兆ルピア超の減少によるもので、政府向けに販売する企業は価格の透明化に備える必要がある。",
+        "summaryHtml": "<ul><li>ルフット・ビンサル・パンジャイタン氏は2026年12月10日（木）、ジャカルタの社会省でプラボウォ大統領が行った「デジタル社会保護（Perlinsos Digital）」の発足式で、物品・サービス調達の改革により国家支出を最大100兆ルピア節減できるとの試算を示した。各報道は同氏を国家経済評議会（DEN）議長、政府デジタル変革加速委員会（KPTDP）委員長としている（Kontan、ANTARA）。</li><li>提案された改革は、単一のデータソースと適正価格の参照値を持つ統合調達システムで、デジタル化とAIで支える。物品・サービス価格の適正化に関する大統領の指示に沿うものだ（VIVA、Kontan）。</li><li>試算された効果は、供給業者の利益の83兆ルピア超の減少、国産化率最大45%、58万6000人超の雇用吸収。同氏は測定可能な効果が複数見込めると述べた（Kontan）。VIVAによると、KPTDPの初期調査では効率化と国家歳入の最適化で1200兆ルピア超、GDP成長率の1〜1.4%押し上げも見込む。</li><li>同氏は、省庁、地方政府、国営企業の権限を奪わない形で、大学の若手専門家によるデジタル政府支援チームの強化を提案した（ANTARA）。約100人のデジタル人材を採用する計画で、月給案は3000万〜1億5000万ルピアで試算中。現在のチームは50人（IDN Times）。</li><li>同氏はPerlinsos Digitalが外国のコンサルタントを使わずインドネシアの若者によって開発されたと説明した。政府サービスはAIを活用したデジタル公共インフラに統合され、Coretaxと接続するナショナル・シングルウィンドウも含まれる（detikcom）。</li></ul>",
+        "analysisHtml": "<h3>国の節減は供給業者の減収</h3><p>企業にとって最も重要な数字は100兆ルピアではなく83兆ルピアだ。2つの試算を合わせて読むと、目標とする節減の5分の4超が供給業者の利益縮小から生じる計算になる（編集部試算）。この改革は本質的に価格を押し下げる仕組みである。適正価格の参照値と単一データにより、同じ品目の機関間の価格差が見えやすくなる。分断された政府市場で大きな利幅に頼ってきた供給業者が最も影響を受ける可能性が高く、効率的な供給業者は調達の集約による数量増の恩恵を受け得る。</p><h3>国産化率45%が競争の構図を変える</h3><p>国産化率最大45%の目標は、調達の集約が最安値だけの問題ではないことを示している。国産化率を証明できる国内メーカーはシェアを伸ばす可能性があり、輸入業者や外国製品の販売代理店は立ち位置の見直しを迫られる。ハードウエアやソフトウエアは政府支出の大きな分野であり、IT企業にも直接関係する。</p><h3>説明されていない点</h3><p>示された数字はすべて試算である。情報源は算出方法、導入時期、規制の形式、既存の電子調達プラットフォームとの関係を示していない。VIVAが報じた1200兆ルピアには歳入の最適化が含まれ、100兆ルピアとは直接比較できない。チームの規模にも注意が必要だ。現在50人、計画で約100人という体制は、省庁、地方、国営企業にまたがる調達を担うには小さい。</p><h3>コンサルタントとインテグレーターへのシグナル</h3><p>Perlinsos Digitalが外国コンサルタントなしで構築され、今後の開発も内部チームが担うと強調されたことは、調達分野でも同じモデルが繰り返される可能性を示す。ベンダーの商機は基幹システムの構築から、インフラ、セキュリティ、Coretaxとの接続を含むデータ統合の提供へ移る可能性が高い。</p>",
+        "actionHtml": "<h3>経営陣・政府向け営業責任者</h3><ol><li>政府機関に販売している製品を洗い出し、機関ごとの価格を比較する。適正価格の参照値が導入されれば、説明しにくい価格差は表面化する。</li><li>求められる前に、製品ごとのコスト構造と価格の根拠を文書化しておく。</li><li>45%の目標が決め手になり得るため、自社製品の国産化率を算出し記録する。</li></ol><h3>CFO・コンプライアンス責任者</h3><ol><li>2027年の売上計画で、政府契約の利幅縮小シナリオを検証する。</li><li>サービスがシングルウィンドウに統合されるため、税務を含む政府システム上の自社データの整合性を確認する。</li></ol><h3>GovTechベンダー・インテグレーター</h3><ol><li>ゼロからのシステム構築ではなく、政府の内部チームを支えるセキュリティ、インフラ、データ統合に提案を絞る。</li></ol>",
+        "faqHtml": "<h3>政府調達のデジタル化でどれだけ節減できるのか</h3><p>ルフット・ビンサル・パンジャイタン氏は国家支出を最大100兆ルピア節減できると試算した。供給業者の利益は83兆ルピア超減る見込みだ。</p><h3>Perlinsos Digitalとは何か</h3><p>2026年12月10日にプラボウォ大統領が社会省で発足させた社会保護のデジタル化プログラム。ルフット氏によると、外国コンサルタントを使わずインドネシアの若者が開発した。</p><h3>新たな調達ルールはすでに施行されているのか</h3><p>規制や導入時期に関する情報はまだない。示された数字は試算と提案の段階にある。</p>",
+        "dataFigure": "100兆ルピア",
+        "dataLabel": "物品・サービス調達改革による国家支出節減の試算",
+        "dataSource": "ルフット・ビンサル・パンジャイタン氏（Kontan、ANTARA経由）、2026年12月10日",
+        "chart": {
+          "bars": [
+            {
+              "label": "利益減少",
+              "value": 83,
+              "display": "83兆"
+            },
+            {
+              "label": "節減総額",
+              "value": 100,
+              "display": "100兆"
+            }
+          ]
+        },
+        "seoTitle": "政府調達デジタル化で100兆ルピア節減",
+        "seoDescription": "インドネシアのルフット氏、政府調達のデジタル化で国家支出100兆ルピア節減と試算。供給業者の利益は83兆ルピア超減少、政府向け企業への影響を分析。",
+        "audience": [
+          "経営陣",
+          "政府向け営業責任者",
+          "CFO",
+          "GovTechベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/luhut-digitalisasi-pengadaan-barang-jasa-hemat-rp100-triliun-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/luhut-digitalisasi-pengadaan-barang-jasa-hemat-rp100-triliun.png"
+    },
     {
       "slug": "ingram-micro-synnex-metrodata-adopsi-ai-perusahaan-dari-uji-coba-ke-produksi",
       "title": "Ingram Micro dan Synnex Metrodata Bidik AI Tahap Produksi: Biaya dan Integrasi Jadi Penghambat Usai Pilot",
