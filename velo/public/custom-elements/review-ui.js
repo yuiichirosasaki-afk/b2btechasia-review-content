@@ -271,6 +271,7 @@ review-ui .rv-front-more{display:grid;grid-template-columns:repeat(2,minmax(0,1f
 review-ui .rv-front-more a{display:flex;flex-direction:column;gap:4px;padding:14px 0 0;border-top:1px solid ${LINE}}
 review-ui .rv-front-seconds{display:flex;flex-direction:column;gap:24px;justify-content:space-between}
 review-ui .rv-front-second{display:flex;flex-direction:column;padding-bottom:20px;border-bottom:1px solid ${LINE}}
+review-ui .rv-front-dek{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:14px;line-height:1.55;color:${MUTED};margin-top:6px}
 review-ui .rv-front-latest{display:flex;flex-direction:column;min-width:0}
 @media (max-width:1080px){review-ui .rv-front{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}review-ui .rv-front-latest{grid-column:1 / -1}}
 review-ui .rv-sechead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;border-top:3px solid ${NAVY};padding-top:12px}
@@ -345,6 +346,7 @@ review-ui .tk-band .tk-body{padding:32px 36px}
  review-ui .rv-front-latest{grid-column:auto!important}
  review-ui .rv-front-more{grid-template-columns:minmax(0,1fr)!important;padding-top:18px!important}
  review-ui .rv-front-more a{padding:12px 0!important}
+ review-ui .rv-front-dek{display:none!important}
  review-ui .rv-front-second{display:grid!important;grid-template-columns:128px minmax(0,1fr);column-gap:12px;align-items:start}
  review-ui .rv-front-second > .rv-img, review-ui .rv-front-second > .rv-ph{grid-row:1 / span 3}
  review-ui .rv-front-second > .rv-kicker{margin-top:0!important}
@@ -389,6 +391,7 @@ review-ui{container:rv / inline-size}
  review-ui .rv-front-latest{grid-column:auto!important}
  review-ui .rv-front-more{grid-template-columns:minmax(0,1fr)!important;padding-top:18px!important}
  review-ui .rv-front-more a{padding:12px 0!important}
+ review-ui .rv-front-dek{display:none!important}
  review-ui .rv-front-second{display:grid!important;grid-template-columns:128px minmax(0,1fr);column-gap:12px;align-items:start}
  review-ui .rv-front-second > .rv-img, review-ui .rv-front-second > .rv-ph{grid-row:1 / span 3}
  review-ui .rv-front-second > .rv-kicker{margin-top:0!important}
@@ -669,11 +672,12 @@ ${seconds.map((n) => `<a href="${L('/review/' + n.slug)}" class="rv-front-second
 ${this.heroImage(n, L)}
 <span class="rv-kicker" style="font-size:11px;color:${RED};margin-top:10px">${esc(catName(n.category))}</span>
 <span class="rv-serif" style="font-size:19px;line-height:1.35;font-weight:700;margin-top:4px">${esc(n.title)}</span>
+<span class="rv-front-dek">${esc(n.dek)}</span>
 <span style="font-size:13px;color:${SUB};margin-top:6px">${esc(date(n.publishAt))}</span></a>`).join('')}
 </div>
 <aside class="rv-front-latest" aria-label="${t.latest}">
 <h2 class="rv-kicker" style="margin:0 0 4px;font-size:13px;color:${NAVY};padding-bottom:10px;border-bottom:3px solid ${NAVY}">${t.latest}</h2>
-${latest.map((n) => `<a href="${L('/review/' + n.slug)}" style="display:flex;flex-direction:column;gap:4px;padding:12px 0;border-bottom:1px solid ${LINE}">
+${latest.map((n) => `<a href="${L('/review/' + n.slug)}" style="display:flex;flex:1 0 auto;flex-direction:column;gap:4px;padding:12px 0;border-bottom:1px solid ${LINE}">
 <span style="display:flex;gap:10px;align-items:baseline"><span style="font-size:12px;font-weight:600;color:${SUB};white-space:nowrap">${esc(shortDate(n.publishAt))}</span><span class="rv-kicker" style="font-size:11px;color:${RED}">${esc(catName(n.category))}</span></span>
 <span class="rv-serif" style="font-size:16px;line-height:1.4;font-weight:600">${esc(n.title)}</span></a>`).join('')}
 </aside>
