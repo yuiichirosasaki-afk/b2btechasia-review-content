@@ -265,8 +265,11 @@ review-ui .rv-serif{font-family:${SERIF}}
 review-ui .rv-img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:${NAVY}}
 review-ui .rv-ph{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:16/9;background:${PANEL};border:1px solid ${LINE};color:${MUTED};font-size:13px;text-align:center;padding:16px}
 review-ui .rv-grid{display:grid;gap:32px}
-review-ui .rv-front{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:start}
-review-ui .rv-front-seconds{display:flex;flex-direction:column;gap:24px}
+review-ui .rv-front{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:stretch}
+review-ui .rv-front-lead{display:flex;flex-direction:column;min-width:0}
+review-ui .rv-front-more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;margin-top:auto;padding-top:22px}
+review-ui .rv-front-more a{display:flex;flex-direction:column;gap:4px;padding:14px 0 0;border-top:1px solid ${LINE}}
+review-ui .rv-front-seconds{display:flex;flex-direction:column;gap:24px;justify-content:space-between}
 review-ui .rv-front-second{display:flex;flex-direction:column;padding-bottom:20px;border-bottom:1px solid ${LINE}}
 review-ui .rv-front-latest{display:flex;flex-direction:column;min-width:0}
 @media (max-width:1080px){review-ui .rv-front{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}review-ui .rv-front-latest{grid-column:1 / -1}}
@@ -340,6 +343,8 @@ review-ui .tk-band .tk-body{padding:32px 36px}
  review-ui .rv-grid{grid-template-columns:minmax(0,1fr)!important;gap:32px!important}
  review-ui .rv-front{grid-template-columns:minmax(0,1fr)!important;gap:28px!important}
  review-ui .rv-front-latest{grid-column:auto!important}
+ review-ui .rv-front-more{grid-template-columns:minmax(0,1fr)!important;padding-top:18px!important}
+ review-ui .rv-front-more a{padding:12px 0!important}
  review-ui .rv-front-second{display:grid!important;grid-template-columns:128px minmax(0,1fr);column-gap:12px;align-items:start}
  review-ui .rv-front-second > .rv-img, review-ui .rv-front-second > .rv-ph{grid-row:1 / span 3}
  review-ui .rv-front-second > .rv-kicker{margin-top:0!important}
@@ -382,6 +387,8 @@ review-ui{container:rv / inline-size}
  review-ui .rv-grid{grid-template-columns:minmax(0,1fr)!important;gap:32px!important}
  review-ui .rv-front{grid-template-columns:minmax(0,1fr)!important;gap:28px!important}
  review-ui .rv-front-latest{grid-column:auto!important}
+ review-ui .rv-front-more{grid-template-columns:minmax(0,1fr)!important;padding-top:18px!important}
+ review-ui .rv-front-more a{padding:12px 0!important}
  review-ui .rv-front-second{display:grid!important;grid-template-columns:128px minmax(0,1fr);column-gap:12px;align-items:start}
  review-ui .rv-front-second > .rv-img, review-ui .rv-front-second > .rv-ph{grid-row:1 / span 3}
  review-ui .rv-front-second > .rv-kicker{margin-top:0!important}
@@ -633,8 +640,10 @@ ${this.ticketRows()}
     // Front page like a news site: one lead (moderate size), two secondary stories with images,
     // a latest list, then a row of analysis cards. Nothing shown twice above the hub columns.
     const seconds = arts.slice(1, 3);
-    const latest = arts.slice(3, 9);
-    const shown = new Set([lead, ...seconds, ...latest]);
+    // Two text-only stories sit under the lead, pinned to the bottom of its column, so the three columns end level.
+    const more = arts.slice(3, 5);
+    const latest = arts.slice(5, 11);
+    const shown = new Set([lead, ...seconds, ...more, ...latest]);
     const analysis = arts.filter((a) => !shown.has(a) && (a.articleType === 'analisis' || a.articleType === 'penjelasan')).slice(0, 4);
     const pr = d.releases || [];
     const out = [];
@@ -651,6 +660,9 @@ ${this.ticketRows()}
 <h1 style="margin:10px 0 0"><a class="rv-serif rv-lead-title" href="${L('/review/' + lead.slug)}" style="font-size:32px;line-height:1.22;font-weight:700;letter-spacing:-.3px">${esc(lead.title)}</a></h1>
 <p class="rv-serif" style="margin:12px 0 0;font-size:17px;line-height:1.55;color:#333B47">${esc(lead.dek)}</p>
 <div style="font-size:13px;color:${SUB};margin-top:10px">${t.byline} · ${esc(date(lead.publishAt))}${lead.readMin ? ' · ' + lead.readMin + ' ' + t.minRead : ''}</div>
+${more.length ? `<div class="rv-front-more">${more.map((n) => `<a href="${L('/review/' + n.slug)}">
+<span style="display:flex;gap:10px;align-items:baseline"><span style="font-size:12px;font-weight:600;color:${SUB};white-space:nowrap">${esc(shortDate(n.publishAt))}</span><span class="rv-kicker" style="font-size:11px;color:${RED}">${esc(catName(n.category))}</span></span>
+<span class="rv-serif" style="font-size:16px;line-height:1.4;font-weight:600">${esc(n.title)}</span></a>`).join('')}</div>` : ''}
 </article>
 <div class="rv-front-seconds">
 ${seconds.map((n) => `<a href="${L('/review/' + n.slug)}" class="rv-front-second">
