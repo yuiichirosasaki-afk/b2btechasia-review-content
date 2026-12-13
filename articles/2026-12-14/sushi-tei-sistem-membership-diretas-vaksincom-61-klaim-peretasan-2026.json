@@ -1,0 +1,156 @@
+{
+  "slug": "sushi-tei-sistem-membership-diretas-vaksincom-61-klaim-peretasan-2026",
+  "title": "Sushi Tei Konfirmasi Sistem Membership Diretas, Vaksincom Catat 61 Klaim Peretasan di Indonesia Sepanjang 2026",
+  "category": "Cybersecurity & Data Protection",
+  "articleType": "analisis",
+  "dek": "Sushi Tei Group mengumumkan sistem keanggotaannya diakses pihak tidak berwenang dan meminta pelanggan mewaspadai pihak yang mengatasnamakan merek untuk meminta data pribadi. Kasus ini menambah daftar insiden yang diakui perusahaan pada 2026 dan menunjukkan bahwa program loyalitas kini menjadi sasaran, bukan hanya sistem inti.",
+  "summaryHtml": "<ul><li>Sushi Tei Group mengumumkan melalui akun Instagram resminya pada Jumat malam, 11 Desember 2026, bahwa sistem membership perusahaan mengalami peretasan. Perusahaan meminta maaf dan menyatakan penanganan sedang berlangsung (Tirto, kumparan).</li><li>Menurut perusahaan, ada pihak yang mengatasnamakan merek dan berupaya mengumpulkan data pribadi serta data login pelanggan. Sushi Tei menegaskan, “Kami tidak pernah meminta kata sandi atau informasi lainnya melalui saluran tidak resmi” (Tirto).</li><li>Pelanggan diminta mengabaikan permintaan semacam itu, hanya memakai kanal resmi (situs, aplikasi, dan media sosial terverifikasi), serta melaporkan pesan mencurigakan ke loyalty@sushiteigroup.co.id (kumparan).</li><li>Perusahaan belum mengungkap kapan peretasan terjadi, penyebabnya, jumlah anggota terdampak, maupun rincian data yang terdampak (Tirto).</li><li>Analisis Vaksincom mencatat sedikitnya 61 klaim peretasan terhadap organisasi Indonesia sepanjang Januari hingga 10 Desember 2026; jumlah klaim bulanan naik dari 6 pada September, 8 pada Oktober, menjadi 9 pada November (Katadata).</li></ul>",
+  "analysisHtml": "<h3>Program loyalitas sebagai pintu masuk</h3><p>Sistem membership jarang dianggap sistem kritis, padahal isinya justru yang paling berguna bagi penipu: nama, nomor telepon, email, riwayat transaksi, dan kadang saldo poin. Dalam kasus Sushi Tei, risiko yang disorot perusahaan bukan pencurian uang secara langsung, melainkan penyalahgunaan identitas merek untuk memancing data login dan data pribadi. Pola ini kemungkinan akan berlanjut: data keanggotaan memberi penipu konteks yang membuat pesan palsu terlihat meyakinkan, misalnya menyebut nama pelanggan atau program poin yang benar-benar ia ikuti.</p><h3>Pengakuan cepat, informasi masih terbatas</h3><p>Sushi Tei mengumumkan insiden dalam bentuk peringatan publik dan menyediakan alamat pelaporan khusus. Langkah itu membantu pelanggan bertindak lebih awal. Namun pengumuman belum menjawab pertanyaan yang paling dibutuhkan pelanggan dan regulator: data apa saja yang terdampak, berapa anggota yang terkena, dan kapan akses tidak sah terjadi. Perlu dicermati juga bahwa sumber tidak menyebut pelaporan kepada otoritas. Di bawah rezim UU Pelindungan Data Pribadi, tuntutan agar pengendali data menyampaikan notifikasi yang lebih rinci kemungkinan akan makin besar.</p><h3>Tren yang naik menjelang akhir tahun</h3><p>Angka Vaksincom bersifat klaim, bukan insiden yang semuanya terverifikasi, tetapi arahnya konsisten dengan data lain yang sudah beredar: jumlah klaim bulanan naik tiga bulan berturut-turut. Pendiri Vaksincom Alfons Tanujaya mengaitkan kenaikan itu antara lain dengan pemanfaatan AI oleh penyerang (Katadata). Daftar insiden yang diakui perusahaan pada 2026 juga memanjang, termasuk Fore yang melaporkan dampak pada sekitar 5,7 juta akun pelanggan dan Mekari yang terkena serangan malware pada 24–26 November (Tirto). Bedanya, sektor ritel makanan dan minuman kini ikut masuk, sektor yang biasanya tidak memiliki tim keamanan sebesar bank atau telko.</p><h3>Yang belum dijawab</h3><p>Hal yang perlu dipantau dalam beberapa hari ke depan: apakah Sushi Tei akan merilis hasil investigasi, apakah sistem membership dikelola sendiri atau oleh vendor pihak ketiga, dan apakah ada klaim dari kelompok peretas tertentu. Sampai ada keterangan resmi, asumsi paling aman bagi pelanggan adalah bahwa data kontak mereka dapat dipakai untuk penipuan yang ditargetkan.</p>",
+  "actionHtml": "<h3>Untuk CISO dan CIO</h3><ol><li>Masukkan sistem loyalitas, CRM, dan aplikasi membership ke dalam inventaris aset kritis, termasuk yang dikelola vendor.</li><li>Terapkan autentikasi multifaktor dan pemantauan login anomali untuk akun admin sistem membership.</li><li>Siapkan templat notifikasi insiden yang memuat jenis data, perkiraan jumlah subjek data, dan langkah mitigasi, sejalan dengan kewajiban di UU PDP.</li></ol><h3>Untuk CMO dan Kepala Customer Experience</h3><ol><li>Umumkan secara berkala kepada anggota program loyalitas daftar kanal resmi dan hal yang tidak pernah diminta perusahaan.</li><li>Sediakan alamat atau nomor pelaporan khusus, dan pastikan tim layanan pelanggan siap menangani lonjakan laporan.</li></ol><h3>Untuk Vendor Platform Loyalitas</h3><ol><li>Tawarkan log audit, enkripsi data pelanggan, dan pembatasan ekspor data sebagai fitur standar, bukan tambahan.</li></ol>",
+  "faqHtml": "<h3>Apa yang terjadi pada sistem membership Sushi Tei?</h3><p>Sushi Tei Group mengumumkan pada 11 Desember 2026 bahwa sistem membership-nya diretas. Perusahaan belum mengungkap jumlah anggota atau jenis data yang terdampak.</p><h3>Apa yang harus dilakukan anggota Sushi Tei?</h3><p>Abaikan permintaan kata sandi atau data pribadi dari kanal tidak resmi, gunakan hanya situs, aplikasi, dan media sosial resmi, lalu laporkan pesan mencurigakan ke loyalty@sushiteigroup.co.id.</p><h3>Berapa banyak peretasan di Indonesia pada 2026?</h3><p>Vaksincom mencatat sedikitnya 61 klaim peretasan terhadap organisasi Indonesia dari Januari hingga 10 Desember 2026. Angka ini adalah klaim, tidak semuanya terverifikasi.</p>",
+  "dataFigure": "61",
+  "dataLabel": "klaim peretasan terhadap organisasi Indonesia, Januari–10 Desember 2026",
+  "dataSource": "Vaksincom via Katadata, 10 Desember 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "Sep 2026",
+        "value": 6,
+        "display": "6"
+      },
+      {
+        "label": "Okt 2026",
+        "value": 8,
+        "display": "8"
+      },
+      {
+        "label": "Nov 2026",
+        "value": 9,
+        "display": "9"
+      }
+    ]
+  },
+  "audience": [
+    "CISO",
+    "CIO",
+    "CMO",
+    "Kepala Customer Experience"
+  ],
+  "tags": [
+    "Sushi Tei",
+    "Kebocoran data",
+    "Program loyalitas",
+    "Vaksincom",
+    "Phishing",
+    "UU PDP"
+  ],
+  "sources": [
+    {
+      "name": "Tirto",
+      "title": "Sistem Membership Kena Retas, Sushi Tei Minta Pelanggan Waspada",
+      "url": "https://tirto.id/sistem-membership-kena-retas-sushi-tei-minta-pelanggan-waspada-ieMN",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "kumparan",
+      "title": "Sistem Membership Sushi Tei Group Diretas, Konsumen Diminta Abaikan Jika Ada yang Minta Info Pribadi",
+      "url": "https://kumparan.com/kevin-kurnianto/sistem-membership-sushi-tei-group-diretas-konsumen-diminta-abaikan-jika-ada-yang-minta-info-pribadi-28kSiI68MbY",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "Katadata",
+      "title": "Indonesia Catat Kenaikan Insiden Siber 3 Bulan Terakhir, Ransomware Mendominasi",
+      "url": "https://katadata.co.id/digital/teknologi/6b1a779951421/indonesia-catat-kenaikan-insiden-siber-3-bulan-terakhir-ransomware-mendominasi",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Tirto",
+      "title": "Deretan Serangan Siber 2026: dari Fore, Mekari hingga Rakuten",
+      "url": "https://tirto.id/deretan-serangan-siber-2026-dari-fore-mekari-hingga-rakuten-ieNq",
+      "date": "2026-12-13"
+    }
+  ],
+  "seoTitle": "Sistem Membership Sushi Tei Diretas: Risiko Data Pelanggan",
+  "seoDescription": "Sushi Tei konfirmasi sistem membership diretas dan minta pelanggan waspada penipuan. Vaksincom catat 61 klaim peretasan di Indonesia pada 2026.",
+  "publishAt": "2026-12-14T06:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Sushi Tei Confirms Membership System Hack as Vaksincom Counts 61 Claimed Breaches in Indonesia in 2026",
+    "dek": "Sushi Tei Group announced that its membership system was accessed by unauthorised parties and asked customers to watch out for people impersonating the brand to request personal data. The case adds to the list of incidents acknowledged by companies in 2026 and shows that loyalty programmes, not only core systems, are now targets.",
+    "summaryHtml": "<ul><li>Sushi Tei Group announced on its official Instagram account on the evening of Friday, 11 December 2026, that the company's membership system had been hacked. The company apologised and said handling of the incident was under way (Tirto, kumparan).</li><li>According to the company, parties impersonating the brand are trying to collect customers' personal and login data. Sushi Tei stressed that it never asks for passwords or other information through unofficial channels (Tirto).</li><li>Customers were asked to ignore such requests, use only official channels (website, app and verified social media), and report suspicious messages to loyalty@sushiteigroup.co.id (kumparan).</li><li>The company has not disclosed when the hack took place, its cause, the number of affected members or details of the affected data (Tirto).</li><li>Vaksincom's analysis recorded at least 61 claimed hacks against Indonesian organisations from January to 10 December 2026; monthly claims rose from 6 in September and 8 in October to 9 in November (Katadata).</li></ul>",
+    "analysisHtml": "<h3>Loyalty programmes as an entry point</h3><p>Membership systems are rarely treated as critical systems, yet what they hold is exactly what fraudsters find most useful: names, phone numbers, email addresses, transaction histories and sometimes point balances. In Sushi Tei's case, the risk the company highlighted is not direct theft of money but misuse of the brand's identity to phish for login and personal data. This pattern is likely to continue: membership data gives fraudsters context that makes fake messages look convincing, for example by naming the customer or a points programme they actually belong to.</p><h3>Quick acknowledgement, limited information</h3><p>Sushi Tei announced the incident as a public warning and provided a dedicated reporting address. That helps customers act early. But the announcement does not yet answer the questions customers and regulators most need answered: what data was affected, how many members were hit, and when the unauthorised access occurred. It is also worth noting that the sources do not mention a report to the authorities. Under Indonesia's Personal Data Protection (PDP) Law regime, pressure on data controllers to provide more detailed notifications is likely to grow.</p><h3>A rising trend towards year-end</h3><p>Vaksincom's figures are claims, not all verified incidents, but their direction is consistent with other data already in circulation: monthly claims rose for three consecutive months. Vaksincom founder Alfons Tanujaya linked the rise partly to attackers' use of AI (Katadata). The list of incidents acknowledged by companies in 2026 is also growing, including Fore, which reported an impact on about 5.7 million customer accounts, and Mekari, which was hit by a malware attack on 24–26 November (Tirto). The difference now is that food and beverage retail has joined the list, a sector that usually lacks security teams as large as those of banks or telcos.</p><h3>What remains unanswered</h3><p>Points to watch in the coming days: whether Sushi Tei will publish the results of its investigation, whether the membership system is run in-house or by a third-party vendor, and whether any hacker group makes a claim. Until there is an official statement, the safest assumption for customers is that their contact details could be used for targeted fraud.</p>",
+    "actionHtml": "<h3>For CISOs and CIOs</h3><ol><li>Add loyalty, CRM and membership applications to the critical asset inventory, including those run by vendors.</li><li>Apply multi-factor authentication and anomalous-login monitoring to admin accounts of membership systems.</li><li>Prepare an incident notification template covering data types, estimated number of data subjects and mitigation steps, in line with obligations under the PDP Law.</li></ol><h3>For CMOs and Heads of Customer Experience</h3><ol><li>Regularly tell loyalty members which channels are official and what the company never asks for.</li><li>Provide a dedicated reporting address or number, and make sure the customer service team is ready for a surge in reports.</li></ol><h3>For Loyalty Platform Vendors</h3><ol><li>Offer audit logs, customer data encryption and data export restrictions as standard features, not add-ons.</li></ol>",
+    "faqHtml": "<h3>What happened to Sushi Tei's membership system?</h3><p>Sushi Tei Group announced on 11 December 2026 that its membership system had been hacked. The company has not disclosed the number of members or types of data affected.</p><h3>What should Sushi Tei members do?</h3><p>Ignore requests for passwords or personal data from unofficial channels, use only the official website, app and social media, and report suspicious messages to loyalty@sushiteigroup.co.id.</p><h3>How many hacks were there in Indonesia in 2026?</h3><p>Vaksincom recorded at least 61 claimed hacks against Indonesian organisations from January to 10 December 2026. These are claims and not all have been verified.</p>",
+    "dataFigure": "61",
+    "dataLabel": "claimed hacks against Indonesian organisations, January–10 December 2026",
+    "dataSource": "Vaksincom via Katadata, 10 December 2026",
+    "seoTitle": "Sushi Tei Membership System Hacked: Customer Data Risk",
+    "seoDescription": "Sushi Tei confirms its membership system was hacked and warns customers of fraud. Vaksincom counts 61 claimed hacks in Indonesia in 2026.",
+    "audience": [
+      "CISO",
+      "CIO",
+      "CMO",
+      "Head of Customer Experience"
+    ],
+    "chart": {
+      "bars": [
+        {
+          "label": "Sep 2026",
+          "value": 6,
+          "display": "6"
+        },
+        {
+          "label": "Oct 2026",
+          "value": 8,
+          "display": "8"
+        },
+        {
+          "label": "Nov 2026",
+          "value": 9,
+          "display": "9"
+        }
+      ]
+    },
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/sushi-tei-sistem-membership-diretas-vaksincom-61-klaim-peretasan-2026-en.png"
+  },
+  "ja": {
+    "title": "Sushi Tei、会員システムへの不正アクセスを公表　2026年のインドネシアのハッキング主張は61件",
+    "dek": "Sushi Tei Groupは会員システムが不正アクセスを受けたと発表し、ブランドを装って個人データを求める者に注意するよう顧客に呼び掛けた。2026年に企業が認めたインシデントの一覧に新たに加わる事例であり、基幹システムだけでなくロイヤルティプログラムも標的になっていることを示す。",
+    "summaryHtml": "<ul><li>Sushi Tei Groupは2026年12月11日（金）夜、公式Instagramアカウントで会員システムがハッキングを受けたと発表した。同社は謝罪し、対応を進めていると説明した（Tirto、kumparan）。</li><li>同社によると、ブランドを装って顧客の個人データやログイン情報を集めようとする者がいる。Sushi Teiは、非公式の経路でパスワードなどの情報を求めることはないと強調した（Tirto）。</li><li>顧客には、そうした要求を無視し、公式の経路（ウェブサイト、アプリ、認証済みSNS）のみを使い、不審なメッセージをloyalty@sushiteigroup.co.idに報告するよう求めた（kumparan）。</li><li>同社は、ハッキングの発生時期、原因、影響を受けた会員数、影響を受けたデータの詳細をまだ明らかにしていない（Tirto）。</li><li>Vaksincomの分析によると、2026年1月から12月10日までにインドネシアの組織に対するハッキングの主張は少なくとも61件あった。月間件数は9月の6件、10月の8件から11月は9件に増えた（Katadata）。</li></ul>",
+    "analysisHtml": "<h3>侵入口としてのロイヤルティプログラム</h3><p>会員システムが重要システムとして扱われることは少ないが、そこに保存される情報こそ詐欺師にとって最も有用だ。氏名、電話番号、メールアドレス、購入履歴、場合によってはポイント残高である。Sushi Teiの事例で同社が強調したリスクは金銭の直接的な窃取ではなく、ブランドの名をかたってログイン情報や個人データを詐取することだ。このパターンは今後も続く可能性が高い。会員データは、顧客の名前や実際に参加しているポイントプログラムに言及するなど、偽のメッセージを本物らしく見せる文脈を詐欺師に与えるからだ。</p><h3>迅速な公表、限られた情報</h3><p>Sushi Teiはインシデントを公の注意喚起として発表し、専用の報告窓口を設けた。これは顧客が早めに行動する助けになる。しかし発表は、顧客や規制当局が最も知りたい点、つまりどのデータが影響を受け、何人の会員が対象となり、不正アクセスがいつ起きたのかにまだ答えていない。情報源が当局への報告に触れていない点にも留意が必要だ。個人データ保護法（UU PDP）の下で、データ管理者により詳細な通知を求める圧力は今後強まる可能性が高い。</p><h3>年末に向けて増える傾向</h3><p>Vaksincomの数字は主張であり、すべてが検証済みのインシデントではない。ただし方向性はすでに出ている他のデータと一致しており、月間の主張件数は3カ月連続で増えた。Vaksincom創業者のAlfons Tanujaya氏は、増加の一因を攻撃者によるAIの利用にあるとしている（Katadata）。2026年に企業が認めたインシデントも増えており、約570万件の顧客アカウントへの影響を報告したForeや、11月24〜26日にマルウエア攻撃を受けたMekariが含まれる（Tirto）。今回の違いは、銀行や通信会社ほど大きなセキュリティ部門を持たないことが多い外食・小売業がその一覧に加わった点だ。</p><h3>未解明の点</h3><p>今後数日の注目点は、Sushi Teiが調査結果を公表するか、会員システムが自社運用か外部ベンダー運用か、特定のハッカー集団が犯行を主張するかである。公式な説明があるまで、顧客にとって最も安全な前提は、自分の連絡先情報が標的型詐欺に使われ得るということだ。</p>",
+    "actionHtml": "<h3>CISO・CIO</h3><ol><li>ベンダーが運用するものも含め、ロイヤルティ、CRM、会員アプリを重要資産の台帳に加える。</li><li>会員システムの管理者アカウントに多要素認証と異常ログインの監視を導入する。</li><li>個人データ保護法（UU PDP）の義務に沿い、データの種類、対象者数の見込み、緩和策を盛り込んだインシデント通知のひな型を用意する。</li></ol><h3>CMO・顧客体験責任者</h3><ol><li>公式の経路と、会社が決して求めない情報を、ロイヤルティ会員に定期的に周知する。</li><li>専用の報告窓口を設け、顧客サービス部門が報告の急増に対応できるようにする。</li></ol><h3>ロイヤルティプラットフォームのベンダー</h3><ol><li>監査ログ、顧客データの暗号化、データ出力の制限を追加機能ではなく標準機能として提供する。</li></ol>",
+    "faqHtml": "<h3>Sushi Teiの会員システムに何が起きたのか</h3><p>Sushi Tei Groupは2026年12月11日、会員システムがハッキングを受けたと発表した。影響を受けた会員数やデータの種類は明らかにしていない。</p><h3>Sushi Teiの会員は何をすべきか</h3><p>非公式の経路からのパスワードや個人データの要求を無視し、公式のウェブサイト、アプリ、SNSのみを使い、不審なメッセージはloyalty@sushiteigroup.co.idに報告する。</p><h3>2026年のインドネシアのハッキングは何件か</h3><p>Vaksincomは2026年1月から12月10日までに、インドネシアの組織に対するハッキングの主張を少なくとも61件記録した。主張であり、すべてが検証されたわけではない。</p>",
+    "dataFigure": "61件",
+    "dataLabel": "インドネシアの組織に対するハッキングの主張（2026年1月〜12月10日）",
+    "dataSource": "Vaksincom（Katadata経由）、2026年12月10日",
+    "seoTitle": "Sushi Tei会員システムに不正アクセス、顧客データに懸念",
+    "seoDescription": "Sushi Teiが会員システムへのハッキングを公表し、詐欺への注意を呼び掛け。Vaksincomは2026年のインドネシアでのハッキング主張を61件と集計。",
+    "audience": [
+      "CISO",
+      "CIO",
+      "CMO",
+      "顧客体験責任者"
+    ],
+    "chart": {
+      "bars": [
+        {
+          "label": "2026年9月",
+          "value": 6,
+          "display": "6件"
+        },
+        {
+          "label": "2026年10月",
+          "value": 8,
+          "display": "8件"
+        },
+        {
+          "label": "2026年11月",
+          "value": 9,
+          "display": "9件"
+        }
+      ]
+    },
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/sushi-tei-sistem-membership-diretas-vaksincom-61-klaim-peretasan-2026-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/sushi-tei-sistem-membership-diretas-vaksincom-61-klaim-peretasan-2026.png"
+}

@@ -1,7 +1,413 @@
 {
-  "generatedAt": "2026-12-11T02:59:54+07:00",
+  "generatedAt": "2026-12-14T03:02:34+07:00",
   "site": "B2B Tech Asia Review",
   "articles": [
+    {
+      "slug": "telkom-keterbukaan-investigasi-sec-dampak-belum-bisa-diperkirakan-icfr",
+      "title": "Telkom Belum Bisa Perkirakan Dampak Investigasi SEC, Perkuat Kontrol Laporan Keuangan dan Rekrut Ahli Akuntansi",
+      "category": "Legal, Compliance & Governance Tech",
+      "articleType": "analisis",
+      "dek": "Dalam keterbukaan informasi ke BEI pada 10 Desember 2026, Telkom menyatakan belum dapat memperkirakan waktu selesai, hasil, maupun dampak investigasi SEC Amerika Serikat, dan merinci langkah perbaikan pengendalian internal. Kasus ini menjadi pelajaran bagi emiten tentang pentingnya jejak audit dan sistem kontrol pelaporan keuangan.",
+      "summaryHtml": "<ul><li>PT Telkom Indonesia (Persero) Tbk menyampaikan keterbukaan informasi ke Bursa Efek Indonesia pada Kamis, 10 Desember 2026. Perseroan menyatakan belum dapat memperkirakan waktu penyelesaian, hasil, maupun dampak investigasi SEC karena investigasi masih berjalan (Kontan).</li><li>SVP Corporate Secretary Telkom Edie Kurniawan menyatakan perseroan akan “membentuk provisi apabila kriteria yang dipersyaratkan telah terpenuhi” dan akan menyampaikan informasi lanjutan sesuai ketentuan (Kontan).</li><li>Langkah perbaikan yang disebut Telkom: sanksi disiplin bagi karyawan yang terlibat transaksi fiktif, rekrutmen tenaga akuntansi, keuangan, dan hukum, penggunaan konsultan akuntansi teknis, penyederhanaan struktur organisasi, serta perbaikan kebijakan, prosedur, dan sistem pengendalian internal atas pelaporan keuangan (ICFR). Direktorat Legal & Compliance dan posisi Chief Integrity Officer dibentuk pada tahun buku 2025 (Kontan).</li><li>Menurut pengungkapan Telkom yang dilaporkan pada Mei 2026, permintaan dokumen SEC dimulai Oktober 2023 terkait proyek BTS 4G yang melibatkan Telkom Infra dan BAKTI Kominfo, lalu meluas ke akuntansi, pengakuan pendapatan, dan pengendalian internal. Sejak Mei 2024, Departemen Kehakiman AS (DOJ) juga meminta informasi terkait FCPA (Katadata).</li><li>Telkom saat itu menyebut sekitar 140 transaksi periode 2014–2021 senilai US$324 juta (sekitar Rp5 triliun) diduga tidak memiliki substansi ekonomi, dan laporan keuangan 2023 dan 2024 disajikan kembali (Katadata, BCA Sekuritas).</li></ul>",
+      "analysisHtml": "<h3>Ketidakpastian yang belum bisa dihitung</h3><p>Inti keterbukaan 10 Desember adalah pengakuan bahwa dampak finansial investigasi belum dapat diestimasi. Dalam akuntansi, provisi baru dicatat bila kewajiban cukup pasti dan nilainya dapat diukur dengan andal. Artinya, sampai ada kejelasan dari otoritas AS, potensi beban tidak akan terlihat di laporan keuangan, dan pasar harus menilai risiko tanpa angka. Pada Jumat, 11 Desember 2026, saham TLKM ditutup turun 0,95% ke Rp2.090, dan melemah 1,42% sepekan (Kontan). Artikel ini bukan rekomendasi investasi.</p><h3>Masalah data lama, bukan hanya masalah orang</h3><p>Detail yang paling relevan bagi pemimpin teknologi muncul dari pengungkapan Mei: Telkom menyatakan tidak dapat menelusuri sebagian besar dari sekitar 140 transaksi secara rinci karena keterbatasan sistem dan catatan yang berusia hampir satu dekade, sehingga transaksi dianggap tidak bersubstansi ekonomi kecuali ada bukti sebaliknya (Katadata). Dengan kata lain, ketika jejak audit tidak lengkap, beban pembuktian berbalik ke perusahaan. Ini pelajaran langsung tentang retensi data, integrasi sistem ERP lintas anak usaha, dan log persetujuan transaksi.</p><h3>Dari rekrutmen ke arsitektur kontrol</h3><p>Langkah yang diumumkan Telkom memadukan sisi manusia (sanksi, rekrutmen ahli, konsultan) dan sisi struktur (lapisan organisasi lebih sedikit, perbaikan sistem ICFR). Direktur Utama Telkom Dian Siswarini pada Mei 2026 menyatakan, “Dari segi governance, kita akan lebih perbaiki,” dan menyebut tata kelola sebagai salah satu dari empat pilar transformasi TLKM 30 (BCA Sekuritas). Yang belum terlihat dari sumber adalah ukuran keberhasilan: misalnya target waktu penutupan kelemahan kontrol atau hasil pengujian auditor atas ICFR yang diperbaiki.</p><h3>Yang perlu dicermati</h3><p>Tiga hal patut dipantau: perkembangan dari SEC dan DOJ, apakah Telkom akhirnya membentuk provisi, serta laporan tahunan berikutnya yang akan menunjukkan apakah perbaikan ICFR dinilai efektif. Bagi emiten lain, terutama yang tercatat ganda di bursa AS, kasus ini kemungkinan mendorong audit internal meninjau ulang transaksi lama dengan anak usaha dan proyek pemerintah.</p>",
+      "actionHtml": "<h3>Untuk CFO dan Kepala Audit Internal</h3><ol><li>Petakan transaksi bernilai besar dengan anak usaha dan proyek pemerintah dalam beberapa tahun terakhir, lalu pastikan dokumen pendukung dan substansi ekonominya dapat dibuktikan.</li><li>Uji efektivitas ICFR secara berkala dan dokumentasikan perbaikan kelemahan kontrol beserta tenggat waktunya.</li></ol><h3>Untuk CIO</h3><ol><li>Tetapkan kebijakan retensi data keuangan dan log persetujuan transaksi yang mencakup sistem lama, termasuk saat migrasi ERP.</li><li>Kurangi proses manual di luar sistem dan pastikan setiap jurnal penyesuaian memiliki jejak audit.</li></ol><h3>Untuk Direktur Kepatuhan dan Corporate Secretary</h3><ol><li>Siapkan protokol keterbukaan informasi untuk proses hukum lintas yurisdiksi, termasuk kriteria kapan provisi dan pengungkapan tambahan diperlukan.</li></ol><h3>Untuk Vendor GRC dan Audit Teknologi</h3><ol><li>Tawarkan solusi pemantauan kontrol berkelanjutan dan analitik transaksi yang dapat menandai transaksi tanpa dokumen pendukung.</li></ol>",
+      "faqHtml": "<h3>Apa isi keterbukaan informasi Telkom pada 10 Desember 2026?</h3><p>Telkom menyatakan belum dapat memperkirakan waktu selesai, hasil, maupun dampak investigasi SEC, akan membentuk provisi bila kriteria terpenuhi, dan merinci langkah perbaikan pengendalian internal.</p><h3>Sejak kapan SEC menyelidiki Telkom?</h3><p>Menurut pengungkapan Telkom yang dilaporkan Katadata, permintaan dokumen SEC dimulai Oktober 2023 terkait proyek BTS 4G, lalu meluas ke akuntansi, pengakuan pendapatan, dan pengendalian internal.</p><h3>Apa itu ICFR?</h3><p>ICFR (internal control over financial reporting) adalah sistem pengendalian internal yang memastikan laporan keuangan andal. Telkom menyebut sedang memperbaiki kebijakan, prosedur, dan sistem ICFR-nya.</p>",
+      "dataFigure": "US$324 jt",
+      "dataLabel": "nilai sekitar 140 transaksi 2014–2021 yang menurut Telkom diduga tanpa substansi ekonomi",
+      "dataSource": "Pengungkapan Telkom via Katadata, 12 Mei 2026",
+      "audience": [
+        "CFO",
+        "Kepala Audit Internal",
+        "CIO",
+        "Direktur Kepatuhan"
+      ],
+      "tags": [
+        "Telkom Indonesia",
+        "SEC",
+        "ICFR",
+        "Pengendalian internal",
+        "Keterbukaan informasi",
+        "Tata kelola"
+      ],
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Hadapi Investigasi SEC, Telkom (TLKM) Rekrut Ahli Akuntansi hingga Perkuat Pengawasan",
+          "url": "https://investasi.kontan.co.id/news/hadapi-investigasi-sec-telkom-tlkm-rekrut-ahli-akuntansi-hingga-perkuat-pengawasan",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Katadata",
+          "title": "Bursa Bakal Terus Awasi Kasus Anomali Transaksi Rp 5 Triliun TLKM, Libatkan OJK",
+          "url": "https://katadata.co.id/amp/finansial/bursa/6a020cc075b5c/bursa-bakal-terus-awasi-kasus-anomali-transaksi-rp-5-triliun-tlkm-libatkan-ojk",
+          "date": "2026-05-12"
+        },
+        {
+          "name": "BCA Sekuritas (IQPlus)",
+          "title": "Telkom Tegaskan Perbaikan Kelola Menyusul Investigasi SEC",
+          "url": "https://bcasekuritas.co.id/latest-news/news/telkom-tegaskan-perbaikan-kelola-menyusul-investigasi-sec",
+          "date": "2026-05-21"
+        }
+      ],
+      "seoTitle": "Investigasi SEC Telkom: Dampak Belum Bisa Diperkirakan",
+      "seoDescription": "Telkom ungkap ke BEI belum bisa perkirakan dampak investigasi SEC dan perkuat ICFR. Pelajaran jejak audit dan kontrol laporan keuangan bagi emiten.",
+      "publishAt": "2026-12-14T09:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Telkom Cannot Yet Estimate Impact of SEC Investigation, Strengthens Financial Reporting Controls and Hires Accounting Experts",
+        "dek": "In a disclosure to the Indonesia Stock Exchange on 10 December 2026, Telkom said it cannot yet estimate the timing, outcome or impact of the US SEC investigation, and detailed steps to improve internal control. The case is a lesson for listed companies on the importance of audit trails and financial reporting control systems.",
+        "summaryHtml": "<ul><li>PT Telkom Indonesia (Persero) Tbk submitted a disclosure to the Indonesia Stock Exchange (IDX) on Thursday, 10 December 2026. The company said it cannot yet estimate the completion timing, outcome or impact of the SEC investigation because the investigation is still ongoing (Kontan).</li><li>Telkom SVP Corporate Secretary Edie Kurniawan said the company will form provisions once the required criteria are met and will disclose further information as required (Kontan).</li><li>Remediation steps listed by Telkom: disciplinary action against employees involved in fictitious transactions, recruitment of accounting, finance and legal staff, use of technical accounting consultants, a simplified organisation structure, and improvements to policies, procedures and systems of internal control over financial reporting (ICFR). A Legal &amp; Compliance Directorate and a Chief Integrity Officer position were created in financial year 2025 (Kontan).</li><li>According to Telkom's disclosures reported in May 2026, the SEC's document requests began in October 2023 in connection with the BTS 4G project involving Telkom Infra and BAKTI Kominfo, then widened to accounting, revenue recognition and internal control. Since May 2024, the US Department of Justice (DOJ) has also requested information related to the FCPA (Katadata).</li><li>Telkom said at the time that about 140 transactions from 2014–2021 worth US$324 million (about Rp5 trillion) allegedly lacked economic substance, and its 2023 and 2024 financial statements were restated (Katadata, BCA Sekuritas).</li></ul>",
+        "analysisHtml": "<h3>Uncertainty that cannot yet be quantified</h3><p>The core of the 10 December disclosure is the admission that the investigation's financial impact cannot yet be estimated. In accounting, a provision is recorded only when an obligation is sufficiently certain and its amount can be measured reliably. That means that until there is clarity from the US authorities, any potential cost will not appear in the financial statements, and the market has to assess the risk without a number. On Friday, 11 December 2026, TLKM shares closed down 0.95% at Rp2,090, and fell 1.42% over the week (Kontan). This article is not investment advice.</p><h3>A legacy data problem, not only a people problem</h3><p>The detail most relevant to technology leaders comes from the May disclosure: Telkom said it could not trace most of the roughly 140 transactions in detail because of system limitations and records nearly a decade old, so transactions are assumed to lack economic substance unless there is evidence otherwise (Katadata). In other words, when the audit trail is incomplete, the burden of proof shifts to the company. This is a direct lesson about data retention, ERP integration across subsidiaries and transaction approval logs.</p><h3>From hiring to control architecture</h3><p>The steps Telkom announced combine the human side (sanctions, expert hiring, consultants) with the structural side (fewer organisational layers, improved ICFR systems). Telkom President Director Dian Siswarini said in May 2026 that the company would further improve governance, and named governance as one of the four pillars of the TLKM 30 transformation (BCA Sekuritas). What the sources do not yet show is how success will be measured: for example a target date for closing control weaknesses or the auditor's test results on the improved ICFR.</p><h3>What to watch</h3><p>Three things are worth watching: developments from the SEC and DOJ, whether Telkom eventually forms a provision, and the next annual report, which will show whether ICFR improvements are judged effective. For other listed companies, especially those dual-listed in the US, the case is likely to push internal audit to re-examine past transactions with subsidiaries and government projects.</p>",
+        "actionHtml": "<h3>For CFOs and Heads of Internal Audit</h3><ol><li>Map large transactions with subsidiaries and government projects over recent years, and make sure supporting documents and economic substance can be proven.</li><li>Test ICFR effectiveness regularly and document remediation of control weaknesses with deadlines.</li></ol><h3>For CIOs</h3><ol><li>Set retention policies for financial data and transaction approval logs that cover legacy systems, including during ERP migrations.</li><li>Reduce manual processes outside systems and make sure every adjusting journal entry has an audit trail.</li></ol><h3>For Compliance Directors and Corporate Secretaries</h3><ol><li>Prepare a disclosure protocol for cross-jurisdiction legal proceedings, including criteria for when provisions and additional disclosures are needed.</li></ol><h3>For GRC and Audit Technology Vendors</h3><ol><li>Offer continuous control monitoring and transaction analytics that can flag transactions without supporting documents.</li></ol>",
+        "faqHtml": "<h3>What did Telkom disclose on 10 December 2026?</h3><p>Telkom said it cannot yet estimate the completion timing, outcome or impact of the SEC investigation, will form provisions if the criteria are met, and detailed steps to improve internal control.</p><h3>Since when has the SEC been investigating Telkom?</h3><p>According to Telkom's disclosures reported by Katadata, the SEC's document requests began in October 2023 in connection with the BTS 4G project, then widened to accounting, revenue recognition and internal control.</p><h3>What is ICFR?</h3><p>ICFR (internal control over financial reporting) is the system of internal controls that ensures financial statements are reliable. Telkom says it is improving its ICFR policies, procedures and systems.</p>",
+        "dataFigure": "US$324M",
+        "dataLabel": "value of about 140 transactions from 2014–2021 that Telkom said allegedly lacked economic substance",
+        "dataSource": "Telkom disclosure via Katadata, 12 May 2026",
+        "seoTitle": "Telkom SEC Probe: Impact Cannot Yet Be Estimated",
+        "seoDescription": "Telkom tells IDX it cannot yet estimate the impact of the SEC investigation and is strengthening ICFR. Lessons on audit trails for listed firms.",
+        "audience": [
+          "CFO",
+          "Head of Internal Audit",
+          "CIO",
+          "Compliance Director"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/telkom-keterbukaan-investigasi-sec-dampak-belum-bisa-diperkirakan-icfr-en.png"
+      },
+      "ja": {
+        "title": "Telkom、米SEC調査の影響は見積もれずと開示　財務報告の内部統制を強化し会計専門家を採用",
+        "dek": "Telkomは2026年12月10日のインドネシア証券取引所（IDX）への適時開示で、米証券取引委員会（SEC）の調査の終了時期、結果、影響をまだ見積もれないとし、内部統制の改善策を詳述した。監査証跡と財務報告の統制システムの重要性について、上場企業にとって教訓となる事例だ。",
+        "summaryHtml": "<ul><li>PT Telkom Indonesia (Persero) Tbkは2026年12月10日（木）、インドネシア証券取引所に適時開示を行った。同社は、調査が継続中であるため、SEC調査の終了時期、結果、影響をまだ見積もれないとした（Kontan）。</li><li>TelkomのEdie Kurniawan上級副社長（コーポレートセクレタリー）は、必要な基準を満たした時点で引当金を計上し、規定に従って追加情報を開示すると述べた（Kontan）。</li><li>Telkomが挙げた改善策は、架空取引に関与した従業員の懲戒処分、会計・財務・法務人材の採用、技術的な会計コンサルタントの活用、組織構造の簡素化、財務報告に係る内部統制（ICFR）の方針・手続き・システムの改善である。2025年度には法務・コンプライアンス本部と最高インテグリティ責任者（Chief Integrity Officer）を設けた（Kontan）。</li><li>2026年5月に報じられたTelkomの開示によると、SECによる文書提出要請は2023年10月、Telkom InfraとBAKTI Kominfoが関わるBTS 4G事業に関連して始まり、その後、会計、収益認識、内部統制に広がった。2024年5月からは米司法省（DOJ）も海外腐敗行為防止法（FCPA）に関する情報を求めている（Katadata）。</li><li>Telkomは当時、2014〜2021年の約140件、総額3億2400万ドル（約5兆ルピア）の取引に経済的実体がない疑いがあるとし、2023年と2024年の財務諸表を修正再表示した（Katadata、BCA Sekuritas）。</li></ul>",
+        "analysisHtml": "<h3>まだ数値化できない不確実性</h3><p>12月10日の開示の核心は、調査の財務的影響をまだ見積もれないと認めた点にある。会計上、引当金は債務が十分に確実で金額を信頼性をもって測定できる場合にのみ計上される。つまり米当局から明確な判断が出るまで、潜在的な負担は財務諸表に現れず、市場は数字なしでリスクを評価しなければならない。TLKM株は2026年12月11日（金）、0.95%安のRp2090で引け、週間では1.42%下落した（Kontan）。本記事は投資を推奨するものではない。</p><h3>人の問題だけでなく古いデータの問題</h3><p>技術部門の責任者にとって最も重要な点は5月の開示にある。Telkomは、システムの制約と10年近く前の記録のため、約140件の取引の大半を詳細に追跡できず、反証がない限り経済的実体がないとみなすとした（Katadata）。言い換えれば、監査証跡が不完全な場合、立証責任は企業側に移る。データ保存、子会社をまたぐERPの統合、取引承認ログについての直接的な教訓である。</p><h3>採用から統制の設計へ</h3><p>Telkomが発表した措置は、人的側面（処分、専門家の採用、コンサルタント）と構造的側面（組織階層の削減、ICFRシステムの改善）を組み合わせている。Dian Siswarini社長は2026年5月、ガバナンスをさらに改善すると述べ、ガバナンスを変革計画「TLKM 30」の4本柱の一つに位置付けた（BCA Sekuritas）。情報源からまだ見えないのは成果の測り方だ。例えば統制上の不備を解消する目標時期や、改善後のICFRに対する監査人の検証結果である。</p><h3>注目点</h3><p>注視すべきは3点ある。SECとDOJの動き、Telkomが最終的に引当金を計上するか、そしてICFRの改善が有効と評価されるかを示す次の年次報告書だ。他の上場企業、特に米国市場にも上場する企業にとって、この事例は子会社や政府事業との過去の取引を内部監査で再点検するきっかけになる可能性が高い。</p>",
+        "actionHtml": "<h3>CFO・内部監査責任者</h3><ol><li>過去数年の子会社や政府事業との大型取引を洗い出し、裏付け書類と経済的実体を証明できるようにする。</li><li>ICFRの有効性を定期的に検証し、統制上の不備の是正を期限とともに文書化する。</li></ol><h3>CIO</h3><ol><li>ERP移行時も含め、旧システムを対象とする財務データと取引承認ログの保存方針を定める。</li><li>システム外の手作業を減らし、すべての修正仕訳に監査証跡を残す。</li></ol><h3>コンプライアンス責任者・コーポレートセクレタリー</h3><ol><li>複数の法域にまたがる法的手続きに関する開示の手順を整え、引当金や追加開示が必要となる基準を定める。</li></ol><h3>GRC・監査テクノロジーのベンダー</h3><ol><li>裏付け書類のない取引を検知できる継続的な統制モニタリングと取引分析を提供する。</li></ol>",
+        "faqHtml": "<h3>Telkomは2026年12月10日に何を開示したのか</h3><p>SEC調査の終了時期、結果、影響をまだ見積もれないこと、基準を満たせば引当金を計上すること、内部統制の改善策を開示した。</p><h3>SECはいつからTelkomを調査しているのか</h3><p>Katadataが報じたTelkomの開示によると、SECの文書提出要請は2023年10月にBTS 4G事業に関連して始まり、その後、会計、収益認識、内部統制に広がった。</p><h3>ICFRとは何か</h3><p>ICFR（財務報告に係る内部統制）は財務諸表の信頼性を確保する内部統制の仕組み。Telkomはその方針、手続き、システムを改善しているとしている。</p>",
+        "dataFigure": "3.24億ドル",
+        "dataLabel": "Telkomが経済的実体がない疑いがあるとした2014〜2021年の約140件の取引額",
+        "dataSource": "Telkomの開示（Katadata経由）、2026年5月12日",
+        "seoTitle": "Telkom、米SEC調査の影響は見積もれずと開示",
+        "seoDescription": "TelkomはIDXへの開示で米SEC調査の影響をまだ見積もれないとし、財務報告の内部統制（ICFR）強化を表明。上場企業にとっての監査証跡の教訓。",
+        "audience": [
+          "CFO",
+          "内部監査責任者",
+          "CIO",
+          "コンプライアンス責任者"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/telkom-keterbukaan-investigasi-sec-dampak-belum-bisa-diperkirakan-icfr-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/telkom-keterbukaan-investigasi-sec-dampak-belum-bisa-diperkirakan-icfr.png"
+    },
+    {
+      "slug": "twp90-pindar-oktober-2026-5-93-persen-komisi-xi-usul-moratorium",
+      "title": "Kredit Macet Pindar Naik ke 5,93% per Oktober 2026, Wakil Ketua Komisi XI Desak Moratorium Izin dan Penyaluran Baru",
+      "category": "FinTech & Financial Operations",
+      "articleType": "analisis",
+      "dek": "Data OJK menunjukkan TWP90 pinjaman daring (pindar) naik ke 5,93% pada Oktober 2026, dari 5,36% sebulan sebelumnya, sementara pertumbuhan pembiayaan melambat. Di DPR, Wakil Ketua Komisi XI meminta OJK menghentikan sementara izin dan penyaluran baru, sehingga industri kini menghadapi tekanan risiko kredit dan tekanan kebijakan sekaligus.",
+      "summaryHtml": "<ul><li>OJK mencatat outstanding pembiayaan pindar Rp106,16 triliun per Oktober 2026, tumbuh 14,25% secara tahunan dari Rp92,92 triliun pada Oktober 2025. Data disampaikan dalam konferensi pers Rapat Dewan Komisioner Bulanan November 2026 pada Selasa, 8 Desember 2026 (InvestorTrust, Warta Ekonomi).</li><li>TWP90 industri naik ke 5,93% pada Oktober 2026, dari 5,36% pada September 2026 dan 2,76% pada Oktober 2025 (InvestorTrust). Pertumbuhan tahunan outstanding melambat dari 17,02% pada September (Kontan).</li><li>Kepala Eksekutif Pengawas PVML OJK Agusman menyebut 8 dari 94 penyelenggara pindar belum memenuhi kewajiban ekuitas minimum Rp12,5 miliar (Warta Ekonomi).</li><li>Wakil Ketua Komisi XI DPR M. Hanif Dhakiri pada 11 Desember 2026 meminta OJK memberlakukan moratorium izin baru dan menghentikan sementara penyaluran pembiayaan baru oleh penyelenggara berizin sebagai langkah awal evaluasi total. Ia menegaskan, “rakyat itu bukan pasar utang” (Serikat News).</li><li>Hanif menyebut 66,86% pembiayaan pindar pada September 2026 untuk kebutuhan konsumtif. Sumber tidak memuat tanggapan OJK atas usulan tersebut (Serikat News).</li></ul>",
+      "analysisHtml": "<h3>Pembaruan dari data September</h3><p>Ulasan sebelumnya di kanal ini mencatat utang pindar Rp106,48 triliun dengan TWP90 5,36% per September. Data Oktober menunjukkan dua hal yang bergerak berlawanan: saldo pembiayaan turun tipis sekitar Rp0,32 triliun dibanding September, tetapi rasio kredit macet naik 0,57 poin persentase dalam sebulan (perhitungan redaksi). Ketika penyebut berhenti tumbuh, kredit bermasalah lama tidak lagi terencerkan oleh pinjaman baru, sehingga rasio cenderung naik lebih cepat. Dibanding Oktober 2025, TWP90 kini lebih dari dua kali lipat.</p><h3>Risiko dari sisi pendapatan peminjam</h3><p>Kontan mengaitkan risiko 2027 dengan pasar kerja: BPS mencatat 88.900 pekerja terkena PHK pada kuartal III-2026, naik 5,41% dari kuartal sebelumnya. Ekonom CORE Indonesia Yusuf Rendy Manilet membuat simulasi indikatif bahwa TWP90 bisa berada di 6%–7% pada semester I-2027, dan Kontan menegaskan angka itu bukan proyeksi resmi. Bagi platform, implikasinya jelas: model skor kredit yang dilatih pada data saat pasar kerja stabil perlu diuji ulang terhadap skenario pendapatan peminjam yang memburuk.</p><h3>Tekanan kebijakan dari dua arah</h3><p>Usulan Hanif bukan sekadar pengetatan, melainkan penghentian sementara penyaluran baru, dengan opsi penghapusan bertahap bila evaluasi menyimpulkan risikonya lebih besar dari manfaatnya. Menurut Serikat News, Menko Pemberdayaan Masyarakat Muhaimin Iskandar juga menyerukan penghentian serupa. Di sisi lain, ketentuan ekuitas minimum yang belum dipenuhi 8 penyelenggara menunjukkan OJK sudah memiliki instrumen pengawasan yang berjalan. Keputusan akhir ada pada OJK, dan sampai artikel ini ditulis belum ada sinyal resmi bahwa moratorium akan diberlakukan.</p><h3>Yang perlu dicermati</h3><p>Data November yang akan dirilis OJK berikutnya akan menunjukkan apakah kenaikan TWP90 berlanjut. Hal lain yang perlu dipantau: respons resmi OJK atas usulan moratorium, nasib 8 penyelenggara yang belum memenuhi ekuitas minimum, serta apakah bank yang ikut mendanai pindar akan menyesuaikan eksposurnya. Artikel ini bukan rekomendasi investasi.</p>",
+      "actionHtml": "<h3>Untuk CFO dan Direksi Penyelenggara Pindar</h3><ol><li>Uji ulang model risiko kredit dengan skenario kenaikan PHK dan TWP90 6%–7%, lalu siapkan rencana permodalan bila pencadangan harus naik.</li><li>Siapkan skenario operasional bila penyaluran baru dibatasi sementara: dampak pada pendapatan, biaya tetap, dan kewajiban kepada pemberi dana.</li><li>Pastikan pemenuhan ekuitas minimum Rp12,5 miliar dan dokumentasikan rencana pemenuhannya bila belum.</li></ol><h3>Untuk Bank dan Pemberi Dana Institusional</h3><ol><li>Tinjau konsentrasi eksposur ke penyelenggara pindar, terutama yang porsi pembiayaan konsumtifnya tinggi.</li></ol><h3>Untuk Vendor Teknologi Penilaian Kredit dan Penagihan</h3><ol><li>Tawarkan pemantauan dini kualitas portofolio dan analitik kemampuan bayar berbasis data alternatif yang dapat diaudit.</li></ol>",
+      "faqHtml": "<h3>Berapa TWP90 pindar terbaru?</h3><p>Menurut OJK, TWP90 industri pindar mencapai 5,93% per Oktober 2026, naik dari 5,36% pada September 2026 dan 2,76% pada Oktober 2025.</p><h3>Berapa total utang pindar per Oktober 2026?</h3><p>Outstanding pembiayaan pindar tercatat Rp106,16 triliun per Oktober 2026, tumbuh 14,25% secara tahunan.</p><h3>Apakah OJK akan memberlakukan moratorium pindar?</h3><p>Belum ada keputusan. Wakil Ketua Komisi XI DPR M. Hanif Dhakiri mengusulkan moratorium izin dan penyaluran baru pada 11 Desember 2026, dan sumber tidak memuat tanggapan OJK.</p>",
+      "dataFigure": "5,93%",
+      "dataLabel": "TWP90 pindar per Oktober 2026, dari 5,36% pada September",
+      "dataSource": "OJK via InvestorTrust, 8 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Okt 2025",
+            "value": 2.76,
+            "display": "2,76%"
+          },
+          {
+            "label": "Sep 2026",
+            "value": 5.36,
+            "display": "5,36%"
+          },
+          {
+            "label": "Okt 2026",
+            "value": 5.93,
+            "display": "5,93%"
+          }
+        ]
+      },
+      "audience": [
+        "CFO",
+        "Direksi Fintech Lending",
+        "Chief Risk Officer",
+        "Vendor Teknologi Kredit"
+      ],
+      "tags": [
+        "Pindar",
+        "TWP90",
+        "OJK",
+        "Komisi XI DPR",
+        "Fintech lending",
+        "Moratorium",
+        "Risiko kredit"
+      ],
+      "sources": [
+        {
+          "name": "InvestorTrust",
+          "title": "TWP90 Pindar Tembus 5,93% per Oktober 2026",
+          "url": "https://investortrust.id/financial/124958/twp90-pindar-tembus-5-93-per-oktober-2026",
+          "date": "2026-12-08"
+        },
+        {
+          "name": "Warta Ekonomi",
+          "title": "Bisnis Pindar Tembus Rp106 Triliun, 8 Perusahaan Masih Belum Penuhi Modal Minimum",
+          "url": "https://wartaekonomi.co.id/read653278/bisnis-pindar-tembus-rp106-triliun-8-perusahaan-masih-belum-penuhi-modal-minimum",
+          "date": "2026-12-08"
+        },
+        {
+          "name": "Serikat News",
+          "title": "Rakyat Bukan Obyek Bisnis Utang, Hanif Dhakiri Desak Moratorium Pindar dan Pemberantasan Pinjol Ilegal",
+          "url": "https://serikatnews.com/rakyat-bukan-obyek-bisnis-utang-hanif-dhakiri-desak-moratorium-pindar-dan-pemberantasan-pinjol-ilegal/",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "Kontan",
+          "title": "PHK Meningkat, Risiko Lonjakan Kredit Macet Pinjol Membayangi pada 2027",
+          "url": "https://insight.kontan.co.id/news/phk-meningkat-risiko-lonjakan-kredit-macet-pinjol-membayangi-pada-2027",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "TWP90 Pindar Oktober 2026 Naik ke 5,93%, DPR Usul Moratorium",
+      "seoDescription": "OJK: TWP90 pindar 5,93% per Oktober 2026, outstanding Rp106,16 triliun. Wakil Ketua Komisi XI desak moratorium izin dan penyaluran baru.",
+      "publishAt": "2026-12-14T07:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Online Lending Bad Loans Rise to 5.93% in October 2026 as House Commission XI Deputy Chair Urges Moratorium",
+        "dek": "OJK data show the TWP90 bad-loan ratio for online lending (pindar) rose to 5.93% in October 2026 from 5.36% a month earlier, while financing growth slowed. In parliament, the deputy chair of Commission XI asked OJK to temporarily halt new licences and new lending, so the industry now faces credit-risk pressure and policy pressure at the same time.",
+        "summaryHtml": "<ul><li>OJK recorded outstanding pindar financing of Rp106.16 trillion as of October 2026, up 14.25% year on year from Rp92.92 trillion in October 2025. The data were presented at the press conference for the November 2026 Monthly Board of Commissioners Meeting on Tuesday, 8 December 2026 (InvestorTrust, Warta Ekonomi).</li><li>The industry's TWP90 rose to 5.93% in October 2026, from 5.36% in September 2026 and 2.76% in October 2025 (InvestorTrust). Annual growth in outstanding financing slowed from 17.02% in September (Kontan).</li><li>Agusman, OJK's Chief Executive for supervision of financing companies, venture capital, microfinance and other financial institutions (PVML), said 8 of 94 pindar operators have not met the minimum equity requirement of Rp12.5 billion (Warta Ekonomi).</li><li>Commission XI deputy chair M. Hanif Dhakiri on 11 December 2026 asked OJK to impose a moratorium on new licences and temporarily halt new financing by licensed operators as a first step in a total evaluation. He said the public is not a market for debt (Serikat News).</li><li>Hanif said 66.86% of pindar financing in September 2026 went to consumptive needs. The source does not include any OJK response to the proposal (Serikat News).</li></ul>",
+        "analysisHtml": "<h3>An update on the September data</h3><p>An earlier review on this channel noted pindar debt of Rp106.48 trillion with TWP90 at 5.36% as of September. The October data show two things moving in opposite directions: the financing balance fell slightly, by about Rp0.32 trillion from September, while the bad-loan ratio rose 0.57 percentage points in a month (editorial calculation). When the denominator stops growing, old problem loans are no longer diluted by new lending, so the ratio tends to rise faster. Compared with October 2025, TWP90 has more than doubled.</p><h3>Risk from borrowers' income</h3><p>Kontan links the 2027 risk to the labour market: Statistics Indonesia (BPS) recorded 88,900 workers laid off in Q3 2026, up 5.41% from the previous quarter. CORE Indonesia economist Yusuf Rendy Manilet ran an indicative simulation in which TWP90 could reach 6%–7% in the first half of 2027, and Kontan stresses this is not an official projection. For platforms the implication is clear: credit scoring models trained on data from a stable labour market need to be re-tested against scenarios in which borrowers' incomes deteriorate.</p><h3>Policy pressure from two directions</h3><p>Hanif's proposal is not just tightening but a temporary halt to new lending, with the option of a gradual phase-out if an evaluation concludes the risks outweigh the benefits. According to Serikat News, Coordinating Minister for Community Empowerment Muhaimin Iskandar has also called for a similar halt. On the other hand, the minimum equity requirement that 8 operators have not yet met shows OJK already has supervisory tools in use. The final decision rests with OJK, and at the time of writing there is no official signal that a moratorium will be imposed.</p><h3>What to watch</h3><p>OJK's next release of November data will show whether the rise in TWP90 continues. Also worth watching: OJK's official response to the moratorium proposal, the fate of the 8 operators below minimum equity, and whether banks that fund pindar adjust their exposure. This article is not investment advice.</p>",
+        "actionHtml": "<h3>For CFOs and Directors of Online Lending Platforms</h3><ol><li>Re-test credit risk models with scenarios of rising layoffs and TWP90 of 6%–7%, and prepare a capital plan in case provisioning must rise.</li><li>Prepare operating scenarios for a temporary limit on new lending: the impact on revenue, fixed costs and obligations to funders.</li><li>Ensure compliance with the Rp12.5 billion minimum equity and document a plan to meet it if not yet met.</li></ol><h3>For Banks and Institutional Funders</h3><ol><li>Review the concentration of exposure to pindar operators, especially those with a high share of consumptive lending.</li></ol><h3>For Credit Scoring and Collection Technology Vendors</h3><ol><li>Offer early monitoring of portfolio quality and auditable repayment-capacity analytics based on alternative data.</li></ol>",
+        "faqHtml": "<h3>What is the latest pindar TWP90?</h3><p>According to OJK, the pindar industry's TWP90 reached 5.93% as of October 2026, up from 5.36% in September 2026 and 2.76% in October 2025.</p><h3>How much pindar debt was outstanding in October 2026?</h3><p>Outstanding pindar financing stood at Rp106.16 trillion as of October 2026, up 14.25% year on year.</p><h3>Will OJK impose a moratorium on online lending?</h3><p>No decision has been made. Commission XI deputy chair M. Hanif Dhakiri proposed a moratorium on new licences and new lending on 11 December 2026, and the source does not include an OJK response.</p>",
+        "dataFigure": "5.93%",
+        "dataLabel": "pindar TWP90 as of October 2026, from 5.36% in September",
+        "dataSource": "OJK via InvestorTrust, 8 December 2026",
+        "seoTitle": "Indonesia Online Lending Bad Loans Hit 5.93% in October",
+        "seoDescription": "OJK: pindar TWP90 at 5.93% in October 2026, outstanding Rp106.16 trillion. Commission XI deputy chair urges moratorium on new licences and lending.",
+        "audience": [
+          "CFO",
+          "Fintech Lending Directors",
+          "Chief Risk Officer",
+          "Credit Technology Vendors"
+        ],
+        "chart": {
+          "bars": [
+            {
+              "label": "Oct 2025",
+              "value": 2.76,
+              "display": "2.76%"
+            },
+            {
+              "label": "Sep 2026",
+              "value": 5.36,
+              "display": "5.36%"
+            },
+            {
+              "label": "Oct 2026",
+              "value": 5.93,
+              "display": "5.93%"
+            }
+          ]
+        },
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/twp90-pindar-oktober-2026-5-93-persen-komisi-xi-usul-moratorium-en.png"
+      },
+      "ja": {
+        "title": "インドネシアのオンライン融資、10月の不良債権比率5.93%に上昇　下院第11委員会副委員長がモラトリアム要求",
+        "dek": "インドネシア金融庁（OJK）のデータによると、オンライン融資（pindar）の不良債権比率TWP90は2026年10月に5.93%と、前月の5.36%から上昇し、融資残高の伸びは鈍化した。国会では第11委員会の副委員長がOJKに新規許可と新規融資の一時停止を求めており、業界は信用リスクと政策の双方から圧力を受けている。",
+        "summaryHtml": "<ul><li>OJKによると、pindarの融資残高は2026年10月時点でRp106兆1600億と、2025年10月のRp92兆9200億から前年同月比14.25%増えた。データは2026年12月8日（火）の11月定例理事会の記者会見で示された（InvestorTrust、Warta Ekonomi）。</li><li>業界のTWP90は2026年10月に5.93%となり、2026年9月の5.36%、2025年10月の2.76%から上昇した（InvestorTrust）。残高の前年比伸び率は9月の17.02%から鈍化した（Kontan）。</li><li>OJKでノンバンク（PVML）監督を統括するAgusman氏は、pindar事業者94社のうち8社が最低自己資本Rp125億の要件を満たしていないと述べた（Warta Ekonomi）。</li><li>下院（DPR）第11委員会のM. Hanif Dhakiri副委員長は2026年12月11日、全面的な見直しの第一歩として、新規許可のモラトリアムと認可事業者による新規融資の一時停止をOJKに求めた。同氏は、国民は借金の市場ではないと述べた（Serikat News）。</li><li>Hanif氏は、2026年9月のpindar融資の66.86%が消費目的だったと指摘した。情報源はこの提案に対するOJKの反応を伝えていない（Serikat News）。</li></ul>",
+        "analysisHtml": "<h3>9月データからの更新</h3><p>本欄の以前の記事は、9月時点のpindar債務をRp106兆4800億、TWP90を5.36%と報じた。10月のデータは逆方向に動く2つの点を示す。融資残高は9月比で約Rp3200億とわずかに減った一方、不良債権比率は1カ月で0.57ポイント上昇した（編集部試算）。分母の伸びが止まると、古い不良債権が新規融資で薄まることがなくなり、比率は速く上昇しやすい。2025年10月と比べるとTWP90は2倍を超えた。</p><h3>借り手の所得面のリスク</h3><p>Kontanは2027年のリスクを雇用市場と結び付けている。中央統計局（BPS）によると、2026年第3四半期の解雇者数は8万8900人で、前四半期比5.41%増えた。CORE IndonesiaのエコノミストYusuf Rendy Manilet氏は、2027年上半期にTWP90が6〜7%になり得るとの参考試算を示したが、Kontanは公式予測ではないと強調している。事業者にとっての含意は明確だ。雇用が安定していた時期のデータで学習した信用スコアモデルは、借り手の所得が悪化するシナリオで再検証する必要がある。</p><h3>二方向からの政策圧力</h3><p>Hanif氏の提案は単なる規制強化ではなく新規融資の一時停止であり、見直しでリスクが便益を上回ると結論づけられれば段階的廃止も選択肢に含む。Serikat Newsによると、Muhaimin Iskandar住民エンパワーメント担当調整相も同様の停止を求めている。一方、8社が満たしていない最低自己資本要件は、OJKがすでに監督手段を運用していることを示す。最終判断はOJKにあり、本稿執筆時点でモラトリアム導入の公式な兆候はない。</p><h3>注目点</h3><p>OJKが次に公表する11月データで、TWP90の上昇が続くかが分かる。このほか、モラトリアム提案へのOJKの公式な反応、最低自己資本を満たしていない8社の行方、pindarに資金を供給する銀行がエクスポージャーを調整するかも注視すべきだ。本記事は投資を推奨するものではない。</p>",
+        "actionHtml": "<h3>オンライン融資事業者のCFO・経営陣</h3><ol><li>解雇の増加とTWP90が6〜7%となるシナリオで信用リスクモデルを再検証し、引当金を積み増す必要が生じた場合の資本計画を用意する。</li><li>新規融資が一時的に制限された場合の業務シナリオを準備する。収益、固定費、資金提供者への義務への影響を含める。</li><li>最低自己資本Rp125億を確実に満たし、未達の場合は達成計画を文書化する。</li></ol><h3>銀行・機関投資家</h3><ol><li>pindar事業者へのエクスポージャーの集中度、特に消費目的の融資比率が高い事業者への集中を見直す。</li></ol><h3>与信審査・債権回収テクノロジーのベンダー</h3><ol><li>ポートフォリオの質の早期監視と、監査可能な代替データに基づく返済能力分析を提供する。</li></ol>",
+        "faqHtml": "<h3>pindarの最新のTWP90は</h3><p>OJKによると、pindar業界のTWP90は2026年10月時点で5.93%と、2026年9月の5.36%、2025年10月の2.76%から上昇した。</p><h3>2026年10月時点のpindar債務残高は</h3><p>pindarの融資残高は2026年10月時点でRp106兆1600億と、前年同月比14.25%増えた。</p><h3>OJKはpindarのモラトリアムを導入するのか</h3><p>決定はまだない。下院第11委員会のM. Hanif Dhakiri副委員長が2026年12月11日に新規許可と新規融資のモラトリアムを提案したが、情報源はOJKの反応を伝えていない。</p>",
+        "dataFigure": "5.93%",
+        "dataLabel": "pindarのTWP90（2026年10月時点）、9月は5.36%",
+        "dataSource": "OJK（InvestorTrust経由）、2026年12月8日",
+        "seoTitle": "インドネシアのネット融資、不良債権比率5.93%に上昇",
+        "seoDescription": "OJKによると、pindarのTWP90は2026年10月に5.93%、残高はRp106兆。下院第11委員会副委員長が新規許可・融資のモラトリアムを要求。",
+        "audience": [
+          "CFO",
+          "フィンテック融資事業者の経営陣",
+          "最高リスク責任者",
+          "与信テクノロジーベンダー"
+        ],
+        "chart": {
+          "bars": [
+            {
+              "label": "2025年10月",
+              "value": 2.76,
+              "display": "2.76%"
+            },
+            {
+              "label": "2026年9月",
+              "value": 5.36,
+              "display": "5.36%"
+            },
+            {
+              "label": "2026年10月",
+              "value": 5.93,
+              "display": "5.93%"
+            }
+          ]
+        },
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/twp90-pindar-oktober-2026-5-93-persen-komisi-xi-usul-moratorium-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/twp90-pindar-oktober-2026-5-93-persen-komisi-xi-usul-moratorium.png"
+    },
+    {
+      "slug": "sushi-tei-sistem-membership-diretas-vaksincom-61-klaim-peretasan-2026",
+      "title": "Sushi Tei Konfirmasi Sistem Membership Diretas, Vaksincom Catat 61 Klaim Peretasan di Indonesia Sepanjang 2026",
+      "category": "Cybersecurity & Data Protection",
+      "articleType": "analisis",
+      "dek": "Sushi Tei Group mengumumkan sistem keanggotaannya diakses pihak tidak berwenang dan meminta pelanggan mewaspadai pihak yang mengatasnamakan merek untuk meminta data pribadi. Kasus ini menambah daftar insiden yang diakui perusahaan pada 2026 dan menunjukkan bahwa program loyalitas kini menjadi sasaran, bukan hanya sistem inti.",
+      "summaryHtml": "<ul><li>Sushi Tei Group mengumumkan melalui akun Instagram resminya pada Jumat malam, 11 Desember 2026, bahwa sistem membership perusahaan mengalami peretasan. Perusahaan meminta maaf dan menyatakan penanganan sedang berlangsung (Tirto, kumparan).</li><li>Menurut perusahaan, ada pihak yang mengatasnamakan merek dan berupaya mengumpulkan data pribadi serta data login pelanggan. Sushi Tei menegaskan, “Kami tidak pernah meminta kata sandi atau informasi lainnya melalui saluran tidak resmi” (Tirto).</li><li>Pelanggan diminta mengabaikan permintaan semacam itu, hanya memakai kanal resmi (situs, aplikasi, dan media sosial terverifikasi), serta melaporkan pesan mencurigakan ke loyalty@sushiteigroup.co.id (kumparan).</li><li>Perusahaan belum mengungkap kapan peretasan terjadi, penyebabnya, jumlah anggota terdampak, maupun rincian data yang terdampak (Tirto).</li><li>Analisis Vaksincom mencatat sedikitnya 61 klaim peretasan terhadap organisasi Indonesia sepanjang Januari hingga 10 Desember 2026; jumlah klaim bulanan naik dari 6 pada September, 8 pada Oktober, menjadi 9 pada November (Katadata).</li></ul>",
+      "analysisHtml": "<h3>Program loyalitas sebagai pintu masuk</h3><p>Sistem membership jarang dianggap sistem kritis, padahal isinya justru yang paling berguna bagi penipu: nama, nomor telepon, email, riwayat transaksi, dan kadang saldo poin. Dalam kasus Sushi Tei, risiko yang disorot perusahaan bukan pencurian uang secara langsung, melainkan penyalahgunaan identitas merek untuk memancing data login dan data pribadi. Pola ini kemungkinan akan berlanjut: data keanggotaan memberi penipu konteks yang membuat pesan palsu terlihat meyakinkan, misalnya menyebut nama pelanggan atau program poin yang benar-benar ia ikuti.</p><h3>Pengakuan cepat, informasi masih terbatas</h3><p>Sushi Tei mengumumkan insiden dalam bentuk peringatan publik dan menyediakan alamat pelaporan khusus. Langkah itu membantu pelanggan bertindak lebih awal. Namun pengumuman belum menjawab pertanyaan yang paling dibutuhkan pelanggan dan regulator: data apa saja yang terdampak, berapa anggota yang terkena, dan kapan akses tidak sah terjadi. Perlu dicermati juga bahwa sumber tidak menyebut pelaporan kepada otoritas. Di bawah rezim UU Pelindungan Data Pribadi, tuntutan agar pengendali data menyampaikan notifikasi yang lebih rinci kemungkinan akan makin besar.</p><h3>Tren yang naik menjelang akhir tahun</h3><p>Angka Vaksincom bersifat klaim, bukan insiden yang semuanya terverifikasi, tetapi arahnya konsisten dengan data lain yang sudah beredar: jumlah klaim bulanan naik tiga bulan berturut-turut. Pendiri Vaksincom Alfons Tanujaya mengaitkan kenaikan itu antara lain dengan pemanfaatan AI oleh penyerang (Katadata). Daftar insiden yang diakui perusahaan pada 2026 juga memanjang, termasuk Fore yang melaporkan dampak pada sekitar 5,7 juta akun pelanggan dan Mekari yang terkena serangan malware pada 24–26 November (Tirto). Bedanya, sektor ritel makanan dan minuman kini ikut masuk, sektor yang biasanya tidak memiliki tim keamanan sebesar bank atau telko.</p><h3>Yang belum dijawab</h3><p>Hal yang perlu dipantau dalam beberapa hari ke depan: apakah Sushi Tei akan merilis hasil investigasi, apakah sistem membership dikelola sendiri atau oleh vendor pihak ketiga, dan apakah ada klaim dari kelompok peretas tertentu. Sampai ada keterangan resmi, asumsi paling aman bagi pelanggan adalah bahwa data kontak mereka dapat dipakai untuk penipuan yang ditargetkan.</p>",
+      "actionHtml": "<h3>Untuk CISO dan CIO</h3><ol><li>Masukkan sistem loyalitas, CRM, dan aplikasi membership ke dalam inventaris aset kritis, termasuk yang dikelola vendor.</li><li>Terapkan autentikasi multifaktor dan pemantauan login anomali untuk akun admin sistem membership.</li><li>Siapkan templat notifikasi insiden yang memuat jenis data, perkiraan jumlah subjek data, dan langkah mitigasi, sejalan dengan kewajiban di UU PDP.</li></ol><h3>Untuk CMO dan Kepala Customer Experience</h3><ol><li>Umumkan secara berkala kepada anggota program loyalitas daftar kanal resmi dan hal yang tidak pernah diminta perusahaan.</li><li>Sediakan alamat atau nomor pelaporan khusus, dan pastikan tim layanan pelanggan siap menangani lonjakan laporan.</li></ol><h3>Untuk Vendor Platform Loyalitas</h3><ol><li>Tawarkan log audit, enkripsi data pelanggan, dan pembatasan ekspor data sebagai fitur standar, bukan tambahan.</li></ol>",
+      "faqHtml": "<h3>Apa yang terjadi pada sistem membership Sushi Tei?</h3><p>Sushi Tei Group mengumumkan pada 11 Desember 2026 bahwa sistem membership-nya diretas. Perusahaan belum mengungkap jumlah anggota atau jenis data yang terdampak.</p><h3>Apa yang harus dilakukan anggota Sushi Tei?</h3><p>Abaikan permintaan kata sandi atau data pribadi dari kanal tidak resmi, gunakan hanya situs, aplikasi, dan media sosial resmi, lalu laporkan pesan mencurigakan ke loyalty@sushiteigroup.co.id.</p><h3>Berapa banyak peretasan di Indonesia pada 2026?</h3><p>Vaksincom mencatat sedikitnya 61 klaim peretasan terhadap organisasi Indonesia dari Januari hingga 10 Desember 2026. Angka ini adalah klaim, tidak semuanya terverifikasi.</p>",
+      "dataFigure": "61",
+      "dataLabel": "klaim peretasan terhadap organisasi Indonesia, Januari–10 Desember 2026",
+      "dataSource": "Vaksincom via Katadata, 10 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Sep 2026",
+            "value": 6,
+            "display": "6"
+          },
+          {
+            "label": "Okt 2026",
+            "value": 8,
+            "display": "8"
+          },
+          {
+            "label": "Nov 2026",
+            "value": 9,
+            "display": "9"
+          }
+        ]
+      },
+      "audience": [
+        "CISO",
+        "CIO",
+        "CMO",
+        "Kepala Customer Experience"
+      ],
+      "tags": [
+        "Sushi Tei",
+        "Kebocoran data",
+        "Program loyalitas",
+        "Vaksincom",
+        "Phishing",
+        "UU PDP"
+      ],
+      "sources": [
+        {
+          "name": "Tirto",
+          "title": "Sistem Membership Kena Retas, Sushi Tei Minta Pelanggan Waspada",
+          "url": "https://tirto.id/sistem-membership-kena-retas-sushi-tei-minta-pelanggan-waspada-ieMN",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "kumparan",
+          "title": "Sistem Membership Sushi Tei Group Diretas, Konsumen Diminta Abaikan Jika Ada yang Minta Info Pribadi",
+          "url": "https://kumparan.com/kevin-kurnianto/sistem-membership-sushi-tei-group-diretas-konsumen-diminta-abaikan-jika-ada-yang-minta-info-pribadi-28kSiI68MbY",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "Katadata",
+          "title": "Indonesia Catat Kenaikan Insiden Siber 3 Bulan Terakhir, Ransomware Mendominasi",
+          "url": "https://katadata.co.id/digital/teknologi/6b1a779951421/indonesia-catat-kenaikan-insiden-siber-3-bulan-terakhir-ransomware-mendominasi",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Tirto",
+          "title": "Deretan Serangan Siber 2026: dari Fore, Mekari hingga Rakuten",
+          "url": "https://tirto.id/deretan-serangan-siber-2026-dari-fore-mekari-hingga-rakuten-ieNq",
+          "date": "2026-12-13"
+        }
+      ],
+      "seoTitle": "Sistem Membership Sushi Tei Diretas: Risiko Data Pelanggan",
+      "seoDescription": "Sushi Tei konfirmasi sistem membership diretas dan minta pelanggan waspada penipuan. Vaksincom catat 61 klaim peretasan di Indonesia pada 2026.",
+      "publishAt": "2026-12-14T06:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Sushi Tei Confirms Membership System Hack as Vaksincom Counts 61 Claimed Breaches in Indonesia in 2026",
+        "dek": "Sushi Tei Group announced that its membership system was accessed by unauthorised parties and asked customers to watch out for people impersonating the brand to request personal data. The case adds to the list of incidents acknowledged by companies in 2026 and shows that loyalty programmes, not only core systems, are now targets.",
+        "summaryHtml": "<ul><li>Sushi Tei Group announced on its official Instagram account on the evening of Friday, 11 December 2026, that the company's membership system had been hacked. The company apologised and said handling of the incident was under way (Tirto, kumparan).</li><li>According to the company, parties impersonating the brand are trying to collect customers' personal and login data. Sushi Tei stressed that it never asks for passwords or other information through unofficial channels (Tirto).</li><li>Customers were asked to ignore such requests, use only official channels (website, app and verified social media), and report suspicious messages to loyalty@sushiteigroup.co.id (kumparan).</li><li>The company has not disclosed when the hack took place, its cause, the number of affected members or details of the affected data (Tirto).</li><li>Vaksincom's analysis recorded at least 61 claimed hacks against Indonesian organisations from January to 10 December 2026; monthly claims rose from 6 in September and 8 in October to 9 in November (Katadata).</li></ul>",
+        "analysisHtml": "<h3>Loyalty programmes as an entry point</h3><p>Membership systems are rarely treated as critical systems, yet what they hold is exactly what fraudsters find most useful: names, phone numbers, email addresses, transaction histories and sometimes point balances. In Sushi Tei's case, the risk the company highlighted is not direct theft of money but misuse of the brand's identity to phish for login and personal data. This pattern is likely to continue: membership data gives fraudsters context that makes fake messages look convincing, for example by naming the customer or a points programme they actually belong to.</p><h3>Quick acknowledgement, limited information</h3><p>Sushi Tei announced the incident as a public warning and provided a dedicated reporting address. That helps customers act early. But the announcement does not yet answer the questions customers and regulators most need answered: what data was affected, how many members were hit, and when the unauthorised access occurred. It is also worth noting that the sources do not mention a report to the authorities. Under Indonesia's Personal Data Protection (PDP) Law regime, pressure on data controllers to provide more detailed notifications is likely to grow.</p><h3>A rising trend towards year-end</h3><p>Vaksincom's figures are claims, not all verified incidents, but their direction is consistent with other data already in circulation: monthly claims rose for three consecutive months. Vaksincom founder Alfons Tanujaya linked the rise partly to attackers' use of AI (Katadata). The list of incidents acknowledged by companies in 2026 is also growing, including Fore, which reported an impact on about 5.7 million customer accounts, and Mekari, which was hit by a malware attack on 24–26 November (Tirto). The difference now is that food and beverage retail has joined the list, a sector that usually lacks security teams as large as those of banks or telcos.</p><h3>What remains unanswered</h3><p>Points to watch in the coming days: whether Sushi Tei will publish the results of its investigation, whether the membership system is run in-house or by a third-party vendor, and whether any hacker group makes a claim. Until there is an official statement, the safest assumption for customers is that their contact details could be used for targeted fraud.</p>",
+        "actionHtml": "<h3>For CISOs and CIOs</h3><ol><li>Add loyalty, CRM and membership applications to the critical asset inventory, including those run by vendors.</li><li>Apply multi-factor authentication and anomalous-login monitoring to admin accounts of membership systems.</li><li>Prepare an incident notification template covering data types, estimated number of data subjects and mitigation steps, in line with obligations under the PDP Law.</li></ol><h3>For CMOs and Heads of Customer Experience</h3><ol><li>Regularly tell loyalty members which channels are official and what the company never asks for.</li><li>Provide a dedicated reporting address or number, and make sure the customer service team is ready for a surge in reports.</li></ol><h3>For Loyalty Platform Vendors</h3><ol><li>Offer audit logs, customer data encryption and data export restrictions as standard features, not add-ons.</li></ol>",
+        "faqHtml": "<h3>What happened to Sushi Tei's membership system?</h3><p>Sushi Tei Group announced on 11 December 2026 that its membership system had been hacked. The company has not disclosed the number of members or types of data affected.</p><h3>What should Sushi Tei members do?</h3><p>Ignore requests for passwords or personal data from unofficial channels, use only the official website, app and social media, and report suspicious messages to loyalty@sushiteigroup.co.id.</p><h3>How many hacks were there in Indonesia in 2026?</h3><p>Vaksincom recorded at least 61 claimed hacks against Indonesian organisations from January to 10 December 2026. These are claims and not all have been verified.</p>",
+        "dataFigure": "61",
+        "dataLabel": "claimed hacks against Indonesian organisations, January–10 December 2026",
+        "dataSource": "Vaksincom via Katadata, 10 December 2026",
+        "seoTitle": "Sushi Tei Membership System Hacked: Customer Data Risk",
+        "seoDescription": "Sushi Tei confirms its membership system was hacked and warns customers of fraud. Vaksincom counts 61 claimed hacks in Indonesia in 2026.",
+        "audience": [
+          "CISO",
+          "CIO",
+          "CMO",
+          "Head of Customer Experience"
+        ],
+        "chart": {
+          "bars": [
+            {
+              "label": "Sep 2026",
+              "value": 6,
+              "display": "6"
+            },
+            {
+              "label": "Oct 2026",
+              "value": 8,
+              "display": "8"
+            },
+            {
+              "label": "Nov 2026",
+              "value": 9,
+              "display": "9"
+            }
+          ]
+        },
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/sushi-tei-sistem-membership-diretas-vaksincom-61-klaim-peretasan-2026-en.png"
+      },
+      "ja": {
+        "title": "Sushi Tei、会員システムへの不正アクセスを公表　2026年のインドネシアのハッキング主張は61件",
+        "dek": "Sushi Tei Groupは会員システムが不正アクセスを受けたと発表し、ブランドを装って個人データを求める者に注意するよう顧客に呼び掛けた。2026年に企業が認めたインシデントの一覧に新たに加わる事例であり、基幹システムだけでなくロイヤルティプログラムも標的になっていることを示す。",
+        "summaryHtml": "<ul><li>Sushi Tei Groupは2026年12月11日（金）夜、公式Instagramアカウントで会員システムがハッキングを受けたと発表した。同社は謝罪し、対応を進めていると説明した（Tirto、kumparan）。</li><li>同社によると、ブランドを装って顧客の個人データやログイン情報を集めようとする者がいる。Sushi Teiは、非公式の経路でパスワードなどの情報を求めることはないと強調した（Tirto）。</li><li>顧客には、そうした要求を無視し、公式の経路（ウェブサイト、アプリ、認証済みSNS）のみを使い、不審なメッセージをloyalty@sushiteigroup.co.idに報告するよう求めた（kumparan）。</li><li>同社は、ハッキングの発生時期、原因、影響を受けた会員数、影響を受けたデータの詳細をまだ明らかにしていない（Tirto）。</li><li>Vaksincomの分析によると、2026年1月から12月10日までにインドネシアの組織に対するハッキングの主張は少なくとも61件あった。月間件数は9月の6件、10月の8件から11月は9件に増えた（Katadata）。</li></ul>",
+        "analysisHtml": "<h3>侵入口としてのロイヤルティプログラム</h3><p>会員システムが重要システムとして扱われることは少ないが、そこに保存される情報こそ詐欺師にとって最も有用だ。氏名、電話番号、メールアドレス、購入履歴、場合によってはポイント残高である。Sushi Teiの事例で同社が強調したリスクは金銭の直接的な窃取ではなく、ブランドの名をかたってログイン情報や個人データを詐取することだ。このパターンは今後も続く可能性が高い。会員データは、顧客の名前や実際に参加しているポイントプログラムに言及するなど、偽のメッセージを本物らしく見せる文脈を詐欺師に与えるからだ。</p><h3>迅速な公表、限られた情報</h3><p>Sushi Teiはインシデントを公の注意喚起として発表し、専用の報告窓口を設けた。これは顧客が早めに行動する助けになる。しかし発表は、顧客や規制当局が最も知りたい点、つまりどのデータが影響を受け、何人の会員が対象となり、不正アクセスがいつ起きたのかにまだ答えていない。情報源が当局への報告に触れていない点にも留意が必要だ。個人データ保護法（UU PDP）の下で、データ管理者により詳細な通知を求める圧力は今後強まる可能性が高い。</p><h3>年末に向けて増える傾向</h3><p>Vaksincomの数字は主張であり、すべてが検証済みのインシデントではない。ただし方向性はすでに出ている他のデータと一致しており、月間の主張件数は3カ月連続で増えた。Vaksincom創業者のAlfons Tanujaya氏は、増加の一因を攻撃者によるAIの利用にあるとしている（Katadata）。2026年に企業が認めたインシデントも増えており、約570万件の顧客アカウントへの影響を報告したForeや、11月24〜26日にマルウエア攻撃を受けたMekariが含まれる（Tirto）。今回の違いは、銀行や通信会社ほど大きなセキュリティ部門を持たないことが多い外食・小売業がその一覧に加わった点だ。</p><h3>未解明の点</h3><p>今後数日の注目点は、Sushi Teiが調査結果を公表するか、会員システムが自社運用か外部ベンダー運用か、特定のハッカー集団が犯行を主張するかである。公式な説明があるまで、顧客にとって最も安全な前提は、自分の連絡先情報が標的型詐欺に使われ得るということだ。</p>",
+        "actionHtml": "<h3>CISO・CIO</h3><ol><li>ベンダーが運用するものも含め、ロイヤルティ、CRM、会員アプリを重要資産の台帳に加える。</li><li>会員システムの管理者アカウントに多要素認証と異常ログインの監視を導入する。</li><li>個人データ保護法（UU PDP）の義務に沿い、データの種類、対象者数の見込み、緩和策を盛り込んだインシデント通知のひな型を用意する。</li></ol><h3>CMO・顧客体験責任者</h3><ol><li>公式の経路と、会社が決して求めない情報を、ロイヤルティ会員に定期的に周知する。</li><li>専用の報告窓口を設け、顧客サービス部門が報告の急増に対応できるようにする。</li></ol><h3>ロイヤルティプラットフォームのベンダー</h3><ol><li>監査ログ、顧客データの暗号化、データ出力の制限を追加機能ではなく標準機能として提供する。</li></ol>",
+        "faqHtml": "<h3>Sushi Teiの会員システムに何が起きたのか</h3><p>Sushi Tei Groupは2026年12月11日、会員システムがハッキングを受けたと発表した。影響を受けた会員数やデータの種類は明らかにしていない。</p><h3>Sushi Teiの会員は何をすべきか</h3><p>非公式の経路からのパスワードや個人データの要求を無視し、公式のウェブサイト、アプリ、SNSのみを使い、不審なメッセージはloyalty@sushiteigroup.co.idに報告する。</p><h3>2026年のインドネシアのハッキングは何件か</h3><p>Vaksincomは2026年1月から12月10日までに、インドネシアの組織に対するハッキングの主張を少なくとも61件記録した。主張であり、すべてが検証されたわけではない。</p>",
+        "dataFigure": "61件",
+        "dataLabel": "インドネシアの組織に対するハッキングの主張（2026年1月〜12月10日）",
+        "dataSource": "Vaksincom（Katadata経由）、2026年12月10日",
+        "seoTitle": "Sushi Tei会員システムに不正アクセス、顧客データに懸念",
+        "seoDescription": "Sushi Teiが会員システムへのハッキングを公表し、詐欺への注意を呼び掛け。Vaksincomは2026年のインドネシアでのハッキング主張を61件と集計。",
+        "audience": [
+          "CISO",
+          "CIO",
+          "CMO",
+          "顧客体験責任者"
+        ],
+        "chart": {
+          "bars": [
+            {
+              "label": "2026年9月",
+              "value": 6,
+              "display": "6件"
+            },
+            {
+              "label": "2026年10月",
+              "value": 8,
+              "display": "8件"
+            },
+            {
+              "label": "2026年11月",
+              "value": 9,
+              "display": "9件"
+            }
+          ]
+        },
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/sushi-tei-sistem-membership-diretas-vaksincom-61-klaim-peretasan-2026-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/sushi-tei-sistem-membership-diretas-vaksincom-61-klaim-peretasan-2026.png"
+    },
     {
       "slug": "ajaib-icex-kaji-tokenisasi-saham-indonesia-investor-global",
       "title": "Ajaib Sekuritas dan ICEx Kaji Tokenisasi Saham Indonesia, Nilai Saham Tertokenisasi Global US$3,88 Miliar",

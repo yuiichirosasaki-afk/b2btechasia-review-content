@@ -1,0 +1,93 @@
+{
+  "slug": "telkom-keterbukaan-investigasi-sec-dampak-belum-bisa-diperkirakan-icfr",
+  "title": "Telkom Belum Bisa Perkirakan Dampak Investigasi SEC, Perkuat Kontrol Laporan Keuangan dan Rekrut Ahli Akuntansi",
+  "category": "Legal, Compliance & Governance Tech",
+  "articleType": "analisis",
+  "dek": "Dalam keterbukaan informasi ke BEI pada 10 Desember 2026, Telkom menyatakan belum dapat memperkirakan waktu selesai, hasil, maupun dampak investigasi SEC Amerika Serikat, dan merinci langkah perbaikan pengendalian internal. Kasus ini menjadi pelajaran bagi emiten tentang pentingnya jejak audit dan sistem kontrol pelaporan keuangan.",
+  "summaryHtml": "<ul><li>PT Telkom Indonesia (Persero) Tbk menyampaikan keterbukaan informasi ke Bursa Efek Indonesia pada Kamis, 10 Desember 2026. Perseroan menyatakan belum dapat memperkirakan waktu penyelesaian, hasil, maupun dampak investigasi SEC karena investigasi masih berjalan (Kontan).</li><li>SVP Corporate Secretary Telkom Edie Kurniawan menyatakan perseroan akan “membentuk provisi apabila kriteria yang dipersyaratkan telah terpenuhi” dan akan menyampaikan informasi lanjutan sesuai ketentuan (Kontan).</li><li>Langkah perbaikan yang disebut Telkom: sanksi disiplin bagi karyawan yang terlibat transaksi fiktif, rekrutmen tenaga akuntansi, keuangan, dan hukum, penggunaan konsultan akuntansi teknis, penyederhanaan struktur organisasi, serta perbaikan kebijakan, prosedur, dan sistem pengendalian internal atas pelaporan keuangan (ICFR). Direktorat Legal & Compliance dan posisi Chief Integrity Officer dibentuk pada tahun buku 2025 (Kontan).</li><li>Menurut pengungkapan Telkom yang dilaporkan pada Mei 2026, permintaan dokumen SEC dimulai Oktober 2023 terkait proyek BTS 4G yang melibatkan Telkom Infra dan BAKTI Kominfo, lalu meluas ke akuntansi, pengakuan pendapatan, dan pengendalian internal. Sejak Mei 2024, Departemen Kehakiman AS (DOJ) juga meminta informasi terkait FCPA (Katadata).</li><li>Telkom saat itu menyebut sekitar 140 transaksi periode 2014–2021 senilai US$324 juta (sekitar Rp5 triliun) diduga tidak memiliki substansi ekonomi, dan laporan keuangan 2023 dan 2024 disajikan kembali (Katadata, BCA Sekuritas).</li></ul>",
+  "analysisHtml": "<h3>Ketidakpastian yang belum bisa dihitung</h3><p>Inti keterbukaan 10 Desember adalah pengakuan bahwa dampak finansial investigasi belum dapat diestimasi. Dalam akuntansi, provisi baru dicatat bila kewajiban cukup pasti dan nilainya dapat diukur dengan andal. Artinya, sampai ada kejelasan dari otoritas AS, potensi beban tidak akan terlihat di laporan keuangan, dan pasar harus menilai risiko tanpa angka. Pada Jumat, 11 Desember 2026, saham TLKM ditutup turun 0,95% ke Rp2.090, dan melemah 1,42% sepekan (Kontan). Artikel ini bukan rekomendasi investasi.</p><h3>Masalah data lama, bukan hanya masalah orang</h3><p>Detail yang paling relevan bagi pemimpin teknologi muncul dari pengungkapan Mei: Telkom menyatakan tidak dapat menelusuri sebagian besar dari sekitar 140 transaksi secara rinci karena keterbatasan sistem dan catatan yang berusia hampir satu dekade, sehingga transaksi dianggap tidak bersubstansi ekonomi kecuali ada bukti sebaliknya (Katadata). Dengan kata lain, ketika jejak audit tidak lengkap, beban pembuktian berbalik ke perusahaan. Ini pelajaran langsung tentang retensi data, integrasi sistem ERP lintas anak usaha, dan log persetujuan transaksi.</p><h3>Dari rekrutmen ke arsitektur kontrol</h3><p>Langkah yang diumumkan Telkom memadukan sisi manusia (sanksi, rekrutmen ahli, konsultan) dan sisi struktur (lapisan organisasi lebih sedikit, perbaikan sistem ICFR). Direktur Utama Telkom Dian Siswarini pada Mei 2026 menyatakan, “Dari segi governance, kita akan lebih perbaiki,” dan menyebut tata kelola sebagai salah satu dari empat pilar transformasi TLKM 30 (BCA Sekuritas). Yang belum terlihat dari sumber adalah ukuran keberhasilan: misalnya target waktu penutupan kelemahan kontrol atau hasil pengujian auditor atas ICFR yang diperbaiki.</p><h3>Yang perlu dicermati</h3><p>Tiga hal patut dipantau: perkembangan dari SEC dan DOJ, apakah Telkom akhirnya membentuk provisi, serta laporan tahunan berikutnya yang akan menunjukkan apakah perbaikan ICFR dinilai efektif. Bagi emiten lain, terutama yang tercatat ganda di bursa AS, kasus ini kemungkinan mendorong audit internal meninjau ulang transaksi lama dengan anak usaha dan proyek pemerintah.</p>",
+  "actionHtml": "<h3>Untuk CFO dan Kepala Audit Internal</h3><ol><li>Petakan transaksi bernilai besar dengan anak usaha dan proyek pemerintah dalam beberapa tahun terakhir, lalu pastikan dokumen pendukung dan substansi ekonominya dapat dibuktikan.</li><li>Uji efektivitas ICFR secara berkala dan dokumentasikan perbaikan kelemahan kontrol beserta tenggat waktunya.</li></ol><h3>Untuk CIO</h3><ol><li>Tetapkan kebijakan retensi data keuangan dan log persetujuan transaksi yang mencakup sistem lama, termasuk saat migrasi ERP.</li><li>Kurangi proses manual di luar sistem dan pastikan setiap jurnal penyesuaian memiliki jejak audit.</li></ol><h3>Untuk Direktur Kepatuhan dan Corporate Secretary</h3><ol><li>Siapkan protokol keterbukaan informasi untuk proses hukum lintas yurisdiksi, termasuk kriteria kapan provisi dan pengungkapan tambahan diperlukan.</li></ol><h3>Untuk Vendor GRC dan Audit Teknologi</h3><ol><li>Tawarkan solusi pemantauan kontrol berkelanjutan dan analitik transaksi yang dapat menandai transaksi tanpa dokumen pendukung.</li></ol>",
+  "faqHtml": "<h3>Apa isi keterbukaan informasi Telkom pada 10 Desember 2026?</h3><p>Telkom menyatakan belum dapat memperkirakan waktu selesai, hasil, maupun dampak investigasi SEC, akan membentuk provisi bila kriteria terpenuhi, dan merinci langkah perbaikan pengendalian internal.</p><h3>Sejak kapan SEC menyelidiki Telkom?</h3><p>Menurut pengungkapan Telkom yang dilaporkan Katadata, permintaan dokumen SEC dimulai Oktober 2023 terkait proyek BTS 4G, lalu meluas ke akuntansi, pengakuan pendapatan, dan pengendalian internal.</p><h3>Apa itu ICFR?</h3><p>ICFR (internal control over financial reporting) adalah sistem pengendalian internal yang memastikan laporan keuangan andal. Telkom menyebut sedang memperbaiki kebijakan, prosedur, dan sistem ICFR-nya.</p>",
+  "dataFigure": "US$324 jt",
+  "dataLabel": "nilai sekitar 140 transaksi 2014–2021 yang menurut Telkom diduga tanpa substansi ekonomi",
+  "dataSource": "Pengungkapan Telkom via Katadata, 12 Mei 2026",
+  "audience": [
+    "CFO",
+    "Kepala Audit Internal",
+    "CIO",
+    "Direktur Kepatuhan"
+  ],
+  "tags": [
+    "Telkom Indonesia",
+    "SEC",
+    "ICFR",
+    "Pengendalian internal",
+    "Keterbukaan informasi",
+    "Tata kelola"
+  ],
+  "sources": [
+    {
+      "name": "Kontan",
+      "title": "Hadapi Investigasi SEC, Telkom (TLKM) Rekrut Ahli Akuntansi hingga Perkuat Pengawasan",
+      "url": "https://investasi.kontan.co.id/news/hadapi-investigasi-sec-telkom-tlkm-rekrut-ahli-akuntansi-hingga-perkuat-pengawasan",
+      "date": "2026-12-13"
+    },
+    {
+      "name": "Katadata",
+      "title": "Bursa Bakal Terus Awasi Kasus Anomali Transaksi Rp 5 Triliun TLKM, Libatkan OJK",
+      "url": "https://katadata.co.id/amp/finansial/bursa/6a020cc075b5c/bursa-bakal-terus-awasi-kasus-anomali-transaksi-rp-5-triliun-tlkm-libatkan-ojk",
+      "date": "2026-05-12"
+    },
+    {
+      "name": "BCA Sekuritas (IQPlus)",
+      "title": "Telkom Tegaskan Perbaikan Kelola Menyusul Investigasi SEC",
+      "url": "https://bcasekuritas.co.id/latest-news/news/telkom-tegaskan-perbaikan-kelola-menyusul-investigasi-sec",
+      "date": "2026-05-21"
+    }
+  ],
+  "seoTitle": "Investigasi SEC Telkom: Dampak Belum Bisa Diperkirakan",
+  "seoDescription": "Telkom ungkap ke BEI belum bisa perkirakan dampak investigasi SEC dan perkuat ICFR. Pelajaran jejak audit dan kontrol laporan keuangan bagi emiten.",
+  "publishAt": "2026-12-14T09:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Telkom Cannot Yet Estimate Impact of SEC Investigation, Strengthens Financial Reporting Controls and Hires Accounting Experts",
+    "dek": "In a disclosure to the Indonesia Stock Exchange on 10 December 2026, Telkom said it cannot yet estimate the timing, outcome or impact of the US SEC investigation, and detailed steps to improve internal control. The case is a lesson for listed companies on the importance of audit trails and financial reporting control systems.",
+    "summaryHtml": "<ul><li>PT Telkom Indonesia (Persero) Tbk submitted a disclosure to the Indonesia Stock Exchange (IDX) on Thursday, 10 December 2026. The company said it cannot yet estimate the completion timing, outcome or impact of the SEC investigation because the investigation is still ongoing (Kontan).</li><li>Telkom SVP Corporate Secretary Edie Kurniawan said the company will form provisions once the required criteria are met and will disclose further information as required (Kontan).</li><li>Remediation steps listed by Telkom: disciplinary action against employees involved in fictitious transactions, recruitment of accounting, finance and legal staff, use of technical accounting consultants, a simplified organisation structure, and improvements to policies, procedures and systems of internal control over financial reporting (ICFR). A Legal &amp; Compliance Directorate and a Chief Integrity Officer position were created in financial year 2025 (Kontan).</li><li>According to Telkom's disclosures reported in May 2026, the SEC's document requests began in October 2023 in connection with the BTS 4G project involving Telkom Infra and BAKTI Kominfo, then widened to accounting, revenue recognition and internal control. Since May 2024, the US Department of Justice (DOJ) has also requested information related to the FCPA (Katadata).</li><li>Telkom said at the time that about 140 transactions from 2014–2021 worth US$324 million (about Rp5 trillion) allegedly lacked economic substance, and its 2023 and 2024 financial statements were restated (Katadata, BCA Sekuritas).</li></ul>",
+    "analysisHtml": "<h3>Uncertainty that cannot yet be quantified</h3><p>The core of the 10 December disclosure is the admission that the investigation's financial impact cannot yet be estimated. In accounting, a provision is recorded only when an obligation is sufficiently certain and its amount can be measured reliably. That means that until there is clarity from the US authorities, any potential cost will not appear in the financial statements, and the market has to assess the risk without a number. On Friday, 11 December 2026, TLKM shares closed down 0.95% at Rp2,090, and fell 1.42% over the week (Kontan). This article is not investment advice.</p><h3>A legacy data problem, not only a people problem</h3><p>The detail most relevant to technology leaders comes from the May disclosure: Telkom said it could not trace most of the roughly 140 transactions in detail because of system limitations and records nearly a decade old, so transactions are assumed to lack economic substance unless there is evidence otherwise (Katadata). In other words, when the audit trail is incomplete, the burden of proof shifts to the company. This is a direct lesson about data retention, ERP integration across subsidiaries and transaction approval logs.</p><h3>From hiring to control architecture</h3><p>The steps Telkom announced combine the human side (sanctions, expert hiring, consultants) with the structural side (fewer organisational layers, improved ICFR systems). Telkom President Director Dian Siswarini said in May 2026 that the company would further improve governance, and named governance as one of the four pillars of the TLKM 30 transformation (BCA Sekuritas). What the sources do not yet show is how success will be measured: for example a target date for closing control weaknesses or the auditor's test results on the improved ICFR.</p><h3>What to watch</h3><p>Three things are worth watching: developments from the SEC and DOJ, whether Telkom eventually forms a provision, and the next annual report, which will show whether ICFR improvements are judged effective. For other listed companies, especially those dual-listed in the US, the case is likely to push internal audit to re-examine past transactions with subsidiaries and government projects.</p>",
+    "actionHtml": "<h3>For CFOs and Heads of Internal Audit</h3><ol><li>Map large transactions with subsidiaries and government projects over recent years, and make sure supporting documents and economic substance can be proven.</li><li>Test ICFR effectiveness regularly and document remediation of control weaknesses with deadlines.</li></ol><h3>For CIOs</h3><ol><li>Set retention policies for financial data and transaction approval logs that cover legacy systems, including during ERP migrations.</li><li>Reduce manual processes outside systems and make sure every adjusting journal entry has an audit trail.</li></ol><h3>For Compliance Directors and Corporate Secretaries</h3><ol><li>Prepare a disclosure protocol for cross-jurisdiction legal proceedings, including criteria for when provisions and additional disclosures are needed.</li></ol><h3>For GRC and Audit Technology Vendors</h3><ol><li>Offer continuous control monitoring and transaction analytics that can flag transactions without supporting documents.</li></ol>",
+    "faqHtml": "<h3>What did Telkom disclose on 10 December 2026?</h3><p>Telkom said it cannot yet estimate the completion timing, outcome or impact of the SEC investigation, will form provisions if the criteria are met, and detailed steps to improve internal control.</p><h3>Since when has the SEC been investigating Telkom?</h3><p>According to Telkom's disclosures reported by Katadata, the SEC's document requests began in October 2023 in connection with the BTS 4G project, then widened to accounting, revenue recognition and internal control.</p><h3>What is ICFR?</h3><p>ICFR (internal control over financial reporting) is the system of internal controls that ensures financial statements are reliable. Telkom says it is improving its ICFR policies, procedures and systems.</p>",
+    "dataFigure": "US$324M",
+    "dataLabel": "value of about 140 transactions from 2014–2021 that Telkom said allegedly lacked economic substance",
+    "dataSource": "Telkom disclosure via Katadata, 12 May 2026",
+    "seoTitle": "Telkom SEC Probe: Impact Cannot Yet Be Estimated",
+    "seoDescription": "Telkom tells IDX it cannot yet estimate the impact of the SEC investigation and is strengthening ICFR. Lessons on audit trails for listed firms.",
+    "audience": [
+      "CFO",
+      "Head of Internal Audit",
+      "CIO",
+      "Compliance Director"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/telkom-keterbukaan-investigasi-sec-dampak-belum-bisa-diperkirakan-icfr-en.png"
+  },
+  "ja": {
+    "title": "Telkom、米SEC調査の影響は見積もれずと開示　財務報告の内部統制を強化し会計専門家を採用",
+    "dek": "Telkomは2026年12月10日のインドネシア証券取引所（IDX）への適時開示で、米証券取引委員会（SEC）の調査の終了時期、結果、影響をまだ見積もれないとし、内部統制の改善策を詳述した。監査証跡と財務報告の統制システムの重要性について、上場企業にとって教訓となる事例だ。",
+    "summaryHtml": "<ul><li>PT Telkom Indonesia (Persero) Tbkは2026年12月10日（木）、インドネシア証券取引所に適時開示を行った。同社は、調査が継続中であるため、SEC調査の終了時期、結果、影響をまだ見積もれないとした（Kontan）。</li><li>TelkomのEdie Kurniawan上級副社長（コーポレートセクレタリー）は、必要な基準を満たした時点で引当金を計上し、規定に従って追加情報を開示すると述べた（Kontan）。</li><li>Telkomが挙げた改善策は、架空取引に関与した従業員の懲戒処分、会計・財務・法務人材の採用、技術的な会計コンサルタントの活用、組織構造の簡素化、財務報告に係る内部統制（ICFR）の方針・手続き・システムの改善である。2025年度には法務・コンプライアンス本部と最高インテグリティ責任者（Chief Integrity Officer）を設けた（Kontan）。</li><li>2026年5月に報じられたTelkomの開示によると、SECによる文書提出要請は2023年10月、Telkom InfraとBAKTI Kominfoが関わるBTS 4G事業に関連して始まり、その後、会計、収益認識、内部統制に広がった。2024年5月からは米司法省（DOJ）も海外腐敗行為防止法（FCPA）に関する情報を求めている（Katadata）。</li><li>Telkomは当時、2014〜2021年の約140件、総額3億2400万ドル（約5兆ルピア）の取引に経済的実体がない疑いがあるとし、2023年と2024年の財務諸表を修正再表示した（Katadata、BCA Sekuritas）。</li></ul>",
+    "analysisHtml": "<h3>まだ数値化できない不確実性</h3><p>12月10日の開示の核心は、調査の財務的影響をまだ見積もれないと認めた点にある。会計上、引当金は債務が十分に確実で金額を信頼性をもって測定できる場合にのみ計上される。つまり米当局から明確な判断が出るまで、潜在的な負担は財務諸表に現れず、市場は数字なしでリスクを評価しなければならない。TLKM株は2026年12月11日（金）、0.95%安のRp2090で引け、週間では1.42%下落した（Kontan）。本記事は投資を推奨するものではない。</p><h3>人の問題だけでなく古いデータの問題</h3><p>技術部門の責任者にとって最も重要な点は5月の開示にある。Telkomは、システムの制約と10年近く前の記録のため、約140件の取引の大半を詳細に追跡できず、反証がない限り経済的実体がないとみなすとした（Katadata）。言い換えれば、監査証跡が不完全な場合、立証責任は企業側に移る。データ保存、子会社をまたぐERPの統合、取引承認ログについての直接的な教訓である。</p><h3>採用から統制の設計へ</h3><p>Telkomが発表した措置は、人的側面（処分、専門家の採用、コンサルタント）と構造的側面（組織階層の削減、ICFRシステムの改善）を組み合わせている。Dian Siswarini社長は2026年5月、ガバナンスをさらに改善すると述べ、ガバナンスを変革計画「TLKM 30」の4本柱の一つに位置付けた（BCA Sekuritas）。情報源からまだ見えないのは成果の測り方だ。例えば統制上の不備を解消する目標時期や、改善後のICFRに対する監査人の検証結果である。</p><h3>注目点</h3><p>注視すべきは3点ある。SECとDOJの動き、Telkomが最終的に引当金を計上するか、そしてICFRの改善が有効と評価されるかを示す次の年次報告書だ。他の上場企業、特に米国市場にも上場する企業にとって、この事例は子会社や政府事業との過去の取引を内部監査で再点検するきっかけになる可能性が高い。</p>",
+    "actionHtml": "<h3>CFO・内部監査責任者</h3><ol><li>過去数年の子会社や政府事業との大型取引を洗い出し、裏付け書類と経済的実体を証明できるようにする。</li><li>ICFRの有効性を定期的に検証し、統制上の不備の是正を期限とともに文書化する。</li></ol><h3>CIO</h3><ol><li>ERP移行時も含め、旧システムを対象とする財務データと取引承認ログの保存方針を定める。</li><li>システム外の手作業を減らし、すべての修正仕訳に監査証跡を残す。</li></ol><h3>コンプライアンス責任者・コーポレートセクレタリー</h3><ol><li>複数の法域にまたがる法的手続きに関する開示の手順を整え、引当金や追加開示が必要となる基準を定める。</li></ol><h3>GRC・監査テクノロジーのベンダー</h3><ol><li>裏付け書類のない取引を検知できる継続的な統制モニタリングと取引分析を提供する。</li></ol>",
+    "faqHtml": "<h3>Telkomは2026年12月10日に何を開示したのか</h3><p>SEC調査の終了時期、結果、影響をまだ見積もれないこと、基準を満たせば引当金を計上すること、内部統制の改善策を開示した。</p><h3>SECはいつからTelkomを調査しているのか</h3><p>Katadataが報じたTelkomの開示によると、SECの文書提出要請は2023年10月にBTS 4G事業に関連して始まり、その後、会計、収益認識、内部統制に広がった。</p><h3>ICFRとは何か</h3><p>ICFR（財務報告に係る内部統制）は財務諸表の信頼性を確保する内部統制の仕組み。Telkomはその方針、手続き、システムを改善しているとしている。</p>",
+    "dataFigure": "3.24億ドル",
+    "dataLabel": "Telkomが経済的実体がない疑いがあるとした2014〜2021年の約140件の取引額",
+    "dataSource": "Telkomの開示（Katadata経由）、2026年5月12日",
+    "seoTitle": "Telkom、米SEC調査の影響は見積もれずと開示",
+    "seoDescription": "TelkomはIDXへの開示で米SEC調査の影響をまだ見積もれないとし、財務報告の内部統制（ICFR）強化を表明。上場企業にとっての監査証跡の教訓。",
+    "audience": [
+      "CFO",
+      "内部監査責任者",
+      "CIO",
+      "コンプライアンス責任者"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/telkom-keterbukaan-investigasi-sec-dampak-belum-bisa-diperkirakan-icfr-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/telkom-keterbukaan-investigasi-sec-dampak-belum-bisa-diperkirakan-icfr.png"
+}
