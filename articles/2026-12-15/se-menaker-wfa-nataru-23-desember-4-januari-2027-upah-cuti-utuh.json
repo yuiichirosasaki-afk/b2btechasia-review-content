@@ -1,0 +1,99 @@
+{
+  "slug": "se-menaker-wfa-nataru-23-desember-4-januari-2027-upah-cuti-utuh",
+  "title": "SE Menaker M/11/2026: Swasta Diimbau Terapkan WFA 23 Desember dan 4 Januari 2027, Upah dan Cuti Tak Boleh Dipotong",
+  "category": "HR Tech & Workforce Management",
+  "articleType": "berita",
+  "dek": "Kementerian Ketenagakerjaan menerbitkan surat edaran yang mengimbau perusahaan swasta memberi opsi kerja dari lokasi lain pada dua hari di sekitar libur Natal dan Tahun Baru. Imbauan ini tidak wajib, tetapi bila diterapkan, upah dan jatah cuti tahunan pekerja tidak boleh dikurangi, sehingga HR perlu menyiapkan kebijakan, sistem absensi, dan payroll sebelum 23 Desember.",
+  "summaryHtml": "<ul><li>Menteri Ketenagakerjaan Yassierli menerbitkan Surat Edaran Nomor M/11/HK.04/XII/2026 tertanggal 10 Desember 2026 tentang pelaksanaan kerja dari lokasi lain (work from anywhere/WFA) bagi pekerja di perusahaan pada masa libur Natal 2026 dan Tahun Baru 2027 (IDXChannel via RCTI+, Kontan).</li><li>Perusahaan swasta diimbau menerapkan WFA pada 23 Desember 2026 dan 4 Januari 2027. Rujukannya libur Natal 25 Desember dengan cuti bersama 24 Desember, Tahun Baru 1 Januari 2027, serta libur sekolah 21 Desember 2026–3 Januari 2027 (BCA Sekuritas, IDXChannel via RCTI+).</li><li>Imbauan ini tidak bersifat wajib dan disesuaikan dengan karakteristik serta kebutuhan operasional perusahaan. Pekerja yang menjalani WFA tetap wajib menyelesaikan pekerjaan sesuai perjanjian kerja (IDXChannel via RCTI+, Kontan).</li><li>Penerapan WFA tidak boleh mengurangi hak cuti tahunan maupun upah pekerja. Sektor esensial, layanan publik, dan produksi yang membutuhkan kehadiran fisik dapat mengatur pola kerja sesuai kebutuhan operasional. Yassierli menyebut, “kami ingin memberikan fleksibilitas kepada pekerja/buruh” (BCA Sekuritas, Kontan).</li><li>Yassierli juga menegaskan, “Perusahaan tetap dapat beroperasi dengan optimal” (Kontan).</li></ul>",
+  "analysisHtml": "<h3>Lebih sempit dan lebih terarah dari tahun lalu</h3><p>Pada Nataru 2025/2026, Menaker mengimbau WFA selama tiga hari, 29–31 Desember 2025, dan saat itu surat edarannya masih disiapkan ketika imbauan diumumkan (detik). Tahun ini imbauannya hanya dua hari, tetapi posisinya lebih strategis: 23 Desember berada tepat sebelum cuti bersama 24 Desember, dan 4 Januari tepat sesudah libur Tahun Baru. Artinya, pekerja yang mendapat WFA bisa berangkat atau kembali dari mudik tanpa mengambil cuti. Surat edaran juga terbit dua minggu sebelum tanggal pertama, memberi HR waktu yang lebih longgar daripada tahun lalu.</p><h3>Imbauan, tetapi ada dua garis tegas</h3><p>Status hukumnya imbauan, sehingga perusahaan tidak dapat dikenai sanksi karena tidak menerapkan WFA. Namun bila perusahaan memilih menerapkannya, dua syarat tidak bisa ditawar: upah tetap penuh dan hari WFA tidak boleh dihitung sebagai cuti tahunan. Celah yang perlu dicermati adalah praktik di lapangan, misalnya perusahaan yang mencatat WFA sebagai izin atau cuti di sistem HRIS karena belum ada kode kehadiran khusus. Kesalahan administratif seperti ini dapat berujung pada perselisihan, terutama di perusahaan dengan serikat pekerja aktif.</p><h3>Siapa yang diuntungkan dan siapa yang repot</h3><p>Perusahaan jasa profesional, teknologi, dan kantor pusat relatif mudah menerapkan WFA. Pabrik, ritel, logistik, dan layanan pelanggan justru sedang menghadapi puncak beban akhir tahun dan secara eksplisit diberi ruang untuk mengatur pola kerja sendiri. Kemungkinan yang muncul adalah perlakuan berbeda dalam satu perusahaan: staf kantor WFA, staf operasional tetap masuk. Ini berpotensi memicu persoalan rasa keadilan, sehingga komunikasi internal dan kompensasi alternatif, seperti penjadwalan giliran libur, menjadi penting.</p><h3>Dimensi keamanan dan infrastruktur</h3><p>WFA saat libur berarti akses jarak jauh dari jaringan rumah, kampung halaman, atau tempat umum. Bagi tim TI, ini menambah risiko akses tidak aman tepat ketika jumlah personel jaga berkurang. Sumber tidak membahas aspek ini, tetapi perusahaan yang menerapkan WFA perlu memastikan VPN, autentikasi multifaktor, dan jalur dukungan TI tetap berjalan pada dua tanggal tersebut.</p>",
+  "actionHtml": "<h3>Untuk HR Director</h3><ol><li>Putuskan dan umumkan paling lambat pekan ini apakah perusahaan menerapkan WFA pada 23 Desember 2026 dan 4 Januari 2027, beserta unit yang dikecualikan karena kebutuhan operasional.</li><li>Buat kode kehadiran khusus WFA di sistem absensi atau HRIS agar hari tersebut tidak tercatat sebagai cuti tahunan atau izin.</li><li>Untuk unit yang tetap masuk, siapkan skema giliran atau kompensasi lain dan komunikasikan alasannya secara terbuka.</li></ol><h3>Untuk CFO dan Kepala Payroll</h3><ol><li>Pastikan perhitungan upah Desember dan Januari tidak memotong tunjangan yang terkait kehadiran bagi pekerja WFA, sesuai syarat upah tetap utuh dalam surat edaran.</li></ol><h3>Untuk CIO dan CISO</h3><ol><li>Uji kapasitas VPN dan aplikasi kolaborasi untuk dua tanggal tersebut, wajibkan autentikasi multifaktor, dan tetapkan petugas jaga TI.</li></ol>",
+  "faqHtml": "<h3>Kapan tanggal WFA Nataru 2026/2027 untuk karyawan swasta?</h3><p>Surat Edaran Menaker Nomor M/11/HK.04/XII/2026 mengimbau WFA pada 23 Desember 2026 dan 4 Januari 2027.</p><h3>Apakah perusahaan wajib menerapkan WFA saat Nataru?</h3><p>Tidak. Surat edaran ini berupa imbauan yang disesuaikan dengan karakteristik dan operasional perusahaan.</p><h3>Apakah WFA memotong cuti tahunan atau gaji?</h3><p>Tidak. Surat edaran menegaskan WFA tidak boleh mengurangi hak cuti tahunan maupun upah pekerja.</p>",
+  "dataFigure": "2 hari",
+  "dataLabel": "tanggal WFA yang diimbau bagi swasta: 23 Desember 2026 dan 4 Januari 2027",
+  "dataSource": "SE Menaker M/11/HK.04/XII/2026 via IDXChannel, 11 Desember 2026",
+  "audience": [
+    "HR Director",
+    "CFO",
+    "Kepala Payroll",
+    "CIO"
+  ],
+  "tags": [
+    "WFA",
+    "Nataru 2026/2027",
+    "Kemnaker",
+    "Surat Edaran Menaker",
+    "Cuti tahunan",
+    "Payroll"
+  ],
+  "sources": [
+    {
+      "name": "IDXChannel via RCTI+",
+      "title": "Menaker Imbau Perusahaan Terapkan WFA Jelang Natal dan Usai Tahun Baru",
+      "url": "https://www.rctiplus.com/news/detail/idxchannel/5535384/menaker-imbau-perusahaan-terapkan-wfa-jelang-natal-dan-usai-tahun-baru",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "Kontan",
+      "title": "Kemnaker Minta Perusahaan Swasta Terapkan WFA Saat Nataru, Hak Cuti dan Upah Utuh",
+      "url": "https://nasional.kontan.co.id/news/kemnaker-minta-perusahaan-swasta-terapkan-wfa-saat-nataru-hak-cuti-dan-upah-utuh",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "BCA Sekuritas",
+      "title": "Kemnaker Imbau Perusahaan Terapkan WFA di 23 Desember dan 4 Januari",
+      "url": "https://bcasekuritas.co.id/latest-news/news/kemnaker-imbau-perusahaan-terapkan-wfa-di-23-desember-dan-4-januari",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "detik",
+      "title": "Menaker Minta Perusahaan Swasta WFA Saat Nataru, Cuti dan Gaji Karyawan Utuh",
+      "url": "https://www.detik.com/kalimantan/bisnis/d-8266018/menaker-minta-perusahaan-swasta-wfa-saat-nataru-cuti-dan-gaji-karyawan-utuh",
+      "date": "2025-12-18"
+    }
+  ],
+  "seoTitle": "WFA Nataru 2026/2027: SE Menaker 23 Desember dan 4 Januari",
+  "seoDescription": "SE Menaker M/11/HK.04/XII/2026 imbau swasta terapkan WFA 23 Desember 2026 dan 4 Januari 2027 tanpa potong upah dan cuti. Langkah bagi HR dan payroll.",
+  "publishAt": "2026-12-15T09:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Manpower Circular M/11/2026: Private Firms Urged to Allow WFA on 23 December and 4 January 2027, No Cuts to Pay or Leave",
+    "dek": "The Ministry of Manpower has issued a circular urging private companies to offer work-from-anywhere on two days around the Christmas and New Year holidays. The appeal is not mandatory, but where it is applied, workers' wages and annual leave must not be reduced, so HR needs to prepare policy, attendance systems and payroll before 23 December.",
+    "summaryHtml": "<ul><li>Manpower Minister Yassierli issued Circular Number M/11/HK.04/XII/2026 dated 10 December 2026 on work from another location (work from anywhere/WFA) for company workers during the Christmas 2026 and New Year 2027 holidays (IDXChannel via RCTI+, Kontan).</li><li>Private companies are urged to apply WFA on 23 December 2026 and 4 January 2027. The dates refer to the Christmas holiday on 25 December with collective leave on 24 December, New Year on 1 January 2027, and school holidays from 21 December 2026 to 3 January 2027 (BCA Sekuritas, IDXChannel via RCTI+).</li><li>The appeal is not mandatory and should fit each company's characteristics and operational needs. Workers on WFA must still complete their work under their employment agreement (IDXChannel via RCTI+, Kontan).</li><li>WFA must not reduce workers' annual leave or wages. Essential sectors, public services and production that requires physical presence may arrange work patterns according to operational needs. Yassierli said the ministry wants to give workers flexibility (BCA Sekuritas, Kontan).</li><li>Yassierli also stressed that companies can still operate optimally (Kontan).</li></ul>",
+    "analysisHtml": "<h3>Narrower and more targeted than last year</h3><p>For the 2025/2026 holidays, the minister urged WFA for three days, 29–31 December 2025, and the circular was still being prepared when the appeal was announced (detik). This year the appeal covers only two days, but they are placed more strategically: 23 December falls just before collective leave on 24 December, and 4 January just after the New Year holiday. This means workers given WFA can travel home or return without taking leave. The circular was also issued two weeks before the first date, giving HR more lead time than last year.</p><h3>An appeal, but with two firm lines</h3><p>Legally it is an appeal, so companies cannot be sanctioned for not applying WFA. But if a company chooses to apply it, two conditions are non-negotiable: wages stay in full and WFA days must not count as annual leave. The gap to watch is practice on the ground, for example companies recording WFA as permission or leave in their HRIS because there is no dedicated attendance code. Administrative errors like this can lead to disputes, especially at companies with active unions.</p><h3>Who benefits and who struggles</h3><p>Professional services, technology firms and head offices can apply WFA relatively easily. Factories, retail, logistics and customer service are facing year-end peak workloads and are explicitly given room to set their own work patterns. A likely result is different treatment within one company: office staff on WFA, operational staff on site. This can raise fairness concerns, so internal communication and alternative compensation, such as rotating days off, become important.</p><h3>The security and infrastructure dimension</h3><p>WFA during the holidays means remote access from home networks, hometowns or public places. For IT teams this adds the risk of insecure access just when fewer staff are on duty. The sources do not discuss this aspect, but companies applying WFA should make sure VPNs, multi-factor authentication and IT support lines keep running on the two dates.</p>",
+    "actionHtml": "<h3>For HR Directors</h3><ol><li>Decide and announce this week whether the company will apply WFA on 23 December 2026 and 4 January 2027, and which units are exempt for operational reasons.</li><li>Create a dedicated WFA attendance code in the attendance system or HRIS so those days are not recorded as annual leave or permission.</li><li>For units that stay on site, prepare a rotation or other compensation scheme and explain the reasons openly.</li></ol><h3>For CFOs and Heads of Payroll</h3><ol><li>Make sure December and January payroll does not cut attendance-linked allowances for WFA workers, in line with the circular's full-wage condition.</li></ol><h3>For CIOs and CISOs</h3><ol><li>Test VPN and collaboration-tool capacity for the two dates, require multi-factor authentication and assign IT duty staff.</li></ol>",
+    "faqHtml": "<h3>What are the WFA dates for private employees for the 2026/2027 holidays?</h3><p>Manpower Circular Number M/11/HK.04/XII/2026 urges WFA on 23 December 2026 and 4 January 2027.</p><h3>Are companies required to apply WFA during the holidays?</h3><p>No. The circular is an appeal to be adjusted to each company's characteristics and operations.</p><h3>Does WFA reduce annual leave or pay?</h3><p>No. The circular stresses that WFA must not reduce workers' annual leave or wages.</p>",
+    "dataFigure": "2 days",
+    "dataLabel": "WFA dates urged for the private sector: 23 December 2026 and 4 January 2027",
+    "dataSource": "Manpower Circular M/11/HK.04/XII/2026 via IDXChannel, 11 December 2026",
+    "seoTitle": "Indonesia Holiday WFA: Circular Sets 23 Dec and 4 Jan",
+    "seoDescription": "Indonesia's Manpower Circular M/11/HK.04/XII/2026 urges private firms to allow WFA on 23 December 2026 and 4 January 2027 with full pay and leave.",
+    "audience": [
+      "HR Director",
+      "CFO",
+      "Head of Payroll",
+      "CIO"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/se-menaker-wfa-nataru-23-desember-4-januari-2027-upah-cuti-utuh-en.png"
+  },
+  "ja": {
+    "title": "労働相通達M/11/2026　民間に12月23日と1月4日の在宅・遠隔勤務を要請、賃金・休暇の削減は不可",
+    "dek": "インドネシア労働省は、クリスマスと年末年始の休日前後の2日間に、場所を問わない働き方（WFA）の選択肢を与えるよう民間企業に求める通達を出した。要請は義務ではないが、実施する場合は賃金と年次有給休暇を減らしてはならず、人事部門は12月23日までに方針、勤怠システム、給与計算を整える必要がある。",
+    "summaryHtml": "<ul><li>Yassierli労働相は2026年12月10日付で通達第M/11/HK.04/XII/2026号を出し、2026年のクリスマスと2027年の新年の休暇期間における企業の労働者の別の場所での勤務（ワーク・フロム・エニウェア、WFA）について定めた（RCTI+経由のIDXChannel、Kontan）。</li><li>民間企業は2026年12月23日と2027年1月4日にWFAを実施するよう求められた。根拠は12月25日のクリスマスと24日の一斉休暇、2027年1月1日の新年、2026年12月21日から2027年1月3日までの学校休暇である（BCA Sekuritas、RCTI+経由のIDXChannel）。</li><li>要請は義務ではなく、各社の特性と業務上の必要に応じて判断する。WFAの労働者も雇用契約に沿って業務を遂行しなければならない（RCTI+経由のIDXChannel、Kontan）。</li><li>WFAの実施によって年次有給休暇や賃金を減らしてはならない。エッセンシャル部門、公共サービス、物理的な出勤が必要な生産部門は業務上の必要に応じて勤務形態を決められる。Yassierli氏は労働者に柔軟性を与えたいと述べた（BCA Sekuritas、Kontan）。</li><li>同氏は企業が引き続き最適に操業できるとも強調した（Kontan）。</li></ul>",
+    "analysisHtml": "<h3>昨年より日数を絞り、狙いを明確に</h3><p>2025〜2026年の年末年始では、労働相は2025年12月29〜31日の3日間のWFAを求め、要請を発表した時点では通達はまだ準備中だった（detik）。今年は2日間だけだが、日付の位置づけはより戦略的だ。12月23日は24日の一斉休暇の直前、1月4日は新年休暇の直後にあたる。WFAを認められた労働者は、休暇を取らずに帰省の出発や帰着ができることになる。通達は最初の対象日の2週間前に出ており、人事部門には昨年より準備期間がある。</p><h3>要請だが2つの明確な線引き</h3><p>法的には要請であり、WFAを実施しない企業が制裁を受けることはない。ただし実施する場合、賃金を全額支払うことと、WFAの日を年次有給休暇として数えないことの2条件は譲れない。注意すべきは現場の運用で、専用の勤怠コードがないためにWFAを人事システム上で欠勤や休暇として記録する例が考えられる。こうした事務的な誤りは、特に労働組合が活発な企業では紛争につながりうる。</p><h3>恩恵を受ける側と負担を負う側</h3><p>専門サービス、テクノロジー企業、本社部門はWFAを導入しやすい。一方、工場、小売、物流、顧客対応は年末の繁忙期にあり、勤務形態を自ら決める余地が明示的に認められている。同じ会社の中で本社スタッフはWFA、現場スタッフは出勤という扱いの差が生じる可能性が高く、公平感の問題を招きかねない。社内への説明や、交代制の休日などの代替措置が重要になる。</p><h3>セキュリティーとインフラの側面</h3><p>休暇期間中のWFAは、自宅や帰省先、公共の場所のネットワークからのリモートアクセスを意味する。IT部門にとっては、当番要員が減る時期に安全でないアクセスのリスクが増える。情報源はこの点に触れていないが、WFAを実施する企業は2日間ともVPN、多要素認証、ITサポート窓口が機能するよう確認する必要がある。</p>",
+    "actionHtml": "<h3>人事責任者</h3><ol><li>2026年12月23日と2027年1月4日にWFAを実施するか、業務上の理由で対象外とする部門はどこかを今週中に決めて周知する。</li><li>勤怠システムや人事システムにWFA専用の勤怠コードを設け、当日が年次有給休暇や欠勤として記録されないようにする。</li><li>出勤を続ける部門には交代制などの代替措置を用意し、理由を丁寧に説明する。</li></ol><h3>CFO・給与計算責任者</h3><ol><li>賃金を全額支払うという通達の条件に沿って、12月と1月の給与計算でWFA労働者の出勤連動手当が削られないよう確認する。</li></ol><h3>CIO・CISO</h3><ol><li>2日間のVPNとコラボレーションツールの容量を検証し、多要素認証を義務付け、IT当番要員を決める。</li></ol>",
+    "faqHtml": "<h3>2026〜2027年の年末年始の民間向けWFAはいつか</h3><p>労働相通達第M/11/HK.04/XII/2026号は、2026年12月23日と2027年1月4日のWFAを求めている。</p><h3>企業はWFAを実施する義務があるのか</h3><p>ない。通達は各社の特性と業務に応じて判断する要請である。</p><h3>WFAで年次有給休暇や賃金が減るのか</h3><p>減らない。通達はWFAによって年次有給休暇や賃金を減らしてはならないと明記している。</p>",
+    "dataFigure": "2日間",
+    "dataLabel": "民間に要請されたWFAの日：2026年12月23日と2027年1月4日",
+    "dataSource": "労働相通達M/11/HK.04/XII/2026（IDXChannel経由）、2026年12月11日",
+    "seoTitle": "インドネシア年末年始WFA　12月23日と1月4日",
+    "seoDescription": "インドネシア労働相通達M/11/HK.04/XII/2026は、民間企業に2026年12月23日と2027年1月4日のWFAを要請。賃金と休暇の削減は不可。",
+    "audience": [
+      "人事責任者",
+      "CFO",
+      "給与計算責任者",
+      "CIO"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/se-menaker-wfa-nataru-23-desember-4-januari-2027-upah-cuti-utuh-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/se-menaker-wfa-nataru-23-desember-4-januari-2027-upah-cuti-utuh.png"
+}
