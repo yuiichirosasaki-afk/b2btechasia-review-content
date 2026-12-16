@@ -1,0 +1,135 @@
+{
+  "slug": "ovo-blokir-8000-akun-judi-online-2026-qris-nominal-kecil-67-persen",
+  "title": "OVO Blokir 8.000 Akun Terkait Judi Online pada 2026, Saat Transaksi QRIS di Bawah Rp20.000 Capai 67%",
+  "category": "FinTech & Financial Operations",
+  "articleType": "analisis",
+  "dek": "OVO melaporkan telah memblokir lebih dari 8.000 akun yang terkait dengan lebih dari 12.000 situs judi online sepanjang 2026, naik dari sekitar 7.000 akun pada 2025. Pada saat yang sama, transaksi QRIS bernilai kecil melonjak, kombinasi yang membuat pemantauan transaksi mencurigakan di dompet digital makin bergantung pada analitik perilaku, bukan sekadar batas nominal.",
+  "summaryHtml": "<ul><li>OVO memblokir lebih dari 8.000 akun yang terkait dengan lebih dari 12.000 situs judi online sepanjang 2026 dan menerima lebih dari 17.000 laporan masyarakat, menurut Asep Haekal, Marketing Director Financial Services Grab Indonesia, dalam acara Catatan Akhir Tahun OVO 2026 di Jakarta (Bisnis.com, Katadata).</li><li>Pada 2025, OVO memblokir sekitar 7.000 akun dalam dua periode. Saat itu COO OVO Eddie Martono menyebut transaksi judi online di platform turun hingga 97% berkat upaya bersama (Bisnis.com).</li><li>Program Gebuk Judol, kolaborasi OVO, Grab, Bank Indonesia, PPATK, dan Komdigi sejak November 2024, memakai uji tuntas nasabah, uji tuntas lanjutan, pemantauan perilaku, dan machine learning. Putaran ketiga berlangsung 1 Oktober–30 November 2026 (Katadata).</li><li>PPATK mencatat perputaran dana judi online pada semester I 2026 sebesar Rp86,8 triliun dari 463,3 juta transaksi, turun 12,9% secara tahunan. Setoran melalui bank dan dompet digital mencapai Rp9,7 triliun atau 44% dari total setoran (Katadata).</li><li>Di sisi bisnis, transaksi QRIS OVO di bawah Rp20.000 mencapai 67% dari total transaksi QRIS pada 2026, naik dari 50% pada 2025. Nilai transaksi QRIS OVO naik 52% secara tahunan, dan QRIS di merchant online naik 227% (Katadata).</li></ul>",
+  "analysisHtml": "<h3>Kenaikan blokir belum tentu berarti masalah membesar</h3><p>Angka 8.000 akun pada 2026 dibanding sekitar 7.000 pada 2025 mudah dibaca sebagai tanda judi online makin marak di dompet digital. Pembacaan itu terlalu cepat. Jumlah blokir mencerminkan dua hal sekaligus: aktivitas pelaku dan intensitas deteksi. Jumlah situs yang terdeteksi relatif sama dengan 2025, sekitar 12.000, sementara laporan masyarakat tercatat lebih dari 17.000 dibanding lebih dari 16.000 pada 2025. Data PPATK justru menunjukkan perputaran dana judi online nasional turun 12,9% pada semester I 2026. Yang belum diungkap OVO adalah nilai transaksi dari akun yang diblokir, sehingga dampak finansial sebenarnya sulit diukur.</p><h3>Transaksi kecil, tantangan deteksi besar</h3><p>Data QRIS OVO memperlihatkan pergeseran perilaku: dua pertiga transaksi kini di bawah Rp20.000. Ini kabar baik bagi inklusi pembayaran, tetapi menyulitkan pemantauan. Setoran judi online cenderung bernilai kecil dan berulang, sehingga aturan berbasis ambang nominal makin tidak efektif ketika transaksi sah juga didominasi nominal kecil. Kemungkinan besar, penyelenggara dompet digital akan makin bergantung pada pola perilaku, seperti frekuensi, jam transaksi, dan jaringan akun penerima, serta berbagi data dengan otoritas. Pendekatan machine learning yang disebut OVO sejalan dengan arah itu.</p><h3>Kepatuhan jadi bagian dari model bisnis</h3><p>Bagi industri pembayaran, pemberantasan judi online sudah bukan sekadar program tanggung jawab sosial. Komdigi melaporkan akun dompet digital yang diduga terafiliasi judi online ke Bank Indonesia pada Juli 2026, termasuk 1.097 akun OVO. Tekanan regulator berarti biaya kepatuhan, seperti tim pemantauan, sistem deteksi, dan penanganan laporan, menjadi bagian tetap dari biaya operasi. Pemain yang lebih kecil kemungkinan menghadapi beban relatif lebih berat.</p><h3>Yang perlu dicermati</h3><p>Klaim penurunan transaksi judi online hingga 97% di platform berasal dari OVO sendiri dan tidak diverifikasi secara independen dalam sumber. Pertumbuhan QRIS di merchant online sebesar 227% juga perlu diamati, karena kanal online lebih mudah disalahgunakan sebagai merchant fiktif dibanding warung fisik.</p>",
+  "actionHtml": "<h3>Untuk Kepala Kepatuhan dan Manajemen Risiko (bank, PJP, dompet digital)</h3><ol><li>Tinjau aturan pemantauan transaksi yang masih bertumpu pada ambang nominal, dan tambahkan indikator perilaku seperti frekuensi, jam, serta pola rekening tujuan.</li><li>Perkuat uji tuntas merchant QRIS online, termasuk verifikasi usaha nyata dan pemantauan lonjakan transaksi kecil yang tidak wajar.</li><li>Dokumentasikan alur laporan masyarakat hingga pemblokiran dan pelaporan ke PPATK agar siap diaudit.</li></ol><h3>Untuk CFO dan Kepala Pembayaran di Merchant</h3><ol><li>Pastikan akun merchant dan rekening penampung tidak dipinjamkan atau dipakai pihak lain, karena pemblokiran dapat menghentikan arus kas.</li><li>Pantau biaya dan pola transaksi QRIS bernilai kecil yang kini mendominasi, untuk perencanaan rekonsiliasi dan biaya MDR.</li></ol><h3>Untuk Vendor RegTech dan Anti-Fraud</h3><ol><li>Siapkan model deteksi yang bekerja pada transaksi mikro dan dapat menjelaskan alasan pemblokiran kepada regulator.</li></ol>",
+  "faqHtml": "<h3>Berapa akun OVO yang diblokir karena judi online pada 2026?</h3><p>OVO melaporkan lebih dari 8.000 akun yang terkait dengan lebih dari 12.000 situs judi online diblokir sepanjang 2026, naik dari sekitar 7.000 akun pada 2025.</p><h3>Apa itu program Gebuk Judol?</h3><p>Gebuk Judol adalah kolaborasi OVO, Grab, Bank Indonesia, PPATK, dan Komdigi sejak November 2024 untuk mendeteksi dan memblokir akun yang dipakai untuk pembayaran judi online, termasuk lewat laporan masyarakat dan machine learning.</p><h3>Berapa porsi transaksi QRIS nominal kecil di OVO?</h3><p>Transaksi QRIS OVO di bawah Rp20.000 mencapai 67% dari total transaksi QRIS pada 2026, naik dari 50% pada 2025.</p>",
+  "dataFigure": "8.000+",
+  "dataLabel": "akun OVO diblokir karena terkait judi online sepanjang 2026",
+  "dataSource": "OVO via Bisnis.com dan Katadata, 16 Desember 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "2025",
+        "value": 7000,
+        "display": "±7.000"
+      },
+      {
+        "label": "2026",
+        "value": 8000,
+        "display": "8.000+"
+      }
+    ]
+  },
+  "audience": [
+    "Kepala Kepatuhan",
+    "Kepala Manajemen Risiko",
+    "CFO",
+    "Kepala Pembayaran"
+  ],
+  "tags": [
+    "OVO",
+    "Judi online",
+    "Gebuk Judol",
+    "PPATK",
+    "QRIS",
+    "Anti pencucian uang"
+  ],
+  "sources": [
+    {
+      "name": "Bisnis.com",
+      "title": "OVO Blokir 8.000 Akun Diduga Terkait Judol Sepanjang 2026",
+      "url": "https://teknologi.bisnis.com/read/20261216/101/2030146/ovo-blokir-8000-akun-diduga-terkait-judol-sepanjang-2026",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "Katadata",
+      "title": "Marak Judol Pakai Dompet Digital, OVO Tutup 8.000 Akun",
+      "url": "https://katadata.co.id/digital/fintech/6b22976abec17/marak-judol-pakai-dompet-digital-ovo-tutup-8000-akun",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "Katadata",
+      "title": "Transaksi QRIS Nominal Kecil Makin Ramai, OVO Catat Pertumbuhan 3 Kali Lipat",
+      "url": "https://katadata.co.id/digital/fintech/6b225321caf08/transaksi-qris-nominal-kecil-makin-ramai-ovo-catat-pertumbuhan-3-kali-lipat",
+      "date": "2026-12-16"
+    }
+  ],
+  "seoTitle": "OVO Blokir 8.000 Akun Judi Online 2026, QRIS Kecil 67%",
+  "seoDescription": "OVO blokir 8.000 akun terkait 12.000 situs judi online pada 2026. Transaksi QRIS di bawah Rp20.000 capai 67%. Implikasi bagi kepatuhan dompet digital.",
+  "publishAt": "2026-12-17T10:30:00+07:00",
+  "en": {
+    "title": "OVO Blocks 8,000 Online Gambling-Linked Accounts in 2026 as QRIS Payments Under Rp20,000 Reach 67%",
+    "dek": "OVO reports that it blocked more than 8,000 accounts linked to more than 12,000 online gambling sites during 2026, up from about 7,000 accounts in 2025. At the same time, small-value QRIS transactions have surged, a combination that makes monitoring of suspicious e-wallet transactions depend more on behavioural analytics than on value thresholds.",
+    "summaryHtml": "<ul><li>OVO blocked more than 8,000 accounts linked to more than 12,000 online gambling sites during 2026 and received more than 17,000 public reports, according to Asep Haekal, Marketing Director Financial Services at Grab Indonesia, at the OVO 2026 year-end event in Jakarta (Bisnis.com, Katadata).</li><li>In 2025, OVO blocked about 7,000 accounts over two periods. At the time, OVO COO Eddie Martono said online gambling transactions on the platform fell by up to 97% thanks to the joint effort (Bisnis.com).</li><li>The Gebuk Judol programme, a collaboration since November 2024 between OVO, Grab, Bank Indonesia, PPATK and Komdigi, uses customer due diligence, enhanced due diligence, behavioural monitoring and machine learning. Its third round ran from 1 October to 30 November 2026 (Katadata).</li><li>PPATK recorded online gambling fund turnover in the first half of 2026 of Rp86.8 trillion across 463.3 million transactions, down 12.9% year on year. Deposits through banks and e-wallets reached Rp9.7 trillion, or 44% of total deposits (Katadata).</li><li>On the business side, OVO QRIS transactions below Rp20,000 made up 67% of all its QRIS transactions in 2026, up from 50% in 2025. OVO's QRIS transaction value rose 52% year on year, and QRIS at online merchants rose 227% (Katadata).</li></ul>",
+    "analysisHtml": "<h3>More blocks do not necessarily mean a bigger problem</h3><p>The figure of 8,000 accounts in 2026 against about 7,000 in 2025 is easy to read as a sign that online gambling is spreading on e-wallets. That reading is too quick. The number of blocks reflects two things at once: offender activity and detection intensity. The number of sites detected was similar to 2025, at about 12,000, while public reports stood at more than 17,000 against more than 16,000 in 2025. PPATK data in fact show national online gambling turnover fell 12.9% in the first half of 2026. What OVO has not disclosed is the transaction value of the blocked accounts, so the real financial impact is hard to measure.</p><h3>Small transactions, big detection challenge</h3><p>OVO's QRIS data show a shift in behaviour: two-thirds of transactions are now below Rp20,000. That is good news for payment inclusion but makes monitoring harder. Online gambling deposits tend to be small and repeated, so value-threshold rules become less effective when legitimate transactions are also dominated by small amounts. E-wallet operators will most likely rely more on behavioural patterns, such as frequency, transaction time and networks of receiving accounts, and on data sharing with authorities. The machine learning approach OVO describes is in line with that direction.</p><h3>Compliance becomes part of the business model</h3><p>For the payments industry, fighting online gambling is no longer just a social responsibility programme. Komdigi reported e-wallet accounts suspected of links to online gambling to Bank Indonesia in July 2026, including 1,097 OVO accounts. Regulatory pressure means compliance costs, such as monitoring teams, detection systems and report handling, become a fixed part of operating costs. Smaller players are likely to face a relatively heavier burden.</p><h3>What to watch</h3><p>The claim that online gambling transactions on the platform fell by up to 97% comes from OVO itself and is not independently verified in the sources. The 227% growth in QRIS at online merchants also deserves attention, because online channels are easier to misuse as fictitious merchants than physical shops.</p>",
+    "actionHtml": "<h3>For Heads of Compliance and Risk Management (banks, payment providers, e-wallets)</h3><ol><li>Review transaction monitoring rules that still rely on value thresholds, and add behavioural indicators such as frequency, time and destination account patterns.</li><li>Strengthen due diligence on online QRIS merchants, including verification of a real business and monitoring of unusual spikes in small transactions.</li><li>Document the flow from public reports to blocking and reporting to PPATK so it is ready for audit.</li></ol><h3>For CFOs and Heads of Payments at Merchants</h3><ol><li>Make sure merchant accounts and collection accounts are not lent to or used by others, because blocking can stop cash flow.</li><li>Track costs and patterns of the small-value QRIS transactions that now dominate, for reconciliation planning and MDR costs.</li></ol><h3>For RegTech and Anti-Fraud Vendors</h3><ol><li>Prepare detection models that work on micro-transactions and can explain blocking decisions to regulators.</li></ol>",
+    "faqHtml": "<h3>How many OVO accounts were blocked for online gambling in 2026?</h3><p>OVO reports that more than 8,000 accounts linked to more than 12,000 online gambling sites were blocked during 2026, up from about 7,000 accounts in 2025.</p><h3>What is the Gebuk Judol programme?</h3><p>Gebuk Judol is a collaboration since November 2024 between OVO, Grab, Bank Indonesia, PPATK and Komdigi to detect and block accounts used to pay for online gambling, including through public reports and machine learning.</p><h3>What share of OVO's QRIS transactions are small-value?</h3><p>OVO QRIS transactions below Rp20,000 made up 67% of all its QRIS transactions in 2026, up from 50% in 2025.</p>",
+    "dataFigure": "8,000+",
+    "dataLabel": "OVO accounts blocked for links to online gambling during 2026",
+    "dataSource": "OVO via Bisnis.com and Katadata, 16 December 2026",
+    "chart": {
+      "bars": [
+        {
+          "label": "2025",
+          "value": 7000,
+          "display": "~7,000"
+        },
+        {
+          "label": "2026",
+          "value": 8000,
+          "display": "8,000+"
+        }
+      ]
+    },
+    "seoTitle": "OVO Blocks 8,000 Gambling-Linked Accounts in 2026",
+    "seoDescription": "OVO blocked 8,000 accounts linked to 12,000 online gambling sites in 2026, while QRIS payments under Rp20,000 hit 67%. Lessons for e-wallet compliance.",
+    "audience": [
+      "Head of Compliance",
+      "Head of Risk Management",
+      "CFO",
+      "Head of Payments"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ovo-blokir-8000-akun-judi-online-2026-qris-nominal-kecil-67-persen-en.png"
+  },
+  "ja": {
+    "title": "OVO、2026年にオンライン賭博関連の8000口座を凍結　2万ルピア未満のQRIS決済が67%に",
+    "dek": "電子マネーのOVOは、2026年に1万2000超のオンライン賭博サイトに関連する8000超の口座を凍結したと発表した。2025年の約7000口座から増えた。同時に少額のQRIS決済が急増しており、電子ウォレットの不審取引監視は金額基準よりも行動分析に頼る度合いが高まっている。",
+    "summaryHtml": "<ul><li>Grab IndonesiaのAsep Haekal金融サービス担当マーケティングディレクターはジャカルタで開いたOVOの2026年末イベントで、OVOが2026年に1万2000超のオンライン賭博サイトに関連する8000超の口座を凍結し、1万7000件超の市民からの通報を受けたと述べた（Bisnis.com、Katadata）。</li><li>OVOは2025年に2期間で約7000口座を凍結した。当時、OVOのEddie Martono最高執行責任者（COO）は、共同の取り組みでプラットフォーム上のオンライン賭博取引が最大97%減ったと述べていた（Bisnis.com）。</li><li>OVO、Grab、インドネシア銀行（BI）、金融取引報告分析センター（PPATK）、通信デジタル省（Komdigi）が2024年11月から連携する「Gebuk Judol」プログラムは、顧客デューデリジェンス、強化されたデューデリジェンス、行動監視、機械学習を用いる。第3弾は2026年10月1日〜11月30日に実施された（Katadata）。</li><li>PPATKによると、2026年上半期のオンライン賭博の資金回転額は4億6330万件の取引でRp86兆8000億と、前年同期比12.9%減った。銀行と電子ウォレット経由の入金はRp9兆7000億で、入金総額の44%を占めた（Katadata）。</li><li>事業面では、2万ルピア未満のOVOのQRIS取引が2026年に全QRIS取引の67%に達し、2025年の50%から上昇した。OVOのQRIS取引額は前年比52%増、オンライン加盟店でのQRIS取引は227%増だった（Katadata）。</li></ul>",
+    "analysisHtml": "<h3>凍結の増加は問題の拡大を意味するとは限らない</h3><p>2025年の約7000口座に対し2026年は8000口座という数字は、電子ウォレットでオンライン賭博が広がっている兆候と読まれやすい。だがその解釈は早計だ。凍結件数は、違反者の活動と検知の強度という2つの要素を同時に反映する。検知したサイト数は2025年とほぼ同じ約1万2000で、市民の通報は2025年の1万6000件超に対し1万7000件超だった。PPATKのデータでは、国内のオンライン賭博の資金回転額は2026年上半期に12.9%減っている。OVOは凍結口座の取引額を開示しておらず、実際の金銭的影響は測りにくい。</p><h3>少額取引が検知を難しくする</h3><p>OVOのQRISデータは行動の変化を示す。取引の3分の2が2万ルピア未満になった。決済の普及には朗報だが、監視は難しくなる。オンライン賭博の入金は少額で繰り返される傾向があり、正当な取引も少額中心になれば、金額基準のルールは効きにくくなる。電子ウォレット事業者は今後、頻度、取引時間、受取口座のネットワークといった行動パターンや当局とのデータ共有に一層頼る可能性が高い。OVOが挙げる機械学習の手法はこの方向に沿う。</p><h3>コンプライアンスは事業モデルの一部に</h3><p>決済業界にとって、オンライン賭博対策はもはや社会貢献活動にとどまらない。Komdigiは2026年7月、オンライン賭博との関係が疑われる電子ウォレット口座をBIに報告しており、その中にはOVOの1097口座が含まれていた。規制当局の圧力により、監視チーム、検知システム、通報対応といったコンプライアンス費用は運営費の固定部分となる。小規模事業者ほど相対的に重い負担を負う可能性が高い。</p><h3>注視すべき点</h3><p>プラットフォーム上のオンライン賭博取引が最大97%減ったという主張はOVO自身によるもので、出典では独立に検証されていない。オンライン加盟店でのQRIS取引が227%増えた点も注視に値する。オンラインのチャネルは実店舗に比べ、架空加盟店として悪用されやすいからだ。</p>",
+    "actionHtml": "<h3>コンプライアンス・リスク管理責任者（銀行、決済事業者、電子ウォレット）</h3><ol><li>金額基準に依存する取引監視ルールを見直し、頻度、時間帯、送金先口座のパターンといった行動指標を加える。</li><li>オンラインのQRIS加盟店に対するデューデリジェンスを強化し、事業実態の確認や少額取引の不自然な急増の監視を行う。</li><li>市民通報から口座凍結、PPATKへの報告までの流れを文書化し、監査に備える。</li></ol><h3>加盟店のCFO・決済責任者</h3><ol><li>加盟店口座や集金口座を他者に貸したり使わせたりしない。凍結されれば資金繰りが止まりうる。</li><li>主流となった少額QRIS取引のコストとパターンを把握し、照合業務と加盟店手数料（MDR）の計画に生かす。</li></ol><h3>RegTech・不正対策ベンダー</h3><ol><li>少額取引でも機能し、凍結の理由を規制当局に説明できる検知モデルを用意する。</li></ol>",
+    "faqHtml": "<h3>2026年にオンライン賭博を理由に凍結されたOVOの口座はいくつか</h3><p>OVOによると、2026年に1万2000超のオンライン賭博サイトに関連する8000超の口座を凍結した。2025年は約7000口座だった。</p><h3>Gebuk Judolとは何か</h3><p>OVO、Grab、インドネシア銀行、PPATK、Komdigiが2024年11月から連携する取り組みで、市民の通報や機械学習を使い、オンライン賭博の支払いに使われる口座を検知・凍結する。</p><h3>OVOのQRIS取引に占める少額取引の割合は</h3><p>2万ルピア未満のQRIS取引は2026年に全体の67%を占め、2025年の50%から上昇した。</p>",
+    "dataFigure": "8000超",
+    "dataLabel": "オンライン賭博関連で2026年に凍結されたOVOの口座数",
+    "dataSource": "OVO（Bisnis.com、Katadata経由、2026年12月16日）",
+    "chart": {
+      "bars": [
+        {
+          "label": "2025年",
+          "value": 7000,
+          "display": "約7000"
+        },
+        {
+          "label": "2026年",
+          "value": 8000,
+          "display": "8000超"
+        }
+      ]
+    },
+    "seoTitle": "OVO、賭博関連8000口座を凍結　少額QRISが67%",
+    "seoDescription": "インドネシアの電子マネーOVOが2026年にオンライン賭博関連の8000超の口座を凍結。2万ルピア未満のQRIS決済は67%に。電子ウォレットの不正監視への示唆。",
+    "audience": [
+      "コンプライアンス責任者",
+      "リスク管理責任者",
+      "CFO",
+      "決済責任者"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ovo-blokir-8000-akun-judi-online-2026-qris-nominal-kecil-67-persen-ja.png"
+  },
+  "language": "id",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ovo-blokir-8000-akun-judi-online-2026-qris-nominal-kecil-67-persen.png"
+}

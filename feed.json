@@ -1,7 +1,556 @@
 {
-  "generatedAt": "2026-12-16T08:07:07+07:00",
+  "generatedAt": "2026-12-17T02:58:46+07:00",
   "site": "B2B Tech Asia Review",
   "articles": [
+    {
+      "slug": "telkom-luncurkan-ai-smart-dashboard-bigbox-korporasi-pemerintah",
+      "title": "Telkom Rilis AI Smart Dashboard untuk Korporasi dan Pemerintah: Simulasi Kebijakan hingga Pantauan Bencana",
+      "category": "Enterprise Software & ERP",
+      "articleType": "berita",
+      "dek": "Telkom meluncurkan AI Smart Dashboard, platform dasbor berbasis AI dari BigBox yang menyatukan sumber data, memantau indikator kinerja, dan memberi rekomendasi keputusan bagi korporasi dan instansi pemerintah. Produk ini memperluas AIcosystem TelkomGroup ke lapisan aplikasi, tetapi harga, pelanggan, dan sumber datanya belum diungkap.",
+      "summaryHtml": "<ul><li>Telkom meluncurkan AI Smart Dashboard dari BigBox AI untuk korporasi dan instansi pemerintah. Platform ini mengintegrasikan berbagai sumber data, memantau indikator kinerja, dan menyajikan wawasan untuk pengambilan keputusan (youngster.id, 16 Desember 2026).</li><li>Telkom menyebut enam kapabilitas utama. Yang dirinci adalah AI Dashboard dengan Geospatial Intelligence berbasis peta, Live Hazard Monitoring untuk cuaca dan gempa secara real-time, AI Media Intelligence untuk sentimen publik dan tren media sosial, Policy Simulation untuk proyeksi skenario dan dampak kebijakan termasuk pembangunan daerah, serta AI Assistant untuk pertanyaan dalam bahasa alami (youngster.id).</li><li>Produk ini bagian dari AIcosystem dan didukung AI Center of Excellence Telkom melalui pilar AI Hub. Direktur IT Digital Telkom, Kharim I. G. Siregar, menekankan pentingnya mengubah potensi AI menjadi nilai bisnis (youngster.id).</li><li>AIcosystem diluncurkan pada Juni 2026 dengan pendekatan full-stack: infrastruktur, model dan platform, serta solusi dan aplikasi. Ekosistem ini mencakup Telkomsel AI, Neutra Compute dari NeutraDC, AI Infomedia, AI Digiserve, Telkom University, dan AI Center of Excellence yang diluncurkan September 2025, serta mendukung LLM berbahasa Indonesia (Developing Telecoms).</li></ul>",
+      "analysisHtml": "<h3>Dari infrastruktur ke aplikasi siap pakai</h3><p>Sebelumnya, pengumuman AI Telkom banyak berada di lapisan infrastruktur dan platform, seperti Neutra Compute dan Agentic AI by BigBox. AI Smart Dashboard adalah produk di lapisan paling atas, yakni aplikasi yang langsung dipakai pimpinan organisasi. Ini penting karena pendapatan dari AI di sektor korporasi pada akhirnya datang dari aplikasi yang memecahkan masalah spesifik, bukan dari model semata. Dengan menempatkan dasbor di atas AIcosystem, Telkom kemungkinan ingin menjual paket utuh, mulai dari komputasi hingga antarmuka pengambil keputusan.</p><h3>Sasaran utama tampaknya sektor publik</h3><p>Pilihan fiturnya memberi petunjuk. Simulasi kebijakan pembangunan daerah, pemantauan cuaca dan gempa, serta analisis sentimen publik adalah kebutuhan khas pemerintah daerah dan kementerian, lebih dari kebutuhan perusahaan swasta pada umumnya. Telkom memiliki hubungan panjang dengan instansi pemerintah sebagai penyedia jaringan dan layanan TI, sehingga kanal penjualannya sudah tersedia. Bagi korporasi, nilai dasbor ini kemungkinan lebih terasa di industri yang terpapar risiko lokasi dan cuaca, seperti logistik, energi, perkebunan, dan asuransi.</p><h3>Yang belum dijelaskan</h3><p>Materi peluncuran tidak menyebut harga, model lisensi, pelanggan awal, maupun asal data untuk pemantauan bencana dan sentimen media. Materi juga menyebut enam kapabilitas, tetapi hanya lima yang dirinci. Untuk fitur pemantauan media sosial, pertanyaan tata kelola data perlu diajukan: data apa yang dikumpulkan, bagaimana data pribadi ditangani sesuai UU PDP, dan di mana data disimpan. Tanpa jawaban atas hal-hal ini, sulit menilai daya saingnya terhadap platform business intelligence yang sudah dipakai banyak perusahaan.</p><h3>Biaya sebenarnya ada di integrasi</h3><p>Pengalaman proyek dasbor di banyak organisasi menunjukkan bahwa tampilan jarang menjadi masalah. Hambatan utamanya adalah data yang tersebar, tidak konsisten, dan dimiliki unit berbeda. Fitur AI Assistant dan simulasi hanya seakurat data yang masuk. Calon pembeli sebaiknya menilai produk ini dari kemampuan integrasi dengan sistem ERP dan basis data yang sudah ada, bukan dari demo.</p>",
+      "actionHtml": "<h3>Untuk CIO dan Kepala Data</h3><ol><li>Sebelum menilai dasbor AI apa pun, petakan sumber data yang akan dihubungkan, pemiliknya, dan kualitasnya.</li><li>Minta uji coba dengan data organisasi sendiri, bukan data contoh, dan ukur waktu integrasi dengan ERP serta sistem inti.</li><li>Tanyakan lokasi penyimpanan data, model AI yang dipakai, dan kemampuan ekspor data agar tidak terkunci pada satu vendor.</li></ol><h3>Untuk Pimpinan Instansi Pemerintah dan Direktur Strategi</h3><ol><li>Perlakukan hasil simulasi kebijakan sebagai alat bantu, dan minta penjelasan asumsi serta metode di balik setiap proyeksi.</li><li>Untuk pemantauan media sosial, pastikan ada dasar hukum, kebijakan data pribadi, dan batas penggunaan yang jelas.</li></ol><h3>Untuk Vendor BI dan Integrator Sistem</h3><ol><li>Antisipasi persaingan dari paket AI berbasis operator telekomunikasi, dan tonjolkan keunggulan integrasi serta keahlian domain industri.</li></ol>",
+      "faqHtml": "<h3>Apa itu Telkom AI Smart Dashboard?</h3><p>AI Smart Dashboard adalah platform dasbor berbasis AI dari BigBox, bagian dari AIcosystem Telkom, yang mengintegrasikan sumber data, memantau indikator kinerja, dan memberi wawasan untuk pengambilan keputusan bagi korporasi dan pemerintah.</p><h3>Apa saja fitur AI Smart Dashboard Telkom?</h3><p>Fitur yang dirinci antara lain AI Dashboard dengan Geospatial Intelligence, Live Hazard Monitoring, AI Media Intelligence, Policy Simulation, dan AI Assistant berbahasa alami.</p><h3>Apa itu AIcosystem Telkom?</h3><p>AIcosystem adalah ekosistem AI TelkomGroup yang diluncurkan Juni 2026, mencakup infrastruktur, model dan platform, serta aplikasi dari berbagai unit, termasuk Telkomsel AI, NeutraDC, dan AI Center of Excellence.</p>",
+      "dataFigure": "6",
+      "dataLabel": "kapabilitas utama AI Smart Dashboard menurut Telkom; lima dirinci dalam materi peluncuran",
+      "dataSource": "Telkom via youngster.id, 16 Desember 2026",
+      "audience": [
+        "CIO",
+        "Kepala Data",
+        "Pimpinan instansi pemerintah",
+        "Direktur Strategi"
+      ],
+      "tags": [
+        "Enterprise Adoption",
+        "Telkom Indonesia",
+        "BigBox AI",
+        "AIcosystem",
+        "Business intelligence",
+        "GovTech"
+      ],
+      "sources": [
+        {
+          "name": "youngster.id",
+          "title": "Perluas Ekosistem AI, Telkom Luncurkan AI Smart Dashboard bagi Korporasi dan Pemerintah",
+          "url": "https://youngster.id/headline/technology/perluas-ekosistem-ai-telkom-luncurkan-ai-smart-dashboard-bagi-korporasi-dan-pemerintah/",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Developing Telecoms",
+          "title": "Telkom Indonesia combines group's AI solutions into one big ecosystem",
+          "url": "https://developingtelecoms.com/telecom-technology/enterprise-ecosystems/20350-telkom-indonesia-combines-groups-ai-solutions-into-one-big-ecosystem.html",
+          "date": "2026-06-08"
+        }
+      ],
+      "seoTitle": "Telkom Luncurkan AI Smart Dashboard BigBox untuk Korporasi",
+      "seoDescription": "Telkom luncurkan AI Smart Dashboard dari BigBox: simulasi kebijakan, pantauan bencana, dan analisis sentimen bagi korporasi dan pemerintah. Catatan CIO.",
+      "publishAt": "2026-12-17T12:00:00+07:00",
+      "en": {
+        "title": "Telkom Launches BigBox AI Smart Dashboard for Corporations and Government: From Policy Simulation to Hazard Monitoring",
+        "dek": "Telkom has launched AI Smart Dashboard, an AI-based dashboard platform from BigBox that brings data sources together, tracks performance indicators and offers decision recommendations for corporations and government agencies. The product extends TelkomGroup's AIcosystem to the application layer, but pricing, customers and data sources have not been disclosed.",
+        "summaryHtml": "<ul><li>Telkom launched AI Smart Dashboard from BigBox AI for corporations and government agencies. The platform integrates multiple data sources, monitors performance indicators and presents insights for decision-making (youngster.id, 16 December 2026).</li><li>Telkom cites six main capabilities. Those detailed are AI Dashboard with map-based Geospatial Intelligence, Live Hazard Monitoring for real-time weather and earthquakes, AI Media Intelligence for public sentiment and social media trends, Policy Simulation for projecting policy scenarios and impact including regional development, and AI Assistant for natural-language queries (youngster.id).</li><li>The product is part of AIcosystem and is backed by Telkom's AI Center of Excellence through its AI Hub pillar. Telkom's Director of IT Digital, Kharim I. G. Siregar, stressed the importance of turning AI's potential into business value (youngster.id).</li><li>AIcosystem was launched in June 2026 with a full-stack approach: infrastructure, models and platforms, and solutions and applications. It covers Telkomsel AI, Neutra Compute from NeutraDC, AI Infomedia, AI Digiserve, Telkom University and the AI Center of Excellence launched in September 2025, and supports an Indonesian-language LLM (Developing Telecoms).</li></ul>",
+        "analysisHtml": "<h3>From infrastructure to ready-to-use applications</h3><p>Until now, Telkom's AI announcements were mostly in the infrastructure and platform layers, such as Neutra Compute and Agentic AI by BigBox. AI Smart Dashboard is a product at the very top layer, an application used directly by organisational leaders. That matters because corporate AI revenue ultimately comes from applications that solve specific problems, not from models alone. By placing a dashboard on top of AIcosystem, Telkom likely wants to sell a complete package, from computing to the decision-maker's interface.</p><h3>The main target appears to be the public sector</h3><p>The choice of features is a clue. Regional development policy simulation, weather and earthquake monitoring, and public sentiment analysis are typical needs of regional governments and ministries, more than of private companies in general. Telkom has a long relationship with government agencies as a network and IT services provider, so its sales channel already exists. For corporations, the dashboard's value is likely to be felt most in industries exposed to location and weather risk, such as logistics, energy, plantations and insurance.</p><h3>What has not been explained</h3><p>The launch material does not mention pricing, licensing model, early customers, or where the data for hazard and media monitoring comes from. It also cites six capabilities but details only five. For the social media monitoring feature, data governance questions should be asked: what data is collected, how personal data is handled under the PDP Law, and where data is stored. Without answers to these, it is hard to judge its competitiveness against the business intelligence platforms many companies already use.</p><h3>The real cost is in integration</h3><p>Experience with dashboard projects in many organisations shows the display is rarely the problem. The main obstacle is data that is scattered, inconsistent and owned by different units. The AI Assistant and simulation features are only as accurate as the data fed in. Prospective buyers should judge this product by its ability to integrate with existing ERP systems and databases, not by the demo.</p>",
+        "actionHtml": "<h3>For CIOs and Heads of Data</h3><ol><li>Before evaluating any AI dashboard, map the data sources to be connected, their owners and their quality.</li><li>Ask for a trial with your organisation's own data, not sample data, and measure integration time with ERP and core systems.</li><li>Ask where data is stored, which AI models are used, and what data export options exist to avoid vendor lock-in.</li></ol><h3>For Government Agency Leaders and Strategy Directors</h3><ol><li>Treat policy simulation results as a decision aid, and ask for the assumptions and methods behind each projection.</li><li>For social media monitoring, make sure there is a clear legal basis, personal data policy and limits on use.</li></ol><h3>For BI Vendors and System Integrators</h3><ol><li>Anticipate competition from AI packages offered by telecom operators, and emphasise integration strengths and industry domain expertise.</li></ol>",
+        "faqHtml": "<h3>What is Telkom AI Smart Dashboard?</h3><p>AI Smart Dashboard is an AI-based dashboard platform from BigBox, part of Telkom's AIcosystem, that integrates data sources, monitors performance indicators and provides insights for decision-making for corporations and government.</p><h3>What features does Telkom's AI Smart Dashboard have?</h3><p>The features detailed include AI Dashboard with Geospatial Intelligence, Live Hazard Monitoring, AI Media Intelligence, Policy Simulation and a natural-language AI Assistant.</p><h3>What is Telkom AIcosystem?</h3><p>AIcosystem is TelkomGroup's AI ecosystem launched in June 2026, covering infrastructure, models and platforms, and applications from several units, including Telkomsel AI, NeutraDC and the AI Center of Excellence.</p>",
+        "dataFigure": "6",
+        "dataLabel": "main capabilities of AI Smart Dashboard according to Telkom; five are detailed in the launch material",
+        "dataSource": "Telkom via youngster.id, 16 December 2026",
+        "seoTitle": "Telkom Launches BigBox AI Smart Dashboard for Enterprises",
+        "seoDescription": "Telkom launches BigBox AI Smart Dashboard with policy simulation, hazard monitoring and sentiment analysis for corporations and government. Notes for CIOs.",
+        "audience": [
+          "CIO",
+          "Head of Data",
+          "Government agency leaders",
+          "Strategy Director"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/telkom-luncurkan-ai-smart-dashboard-bigbox-korporasi-pemerintah-en.png"
+      },
+      "ja": {
+        "title": "Telkom、企業・政府向け「AI Smart Dashboard」を発表　政策シミュレーションや災害監視を搭載",
+        "dek": "インドネシアのTelkomは、BigBoxのAIダッシュボード基盤「AI Smart Dashboard」を発表した。データソースを統合し、業績指標を監視し、企業と政府機関の意思決定を支援する。TelkomGroupのAIエコシステム「AIcosystem」をアプリケーション層に広げる製品だが、価格、顧客、データソースは明らかにされていない。",
+        "summaryHtml": "<ul><li>Telkomは企業と政府機関向けに、BigBox AIの「AI Smart Dashboard」を発表した。複数のデータソースを統合し、業績指標を監視して、意思決定のための知見を提示する（youngster.id、2026年12月16日）。</li><li>Telkomは主要機能を6つとしている。詳述されたのは、地図ベースの地理空間インテリジェンスを備えたAI Dashboard、気象と地震をリアルタイムで監視するLive Hazard Monitoring、世論とソーシャルメディアの動向を分析するAI Media Intelligence、地域開発を含む政策のシナリオと影響を予測するPolicy Simulation、自然言語で質問できるAI Assistantである（youngster.id）。</li><li>同製品はAIcosystemの一部で、TelkomのAIセンター・オブ・エクセレンスがAI Hubの柱を通じて支える。TelkomのKharim I. G. Siregar ITデジタル担当取締役は、AIの可能性を事業価値に変える重要性を強調した（youngster.id）。</li><li>AIcosystemは2026年6月に発表され、インフラ、モデルとプラットフォーム、ソリューションとアプリケーションのフルスタック構成をとる。Telkomsel AI、NeutraDCのNeutra Compute、AI Infomedia、AI Digiserve、Telkom University、2025年9月に設立したAIセンター・オブ・エクセレンスを含み、インドネシア語の大規模言語モデル（LLM）にも対応する（Developing Telecoms）。</li></ul>",
+        "analysisHtml": "<h3>インフラから即戦力のアプリへ</h3><p>これまでTelkomのAI関連の発表は、Neutra ComputeやAgentic AI by BigBoxなど、インフラとプラットフォームの層が中心だった。AI Smart Dashboardは最上位層の製品、すなわち組織のトップが直接使うアプリケーションである。企業向けAIの収益は、最終的にはモデル単体ではなく、具体的な課題を解決するアプリから生まれるため、この点は重要だ。AIcosystemの上にダッシュボードを置くことで、Telkomは計算資源から意思決定者の画面までを一括で売り込みたい考えとみられる。</p><h3>主な狙いは公共部門か</h3><p>機能の選び方が手掛かりになる。地域開発政策のシミュレーション、気象・地震の監視、世論分析は、一般の民間企業よりも地方政府や省庁に典型的なニーズだ。TelkomはネットワークとITサービスの提供者として政府機関と長年の関係を持ち、販売経路はすでにある。企業にとっては、物流、エネルギー、農園、保険など立地や気象リスクにさらされる業種で価値が感じられやすいとみられる。</p><h3>説明されていない点</h3><p>発表資料は価格、ライセンス形態、初期顧客、災害監視とメディア監視のデータの出所に触れていない。主要機能は6つとしながら、詳述は5つにとどまる。ソーシャルメディア監視機能については、どのデータを収集するのか、個人データ保護法（UU PDP）の下で個人データをどう扱うのか、データをどこに保管するのかといったデータガバナンス上の問いを投げかける必要がある。これらの答えがなければ、多くの企業がすでに使うビジネスインテリジェンス基盤に対する競争力は判断しにくい。</p><h3>本当のコストは統合にある</h3><p>多くの組織のダッシュボード導入の経験では、画面が問題になることはまれだ。主な障害は、分散し、不整合で、部門ごとに所有されたデータである。AI Assistantやシミュレーションの精度は投入データ次第だ。導入候補企業は、デモではなく既存のERPやデータベースとの統合能力でこの製品を評価すべきである。</p>",
+        "actionHtml": "<h3>CIO・データ責任者</h3><ol><li>AIダッシュボードを評価する前に、接続するデータソース、その所有部門、品質を整理する。</li><li>サンプルではなく自組織のデータで試用を求め、ERPや基幹システムとの統合に要する時間を測る。</li><li>データの保管場所、使用するAIモデル、ベンダーロックインを避けるためのデータ出力機能を確認する。</li></ol><h3>政府機関の幹部・経営企画担当役員</h3><ol><li>政策シミュレーションの結果は判断の補助として扱い、各予測の前提と手法の説明を求める。</li><li>ソーシャルメディア監視では、明確な法的根拠、個人データ方針、利用範囲の制限を確保する。</li></ol><h3>BIベンダー・システムインテグレーター</h3><ol><li>通信事業者が提供するAIパッケージとの競争を想定し、統合力と業界知見を強みとして打ち出す。</li></ol>",
+        "faqHtml": "<h3>TelkomのAI Smart Dashboardとは何か</h3><p>TelkomのAIcosystemの一部であるBigBoxのAIダッシュボード基盤で、データソースを統合し、業績指標を監視して、企業と政府の意思決定に役立つ知見を提供する。</p><h3>AI Smart Dashboardにはどのような機能があるか</h3><p>詳述された機能は、地理空間インテリジェンス付きのAI Dashboard、Live Hazard Monitoring、AI Media Intelligence、Policy Simulation、自然言語のAI Assistantである。</p><h3>TelkomのAIcosystemとは何か</h3><p>2026年6月に発表されたTelkomGroupのAIエコシステムで、Telkomsel AI、NeutraDC、AIセンター・オブ・エクセレンスなど複数部門のインフラ、モデル・プラットフォーム、アプリケーションを含む。</p>",
+        "dataFigure": "6機能",
+        "dataLabel": "Telkomが示すAI Smart Dashboardの主要機能数（発表資料で詳述は5機能）",
+        "dataSource": "Telkom（youngster.id経由、2026年12月16日）",
+        "seoTitle": "Telkom、企業・政府向けAIダッシュボード発表",
+        "seoDescription": "インドネシアのTelkomがBigBoxのAI Smart Dashboardを発表。政策シミュレーション、災害監視、世論分析を搭載。CIOが確認すべき点を解説。",
+        "audience": [
+          "CIO",
+          "データ責任者",
+          "政府機関幹部",
+          "経営企画担当役員"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/telkom-luncurkan-ai-smart-dashboard-bigbox-korporasi-pemerintah-ja.png"
+      },
+      "language": "id",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/telkom-luncurkan-ai-smart-dashboard-bigbox-korporasi-pemerintah.png"
+    },
+    {
+      "slug": "ovo-blokir-8000-akun-judi-online-2026-qris-nominal-kecil-67-persen",
+      "title": "OVO Blokir 8.000 Akun Terkait Judi Online pada 2026, Saat Transaksi QRIS di Bawah Rp20.000 Capai 67%",
+      "category": "FinTech & Financial Operations",
+      "articleType": "analisis",
+      "dek": "OVO melaporkan telah memblokir lebih dari 8.000 akun yang terkait dengan lebih dari 12.000 situs judi online sepanjang 2026, naik dari sekitar 7.000 akun pada 2025. Pada saat yang sama, transaksi QRIS bernilai kecil melonjak, kombinasi yang membuat pemantauan transaksi mencurigakan di dompet digital makin bergantung pada analitik perilaku, bukan sekadar batas nominal.",
+      "summaryHtml": "<ul><li>OVO memblokir lebih dari 8.000 akun yang terkait dengan lebih dari 12.000 situs judi online sepanjang 2026 dan menerima lebih dari 17.000 laporan masyarakat, menurut Asep Haekal, Marketing Director Financial Services Grab Indonesia, dalam acara Catatan Akhir Tahun OVO 2026 di Jakarta (Bisnis.com, Katadata).</li><li>Pada 2025, OVO memblokir sekitar 7.000 akun dalam dua periode. Saat itu COO OVO Eddie Martono menyebut transaksi judi online di platform turun hingga 97% berkat upaya bersama (Bisnis.com).</li><li>Program Gebuk Judol, kolaborasi OVO, Grab, Bank Indonesia, PPATK, dan Komdigi sejak November 2024, memakai uji tuntas nasabah, uji tuntas lanjutan, pemantauan perilaku, dan machine learning. Putaran ketiga berlangsung 1 Oktober–30 November 2026 (Katadata).</li><li>PPATK mencatat perputaran dana judi online pada semester I 2026 sebesar Rp86,8 triliun dari 463,3 juta transaksi, turun 12,9% secara tahunan. Setoran melalui bank dan dompet digital mencapai Rp9,7 triliun atau 44% dari total setoran (Katadata).</li><li>Di sisi bisnis, transaksi QRIS OVO di bawah Rp20.000 mencapai 67% dari total transaksi QRIS pada 2026, naik dari 50% pada 2025. Nilai transaksi QRIS OVO naik 52% secara tahunan, dan QRIS di merchant online naik 227% (Katadata).</li></ul>",
+      "analysisHtml": "<h3>Kenaikan blokir belum tentu berarti masalah membesar</h3><p>Angka 8.000 akun pada 2026 dibanding sekitar 7.000 pada 2025 mudah dibaca sebagai tanda judi online makin marak di dompet digital. Pembacaan itu terlalu cepat. Jumlah blokir mencerminkan dua hal sekaligus: aktivitas pelaku dan intensitas deteksi. Jumlah situs yang terdeteksi relatif sama dengan 2025, sekitar 12.000, sementara laporan masyarakat tercatat lebih dari 17.000 dibanding lebih dari 16.000 pada 2025. Data PPATK justru menunjukkan perputaran dana judi online nasional turun 12,9% pada semester I 2026. Yang belum diungkap OVO adalah nilai transaksi dari akun yang diblokir, sehingga dampak finansial sebenarnya sulit diukur.</p><h3>Transaksi kecil, tantangan deteksi besar</h3><p>Data QRIS OVO memperlihatkan pergeseran perilaku: dua pertiga transaksi kini di bawah Rp20.000. Ini kabar baik bagi inklusi pembayaran, tetapi menyulitkan pemantauan. Setoran judi online cenderung bernilai kecil dan berulang, sehingga aturan berbasis ambang nominal makin tidak efektif ketika transaksi sah juga didominasi nominal kecil. Kemungkinan besar, penyelenggara dompet digital akan makin bergantung pada pola perilaku, seperti frekuensi, jam transaksi, dan jaringan akun penerima, serta berbagi data dengan otoritas. Pendekatan machine learning yang disebut OVO sejalan dengan arah itu.</p><h3>Kepatuhan jadi bagian dari model bisnis</h3><p>Bagi industri pembayaran, pemberantasan judi online sudah bukan sekadar program tanggung jawab sosial. Komdigi melaporkan akun dompet digital yang diduga terafiliasi judi online ke Bank Indonesia pada Juli 2026, termasuk 1.097 akun OVO. Tekanan regulator berarti biaya kepatuhan, seperti tim pemantauan, sistem deteksi, dan penanganan laporan, menjadi bagian tetap dari biaya operasi. Pemain yang lebih kecil kemungkinan menghadapi beban relatif lebih berat.</p><h3>Yang perlu dicermati</h3><p>Klaim penurunan transaksi judi online hingga 97% di platform berasal dari OVO sendiri dan tidak diverifikasi secara independen dalam sumber. Pertumbuhan QRIS di merchant online sebesar 227% juga perlu diamati, karena kanal online lebih mudah disalahgunakan sebagai merchant fiktif dibanding warung fisik.</p>",
+      "actionHtml": "<h3>Untuk Kepala Kepatuhan dan Manajemen Risiko (bank, PJP, dompet digital)</h3><ol><li>Tinjau aturan pemantauan transaksi yang masih bertumpu pada ambang nominal, dan tambahkan indikator perilaku seperti frekuensi, jam, serta pola rekening tujuan.</li><li>Perkuat uji tuntas merchant QRIS online, termasuk verifikasi usaha nyata dan pemantauan lonjakan transaksi kecil yang tidak wajar.</li><li>Dokumentasikan alur laporan masyarakat hingga pemblokiran dan pelaporan ke PPATK agar siap diaudit.</li></ol><h3>Untuk CFO dan Kepala Pembayaran di Merchant</h3><ol><li>Pastikan akun merchant dan rekening penampung tidak dipinjamkan atau dipakai pihak lain, karena pemblokiran dapat menghentikan arus kas.</li><li>Pantau biaya dan pola transaksi QRIS bernilai kecil yang kini mendominasi, untuk perencanaan rekonsiliasi dan biaya MDR.</li></ol><h3>Untuk Vendor RegTech dan Anti-Fraud</h3><ol><li>Siapkan model deteksi yang bekerja pada transaksi mikro dan dapat menjelaskan alasan pemblokiran kepada regulator.</li></ol>",
+      "faqHtml": "<h3>Berapa akun OVO yang diblokir karena judi online pada 2026?</h3><p>OVO melaporkan lebih dari 8.000 akun yang terkait dengan lebih dari 12.000 situs judi online diblokir sepanjang 2026, naik dari sekitar 7.000 akun pada 2025.</p><h3>Apa itu program Gebuk Judol?</h3><p>Gebuk Judol adalah kolaborasi OVO, Grab, Bank Indonesia, PPATK, dan Komdigi sejak November 2024 untuk mendeteksi dan memblokir akun yang dipakai untuk pembayaran judi online, termasuk lewat laporan masyarakat dan machine learning.</p><h3>Berapa porsi transaksi QRIS nominal kecil di OVO?</h3><p>Transaksi QRIS OVO di bawah Rp20.000 mencapai 67% dari total transaksi QRIS pada 2026, naik dari 50% pada 2025.</p>",
+      "dataFigure": "8.000+",
+      "dataLabel": "akun OVO diblokir karena terkait judi online sepanjang 2026",
+      "dataSource": "OVO via Bisnis.com dan Katadata, 16 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "2025",
+            "value": 7000,
+            "display": "±7.000"
+          },
+          {
+            "label": "2026",
+            "value": 8000,
+            "display": "8.000+"
+          }
+        ]
+      },
+      "audience": [
+        "Kepala Kepatuhan",
+        "Kepala Manajemen Risiko",
+        "CFO",
+        "Kepala Pembayaran"
+      ],
+      "tags": [
+        "OVO",
+        "Judi online",
+        "Gebuk Judol",
+        "PPATK",
+        "QRIS",
+        "Anti pencucian uang"
+      ],
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "OVO Blokir 8.000 Akun Diduga Terkait Judol Sepanjang 2026",
+          "url": "https://teknologi.bisnis.com/read/20261216/101/2030146/ovo-blokir-8000-akun-diduga-terkait-judol-sepanjang-2026",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Katadata",
+          "title": "Marak Judol Pakai Dompet Digital, OVO Tutup 8.000 Akun",
+          "url": "https://katadata.co.id/digital/fintech/6b22976abec17/marak-judol-pakai-dompet-digital-ovo-tutup-8000-akun",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Katadata",
+          "title": "Transaksi QRIS Nominal Kecil Makin Ramai, OVO Catat Pertumbuhan 3 Kali Lipat",
+          "url": "https://katadata.co.id/digital/fintech/6b225321caf08/transaksi-qris-nominal-kecil-makin-ramai-ovo-catat-pertumbuhan-3-kali-lipat",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "OVO Blokir 8.000 Akun Judi Online 2026, QRIS Kecil 67%",
+      "seoDescription": "OVO blokir 8.000 akun terkait 12.000 situs judi online pada 2026. Transaksi QRIS di bawah Rp20.000 capai 67%. Implikasi bagi kepatuhan dompet digital.",
+      "publishAt": "2026-12-17T10:30:00+07:00",
+      "en": {
+        "title": "OVO Blocks 8,000 Online Gambling-Linked Accounts in 2026 as QRIS Payments Under Rp20,000 Reach 67%",
+        "dek": "OVO reports that it blocked more than 8,000 accounts linked to more than 12,000 online gambling sites during 2026, up from about 7,000 accounts in 2025. At the same time, small-value QRIS transactions have surged, a combination that makes monitoring of suspicious e-wallet transactions depend more on behavioural analytics than on value thresholds.",
+        "summaryHtml": "<ul><li>OVO blocked more than 8,000 accounts linked to more than 12,000 online gambling sites during 2026 and received more than 17,000 public reports, according to Asep Haekal, Marketing Director Financial Services at Grab Indonesia, at the OVO 2026 year-end event in Jakarta (Bisnis.com, Katadata).</li><li>In 2025, OVO blocked about 7,000 accounts over two periods. At the time, OVO COO Eddie Martono said online gambling transactions on the platform fell by up to 97% thanks to the joint effort (Bisnis.com).</li><li>The Gebuk Judol programme, a collaboration since November 2024 between OVO, Grab, Bank Indonesia, PPATK and Komdigi, uses customer due diligence, enhanced due diligence, behavioural monitoring and machine learning. Its third round ran from 1 October to 30 November 2026 (Katadata).</li><li>PPATK recorded online gambling fund turnover in the first half of 2026 of Rp86.8 trillion across 463.3 million transactions, down 12.9% year on year. Deposits through banks and e-wallets reached Rp9.7 trillion, or 44% of total deposits (Katadata).</li><li>On the business side, OVO QRIS transactions below Rp20,000 made up 67% of all its QRIS transactions in 2026, up from 50% in 2025. OVO's QRIS transaction value rose 52% year on year, and QRIS at online merchants rose 227% (Katadata).</li></ul>",
+        "analysisHtml": "<h3>More blocks do not necessarily mean a bigger problem</h3><p>The figure of 8,000 accounts in 2026 against about 7,000 in 2025 is easy to read as a sign that online gambling is spreading on e-wallets. That reading is too quick. The number of blocks reflects two things at once: offender activity and detection intensity. The number of sites detected was similar to 2025, at about 12,000, while public reports stood at more than 17,000 against more than 16,000 in 2025. PPATK data in fact show national online gambling turnover fell 12.9% in the first half of 2026. What OVO has not disclosed is the transaction value of the blocked accounts, so the real financial impact is hard to measure.</p><h3>Small transactions, big detection challenge</h3><p>OVO's QRIS data show a shift in behaviour: two-thirds of transactions are now below Rp20,000. That is good news for payment inclusion but makes monitoring harder. Online gambling deposits tend to be small and repeated, so value-threshold rules become less effective when legitimate transactions are also dominated by small amounts. E-wallet operators will most likely rely more on behavioural patterns, such as frequency, transaction time and networks of receiving accounts, and on data sharing with authorities. The machine learning approach OVO describes is in line with that direction.</p><h3>Compliance becomes part of the business model</h3><p>For the payments industry, fighting online gambling is no longer just a social responsibility programme. Komdigi reported e-wallet accounts suspected of links to online gambling to Bank Indonesia in July 2026, including 1,097 OVO accounts. Regulatory pressure means compliance costs, such as monitoring teams, detection systems and report handling, become a fixed part of operating costs. Smaller players are likely to face a relatively heavier burden.</p><h3>What to watch</h3><p>The claim that online gambling transactions on the platform fell by up to 97% comes from OVO itself and is not independently verified in the sources. The 227% growth in QRIS at online merchants also deserves attention, because online channels are easier to misuse as fictitious merchants than physical shops.</p>",
+        "actionHtml": "<h3>For Heads of Compliance and Risk Management (banks, payment providers, e-wallets)</h3><ol><li>Review transaction monitoring rules that still rely on value thresholds, and add behavioural indicators such as frequency, time and destination account patterns.</li><li>Strengthen due diligence on online QRIS merchants, including verification of a real business and monitoring of unusual spikes in small transactions.</li><li>Document the flow from public reports to blocking and reporting to PPATK so it is ready for audit.</li></ol><h3>For CFOs and Heads of Payments at Merchants</h3><ol><li>Make sure merchant accounts and collection accounts are not lent to or used by others, because blocking can stop cash flow.</li><li>Track costs and patterns of the small-value QRIS transactions that now dominate, for reconciliation planning and MDR costs.</li></ol><h3>For RegTech and Anti-Fraud Vendors</h3><ol><li>Prepare detection models that work on micro-transactions and can explain blocking decisions to regulators.</li></ol>",
+        "faqHtml": "<h3>How many OVO accounts were blocked for online gambling in 2026?</h3><p>OVO reports that more than 8,000 accounts linked to more than 12,000 online gambling sites were blocked during 2026, up from about 7,000 accounts in 2025.</p><h3>What is the Gebuk Judol programme?</h3><p>Gebuk Judol is a collaboration since November 2024 between OVO, Grab, Bank Indonesia, PPATK and Komdigi to detect and block accounts used to pay for online gambling, including through public reports and machine learning.</p><h3>What share of OVO's QRIS transactions are small-value?</h3><p>OVO QRIS transactions below Rp20,000 made up 67% of all its QRIS transactions in 2026, up from 50% in 2025.</p>",
+        "dataFigure": "8,000+",
+        "dataLabel": "OVO accounts blocked for links to online gambling during 2026",
+        "dataSource": "OVO via Bisnis.com and Katadata, 16 December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "2025",
+              "value": 7000,
+              "display": "~7,000"
+            },
+            {
+              "label": "2026",
+              "value": 8000,
+              "display": "8,000+"
+            }
+          ]
+        },
+        "seoTitle": "OVO Blocks 8,000 Gambling-Linked Accounts in 2026",
+        "seoDescription": "OVO blocked 8,000 accounts linked to 12,000 online gambling sites in 2026, while QRIS payments under Rp20,000 hit 67%. Lessons for e-wallet compliance.",
+        "audience": [
+          "Head of Compliance",
+          "Head of Risk Management",
+          "CFO",
+          "Head of Payments"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ovo-blokir-8000-akun-judi-online-2026-qris-nominal-kecil-67-persen-en.png"
+      },
+      "ja": {
+        "title": "OVO、2026年にオンライン賭博関連の8000口座を凍結　2万ルピア未満のQRIS決済が67%に",
+        "dek": "電子マネーのOVOは、2026年に1万2000超のオンライン賭博サイトに関連する8000超の口座を凍結したと発表した。2025年の約7000口座から増えた。同時に少額のQRIS決済が急増しており、電子ウォレットの不審取引監視は金額基準よりも行動分析に頼る度合いが高まっている。",
+        "summaryHtml": "<ul><li>Grab IndonesiaのAsep Haekal金融サービス担当マーケティングディレクターはジャカルタで開いたOVOの2026年末イベントで、OVOが2026年に1万2000超のオンライン賭博サイトに関連する8000超の口座を凍結し、1万7000件超の市民からの通報を受けたと述べた（Bisnis.com、Katadata）。</li><li>OVOは2025年に2期間で約7000口座を凍結した。当時、OVOのEddie Martono最高執行責任者（COO）は、共同の取り組みでプラットフォーム上のオンライン賭博取引が最大97%減ったと述べていた（Bisnis.com）。</li><li>OVO、Grab、インドネシア銀行（BI）、金融取引報告分析センター（PPATK）、通信デジタル省（Komdigi）が2024年11月から連携する「Gebuk Judol」プログラムは、顧客デューデリジェンス、強化されたデューデリジェンス、行動監視、機械学習を用いる。第3弾は2026年10月1日〜11月30日に実施された（Katadata）。</li><li>PPATKによると、2026年上半期のオンライン賭博の資金回転額は4億6330万件の取引でRp86兆8000億と、前年同期比12.9%減った。銀行と電子ウォレット経由の入金はRp9兆7000億で、入金総額の44%を占めた（Katadata）。</li><li>事業面では、2万ルピア未満のOVOのQRIS取引が2026年に全QRIS取引の67%に達し、2025年の50%から上昇した。OVOのQRIS取引額は前年比52%増、オンライン加盟店でのQRIS取引は227%増だった（Katadata）。</li></ul>",
+        "analysisHtml": "<h3>凍結の増加は問題の拡大を意味するとは限らない</h3><p>2025年の約7000口座に対し2026年は8000口座という数字は、電子ウォレットでオンライン賭博が広がっている兆候と読まれやすい。だがその解釈は早計だ。凍結件数は、違反者の活動と検知の強度という2つの要素を同時に反映する。検知したサイト数は2025年とほぼ同じ約1万2000で、市民の通報は2025年の1万6000件超に対し1万7000件超だった。PPATKのデータでは、国内のオンライン賭博の資金回転額は2026年上半期に12.9%減っている。OVOは凍結口座の取引額を開示しておらず、実際の金銭的影響は測りにくい。</p><h3>少額取引が検知を難しくする</h3><p>OVOのQRISデータは行動の変化を示す。取引の3分の2が2万ルピア未満になった。決済の普及には朗報だが、監視は難しくなる。オンライン賭博の入金は少額で繰り返される傾向があり、正当な取引も少額中心になれば、金額基準のルールは効きにくくなる。電子ウォレット事業者は今後、頻度、取引時間、受取口座のネットワークといった行動パターンや当局とのデータ共有に一層頼る可能性が高い。OVOが挙げる機械学習の手法はこの方向に沿う。</p><h3>コンプライアンスは事業モデルの一部に</h3><p>決済業界にとって、オンライン賭博対策はもはや社会貢献活動にとどまらない。Komdigiは2026年7月、オンライン賭博との関係が疑われる電子ウォレット口座をBIに報告しており、その中にはOVOの1097口座が含まれていた。規制当局の圧力により、監視チーム、検知システム、通報対応といったコンプライアンス費用は運営費の固定部分となる。小規模事業者ほど相対的に重い負担を負う可能性が高い。</p><h3>注視すべき点</h3><p>プラットフォーム上のオンライン賭博取引が最大97%減ったという主張はOVO自身によるもので、出典では独立に検証されていない。オンライン加盟店でのQRIS取引が227%増えた点も注視に値する。オンラインのチャネルは実店舗に比べ、架空加盟店として悪用されやすいからだ。</p>",
+        "actionHtml": "<h3>コンプライアンス・リスク管理責任者（銀行、決済事業者、電子ウォレット）</h3><ol><li>金額基準に依存する取引監視ルールを見直し、頻度、時間帯、送金先口座のパターンといった行動指標を加える。</li><li>オンラインのQRIS加盟店に対するデューデリジェンスを強化し、事業実態の確認や少額取引の不自然な急増の監視を行う。</li><li>市民通報から口座凍結、PPATKへの報告までの流れを文書化し、監査に備える。</li></ol><h3>加盟店のCFO・決済責任者</h3><ol><li>加盟店口座や集金口座を他者に貸したり使わせたりしない。凍結されれば資金繰りが止まりうる。</li><li>主流となった少額QRIS取引のコストとパターンを把握し、照合業務と加盟店手数料（MDR）の計画に生かす。</li></ol><h3>RegTech・不正対策ベンダー</h3><ol><li>少額取引でも機能し、凍結の理由を規制当局に説明できる検知モデルを用意する。</li></ol>",
+        "faqHtml": "<h3>2026年にオンライン賭博を理由に凍結されたOVOの口座はいくつか</h3><p>OVOによると、2026年に1万2000超のオンライン賭博サイトに関連する8000超の口座を凍結した。2025年は約7000口座だった。</p><h3>Gebuk Judolとは何か</h3><p>OVO、Grab、インドネシア銀行、PPATK、Komdigiが2024年11月から連携する取り組みで、市民の通報や機械学習を使い、オンライン賭博の支払いに使われる口座を検知・凍結する。</p><h3>OVOのQRIS取引に占める少額取引の割合は</h3><p>2万ルピア未満のQRIS取引は2026年に全体の67%を占め、2025年の50%から上昇した。</p>",
+        "dataFigure": "8000超",
+        "dataLabel": "オンライン賭博関連で2026年に凍結されたOVOの口座数",
+        "dataSource": "OVO（Bisnis.com、Katadata経由、2026年12月16日）",
+        "chart": {
+          "bars": [
+            {
+              "label": "2025年",
+              "value": 7000,
+              "display": "約7000"
+            },
+            {
+              "label": "2026年",
+              "value": 8000,
+              "display": "8000超"
+            }
+          ]
+        },
+        "seoTitle": "OVO、賭博関連8000口座を凍結　少額QRISが67%",
+        "seoDescription": "インドネシアの電子マネーOVOが2026年にオンライン賭博関連の8000超の口座を凍結。2万ルピア未満のQRIS決済は67%に。電子ウォレットの不正監視への示唆。",
+        "audience": [
+          "コンプライアンス責任者",
+          "リスク管理責任者",
+          "CFO",
+          "決済責任者"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ovo-blokir-8000-akun-judi-online-2026-qris-nominal-kecil-67-persen-ja.png"
+      },
+      "language": "id",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ovo-blokir-8000-akun-judi-online-2026-qris-nominal-kecil-67-persen.png"
+    },
+    {
+      "slug": "cma-inggris-perintahkan-meta-buka-whatsapp-agen-ai-pesaing",
+      "title": "Regulator Inggris Perintahkan Meta Buka WhatsApp untuk Agen AI Pesaing, Ancam Denda hingga 5% Omzet Global",
+      "category": "Customer Engagement & CX",
+      "articleType": "analisis",
+      "dek": "Otoritas persaingan Inggris (CMA) pada 14 Desember 2026 menjatuhkan tindakan sementara yang mewajibkan Meta membiarkan agen AI pihak ketiga tetap beroperasi di WhatsApp dengan syarat sebelum penyelidikan dimulai. Perintah ini datang ketika Meta mulai memutus asisten AI pihak ketiga di sebagian besar negara, sehingga akses AI ke saluran layanan pelanggan terbesar di Indonesia kini ditentukan oleh regulator di tiap yurisdiksi.",
+      "summaryHtml": "<ul><li>Competition and Markets Authority (CMA) Inggris membuka penyelidikan pada 9 Desember 2026 atas dugaan Meta menyalahgunakan posisi dominan dengan memblokir agen AI pihak ketiga di WhatsApp, sementara agen AI milik Meta, Muse, ditempatkan secara menonjol (CMA).</li><li>Pada 14 Desember, CMA memerintahkan Meta membiarkan agen AI lain beroperasi di WhatsApp dengan syarat yang berlaku sebelum penyelidikan. Menurut Bisnis.com, syarat dan biaya tidak boleh lebih memberatkan dibanding yang berlaku bagi pengguna bisnis WhatsApp pada 8 Desember 2026.</li><li>Tindakan sementara berlaku selama penyelidikan dan tidak menentukan hasil akhir. Berdasarkan Competition Act 1998, ketidakpatuhan dapat didenda hingga 5% omzet global, ditambah denda harian hingga 5% omzet harian global (CMA). Kepala Eksekutif CMA Sarah Cardell menyebut lembaganya “acted swiftly given Meta's imminent threat to remove rival AI agents.”</li><li>Perintah keluar pada hari Meta mulai memutus asisten AI pribadi pihak ketiga, seperti Instinct, dari WhatsApp di sebagian besar negara. Instinct menyatakan akan keluar dari WhatsApp kecuali di Eropa, Brasil, dan Turki. Komisi Eropa mengeluarkan perintah serupa pada Juni 2026 (The Next Web, Bisnis.com).</li><li>Meta menolak argumen CMA dan menyatakan “there is no reason for the CMA to intervene in the WhatsApp Business API”. Meta juga menyebut pembatasan API berlaku bagi semua asisten AI, dan Muse sendiri tidak memakai API tersebut untuk melayani pengguna (The Next Web, Bisnis.com).</li></ul>",
+      "analysisHtml": "<h3>Akses ke WhatsApp kini berbeda per negara</h3><p>Inti cerita ini bukan Inggris, melainkan fragmentasi. Di Inggris dan Uni Eropa, regulator memaksa Meta menjaga akses agen AI pesaing. Di sebagian besar negara lain, menurut laporan The Next Web, asisten AI pihak ketiga mulai diputus. Sumber tidak menyebut Indonesia secara khusus, tetapi daftar wilayah yang dikecualikan Instinct (Eropa, Brasil, Turki) tidak memuat Indonesia. Kemungkinan besar, pengguna dan perusahaan di Indonesia berada di wilayah tempat pembatasan Meta berlaku penuh, setidaknya sampai ada sikap dari otoritas setempat.</p><h3>Siapa yang terdampak, dan siapa belum tentu</h3><p>Sumber membicarakan asisten AI umum milik pihak ketiga yang melayani konsumen lewat WhatsApp Business API. Yang tidak dijelaskan adalah garis batasnya: apakah chatbot layanan pelanggan milik sebuah bank, ritel, atau operator telekomunikasi, yang dibangun di atas model AI pihak ketiga, ikut tergolong. Ini pertanyaan penting bagi perusahaan Indonesia yang memusatkan layanan pelanggan di WhatsApp. Sampai Meta merinci kebijakannya, perusahaan sebaiknya memperlakukan ketergantungan pada satu platform pesan sebagai risiko operasional, bukan sekadar pilihan kanal.</p><h3>Logika persaingan: platform yang juga pemain</h3><p>Kasus ini mengikuti pola lama dalam regulasi platform: pemilik platform yang juga bersaing di atasnya. Meta mengoperasikan WhatsApp sekaligus menawarkan Muse. CMA menilai banyaknya agen di satu platform memungkinkan pengembang bersaing lewat kualitas. Meta membalas bahwa API bisnis bukan jalur distribusi utama chatbot. Besarnya ancaman denda, hingga 5% omzet global, menunjukkan regulator Inggris memandang akses ke aplikasi pesan sebagai infrastruktur penting bagi pasar AI.</p><h3>Yang perlu dicermati berikutnya</h3><p>Ada tiga hal. Pertama, apakah regulator di Asia, termasuk KPPU, menilai isu serupa; sumber yang dibaca tidak menyebut langkah apa pun di Indonesia. Kedua, apakah Meta mengubah harga atau syarat WhatsApp Business API secara global, yang langsung memengaruhi biaya layanan pelanggan. Ketiga, keputusan akhir CMA, yang belum dijadwalkan.</p>",
+      "actionHtml": "<h3>Untuk Kepala Customer Experience dan Contact Center</h3><ol><li>Petakan semua layanan yang bergantung pada WhatsApp Business API, termasuk chatbot dan agen AI dari vendor, serta model AI yang digunakan di baliknya.</li><li>Minta konfirmasi tertulis dari penyedia solusi WhatsApp (BSP) bahwa layanan Anda tidak termasuk kategori yang dibatasi Meta.</li><li>Siapkan kanal cadangan, seperti aplikasi sendiri, web chat, atau SMS, agar layanan tidak terhenti bila kebijakan platform berubah mendadak.</li></ol><h3>Untuk CIO dan Tim Legal</h3><ol><li>Tinjau kontrak dengan vendor chatbot: klausul bila akses platform dicabut, pengalihan layanan, dan ganti rugi.</li><li>Pantau perubahan syarat WhatsApp Business API dan kebijakan regulator di negara tempat perusahaan beroperasi.</li></ol><h3>Untuk Vendor Agen AI dan Conversational Commerce</h3><ol><li>Jelaskan kepada pelanggan posisi produk Anda terhadap kebijakan baru Meta, dan kembangkan dukungan multi-kanal.</li></ol>",
+      "faqHtml": "<h3>Apa yang diperintahkan CMA kepada Meta?</h3><p>CMA mewajibkan Meta membiarkan agen AI pihak ketiga beroperasi di WhatsApp di Inggris dengan syarat yang berlaku sebelum penyelidikan dimulai pada 9 Desember 2026, selama penyelidikan berlangsung.</p><h3>Apakah perintah CMA berlaku di Indonesia?</h3><p>Tidak. Perintah CMA hanya berlaku di Inggris. Uni Eropa memiliki perintah serupa sejak Juni 2026, sedangkan sumber tidak menyebut langkah regulator Indonesia.</p><h3>Apakah chatbot layanan pelanggan di WhatsApp akan diblokir?</h3><p>Sumber yang tersedia membahas asisten AI umum milik pihak ketiga. Meta belum merinci secara publik dalam sumber tersebut apakah chatbot layanan pelanggan milik bisnis ikut terdampak, sehingga perusahaan perlu mengonfirmasi ke penyedia solusi WhatsApp mereka.</p>",
+      "dataFigure": "5%",
+      "dataLabel": "denda maksimum dari omzet global bila Meta tidak mematuhi perintah sementara CMA",
+      "dataSource": "CMA, 14 Desember 2026",
+      "audience": [
+        "Kepala Customer Experience",
+        "Kepala Contact Center",
+        "CIO",
+        "Vendor agen AI"
+      ],
+      "tags": [
+        "WhatsApp",
+        "Meta",
+        "CMA",
+        "Agen AI",
+        "WhatsApp Business API",
+        "Persaingan usaha"
+      ],
+      "sources": [
+        {
+          "name": "GOV.UK (CMA)",
+          "title": "CMA orders Meta to allow rival AI agents access to WhatsApp",
+          "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "The Next Web",
+          "title": "UK orders Meta to keep rival AI agents on WhatsApp during its probe",
+          "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Bisnis.com",
+          "title": "Inggris Wajibkan Meta Buka Akses WhatsApp untuk Agen AI Pesaing",
+          "url": "https://teknologi.bisnis.com/read/20261216/84/2030007/inggris-wajibkan-meta-buka-akses-whatsapp-untuk-agen-ai-pesaing",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "CMA Inggris Paksa Meta Buka WhatsApp untuk Agen AI Pesaing",
+      "seoDescription": "CMA Inggris wajibkan Meta buka WhatsApp untuk agen AI pesaing, denda hingga 5% omzet global. Dampaknya bagi layanan pelanggan WhatsApp di Indonesia.",
+      "publishAt": "2026-12-17T09:00:00+07:00",
+      "en": {
+        "title": "UK Regulator Orders Meta to Open WhatsApp to Rival AI Agents, Threatens Fines of up to 5% of Global Turnover",
+        "dek": "The UK competition authority (CMA) on 14 December 2026 imposed interim measures requiring Meta to let third-party AI agents keep operating on WhatsApp on the terms in place before its investigation began. The order came as Meta started cutting off third-party AI assistants in most countries, so AI access to Indonesia's biggest customer service channel is now decided by regulators jurisdiction by jurisdiction.",
+        "summaryHtml": "<ul><li>The UK Competition and Markets Authority (CMA) opened an investigation on 9 December 2026 into whether Meta is abusing a dominant position by blocking third-party AI agents on WhatsApp, while Meta's own AI agent, Muse, is prominently placed (CMA).</li><li>On 14 December, the CMA ordered Meta to let other AI agents operate on WhatsApp on the terms in place before the investigation. According to Bisnis.com, terms and fees may be no more burdensome than those applying to WhatsApp business users on 8 December 2026.</li><li>The interim measures apply while the investigation runs and do not decide its outcome. Under the Competition Act 1998, non-compliance can be fined up to 5% of worldwide turnover, plus daily penalties of up to 5% of daily worldwide turnover (CMA). CMA Chief Executive Sarah Cardell said the authority “acted swiftly given Meta's imminent threat to remove rival AI agents.”</li><li>The order came on the day Meta began cutting third-party personal AI assistants, such as Instinct, from WhatsApp in most countries. Instinct said it would leave WhatsApp except in Europe, Brazil and Turkey. The European Commission issued a similar order in June 2026 (The Next Web, Bisnis.com).</li><li>Meta rejected the CMA's case, saying “there is no reason for the CMA to intervene in the WhatsApp Business API”. Meta also said the API restriction applies to all AI assistants and that Muse itself does not use the API to serve users (The Next Web, Bisnis.com).</li></ul>",
+        "analysisHtml": "<h3>WhatsApp access now differs by country</h3><p>The core of this story is not the UK but fragmentation. In the UK and the European Union, regulators are forcing Meta to preserve access for rival AI agents. In most other countries, according to The Next Web, third-party AI assistants are being cut off. The sources do not mention Indonesia specifically, but the regions Instinct excluded (Europe, Brazil, Turkey) do not include Indonesia. Users and companies in Indonesia are most likely in territory where Meta's restriction applies in full, at least until local authorities take a position.</p><h3>Who is affected, and who may not be</h3><p>The sources discuss general-purpose third-party AI assistants serving consumers through the WhatsApp Business API. What is not explained is where the line falls: whether a customer service chatbot run by a bank, retailer or telecom operator and built on a third-party AI model is also covered. That is an important question for Indonesian companies that concentrate customer service on WhatsApp. Until Meta details its policy, companies should treat dependence on a single messaging platform as an operational risk, not just a channel choice.</p><h3>The competition logic: a platform that is also a player</h3><p>The case follows a familiar pattern in platform regulation: a platform owner that also competes on its own platform. Meta runs WhatsApp and also offers Muse. The CMA argues that many agents on one platform let developers compete on quality. Meta replies that the business API is not the main distribution channel for chatbots. The size of the potential fine, up to 5% of global turnover, shows the UK regulator sees access to messaging apps as important infrastructure for the AI market.</p><h3>What to watch next</h3><p>Three things. First, whether regulators in Asia, including Indonesia's competition commission KPPU, look at a similar issue; the sources mention no action in Indonesia. Second, whether Meta changes WhatsApp Business API pricing or terms globally, which would directly affect customer service costs. Third, the CMA's final decision, which has not been scheduled.</p>",
+        "actionHtml": "<h3>For Heads of Customer Experience and Contact Centers</h3><ol><li>Map every service that depends on the WhatsApp Business API, including vendor chatbots and AI agents, and the AI models behind them.</li><li>Ask your WhatsApp business solution provider (BSP) for written confirmation that your services do not fall into a category Meta is restricting.</li><li>Prepare backup channels, such as your own app, web chat or SMS, so service does not stop if platform policy changes suddenly.</li></ol><h3>For CIOs and Legal Teams</h3><ol><li>Review chatbot vendor contracts: clauses for when platform access is withdrawn, service migration and compensation.</li><li>Monitor changes to WhatsApp Business API terms and regulator policy in the countries where the company operates.</li></ol><h3>For AI Agent and Conversational Commerce Vendors</h3><ol><li>Explain to customers where your product stands under Meta's new policy, and build multi-channel support.</li></ol>",
+        "faqHtml": "<h3>What did the CMA order Meta to do?</h3><p>The CMA requires Meta to let third-party AI agents operate on WhatsApp in the UK on the terms in place before the investigation began on 9 December 2026, for as long as the investigation runs.</p><h3>Does the CMA order apply in Indonesia?</h3><p>No. The CMA order applies only in the UK. The European Union has had a similar order since June 2026, while the sources mention no action by Indonesian regulators.</p><h3>Will customer service chatbots on WhatsApp be blocked?</h3><p>The available sources discuss general-purpose third-party AI assistants. In those sources Meta has not publicly detailed whether businesses' own customer service chatbots are affected, so companies should confirm with their WhatsApp solution provider.</p>",
+        "dataFigure": "5%",
+        "dataLabel": "maximum fine as a share of global turnover if Meta fails to comply with the CMA's interim measures",
+        "dataSource": "CMA, 14 December 2026",
+        "seoTitle": "UK CMA Orders Meta to Open WhatsApp to Rival AI Agents",
+        "seoDescription": "The UK CMA orders Meta to open WhatsApp to rival AI agents, with fines of up to 5% of global turnover. What it means for customer service in Indonesia.",
+        "audience": [
+          "Head of Customer Experience",
+          "Head of Contact Center",
+          "CIO",
+          "AI agent vendors"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cma-inggris-perintahkan-meta-buka-whatsapp-agen-ai-pesaing-en.png"
+      },
+      "ja": {
+        "title": "英当局、MetaにWhatsAppの他社AIエージェント開放を命令　違反なら世界売上高の最大5%の制裁金",
+        "dek": "英国の競争・市場庁（CMA）は2026年12月14日、調査開始前の条件で第三者のAIエージェントがWhatsApp上で稼働し続けられるようMetaに求める暫定措置を出した。命令は、Metaが大半の国で第三者のAIアシスタントの遮断を始めたさなかに出された。インドネシア最大の顧客対応チャネルにAIが接続できるかどうかは、各国・地域の規制当局次第となった。",
+        "summaryHtml": "<ul><li>英競争・市場庁（CMA）は2026年12月9日、Metaが自社のAIエージェント「Muse」をWhatsApp上で目立つ位置に置く一方、第三者のAIエージェントを遮断して支配的地位を乱用している疑いで調査を開始した（CMA）。</li><li>CMAは12月14日、調査開始前の条件で他社のAIエージェントがWhatsApp上で稼働できるようMetaに命じた。Bisnis.comによると、条件と料金は2026年12月8日時点でWhatsAppのビジネス利用者に適用されていたものより重くしてはならない。</li><li>暫定措置は調査期間中有効で、最終判断を予断するものではない。1998年競争法に基づき、違反には世界売上高の最大5%の制裁金と、1日当たり世界売上高の最大5%の日割り制裁金が科されうる（CMA）。CMAのSarah Cardell長官は、Metaが他社AIエージェントを排除する差し迫った恐れがあったため迅速に動いたと述べた。</li><li>命令は、Metaが大半の国で「Instinct」など第三者の個人向けAIアシスタントのWhatsAppからの遮断を始めた当日に出された。Instinctは欧州、ブラジル、トルコを除きWhatsAppから撤退するとした。欧州委員会も2026年6月に同様の命令を出している（The Next Web、Bisnis.com）。</li><li>MetaはCMAの主張を否定し、CMAがWhatsApp Business APIに介入する理由はないと述べた。API制限はすべてのAIアシスタントに適用され、Muse自体は利用者へのサービスにAPIを使っていないとも説明した（The Next Web、Bisnis.com）。</li></ul>",
+        "analysisHtml": "<h3>WhatsAppへのアクセスは国ごとに異なる時代へ</h3><p>この話の核心は英国ではなく、分断である。英国と欧州連合（EU）では規制当局がMetaに他社AIエージェントへのアクセス維持を強いる。The Next Webによると、その他の大半の国では第三者のAIアシスタントの遮断が始まった。出典はインドネシアに特に言及していないが、Instinctが除外した地域（欧州、ブラジル、トルコ）にインドネシアは含まれない。少なくとも現地当局が立場を示すまで、インドネシアの利用者と企業はMetaの制限が全面的に適用される地域に入る可能性が高い。</p><h3>影響を受けるのは誰か、受けない可能性があるのは誰か</h3><p>出典が論じているのは、WhatsApp Business APIを通じて消費者にサービスを提供する第三者の汎用AIアシスタントだ。説明されていないのは線引きで、銀行、小売、通信事業者が第三者のAIモデルを使って構築した顧客対応チャットボットも対象になるのかは不明だ。顧客対応をWhatsAppに集中させるインドネシア企業にとって重要な問いである。Metaが方針を詳述するまで、企業は単一のメッセージング基盤への依存を単なるチャネル選択ではなく事業運営上のリスクとして扱うべきだ。</p><h3>競争の論理：プレーヤーでもあるプラットフォーム</h3><p>この案件はプラットフォーム規制のよくある構図、すなわち自らの基盤上で競争もする運営者という問題に沿う。MetaはWhatsAppを運営しつつMuseも提供する。CMAは1つの基盤に多数のエージェントがあれば開発者は品質で競争できるとみる。Metaはビジネス向けAPIはチャットボットの主要な流通経路ではないと反論する。世界売上高の最大5%という制裁金の大きさは、英当局がメッセージアプリへのアクセスをAI市場の重要インフラとみていることを示す。</p><h3>今後注目すべき点</h3><p>3点ある。第1に、インドネシアの事業競争監視委員会（KPPU）を含むアジアの当局が同様の問題を検討するかどうか。出典はインドネシアでの動きに触れていない。第2に、MetaがWhatsApp Business APIの料金や条件を世界的に変更するかどうかで、顧客対応コストに直結する。第3に、日程が決まっていないCMAの最終判断である。</p>",
+        "actionHtml": "<h3>顧客体験（CX）責任者・コンタクトセンター責任者</h3><ol><li>ベンダーのチャットボットやAIエージェントを含め、WhatsApp Business APIに依存するすべてのサービスと、その背後のAIモデルを洗い出す。</li><li>WhatsAppのソリューションプロバイダー（BSP）に、自社サービスがMetaの制限対象に当たらないことを書面で確認する。</li><li>自社アプリ、ウェブチャット、SMSなどの代替チャネルを用意し、プラットフォーム方針の急変でサービスが止まらないようにする。</li></ol><h3>CIO・法務部門</h3><ol><li>チャットボットベンダーとの契約を見直し、プラットフォームへのアクセスが取り消された場合の条項、サービス移行、補償を確認する。</li><li>事業展開する各国でWhatsApp Business APIの条件変更と規制当局の方針を注視する。</li></ol><h3>AIエージェント・会話型コマースのベンダー</h3><ol><li>Metaの新方針に対する自社製品の位置付けを顧客に説明し、マルチチャネル対応を進める。</li></ol>",
+        "faqHtml": "<h3>CMAはMetaに何を命じたのか</h3><p>CMAは調査期間中、2026年12月9日の調査開始前の条件で、第三者のAIエージェントが英国のWhatsApp上で稼働できるようにすることをMetaに義務付けた。</p><h3>CMAの命令はインドネシアにも適用されるのか</h3><p>適用されない。CMAの命令は英国のみが対象だ。EUは2026年6月から同様の命令を出しているが、出典はインドネシアの規制当局の動きに触れていない。</p><h3>WhatsAppの顧客対応チャットボットは遮断されるのか</h3><p>入手可能な出典が扱うのは第三者の汎用AIアシスタントである。企業自身の顧客対応チャットボットが影響を受けるかについて、出典の範囲ではMetaは公に詳述しておらず、企業はWhatsAppのソリューションプロバイダーに確認する必要がある。</p>",
+        "dataFigure": "5%",
+        "dataLabel": "MetaがCMAの暫定措置に従わない場合の制裁金上限（世界売上高比）",
+        "dataSource": "英競争・市場庁（CMA）、2026年12月14日",
+        "seoTitle": "英CMA、WhatsAppの他社AI開放をMetaに命令",
+        "seoDescription": "英CMAがMetaにWhatsAppの他社AIエージェント開放を命令、違反なら世界売上高の最大5%。WhatsAppで顧客対応するインドネシア企業への影響を解説。",
+        "audience": [
+          "CX責任者",
+          "コンタクトセンター責任者",
+          "CIO",
+          "AIエージェントベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cma-inggris-perintahkan-meta-buka-whatsapp-agen-ai-pesaing-ja.png"
+      },
+      "language": "id",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cma-inggris-perintahkan-meta-buka-whatsapp-agen-ai-pesaing.png"
+    },
+    {
+      "slug": "celah-nemesiis-microsoft-iis-aspnet-3722-server-patch-machine-key",
+      "title": "Celah NemesIIS di Microsoft IIS Kompromikan 3.722 Server: Patch Saja Tak Cukup, Machine Key Harus Diganti",
+      "category": "Cybersecurity & Data Protection",
+      "articleType": "analisis",
+      "dek": "Kerentanan kritis NemesIIS (CVE-2026-142748) pada ASP.NET yang berjalan di IIS dieksploitasi massal sejak 9 Desember 2026, sehari setelah Microsoft merilis perbaikan. Peneliti memperingatkan bahwa penyerang mencuri ASP.NET machine key, sehingga server yang sudah di-patch masih bisa dimasuki kembali bila kunci tidak diganti. Ini relevan bagi perusahaan Indonesia yang masih menjalankan aplikasi web berbasis .NET Framework.",
+      "summaryHtml": "<ul><li>NemesIIS (CVE-2026-142748) adalah celah eksekusi kode jarak jauh tanpa autentikasi pada ASP.NET di .NET Framework yang berjalan di IIS, dengan skor CVSSv3 9,8. Celah ini dilaporkan ke Microsoft oleh Searchlight Labs dan OpenAI pada 2 Desember dan diperbaiki dalam pembaruan .NET Framework 8 Desember 2026 (Sophos).</li><li>Kode uji coba (PoC) terbit 8 Desember, CISA memasukkannya ke katalog kerentanan yang dieksploitasi aktif pada 9 Desember, dan Sophos mencatat pengintaian pertama pukul 08.51 UTC hari itu di Amerika Utara, Eropa, Asia-Pasifik, dan Amerika Latin (Sophos).</li><li>Huntress mencatat sedikitnya 3.722 server di sekitar 3.354 organisasi dalam basis pelanggannya telah dikompromikan per 15 Desember, naik dari 3.247 server per 10 Desember. Ransomware ditemukan sejak 12 Desember pada host Windows Server 2012 R2 (Huntress).</li><li>Penyerang mencari ASP.NET machine key untuk memalsukan payload ViewState. Sophos menegaskan, “Installing the .NET Framework update does not change the keys.” Huntress menyarankan memasang pembaruan .NET 8 Desember dan pembaruan IIS darurat 10 Desember (CVE-2026-105519), lalu reboot (Sophos, Huntress).</li><li>CNBC Indonesia, mengutip Politico, melaporkan lebih dari 80 lembaga pemerintah federal, negara bagian, dan kota di AS diserang lewat celah ini. USPTO mengonfirmasi upaya serangan pada 11 Desember yang kemungkinan besar tidak berhasil.</li></ul>",
+      "analysisHtml": "<h3>Jendela antara patch dan serangan nyaris nol</h3><p>Urutan waktunya menunjukkan pola yang makin umum: perbaikan dirilis 8 Desember, kode uji coba publik muncul di hari yang sama, dan eksploitasi massal dimulai pagi berikutnya. Puncaknya, menurut Huntress, sekitar 145 server baru dikompromikan per jam pada malam 9 Desember. Bagi perusahaan yang menjadwalkan patch server bulanan atau menunggu jendela pemeliharaan akhir pekan, siklus seperti itu sudah terlalu lambat untuk celah dengan skor 9,8 yang cukup dipicu satu permintaan HTTP. Huntress juga mencatat server yang dilepas dari karantina sebelum di-patch dikompromikan lagi dalam 5–15 menit.</p><h3>Mengapa patch saja tidak menutup pintu</h3><p>Pembeda NemesIIS dari celah biasa adalah pencurian machine key. Kunci ini dipakai ASP.NET untuk menandatangani data sesi dan ViewState. Bila kunci sudah dicuri, penyerang bisa membuat payload yang dianggap sah dan mengeksekusi kode lagi, meski server sudah diperbarui. Artinya, tim TI yang hanya memasang patch lalu menandai tiket selesai kemungkinan meninggalkan pintu belakang terbuka. Pemulihan yang benar mencakup penggantian kunci, pembatalan sesi, dan pencarian webshell yang mungkin sudah tertanam sejak 8 Desember.</p><h3>Server lama menjadi titik terlemah</h3><p>Ransomware yang diamati Huntress mengenai host Windows Server 2012 R2, sistem yang menurut Huntress sudah melewati pembaruan keamanan diperpanjang terakhirnya pada Oktober 2026. Di Indonesia, aplikasi internal, portal pelanggan, dan sistem lama berbasis .NET Framework masih umum di perbankan, BUMN, manufaktur, dan instansi pemerintah. Sumber yang dibaca tidak menyebut korban di Indonesia, dan kami tidak menemukan peringatan resmi BSSN terkait celah ini. Ketiadaan laporan bukan berarti tidak ada paparan; Sophos menyebut aktivitas di Asia-Pasifik.</p><h3>Peran AI di dua sisi</h3><p>Menurut analisis Searchlight yang dikutip Sophos, celah ini ditemukan dengan bantuan model AI OpenAI, dan Sophos mengonfirmasi penggunaan kerangka serangan berbasis agen dalam eksploitasinya. Perlu dicermati: AI mempercepat penemuan celah oleh pembela maupun penyerang, sehingga jarak antara pengumuman dan serangan kemungkinan akan terus menyempit.</p>",
+      "actionHtml": "<h3>Untuk CIO dan Kepala Infrastruktur TI</h3><ol><li>Inventarisasi semua server IIS/ASP.NET yang dapat diakses dari internet, termasuk milik anak usaha, vendor aplikasi, dan lingkungan uji.</li><li>Pasang pembaruan .NET Framework 8 Desember dan pembaruan IIS 10 Desember, lalu reboot; menurut Huntress, restart IIS atau recycle application pool tidak cukup.</li><li>Rencanakan migrasi atau isolasi server Windows Server 2012 R2 dan sistem lain yang tidak lagi menerima pembaruan keamanan.</li></ol><h3>Untuk CISO dan Tim SOC</h3><ol><li>Ganti ASP.NET machine key dan batalkan sesi aktif di semua server terdampak, termasuk yang sudah di-patch.</li><li>Cari tanda kompromi: w3wp.exe yang menjalankan cmd.exe atau PowerShell, serta file .aspx, .ashx, atau .asmx baru sejak 8 Desember.</li><li>Bila menemukan kompromi, isolasi host, simpan log, dan nilai kewajiban pelaporan insiden kepada regulator sektor dan berdasarkan UU PDP.</li></ol><h3>Untuk Vendor Aplikasi dan MSP</h3><ol><li>Beri tahu pelanggan secara proaktif aplikasi mana yang berjalan di ASP.NET/IIS dan status patch serta penggantian kunci masing-masing.</li></ol>",
+      "faqHtml": "<h3>Apa itu kerentanan NemesIIS?</h3><p>NemesIIS (CVE-2026-142748) adalah celah kritis pada ASP.NET di .NET Framework yang berjalan di Microsoft IIS. Celah ini memungkinkan penyerang tanpa autentikasi menjalankan kode di server, dan diperbaiki Microsoft pada 8 Desember 2026.</p><h3>Apakah cukup memasang patch Microsoft untuk NemesIIS?</h3><p>Tidak. Peneliti keamanan menyebut penyerang mencuri ASP.NET machine key, dan pembaruan tidak mengganti kunci tersebut. Server perlu di-patch, di-reboot, lalu kuncinya diganti.</p><h3>Bagaimana mengetahui server IIS sudah disusupi?</h3><p>Tanda yang disebut peneliti antara lain proses w3wp.exe yang menjalankan cmd.exe atau PowerShell, file web baru yang mencurigakan sejak 8 Desember, dan akun admin tersembunyi.</p>",
+      "dataFigure": "3.722",
+      "dataLabel": "server IIS/ASP.NET terkompromi NemesIIS yang tercatat Huntress per 15 Desember 2026",
+      "dataSource": "Huntress, 15 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "10 Des",
+            "value": 3247,
+            "display": "3.247"
+          },
+          {
+            "label": "15 Des",
+            "value": 3722,
+            "display": "3.722"
+          }
+        ]
+      },
+      "audience": [
+        "CIO",
+        "CISO",
+        "Kepala Infrastruktur TI",
+        "Tim SOC"
+      ],
+      "tags": [
+        "NemesIIS",
+        "Microsoft IIS",
+        "ASP.NET",
+        "CVE-2026-142748",
+        "Ransomware",
+        "Manajemen patch"
+      ],
+      "sources": [
+        {
+          "name": "Sophos",
+          "title": "NemesIIS (CVE-2026-142748) exploitation targets ASP.NET machine keys",
+          "url": "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Huntress",
+          "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
+          "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Hacker Incar Lembaga Pemerintah yang Pakai Microsoft, Dibobol AI",
+          "url": "https://www.cnbcindonesia.com/tech/20261215085241-37-794192/hacker-incar-lembaga-pemerintah-yang-pakai-microsoft-dibobol-ai",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "Celah NemesIIS Microsoft IIS: 3.722 Server Terkompromi",
+      "seoDescription": "Celah NemesIIS (CVE-2026-142748) di IIS/ASP.NET dieksploitasi massal sejak 9 Desember 2026. Patch saja tidak cukup, machine key harus diganti.",
+      "publishAt": "2026-12-17T07:30:00+07:00",
+      "en": {
+        "title": "NemesIIS Flaw in Microsoft IIS Compromises 3,722 Servers: Patching Alone Is Not Enough, Machine Keys Must Be Replaced",
+        "dek": "The critical NemesIIS vulnerability (CVE-2026-142748) in ASP.NET running on IIS has been mass-exploited since 9 December 2026, a day after Microsoft released a fix. Researchers warn that attackers are stealing ASP.NET machine keys, so patched servers can still be re-entered if the keys are not replaced. This matters for Indonesian companies still running web applications on .NET Framework.",
+        "summaryHtml": "<ul><li>NemesIIS (CVE-2026-142748) is an unauthenticated remote code execution flaw in ASP.NET on .NET Framework running under IIS, with a CVSSv3 score of 9.8. It was reported to Microsoft by Searchlight Labs and OpenAI on 2 December and fixed in the 8 December 2026 .NET Framework updates (Sophos).</li><li>Proof-of-concept code was published on 8 December, CISA added the flaw to its catalogue of actively exploited vulnerabilities on 9 December, and Sophos recorded the first reconnaissance at 08:51 UTC that day across North America, Europe, Asia-Pacific and Latin America (Sophos).</li><li>Huntress recorded at least 3,722 compromised servers in about 3,354 organisations within its customer base as of 15 December, up from 3,247 servers as of 10 December. Ransomware was found from 12 December on Windows Server 2012 R2 hosts (Huntress).</li><li>Attackers search for ASP.NET machine keys to forge ViewState payloads. Sophos stresses, “Installing the .NET Framework update does not change the keys.” Huntress advises installing the 8 December .NET update and the 10 December out-of-band IIS update (CVE-2026-105519), then rebooting (Sophos, Huntress).</li><li>CNBC Indonesia, citing Politico, reported that more than 80 US federal, state and city government bodies were attacked through the flaw. The USPTO confirmed an attack attempt on 11 December that was most likely unsuccessful.</li></ul>",
+        "analysisHtml": "<h3>The window between patch and attack is almost zero</h3><p>The timeline shows an increasingly common pattern: the fix was released on 8 December, public proof-of-concept code appeared the same day, and mass exploitation began the next morning. At its peak, according to Huntress, about 145 new servers were compromised per hour on the evening of 9 December. For companies that schedule server patching monthly or wait for a weekend maintenance window, that cycle is already too slow for a 9.8-rated flaw that can be triggered by a single HTTP request. Huntress also recorded servers released from quarantine before patching being compromised again within 5–15 minutes.</p><h3>Why patching alone does not close the door</h3><p>What sets NemesIIS apart is the theft of machine keys. ASP.NET uses these keys to sign session data and ViewState. Once a key is stolen, an attacker can build payloads that are treated as legitimate and execute code again, even after the server is updated. IT teams that only install the patch and close the ticket are likely to leave a back door open. Proper recovery includes replacing keys, invalidating sessions and hunting for webshells that may have been planted since 8 December.</p><h3>Old servers are the weakest point</h3><p>The ransomware Huntress observed hit Windows Server 2012 R2 hosts, systems that according to Huntress had passed their last extended security update in October 2026. In Indonesia, internal applications, customer portals and legacy systems built on .NET Framework are still common in banking, state-owned enterprises, manufacturing and government agencies. The sources do not mention victims in Indonesia, and we found no official BSSN warning on this flaw. The absence of reports does not mean there is no exposure; Sophos cites activity in Asia-Pacific.</p><h3>AI on both sides</h3><p>According to Searchlight's analysis cited by Sophos, the flaw was found with the help of OpenAI AI models, and Sophos confirmed the use of an agent-based attack framework in its exploitation. This deserves attention: AI speeds up vulnerability discovery for defenders and attackers alike, so the gap between disclosure and attack is likely to keep shrinking.</p>",
+        "actionHtml": "<h3>For CIOs and Heads of IT Infrastructure</h3><ol><li>Inventory every internet-facing IIS/ASP.NET server, including those of subsidiaries, application vendors and test environments.</li><li>Install the 8 December .NET Framework update and the 10 December IIS update, then reboot; according to Huntress, restarting IIS or recycling application pools is not enough.</li><li>Plan to migrate or isolate Windows Server 2012 R2 servers and other systems that no longer receive security updates.</li></ol><h3>For CISOs and SOC Teams</h3><ol><li>Replace ASP.NET machine keys and invalidate active sessions on all affected servers, including those already patched.</li><li>Hunt for signs of compromise: w3wp.exe launching cmd.exe or PowerShell, and new .aspx, .ashx or .asmx files since 8 December.</li><li>If you find a compromise, isolate the host, preserve logs and assess incident reporting obligations to sector regulators and under the PDP Law.</li></ol><h3>For Application Vendors and MSPs</h3><ol><li>Proactively tell customers which applications run on ASP.NET/IIS and the patch and key-rotation status of each.</li></ol>",
+        "faqHtml": "<h3>What is the NemesIIS vulnerability?</h3><p>NemesIIS (CVE-2026-142748) is a critical flaw in ASP.NET on .NET Framework running on Microsoft IIS. It lets an unauthenticated attacker run code on the server, and Microsoft fixed it on 8 December 2026.</p><h3>Is installing Microsoft's patch enough for NemesIIS?</h3><p>No. Security researchers say attackers steal ASP.NET machine keys, and the update does not replace those keys. Servers need to be patched, rebooted and then have their keys replaced.</p><h3>How can I tell whether an IIS server has been compromised?</h3><p>Signs cited by researchers include w3wp.exe launching cmd.exe or PowerShell, suspicious new web files since 8 December, and hidden admin accounts.</p>",
+        "dataFigure": "3,722",
+        "dataLabel": "IIS/ASP.NET servers compromised via NemesIIS recorded by Huntress as of 15 December 2026",
+        "dataSource": "Huntress, 15 December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "10 Dec",
+              "value": 3247,
+              "display": "3,247"
+            },
+            {
+              "label": "15 Dec",
+              "value": 3722,
+              "display": "3,722"
+            }
+          ]
+        },
+        "seoTitle": "NemesIIS Microsoft IIS Flaw: 3,722 Servers Compromised",
+        "seoDescription": "NemesIIS (CVE-2026-142748) in IIS/ASP.NET has been mass-exploited since 9 December 2026. Patching is not enough; machine keys must be replaced.",
+        "audience": [
+          "CIO",
+          "CISO",
+          "Head of IT Infrastructure",
+          "SOC Team"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/celah-nemesiis-microsoft-iis-aspnet-3722-server-patch-machine-key-en.png"
+      },
+      "ja": {
+        "title": "Microsoft IISの脆弱性「NemesIIS」、1週間で3722台が侵害　パッチだけでは不十分、マシンキー交換が必須",
+        "dek": "IIS上で動作するASP.NETの重大な脆弱性NemesIIS（CVE-2026-142748）が、Microsoftが修正を公開した翌日の2026年12月9日から大規模に悪用されている。研究者は攻撃者がASP.NETのマシンキーを盗んでいると警告しており、キーを交換しなければパッチ適用済みのサーバーにも再侵入されうる。.NET Frameworkのウェブアプリを運用するインドネシア企業にも関係する問題だ。",
+        "summaryHtml": "<ul><li>NemesIIS（CVE-2026-142748）は、IIS上の.NET Frameworkで動くASP.NETにおける認証不要のリモートコード実行の脆弱性で、CVSSv3スコアは9.8。12月2日にSearchlight LabsとOpenAIがMicrosoftに報告し、2026年12月8日の.NET Framework更新で修正された（Sophos）。</li><li>概念実証（PoC）コードは12月8日に公開され、米CISAは9日に既知の悪用脆弱性カタログに追加した。Sophosは同日UTC8時51分に最初の偵察活動を北米、欧州、アジア太平洋、中南米で確認した（Sophos）。</li><li>Huntressによると、同社の顧客基盤で12月15日時点で約3354組織の少なくとも3722台のサーバーが侵害されており、12月10日時点の3247台から増えた。12月12日以降、Windows Server 2012 R2のホストでランサムウェアが見つかった（Huntress）。</li><li>攻撃者はViewStateペイロードを偽造するためASP.NETのマシンキーを探す。Sophosは.NET Frameworkの更新を適用してもキーは変わらないと強調した。Huntressは12月8日の.NET更新と12月10日のIIS緊急更新（CVE-2026-105519）を適用し、再起動するよう推奨している（Sophos、Huntress）。</li><li>CNBC IndonesiaはPoliticoを引用し、米国の連邦・州・市の80超の政府機関がこの脆弱性を通じて攻撃されたと報じた。米特許商標庁（USPTO）は12月11日の攻撃の試みを確認し、成功しなかった可能性が高いとした。</li></ul>",
+        "analysisHtml": "<h3>パッチから攻撃までの猶予はほぼゼロ</h3><p>時系列はますます一般的になったパターンを示す。修正は12月8日に公開され、同日に公開PoCが出回り、翌朝に大規模な悪用が始まった。Huntressによると、ピークの12月9日夜には1時間当たり約145台が新たに侵害された。サーバーのパッチ適用を月次で計画したり週末のメンテナンス枠を待ったりする企業にとって、1回のHTTPリクエストで突かれるスコア9.8の脆弱性にはもはや遅すぎる周期だ。Huntressは、パッチ前に隔離を解除したサーバーが5〜15分で再侵害された例も記録している。</p><h3>パッチだけでは扉は閉まらない理由</h3><p>NemesIISが通常の脆弱性と異なるのはマシンキーの窃取だ。ASP.NETはこのキーでセッションデータとViewStateに署名する。キーが盗まれれば、攻撃者は正規とみなされるペイロードを作成し、サーバー更新後も再びコードを実行できる。パッチを当ててチケットを閉じただけのIT部門は、裏口を開けたままにしている可能性が高い。適切な復旧には、キーの交換、セッションの無効化、12月8日以降に仕込まれた可能性のあるウェブシェルの探索が含まれる。</p><h3>古いサーバーが最も弱い</h3><p>Huntressが観測したランサムウェアはWindows Server 2012 R2のホストを襲った。Huntressによれば、同OSは2026年10月に最後の延長セキュリティ更新を終えている。インドネシアでは、.NET Frameworkで構築した社内アプリ、顧客ポータル、レガシーシステムが銀行、国営企業、製造業、政府機関でなお一般的だ。出典はインドネシアでの被害に触れておらず、国家サイバー暗号庁（BSSN）の公式警告も確認できなかった。報告がないことは露出がないことを意味しない。Sophosはアジア太平洋での活動を挙げている。</p><h3>攻守両面のAI</h3><p>Sophosが引用したSearchlightの分析によると、この脆弱性はOpenAIのAIモデルの助けを借りて発見され、Sophosは悪用にエージェント型の攻撃フレームワークが使われたことを確認した。AIは防御側と攻撃側の双方で脆弱性の発見を速めており、公表から攻撃までの間隔は今後も縮まる可能性が高い点に注意が必要だ。</p>",
+        "actionHtml": "<h3>CIO・ITインフラ責任者</h3><ol><li>子会社、アプリベンダー、テスト環境を含め、インターネットに公開されたIIS/ASP.NETサーバーをすべて洗い出す。</li><li>12月8日の.NET Framework更新と12月10日のIIS更新を適用して再起動する。Huntressによれば、IISの再起動やアプリケーションプールのリサイクルでは不十分だ。</li><li>セキュリティ更新が終了したWindows Server 2012 R2などのシステムの移行または隔離を計画する。</li></ol><h3>CISO・SOCチーム</h3><ol><li>パッチ適用済みのものを含め、影響を受けるすべてのサーバーでASP.NETマシンキーを交換し、有効なセッションを無効化する。</li><li>侵害の兆候を探す。w3wp.exeがcmd.exeやPowerShellを起動していないか、12月8日以降に新しい.aspx、.ashx、.asmxファイルがないかを確認する。</li><li>侵害を発見した場合はホストを隔離してログを保全し、業種別規制当局への報告義務と個人データ保護法（UU PDP）上の義務を評価する。</li></ol><h3>アプリベンダー・MSP</h3><ol><li>どのアプリがASP.NET/IISで動いているか、それぞれのパッチとキー交換の状況を顧客に先回りして知らせる。</li></ol>",
+        "faqHtml": "<h3>NemesIISとはどのような脆弱性か</h3><p>NemesIIS（CVE-2026-142748）は、Microsoft IIS上の.NET Frameworkで動くASP.NETの重大な脆弱性で、認証なしでサーバー上のコード実行を許す。Microsoftは2026年12月8日に修正した。</p><h3>MicrosoftのパッチだけでNemesIIS対策は十分か</h3><p>十分ではない。研究者によると攻撃者はASP.NETのマシンキーを盗んでおり、更新はキーを交換しない。パッチ適用と再起動に加え、キーの交換が必要だ。</p><h3>IISサーバーが侵害されたかどうかはどう確認するか</h3><p>研究者が挙げる兆候には、w3wp.exeによるcmd.exeやPowerShellの起動、12月8日以降の不審な新規ウェブファイル、隠し管理者アカウントがある。</p>",
+        "dataFigure": "3722台",
+        "dataLabel": "HuntressがNemesIISによる侵害を確認したIIS/ASP.NETサーバー数（2026年12月15日時点）",
+        "dataSource": "Huntress（2026年12月15日）",
+        "chart": {
+          "bars": [
+            {
+              "label": "12月10日",
+              "value": 3247,
+              "display": "3247台"
+            },
+            {
+              "label": "12月15日",
+              "value": 3722,
+              "display": "3722台"
+            }
+          ]
+        },
+        "seoTitle": "IIS脆弱性NemesIIS、3722台侵害　キー交換必須",
+        "seoDescription": "IIS/ASP.NETの脆弱性NemesIIS（CVE-2026-142748）が12月9日から大規模悪用。パッチだけでは不十分でマシンキー交換が必要。インドネシア企業の対応策。",
+        "audience": [
+          "CIO",
+          "CISO",
+          "ITインフラ責任者",
+          "SOCチーム"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/celah-nemesiis-microsoft-iis-aspnet-3722-server-patch-machine-key-ja.png"
+      },
+      "language": "id",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/celah-nemesiis-microsoft-iis-aspnet-3722-server-patch-machine-key.png"
+    },
+    {
+      "slug": "zero-odol-1-januari-2027-tilang-etle-hub-pemilik-truk-perusahaan",
+      "title": "Zero ODOL Berlaku 1 Januari 2027: Tilang ETLE Hub Dikirim ke Pemilik Truk, 400 Ribu Pelanggaran Terdeteksi",
+      "category": "Logistics & Supply Chain Tech",
+      "articleType": "analisis",
+      "dek": "Kementerian Perhubungan memastikan penindakan truk kelebihan dimensi dan muatan (ODOL) di jalan dimulai 1 Januari 2027, dengan sanksi denda hingga pidana. Tilang elektronik lewat ETLE Hub akan dialamatkan ke pemilik kendaraan atau perusahaan, sehingga kepatuhan muatan kini menjadi urusan manajemen armada dan pemilik barang, bukan hanya pengemudi.",
+      "summaryHtml": "<ul><li>Direktur Jenderal Perhubungan Darat Kemenhub, Aan Suhanan, menyatakan pada Senin, 14 Desember 2026, bahwa truk ODOL yang masih beroperasi di jalan akan dikenai sanksi mulai 1 Januari 2027, dari denda hingga pidana sesuai jenis pelanggaran (Okezone, iNews.id).</li><li>Penindakan berbasis ETLE Hub akan dialamatkan kepada pemilik kendaraan atau perusahaan. Pelanggaran berulang didenda setiap kali terjadi; Aan mencontohkan lima pelanggaran masing-masing Rp500.000 menjadi Rp2,5 juta (iNews.id).</li><li>ETLE Hub, yang diluncurkan 10 Agustus 2026, telah mendeteksi lebih dari 400 ribu pelanggaran hingga 10 Desember 2026. Kemenhub juga menyiapkan SUMBA (Surat Muatan Barang), sistem manifes elektronik angkutan barang, serta sembilan Rencana Aksi Nasional penanganan ODOL (Katadata).</li><li>Penindakan menggabungkan cara digital dan konvensional, termasuk jembatan timbang (UPPKB) yang diaktifkan kembali dan terhubung secara daring, serta pelatihan penyidik PPNS dan penguji kendaraan (Okezone, Katadata).</li><li>Data Kemenhub periode Januari–30 Oktober 2026 di 89 UPPKB mencatat sekitar 676 ribu kendaraan melanggar (26,34%). Dari jumlah itu, 205.016 ditindak, dan 93,34% di antaranya hanya berupa teguran (OtoDriver, mengutip Antara).</li></ul>",
+      "analysisHtml": "<h3>Tanggung jawab bergeser dari sopir ke pemilik armada</h3><p>Perubahan paling penting bagi dunia usaha bukan tanggalnya, melainkan alamat sanksinya. Selama ini penindakan ODOL di jalan banyak berhenti di pengemudi dan petugas lapangan. Dengan ETLE Hub, surat tilang dikirim ke pemilik kendaraan atau perusahaan, dan setiap pelanggaran dihitung terpisah. Artinya, perusahaan dengan ratusan truk yang rutin membawa muatan berlebih bisa menghadapi akumulasi denda yang langsung tercatat atas nama badan usaha. Kemenhub juga menyebut tujuan lain: mengurangi pungutan liar di lapangan, karena interaksi tatap muka berkurang.</p><h3>Angka yang perlu dibaca hati-hati</h3><p>Data yang dipaparkan menunjukkan skala masalah masih besar. Hingga akhir Oktober, sekitar seperempat kendaraan yang melewati jembatan timbang melanggar, dan hampir semua penindakan masih berupa teguran. Pengawasan juga baru menjangkau 8,91% lalu lintas angkutan barang harian pada 2026, naik dari 7,47% pada 2025. Rincian ETLE Hub yang dikutip Katadata, yakni lebih dari 228 ribu pelanggaran dokumen dan lebih dari 236 ribu pelanggaran daya angkut, jumlahnya melebihi total 400 ribu. Kemungkinan satu kendaraan tercatat dengan lebih dari satu jenis pelanggaran, tetapi sumber tidak menjelaskannya. Bagi pembaca, angka total sebaiknya diperlakukan sebagai jumlah kejadian, bukan jumlah truk.</p><h3>Siapa yang menanggung biaya</h3><p>Jika truk hanya boleh mengangkut sesuai kapasitas legal, volume per perjalanan turun dan jumlah perjalanan bertambah. Kemungkinan besar biaya angkut per ton naik, setidaknya dalam masa transisi, dan pemilik barang ikut menanggungnya lewat tarif. Data Kemenhub menunjukkan komoditas yang paling sering melanggar adalah barang campuran, barang paket, pasir, CPO, dan semen, sehingga rantai pasok bahan bangunan, perkebunan, dan e-commerce perlu mencermati kontrak angkutan mereka. Pemerintah menyebut asosiasi angkutan barang dan pengemudi pada prinsipnya mendukung, tetapi keluhan pelaku usaha masih ada.</p><h3>Yang belum dijelaskan</h3><p>Sumber yang dibaca tidak merinci besaran denda per jenis pelanggaran untuk rezim 1 Januari 2027, mekanisme keberatan bila data kepemilikan kendaraan tidak mutakhir, maupun cara pembagian tanggung jawab antara pemilik truk dan pemilik barang. Hal-hal ini perlu dicermati dalam aturan teknis dan sosialisasi beberapa pekan ke depan, karena menentukan siapa yang pada akhirnya membayar.</p>",
+      "actionHtml": "<h3>Untuk Direktur Operasional dan Kepala Logistik (pemilik armada)</h3><ol><li>Audit dimensi dan kapasitas angkut seluruh truk sebelum 1 Januari 2027, dan hentikan operasi unit yang dimodifikasi melebihi izin.</li><li>Pastikan data kepemilikan kendaraan dan alamat perusahaan mutakhir, agar surat tilang elektronik tidak menumpuk tanpa diketahui.</li><li>Gunakan sistem manajemen transportasi atau telematika yang mencatat berat muatan per perjalanan, dan siapkan proses untuk manifes elektronik SUMBA.</li></ol><h3>Untuk CFO dan Kepala Pengadaan (pemilik barang)</h3><ol><li>Tinjau kontrak dengan perusahaan angkutan: siapa menanggung denda, larangan muatan berlebih, dan dasar penyesuaian tarif.</li><li>Anggarkan kemungkinan kenaikan biaya angkut per ton pada 2027, terutama untuk bahan bangunan, CPO, dan barang curah.</li></ol><h3>Untuk Vendor TMS dan Telematika</h3><ol><li>Siapkan fitur pemantauan berat dan dimensi, rekonsiliasi tilang elektronik per kendaraan, serta laporan kepatuhan untuk pemilik barang.</li></ol>",
+      "faqHtml": "<h3>Kapan aturan Zero ODOL mulai berlaku?</h3><p>Kemenhub menyatakan penindakan truk ODOL di jalan dimulai 1 Januari 2027, setelah sekitar satu tahun sosialisasi.</p><h3>Siapa yang menerima tilang ODOL dari ETLE Hub?</h3><p>Menurut Dirjen Perhubungan Darat, tilang elektronik dialamatkan kepada pemilik kendaraan atau perusahaan, bukan hanya pengemudi, dan setiap pelanggaran berulang didenda terpisah.</p><h3>Berapa denda truk ODOL?</h3><p>Sanksi berkisar dari denda hingga pidana sesuai jenis pelanggaran. Kemenhub mencontohkan denda Rp500.000 per pelanggaran, tetapi rincian lengkap per jenis pelanggaran belum dipaparkan dalam sumber yang tersedia.</p>",
+      "dataFigure": "400 rb+",
+      "dataLabel": "pelanggaran truk terdeteksi ETLE Hub, 10 Agustus–10 Desember 2026",
+      "dataSource": "Kemenhub via Katadata, 16 Desember 2026",
+      "audience": [
+        "Direktur Operasional",
+        "Kepala Logistik",
+        "CFO",
+        "Kepala Pengadaan"
+      ],
+      "tags": [
+        "Zero ODOL",
+        "Kemenhub",
+        "ETLE Hub",
+        "SUMBA",
+        "Angkutan barang",
+        "Biaya logistik"
+      ],
+      "sources": [
+        {
+          "name": "Katadata",
+          "title": "Zero ODOL Mulai Januari 2027, Kemenhub Siapkan Penindakan Digital dan Manual",
+          "url": "https://katadata.co.id/berita/industri/6b2239ccbffb0/zero-odol-mulai-januari-2027-kemenhub-siapkan-penindakan-digital-dan-manual",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Okezone",
+          "title": "Kemenhub Bakal Sanksi Truk ODOL di Jalan Mulai 1 Januari 2027",
+          "url": "https://economy.okezone.com/read/2026/12/14/320/3259869/kemenhub-bakal-sanksi-truk-odol-di-jalan-mulai-1-januari-2027",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "iNews.id via RCTI+",
+          "title": "Kemenhub Siapkan Sanksi untuk Pemilik Truk jika Masih Angkut Barang Kelebihan Muatan",
+          "url": "https://www.rctiplus.com/news/detail/inews/5537742/kemenhub-siapkan-sanksi-untuk-pemilik-truk-jika-masih-angkut-barang-kelebihan-muatan",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "OtoDriver",
+          "title": "Sebulan Menjelang Penerapan Zero ODOL Masih Ada Jutaan Pelanggaran",
+          "url": "https://otodriver.com/truk/2026/sebulan-menjelang-penerapan-zero-odol-masih-ada-jutaan-pelanggaran-sebeficdran",
+          "date": "2026-11-17"
+        }
+      ],
+      "seoTitle": "Zero ODOL 1 Januari 2027: Tilang ETLE ke Pemilik Truk",
+      "seoDescription": "Zero ODOL berlaku 1 Januari 2027. Tilang ETLE Hub dikirim ke pemilik truk atau perusahaan, 400 ribu pelanggaran terdeteksi. Langkah bagi pemilik armada.",
+      "publishAt": "2026-12-17T06:00:00+07:00",
+      "en": {
+        "title": "Zero ODOL Takes Effect 1 January 2027: ETLE Hub Fines Go to Truck Owners, 400,000 Violations Already Detected",
+        "dek": "The Ministry of Transportation has confirmed that enforcement against over-dimension and overloaded (ODOL) trucks on the road starts on 1 January 2027, with sanctions ranging from fines to criminal penalties. Electronic tickets through ETLE Hub will be addressed to the vehicle owner or company, making load compliance a matter for fleet management and cargo owners, not only drivers.",
+        "summaryHtml": "<ul><li>Aan Suhanan, Director General of Land Transportation at the Ministry of Transportation, said on Monday, 14 December 2026, that ODOL trucks still operating on the road will be sanctioned from 1 January 2027, with penalties ranging from fines to criminal charges depending on the type of violation (Okezone, iNews.id).</li><li>Enforcement based on ETLE Hub will be addressed to the vehicle owner or company. Repeat violations are fined each time; Aan gave the example of five violations at Rp500,000 each adding up to Rp2.5 million (iNews.id).</li><li>ETLE Hub, launched on 10 August 2026, had detected more than 400,000 violations by 10 December 2026. The ministry is also preparing SUMBA (Surat Muatan Barang), an electronic manifest system for goods transport, and nine National Action Plans for handling ODOL (Katadata).</li><li>Enforcement combines digital and conventional methods, including weighbridges (UPPKB) that have been reactivated and connected online, and training for civil servant investigators (PPNS) and vehicle inspectors (Okezone, Katadata).</li><li>Ministry data for January to 30 October 2026 at 89 UPPKB recorded about 676,000 vehicles in violation (26.34%). Of these, 205,016 were acted on, and 93.34% of those actions were only warnings (OtoDriver, citing Antara).</li></ul>",
+        "analysisHtml": "<h3>Responsibility shifts from drivers to fleet owners</h3><p>The most important change for business is not the date but where the sanction lands. Until now, ODOL enforcement on the road has largely stopped at drivers and field officers. With ETLE Hub, tickets are sent to the vehicle owner or company, and each violation is counted separately. A company with hundreds of trucks that routinely carry excess loads could therefore face accumulated fines recorded directly against the legal entity. The ministry also cites another aim: reducing illegal levies in the field, since face-to-face interaction falls.</p><h3>Numbers to read with care</h3><p>The data presented show the problem is still large. Up to the end of October, about a quarter of vehicles passing through weighbridges were in violation, and almost all enforcement was still a warning. Supervision also covered only 8.91% of daily goods traffic in 2026, up from 7.47% in 2025. The ETLE Hub breakdown cited by Katadata, more than 228,000 document violations and more than 236,000 load-capacity violations, adds up to more than the 400,000 total. One vehicle may have been recorded with more than one type of violation, but the source does not explain this. Readers should treat the total as a count of incidents, not of trucks.</p><h3>Who bears the cost</h3><p>If trucks may only carry their legal capacity, volume per trip falls and the number of trips rises. Transport cost per tonne is likely to increase, at least during the transition, and cargo owners will share it through freight rates. Ministry data show the commodities most often in violation are mixed goods, parcels, sand, CPO and cement, so supply chains for building materials, plantations and e-commerce should review their transport contracts. The government says goods transport and driver associations support the policy in principle, but business complaints remain.</p><h3>What has not been explained</h3><p>The sources do not detail the fine for each type of violation under the 1 January 2027 regime, the objection mechanism when vehicle ownership data is out of date, or how responsibility is split between truck owners and cargo owners. These points deserve attention in the technical rules and outreach over the coming weeks, because they decide who ultimately pays.</p>",
+        "actionHtml": "<h3>For Operations Directors and Heads of Logistics (fleet owners)</h3><ol><li>Audit the dimensions and load capacity of every truck before 1 January 2027, and stop operating units modified beyond their permits.</li><li>Make sure vehicle ownership data and company addresses are up to date, so electronic tickets do not pile up unnoticed.</li><li>Use a transport management or telematics system that records load weight per trip, and prepare processes for the SUMBA electronic manifest.</li></ol><h3>For CFOs and Heads of Procurement (cargo owners)</h3><ol><li>Review contracts with transport companies: who pays fines, the ban on overloading, and the basis for rate adjustments.</li><li>Budget for a possible rise in transport cost per tonne in 2027, especially for building materials, CPO and bulk goods.</li></ol><h3>For TMS and Telematics Vendors</h3><ol><li>Prepare features for weight and dimension monitoring, per-vehicle reconciliation of electronic tickets, and compliance reports for cargo owners.</li></ol>",
+        "faqHtml": "<h3>When does Zero ODOL take effect?</h3><p>The Ministry of Transportation says enforcement against ODOL trucks on the road starts on 1 January 2027, after about a year of outreach.</p><h3>Who receives ODOL tickets from ETLE Hub?</h3><p>According to the Director General of Land Transportation, electronic tickets are addressed to the vehicle owner or company, not only the driver, and each repeat violation is fined separately.</p><h3>How much is the fine for an ODOL truck?</h3><p>Sanctions range from fines to criminal penalties depending on the violation. The ministry gave the example of a Rp500,000 fine per violation, but a full breakdown by violation type was not set out in the available sources.</p>",
+        "dataFigure": "400,000+",
+        "dataLabel": "truck violations detected by ETLE Hub, 10 August–10 December 2026",
+        "dataSource": "Ministry of Transportation via Katadata, 16 December 2026",
+        "seoTitle": "Zero ODOL from 1 Jan 2027: ETLE Fines Go to Truck Owners",
+        "seoDescription": "Indonesia's Zero ODOL starts 1 January 2027. ETLE Hub tickets go to truck owners or companies; 400,000 violations detected. Steps for fleet owners.",
+        "audience": [
+          "Operations Director",
+          "Head of Logistics",
+          "CFO",
+          "Head of Procurement"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/zero-odol-1-januari-2027-tilang-etle-hub-pemilik-truk-perusahaan-en.png"
+      },
+      "ja": {
+        "title": "過積載トラック取り締まり「Zero ODOL」27年1月開始　電子違反通知は車両所有企業へ、検知40万件超",
+        "dek": "インドネシア運輸省は、寸法超過・過積載（ODOL）トラックの路上取り締まりを2027年1月1日に開始すると明言した。制裁は罰金から刑事罰まで及ぶ。電子取り締まりシステム「ETLE Hub」による違反通知は車両所有者または企業宛てとなり、積載の順守は運転手だけでなく、車両管理部門と荷主の課題となる。",
+        "summaryHtml": "<ul><li>運輸省のAan Suhanan陸運総局長は2026年12月14日（月）、路上を走行するODOLトラックに対し2027年1月1日から制裁を科すと述べた。制裁は違反の種類に応じて罰金から刑事罰まで及ぶ（Okezone、iNews.id）。</li><li>ETLE Hubに基づく取り締まりは車両所有者または企業宛てとなる。違反を繰り返せば都度罰金が科され、同氏は1回Rp50万の違反が5回でRp250万になる例を挙げた（iNews.id）。</li><li>2026年8月10日に始動したETLE Hubは、同年12月10日までに40万件超の違反を検知した。運輸省は貨物輸送の電子マニフェスト「SUMBA（Surat Muatan Barang）」と、ODOL対策の9項目の国家行動計画も準備している（Katadata）。</li><li>取り締まりはデジタルと従来型を組み合わせる。再稼働しオンライン接続された計量所（UPPKB）の活用や、公務員捜査官（PPNS）と車両検査官の研修を含む（Okezone、Katadata）。</li><li>2026年1月〜10月30日に89カ所のUPPKBで集計した運輸省データでは、違反車両は約67万6000台（26.34%）。うち20万5016台が処分を受けたが、その93.34%は警告にとどまった（OtoDriver、Antara引用）。</li></ul>",
+        "analysisHtml": "<h3>責任は運転手から車両所有者へ</h3><p>企業にとって最も重要な変化は開始日ではなく、制裁の宛先である。これまで路上のODOL取り締まりは運転手と現場の係官の段階で止まることが多かった。ETLE Hubでは違反通知が車両所有者または企業に送られ、違反は1件ずつ数えられる。過積載を常態化させたトラックを数百台抱える企業は、法人名義で罰金が累積しうる。運輸省は、対面でのやり取りが減ることで現場の不正な徴収を減らす狙いも挙げている。</p><h3>数字は慎重に読む必要がある</h3><p>公表データは問題の規模がなお大きいことを示す。10月末までに計量所を通過した車両の約4分の1が違反し、処分のほとんどは警告だった。監視が及んだのは2026年の貨物車両の1日当たり交通量の8.91%にすぎず、2025年の7.47%から上昇した程度だ。Katadataが伝えたETLE Hubの内訳、すなわち書類違反22万8000件超と積載量違反23万6000件超を足すと、総数の40万件を上回る。1台が複数の違反で記録された可能性があるが、出典は説明していない。総数は台数ではなく件数として扱うのが妥当だ。</p><h3>コストを負担するのは誰か</h3><p>トラックが法定積載量しか運べなくなれば、1便当たりの輸送量は減り、便数は増える。少なくとも移行期には1トン当たり輸送コストが上昇する可能性が高く、荷主も運賃を通じて負担することになる。運輸省データで違反が多い品目は混載貨物、宅配荷物、砂、パーム原油（CPO）、セメントで、建材、農園、ECのサプライチェーンは輸送契約を点検する必要がある。政府は貨物輸送事業者団体と運転手団体が原則として支持していると説明するが、事業者の不満は残っている。</p><h3>説明されていない点</h3><p>出典は、2027年1月1日以降の違反種類別の罰金額、車両所有データが古い場合の異議申し立ての仕組み、トラック所有者と荷主の責任分担を明らかにしていない。最終的に誰が支払うかを左右するため、今後数週間の技術規則と周知活動で注視すべき点である。</p>",
+        "actionHtml": "<h3>オペレーション担当役員・物流責任者（車両保有企業）</h3><ol><li>2027年1月1日までに全車両の寸法と積載能力を点検し、許可を超えて改造した車両の運行を止める。</li><li>車両所有データと会社住所を最新にし、電子違反通知が気付かないまま積み上がるのを防ぐ。</li><li>便ごとの積載重量を記録する輸送管理システムやテレマティクスを導入し、電子マニフェストSUMBAへの対応手順を整える。</li></ol><h3>CFO・調達責任者（荷主）</h3><ol><li>運送会社との契約を見直し、罰金の負担者、過積載の禁止、運賃改定の根拠を明確にする。</li><li>2027年の1トン当たり輸送コスト上昇の可能性を予算に織り込む。特に建材、CPO、ばら積み貨物が対象となる。</li></ol><h3>TMS・テレマティクスベンダー</h3><ol><li>重量・寸法の監視、車両ごとの電子違反通知の照合、荷主向けの順守報告の機能を用意する。</li></ol>",
+        "faqHtml": "<h3>Zero ODOLはいつから適用されるのか</h3><p>運輸省は、約1年間の周知期間を経て、2027年1月1日から路上のODOLトラック取り締まりを始めるとしている。</p><h3>ETLE HubによるODOL違反通知は誰に届くのか</h3><p>陸運総局長によると、電子違反通知は運転手だけでなく車両所有者または企業宛てとなり、繰り返しの違反には個別に罰金が科される。</p><h3>ODOLトラックの罰金はいくらか</h3><p>制裁は違反の種類に応じて罰金から刑事罰まで及ぶ。運輸省は違反1件Rp50万の例を示したが、入手可能な出典では違反種類別の詳細は示されていない。</p>",
+        "dataFigure": "40万件超",
+        "dataLabel": "ETLE Hubが検知したトラックの違反件数（2026年8月10日〜12月10日）",
+        "dataSource": "インドネシア運輸省（Katadata経由、2026年12月16日）",
+        "seoTitle": "インドネシア過積載規制、27年1月から本格取り締まり",
+        "seoDescription": "インドネシアのZero ODOLが2027年1月1日に開始。ETLE Hubの違反通知は車両所有企業宛てで、検知件数は40万件超。車両保有企業と荷主が取るべき対応を解説。",
+        "audience": [
+          "オペレーション担当役員",
+          "物流責任者",
+          "CFO",
+          "調達責任者"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/zero-odol-1-januari-2027-tilang-etle-hub-pemilik-truk-perusahaan-ja.png"
+      },
+      "language": "id",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/zero-odol-1-januari-2027-tilang-etle-hub-pemilik-truk-perusahaan.png"
+    },
     {
       "slug": "paylater-multifinance-oktober-2026-rp13-64-triliun-pertumbuhan-melambat",
       "title": "Paylater Multifinance Rp13,64 Triliun per Oktober 2026: Pertumbuhan Melambat ke 25,70%, NPF Naik ke 3,23%",
@@ -10462,444 +11011,6 @@
           "データセンターベンダー"
         ],
         "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pgeo-lintasarta-mou-panas-bumi-ai-berdaulat-pusat-data-ja.png"
-      }
-    },
-    {
-      "slug": "digital-2027-indonesia-riset-merek-lewat-ai-ad-blocker-cmo",
-      "title": "28,2% Pengguna Internet Indonesia Riset Merek lewat AI, 39,4% Pakai Ad Blocker: Yang Berubah bagi CMO",
-      "category": "Marketing Technology",
-      "articleType": "penjelasan",
-      "dek": "Laporan Digital 2027: Indonesia dari We Are Social dan Meltwater menunjukkan AI mulai menjadi pintu masuk riset merek, sementara iklan makin sering diblokir dan jarang dirasa relevan. Penjelasan ini merangkum apa artinya bagi anggaran dan strategi pemasaran perusahaan.",
-      "summaryHtml": "<ul><li>Laporan Digital 2027: Indonesia dirilis We Are Social bersama Meltwater pada 5 November 2026. Indonesia tercatat memiliki 231 juta pengguna internet, setara 80,2% populasi. (Marketing.co.id)</li><li>Sebanyak 28,2% pengguna internet memakai AI sebagai sumber utama riset merek, sementara 60% memakai media sosial, kanal paling banyak dipakai untuk riset merek. Lebih dari dua pertiga pengguna meriset merek dan produk secara daring sebelum membeli. (Tek.id, Marketing.co.id)</li><li>Sebanyak 39,4% pengguna internet memakai ad blocker, tertinggi di antara negara dalam laporan, dan hanya 13,2% merasa terwakili oleh iklan yang mereka lihat. (Marketing.co.id)</li><li>94,9% pengguna internet usia 16 tahun ke atas memakai alat AI dalam sebulan terakhir, tetapi hanya 28,3% merasa nyaman memakainya. WhatsApp dipakai 92,7% pengguna, dengan rata-rata 1 jam 55 menit per hari. (Tek.id)</li><li>Yudhi Hastiardi dari We Are Social Indonesia menilai persaingan merek bergeser &ldquo;menuju perebutan kepercayaan dan rekomendasi&rdquo;. (Marketing.co.id)</li></ul>",
-      "analysisHtml": "<h3>AI menjadi penjaga gerbang baru</h3><p>Selama ini merek bersaing di hasil pencarian dan lini masa media sosial. Ketika lebih dari seperempat pengguna internet menjadikan AI sumber utama riset merek, muncul kanal ketiga yang tidak bisa dibeli dengan cara yang sama. Jawaban asisten AI dibentuk oleh informasi yang tersedia di web, ulasan, dan liputan pihak ketiga. Artinya, konten yang jelas, konsisten, dan dapat dikutip, misalnya spesifikasi produk, harga, dan ulasan pelanggan, kemungkinan akan makin menentukan apakah merek muncul dalam jawaban AI.</p><h3>Iklan berbayar menghadapi dua hambatan sekaligus</h3><p>Kombinasi 39,4% pengguna ad blocker dan hanya 13,2% yang merasa terwakili iklan memberi sinyal bahwa jangkauan berbayar makin mahal untuk hasil yang sama. Ini tidak berarti iklan digital tidak efektif, tetapi porsi anggaran untuk konten kreator, komunitas, dan ulasan kemungkinan perlu ditinjau ulang. Data bahwa 60% pengguna meriset merek di media sosial menguatkan peran rekomendasi orang lain dibanding pesan merek sendiri.</p><h3>Paradoks kepercayaan pada AI</h3><p>Hampir semua pengguna sudah memakai AI, tetapi kurang dari sepertiga merasa nyaman. Bagi pemasar, ini peringatan: memakai AI untuk konten, chatbot, atau personalisasi tanpa transparansi bisa merusak kepercayaan. Pemakaian AI di titik kontak pelanggan sebaiknya disertai keterangan yang jelas dan jalur ke manusia.</p><h3>Yang tidak diukur laporan ini</h3><p>Laporan ini mengukur perilaku dan persepsi pengguna internet, bukan konversi penjualan. Ia tidak menunjukkan seberapa besar riset lewat AI berujung pada pembelian, atau kategori produk apa yang paling terpengaruh. Definisi &ldquo;sumber utama&rdquo; juga perlu dibaca hati-hati. Perusahaan sebaiknya memakai angka ini sebagai arah, lalu mengujinya dengan data penjualan dan atribusi sendiri.</p>",
-      "actionHtml": "<h3>Untuk CMO dan Head of Digital Marketing</h3><ol><li>Uji bagaimana asisten AI populer menjawab pertanyaan tentang merek dan kategori Anda, lalu perbaiki informasi publik yang keliru atau kurang.</li><li>Tinjau komposisi anggaran antara iklan berbayar, kreator, dan program ulasan pelanggan berdasarkan data atribusi sendiri.</li><li>Ukur kinerja kampanye dengan mempertimbangkan pengguna ad blocker yang tidak terlihat dalam data iklan.</li></ol><h3>Untuk Head of CX</h3><ol><li>Prioritaskan WhatsApp sebagai kanal layanan dan percakapan penjualan, mengingat tingkat pemakaian dan durasinya.</li><li>Beri label jelas pada chatbot AI dan sediakan jalur cepat ke agen manusia.</li></ol><h3>Untuk vendor martech</h3><p>Permintaan kemungkinan tumbuh untuk pemantauan visibilitas merek di jawaban AI, manajemen ulasan, dan atribusi lintas kanal yang tidak bergantung pada cookie iklan.</p>",
-      "faqHtml": "<h3>Berapa persen pengguna internet Indonesia yang riset merek lewat AI?</h3><p>Menurut Digital 2027: Indonesia dari We Are Social dan Meltwater, 28,2% pengguna internet memakai AI sebagai sumber utama riset merek.</p><h3>Berapa banyak pengguna internet Indonesia yang memakai ad blocker?</h3><p>Sebanyak 39,4%, tertinggi di antara negara yang dibandingkan dalam laporan tersebut.</p><h3>Berapa jumlah pengguna internet Indonesia menurut Digital 2027?</h3><p>231 juta pengguna, setara 80,2% populasi.</p>",
-      "dataFigure": "28,2%",
-      "dataLabel": "pengguna internet Indonesia yang memakai AI sebagai sumber utama riset merek",
-      "dataSource": "Digital 2027: Indonesia, We Are Social dan Meltwater, November 2026",
-      "chart": {
-        "bars": [
-          {
-            "label": "Riset medsos",
-            "value": 60,
-            "display": "60%"
-          },
-          {
-            "label": "Ad blocker",
-            "value": 39.4,
-            "display": "39,4%"
-          },
-          {
-            "label": "Iklan relevan",
-            "value": 13.2,
-            "display": "13,2%"
-          },
-          {
-            "label": "Riset via AI",
-            "value": 28.2,
-            "display": "28,2%"
-          }
-        ]
-      },
-      "audience": [
-        "CMO",
-        "Head of Digital Marketing",
-        "Head of CX",
-        "Vendor martech"
-      ],
-      "tags": [
-        "Digital 2027",
-        "We Are Social",
-        "Meltwater",
-        "Ad blocker",
-        "AI search",
-        "WhatsApp"
-      ],
-      "sources": [
-        {
-          "name": "Tek.id",
-          "title": "Riset Digital 2027: Orang Indonesia Gemar Pakai AI",
-          "url": "https://www.tek.id/insight/riset-digital-2027-orang-indonesia-gemar-pakai-ai-b2qeq9uiI",
-          "date": "2026-11-05"
-        },
-        {
-          "name": "Marketing.co.id",
-          "title": "28,2% Pengguna Internet Indonesia Riset Brand lewat AI",
-          "url": "https://marketing.co.id/pengguna-internet-indonesia-riset-brand-ai-2027/",
-          "date": "2026-11-06"
-        }
-      ],
-      "seoTitle": "Digital 2027 Indonesia: 28,2% Riset Merek lewat AI",
-      "seoDescription": "Digital 2027 Indonesia: 28,2% riset merek lewat AI, 39,4% pakai ad blocker, hanya 13,2% merasa terwakili iklan. Apa artinya bagi CMO.",
-      "publishAt": "2026-11-16T12:00:00+07:00",
-      "language": "id",
-      "en": {
-        "title": "28.2% of Indonesian Internet Users Research Brands via AI, 39.4% Use Ad Blockers: What Changes for CMOs",
-        "dek": "The Digital 2027: Indonesia report by We Are Social and Meltwater shows AI becoming an entry point for brand research, while ads are increasingly blocked and rarely seen as relevant. This explainer sets out what it means for corporate marketing budgets and strategy.",
-        "summaryHtml": "<ul><li>The Digital 2027: Indonesia report was released by We Are Social with Meltwater on 5 November 2026. Indonesia has 231 million internet users, equal to 80.2% of the population. (Marketing.co.id)</li><li>28.2% of internet users use AI as their main source for brand research, while 60% use social networks, the most-used channel for brand research. More than two-thirds of users research brands and products online before buying. (Tek.id, Marketing.co.id)</li><li>39.4% of internet users use ad blockers, the highest among the countries in the report, and only 13.2% feel represented by the ads they see. (Marketing.co.id)</li><li>94.9% of internet users aged 16 and over used AI tools in the past month, but only 28.3% feel comfortable using them. WhatsApp is used by 92.7% of users, for an average of 1 hour 55 minutes a day. (Tek.id)</li><li>Yudhi Hastiardi of We Are Social Indonesia said brand competition is shifting toward a contest for trust and recommendations. (Marketing.co.id)</li></ul>",
-        "analysisHtml": "<h3>AI becomes a new gatekeeper</h3><p>Brands have long competed in search results and social media feeds. When more than a quarter of internet users treat AI as their main source for brand research, a third channel emerges that cannot be bought in the same way. AI assistants' answers are shaped by information available on the web, reviews and third-party coverage. Clear, consistent and quotable content, such as product specifications, prices and customer reviews, is therefore likely to matter more in whether a brand appears in AI answers.</p><h3>Paid ads face two hurdles at once</h3><p>The combination of 39.4% ad-blocker use and only 13.2% feeling represented by ads signals that paid reach is becoming more expensive for the same result. This does not mean digital ads are ineffective, but the budget share for creators, communities and reviews likely needs a fresh look. The finding that 60% research brands on social media reinforces the role of other people's recommendations over a brand's own messaging.</p><h3>The AI trust paradox</h3><p>Almost all users already use AI, but fewer than a third feel comfortable with it. For marketers this is a warning: using AI for content, chatbots or personalisation without transparency can damage trust. AI at customer touchpoints should come with clear disclosure and a route to a human.</p><h3>What the report does not measure</h3><p>The report measures internet users' behaviour and perceptions, not sales conversion. It does not show how much AI-based research leads to purchases, or which product categories are most affected. The definition of &ldquo;main source&rdquo; also needs careful reading. Companies should use these figures as direction, then test them against their own sales and attribution data.</p>",
-        "actionHtml": "<h3>For CMOs and Heads of Digital Marketing</h3><ol><li>Test how popular AI assistants answer questions about your brand and category, then fix public information that is wrong or missing.</li><li>Review the budget mix between paid ads, creators and customer review programmes based on your own attribution data.</li><li>Measure campaign performance while allowing for ad-blocker users who are invisible in ad data.</li></ol><h3>For Heads of CX</h3><ol><li>Prioritise WhatsApp as a service and sales-conversation channel, given its reach and time spent.</li><li>Label AI chatbots clearly and provide a fast route to a human agent.</li></ol><h3>For martech vendors</h3><p>Demand is likely to grow for monitoring brand visibility in AI answers, review management, and cross-channel attribution that does not depend on ad cookies.</p>",
-        "faqHtml": "<h3>What share of Indonesian internet users research brands via AI?</h3><p>According to Digital 2027: Indonesia by We Are Social and Meltwater, 28.2% of internet users use AI as their main source for brand research.</p><h3>How many Indonesian internet users use ad blockers?</h3><p>39.4%, the highest among the countries compared in the report.</p><h3>How many internet users does Indonesia have according to Digital 2027?</h3><p>231 million users, equal to 80.2% of the population.</p>",
-        "dataFigure": "28.2%",
-        "dataLabel": "of Indonesian internet users use AI as their main source for brand research",
-        "dataSource": "Digital 2027: Indonesia, We Are Social and Meltwater, November 2026",
-        "chart": {
-          "bars": [
-            {
-              "label": "Social media",
-              "value": 60,
-              "display": "60%"
-            },
-            {
-              "label": "Ad blockers",
-              "value": 39.4,
-              "display": "39.4%"
-            },
-            {
-              "label": "Ads relevant",
-              "value": 13.2,
-              "display": "13.2%"
-            },
-            {
-              "label": "AI research",
-              "value": 28.2,
-              "display": "28.2%"
-            }
-          ]
-        },
-        "seoTitle": "Digital 2027 Indonesia: 28.2% Research Brands via AI",
-        "seoDescription": "Digital 2027 Indonesia: 28.2% research brands via AI, 39.4% use ad blockers, only 13.2% feel represented by ads. What it means for CMOs.",
-        "audience": [
-          "CMOs",
-          "Heads of Digital Marketing",
-          "Heads of CX",
-          "Martech vendors"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/digital-2027-indonesia-riset-merek-lewat-ai-ad-blocker-cmo-en.png"
-      },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/digital-2027-indonesia-riset-merek-lewat-ai-ad-blocker-cmo.png",
-      "ja": {
-        "title": "インドネシアのネット利用者の28.2%がAIでブランドを調査、39.4%が広告ブロック　CMOに何が変わるか",
-        "dek": "We Are SocialとMeltwaterの報告書『Digital 2027: Indonesia』は、AIがブランド調査の入り口になる一方、広告はますますブロックされ、自分に関係があると感じられにくくなっていることを示した。企業のマーケティング予算と戦略への意味を解説する。",
-        "summaryHtml": "<ul><li>報告書『Digital 2027: Indonesia』は、We Are SocialがMeltwaterと共同で2026年11月5日に公表した。インドネシアのインターネット利用者は2億3100万人で、人口の80.2%に当たる。（Marketing.co.id）</li><li>インターネット利用者の28.2%が、ブランド調査の主な情報源としてAIを使っている。ブランド調査で最も使われるのはSNSで、60%が利用する。利用者の3分の2超が、購入前にオンラインでブランドや製品を調べている。（Tek.id、Marketing.co.id）</li><li>インターネット利用者の39.4%が広告ブロッカーを使っており、報告書の対象国で最も高い。目にする広告に自分が反映されていると感じる人は13.2%にとどまる。（Marketing.co.id）</li><li>16歳以上のインターネット利用者の94.9%が過去1カ月にAIツールを使ったが、使うことに安心感を持っているのは28.3%だけだ。WhatsAppは利用者の92.7%が使い、1日平均の利用時間は1時間55分である。（Tek.id）</li><li>We Are Social IndonesiaのYudhi Hastiardi氏は、ブランド間の競争が信頼と推薦をめぐる争いに移りつつあると述べた。（Marketing.co.id）</li></ul>",
-        "analysisHtml": "<h3>AIが新たな門番になる</h3><p>ブランドは長年、検索結果とSNSのフィードで競ってきた。インターネット利用者の4分の1超がAIをブランド調査の主な情報源とするなら、同じやり方では買えない第3のチャネルが生まれる。AIアシスタントの回答は、ウェブ上の情報、レビュー、第三者の報道によって形作られる。このため、製品仕様、価格、顧客レビューといった明確で一貫し、引用しやすいコンテンツが、AIの回答にブランドが現れるかどうかを左右する度合いは高まるとみられる。</p><h3>有料広告は2つの壁に同時に直面する</h3><p>広告ブロッカーの利用率39.4%と、広告に自分が反映されていると感じる人が13.2%しかいないという組み合わせは、同じ成果を得るための有料リーチが高くつくようになっていることを示す。デジタル広告が効かないという意味ではないが、クリエイター、コミュニティ、レビューへの予算配分は見直す必要がありそうだ。60%がSNSでブランドを調べるという結果も、ブランド自身のメッセージより他者の推薦の役割を裏付けている。</p><h3>AIの信頼をめぐるパラドックス</h3><p>ほぼすべての利用者がすでにAIを使っているが、安心して使えると感じているのは3分の1未満だ。マーケターにとっては警告である。透明性を欠いたままAIをコンテンツ、チャットボット、パーソナライズに使えば、信頼を損ないかねない。顧客との接点でAIを使う場合は、明確な開示と人間につながる経路を用意すべきだ。</p><h3>報告書が測っていないこと</h3><p>報告書が測っているのはインターネット利用者の行動と認識であり、販売への転換ではない。AIを使った調査がどれだけ購入につながるのか、どの製品カテゴリーが最も影響を受けるのかは示されていない。「主な情報源」の定義も慎重に読む必要がある。企業はこれらの数字を方向性として使い、自社の販売データやアトリビューションのデータで検証すべきだ。</p>",
-        "actionHtml": "<h3>CMO・デジタルマーケティング責任者へ</h3><ol><li>主要なAIアシスタントが自社ブランドや製品カテゴリーについての質問にどう答えるかを試し、誤っている、あるいは欠けている公開情報を直す。</li><li>自社のアトリビューションのデータに基づき、有料広告、クリエイター、顧客レビュー施策の予算配分を見直す。</li><li>広告データに表れない広告ブロッカー利用者を考慮して、キャンペーンの成果を測る。</li></ol><h3>CX責任者へ</h3><ol><li>到達率と利用時間を踏まえ、WhatsAppをサービスと販売の会話チャネルとして優先する。</li><li>AIチャットボットであることを明示し、人間の担当者に素早くつながる経路を用意する。</li></ol><h3>マーテックベンダーへ</h3><p>AIの回答におけるブランドの露出の監視、レビュー管理、広告のクッキーに依存しないクロスチャネルのアトリビューションの需要が伸びるとみられる。</p>",
-        "faqHtml": "<h3>インドネシアのネット利用者のうち、AIでブランドを調べる人はどれくらいか</h3><p>We Are SocialとMeltwaterの『Digital 2027: Indonesia』によると、インターネット利用者の28.2%が、ブランド調査の主な情報源としてAIを使っている。</p><h3>インドネシアで広告ブロッカーを使う人はどれくらいか</h3><p>39.4%で、報告書が比較した国の中で最も高い。</p><h3>『Digital 2027』によると、インドネシアのインターネット利用者は何人か</h3><p>2億3100万人で、人口の80.2%に当たる。</p>",
-        "dataFigure": "28.2%",
-        "dataLabel": "ブランド調査の主な情報源としてAIを使うインドネシアのネット利用者の割合",
-        "dataSource": "Digital 2027: Indonesia、We Are Social・Meltwater、2026年11月",
-        "seoTitle": "インドネシア、ネット利用者の28.2%がAIでブランド調査",
-        "seoDescription": "Digital 2027によると、インドネシアのネット利用者の28.2%がAIでブランドを調べ、39.4%が広告をブロック。CMOとCX責任者が見直すべき点を解説。",
-        "audience": [
-          "CMO",
-          "デジタルマーケティング責任者",
-          "CX責任者",
-          "マーテックベンダー"
-        ],
-        "chart": {
-          "bars": [
-            {
-              "label": "SNSで調査",
-              "value": 60,
-              "display": "60%"
-            },
-            {
-              "label": "広告ブロック",
-              "value": 39.4,
-              "display": "39.4%"
-            },
-            {
-              "label": "広告に共感",
-              "value": 13.2,
-              "display": "13.2%"
-            },
-            {
-              "label": "AIで調査",
-              "value": 28.2,
-              "display": "28.2%"
-            }
-          ]
-        },
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/digital-2027-indonesia-riset-merek-lewat-ai-ad-blocker-cmo-ja.png"
-      }
-    },
-    {
-      "slug": "kemnaker-prioritas-disrupsi-ai-pijak-2027-ibm-dicoding-40000-talenta",
-      "title": "Kemnaker Siapkan 3 Prioritas Hadapi Disrupsi AI, IBM-Dicoding Bidik 40.000 Peserta Pelatihan",
-      "category": "HR Tech & Workforce Management",
-      "articleType": "analisis",
-      "dek": "Menteri Ketenagakerjaan Yassierli menetapkan tiga prioritas untuk menghadapi dampak AI pada tenaga kerja, sementara IBM dan Dicoding meluncurkan program pelatihan AI Pijak 2027 dengan target 40.000 peserta. Data program tahun lalu menunjukkan persoalan utamanya bukan akses, melainkan berapa banyak peserta yang sampai ke pelatihan mendalam.",
-      "summaryHtml": "<ul><li>Menaker Yassierli, Jumat (13/11/2026) di Jakarta, menyampaikan tiga program prioritas menghadapi disrupsi AI: peningkatan kompetensi SDM, peningkatan produktivitas, dan pelindungan pekerja. Ia meminta dunia usaha ikut menyusun kurikulum pelatihan vokasi. (Disway)</li><li>Program produktivitas dijalankan bersama Asian Productivity Organization (APO), termasuk pendampingan perusahaan untuk perbaikan proses bisnis. Kemnaker juga memperluas akses pelatihan bagi penyandang disabilitas. (Disway)</li><li>Dicoding Indonesia dan IBM, melalui IBM SkillsBuild, meluncurkan beasiswa pelatihan AI Pijak 2027 di Jakarta pada 12 November 2026 dengan target 40.000 peserta, terbuka bagi siswa SMK, mahasiswa vokasi, dan usia 18–34 tahun. (Tribunnews)</li><li>Sebanyak 800 peserta terbaik akan mengikuti pelatihan intensif 798 jam. Pada edisi 2026, pendaftar lebih dari 39.000 orang, lebih dari 20.600 aktif belajar, dan 645 orang terpilih ke pelatihan intensif. (Tribunnews)</li><li>CTO IBM Indonesia Wisu Suntoyo menekankan perlunya keterampilan memakai AI secara efektif dan bertanggung jawab. CEO Dicoding Narenda Wicaksono menyebut keterampilan AI kini dibutuhkan juga oleh profesional di luar jalur karier teknologi. (Tribunnews)</li></ul>",
-      "analysisHtml": "<h3>Corong pelatihan menyempit tajam</h3><p>Angka Pijak 2026 memperlihatkan pola yang umum dalam program pelatihan digital massal: dari lebih dari 39.000 pendaftar, sekitar separuh aktif belajar, dan hanya 645 yang masuk pelatihan intensif. Target 2027 mengikuti struktur serupa, dengan 800 kursi intensif dari 40.000 peserta. Artinya, program ini lebih tepat dibaca sebagai literasi AI berskala besar ditambah jalur talenta sempit, bukan pencetak puluhan ribu tenaga siap kerja di bidang AI. Perusahaan yang berharap merekrut lulusan siap pakai dari program semacam ini perlu menyesuaikan ekspektasi.</p><h3>Pemerintah meminta perusahaan ikut menyusun kurikulum</h3><p>Pesan paling relevan dari Kemnaker bagi direktur SDM adalah permintaan agar dunia usaha terlibat dalam desain kurikulum dan praktik di lingkungan industri. Ini berarti kesenjangan keterampilan AI tidak bisa diserahkan sepenuhnya ke pemerintah atau penyedia pelatihan. Perusahaan yang aktif terlibat berpeluang membentuk pasokan talenta sesuai kebutuhannya; yang pasif kemungkinan harus bersaing merebut talenta yang sama dengan biaya lebih tinggi.</p><h3>Yang tidak dijelaskan</h3><p>Kedua sumber tidak memuat data hasil: berapa alumni yang kemudian bekerja, di posisi apa, atau berapa perusahaan yang menyerap mereka. Kemnaker juga belum merinci anggaran, target kuantitatif, maupun jadwal ketiga prioritasnya. Tanpa ukuran keberhasilan seperti tingkat penempatan kerja, sulit menilai apakah program-program ini benar-benar mengurangi risiko disrupsi atau sekadar memperluas akses kursus.</p><h3>Pergeseran dari rekrut ke latih ulang</h3><p>Pernyataan Dicoding bahwa keterampilan AI juga dibutuhkan profesional non-teknologi sejalan dengan pergeseran yang perlu dicermati di perusahaan: kebutuhan terbesar kemungkinan bukan menambah insinyur AI, melainkan melatih ulang staf keuangan, pemasaran, layanan pelanggan, dan operasional agar bisa memakai AI dengan aman dalam pekerjaan sehari-hari. Bagi penyedia HR tech, ini membuka permintaan untuk platform pembelajaran internal yang terhubung dengan data kinerja.</p>",
-      "actionHtml": "<h3>Untuk HR Director dan Chief People Officer</h3><ol><li>Petakan peran yang paling terdampak AI dan susun jalur pelatihan ulang per peran, bukan satu kursus AI untuk semua.</li><li>Ukur hasil pelatihan dengan perubahan produktivitas atau kualitas kerja, bukan hanya jumlah peserta yang lulus kursus.</li><li>Jajaki kemitraan kurikulum dengan SMK, politeknik, atau program pelatihan pemerintah sesuai ajakan Kemnaker.</li><li>Tetapkan aturan internal penggunaan AI agar pelatihan diikuti praktik yang aman.</li></ol><h3>Untuk CIO</h3><p>Siapkan lingkungan AI yang disetujui perusahaan agar karyawan yang baru terlatih tidak beralih ke alat yang tidak terkelola.</p><h3>Untuk penyedia HR tech dan pelatihan</h3><p>Tawarkan pengukuran hasil pembelajaran yang terhubung dengan data kinerja, karena di situlah celah terbesar program pelatihan massal.</p>",
-      "faqHtml": "<h3>Apa tiga prioritas Kemnaker menghadapi disrupsi AI?</h3><p>Peningkatan kompetensi sumber daya manusia, peningkatan produktivitas, dan pelindungan pekerja, seperti disampaikan Menaker Yassierli pada 13 November 2026.</p><h3>Siapa yang bisa ikut beasiswa AI Pijak 2027?</h3><p>Siswa SMK, mahasiswa vokasi, dan masyarakat usia 18–34 tahun, termasuk lulusan baru, pencari kerja, pekerja awal karier, profesional, dan mereka yang beralih karier.</p>",
-      "dataFigure": "645",
-      "dataLabel": "peserta Pijak 2026 yang lolos ke pelatihan intensif, dari lebih dari 39.000 pendaftar",
-      "dataSource": "Tribunnews, 13 November 2026",
-      "chart": {
-        "bars": [
-          {
-            "label": "Pendaftar",
-            "value": 39000,
-            "display": "39rb+"
-          },
-          {
-            "label": "Aktif",
-            "value": 20600,
-            "display": "20,6rb+"
-          },
-          {
-            "label": "Intensif",
-            "value": 645,
-            "display": "645"
-          }
-        ]
-      },
-      "audience": [
-        "HR Director",
-        "Chief People Officer",
-        "CIO",
-        "Penyedia HR tech"
-      ],
-      "tags": [
-        "Kemnaker",
-        "Yassierli",
-        "IBM",
-        "Dicoding",
-        "Talenta AI",
-        "Upskilling"
-      ],
-      "sources": [
-        {
-          "name": "Disway",
-          "title": "Kemnaker Siapkan 3 Program Prioritas Hadapi Disrupsi AI, Fokus Tingkatkan Kompetensi dan Lindungi Pekerja",
-          "url": "https://disway.id/read/979171/kemnaker-siapkan-3-program-prioritas-hadapi-disrupsi-ai-fokus-tingkatkan-kompetensi-dan-lindungi-pekerja",
-          "date": "2026-11-14"
-        },
-        {
-          "name": "Tribunnews",
-          "title": "Beasiswa AI 2027 Sasar 40.000 Peserta, Kemenaker: Siapkan Talenta Hadapi Kebutuhan Industri",
-          "url": "https://www.tribunnews.com/nasional/7911197/beasiswa-ai-2027-sasar-40000-peserta-kemenaker-siapkan-talenta-hadapi-kebutuhan-industri",
-          "date": "2026-11-13"
-        }
-      ],
-      "seoTitle": "Kemnaker Hadapi Disrupsi AI, Pijak 2027 Target 40.000",
-      "seoDescription": "Kemnaker tetapkan 3 prioritas hadapi disrupsi AI; IBM-Dicoding luncurkan Pijak 2027 untuk 40.000 peserta. Apa artinya bagi HR Director.",
-      "publishAt": "2026-11-16T10:30:00+07:00",
-      "language": "id",
-      "en": {
-        "title": "Indonesia's Manpower Ministry Sets 3 Priorities for AI Disruption as IBM-Dicoding Target 40,000 Trainees",
-        "dek": "Manpower Minister Yassierli set three priorities to deal with AI's impact on the workforce, while IBM and Dicoding launched the Pijak 2027 AI training programme with a target of 40,000 participants. Last year's programme data show that the main problem is not access but how many participants reach in-depth training.",
-        "summaryHtml": "<ul><li>Manpower Minister Yassierli, speaking in Jakarta on Friday 13 November 2026, set out three priority programmes to deal with AI disruption: improving workforce competence, raising productivity and protecting workers. He asked businesses to help design vocational training curricula. (Disway)</li><li>The productivity programme is run with the Asian Productivity Organization (APO), including support for companies on business process improvement. The ministry is also widening training access for people with disabilities. (Disway)</li><li>Dicoding Indonesia and IBM, through IBM SkillsBuild, launched the Pijak 2027 AI training scholarship in Jakarta on 12 November 2026, targeting 40,000 participants and open to vocational high school students, vocational college students and people aged 18–34. (Tribunnews)</li><li>The best 800 participants will take 798 hours of intensive training. In the 2026 edition, more than 39,000 people registered, more than 20,600 actively studied, and 645 were selected for intensive training. (Tribunnews)</li><li>IBM Indonesia CTO Wisu Suntoyo stressed the need for skills to use AI effectively and responsibly. Dicoding CEO Narenda Wicaksono said AI skills are now needed by professionals outside technology career paths as well. (Tribunnews)</li></ul>",
-        "analysisHtml": "<h3>The training funnel narrows sharply</h3><p>The Pijak 2026 figures show a pattern common in mass digital training programmes: of more than 39,000 registrants, about half studied actively, and only 645 entered intensive training. The 2027 target follows a similar structure, with 800 intensive places out of 40,000 participants. The programme is therefore better read as large-scale AI literacy plus a narrow talent track, not a producer of tens of thousands of job-ready AI workers. Companies hoping to hire ready-made graduates from such programmes should adjust their expectations.</p><h3>The government is asking companies to help design curricula</h3><p>The most relevant message from the ministry for HR directors is the request that businesses take part in curriculum design and on-the-job practice. The AI skills gap cannot be left entirely to the government or training providers. Companies that engage actively can shape a talent supply that fits their needs; passive ones will likely have to compete for the same talent at higher cost.</p><h3>What is not explained</h3><p>Neither source includes outcome data: how many alumni went on to work, in which roles, or how many companies hired them. The ministry has also not detailed the budget, quantitative targets or schedule for its three priorities. Without measures of success such as job placement rates, it is hard to judge whether these programmes actually reduce disruption risk or simply widen access to courses.</p><h3>A shift from hiring to reskilling</h3><p>Dicoding's point that non-technology professionals also need AI skills matches a shift companies should watch: the biggest need is likely not more AI engineers but reskilling finance, marketing, customer service and operations staff to use AI safely in daily work. For HR tech providers, this creates demand for internal learning platforms linked to performance data.</p>",
-        "actionHtml": "<h3>For HR Directors and Chief People Officers</h3><ol><li>Map the roles most affected by AI and build reskilling paths per role, not one AI course for everyone.</li><li>Measure training outcomes by changes in productivity or work quality, not only by the number of course completions.</li><li>Explore curriculum partnerships with vocational schools, polytechnics or government training programmes, as the ministry has invited.</li><li>Set internal rules for AI use so that training is followed by safe practice.</li></ol><h3>For CIOs</h3><p>Provide company-approved AI environments so that newly trained employees do not turn to unmanaged tools.</p><h3>For HR tech and training providers</h3><p>Offer learning-outcome measurement linked to performance data, because that is the biggest gap in mass training programmes.</p>",
-        "faqHtml": "<h3>What are the Manpower Ministry's three priorities for AI disruption?</h3><p>Improving workforce competence, raising productivity and protecting workers, as stated by Minister Yassierli on 13 November 2026.</p><h3>Who can join the Pijak 2027 AI scholarship?</h3><p>Vocational high school students, vocational college students and people aged 18–34, including new graduates, job seekers, early-career workers, professionals and career switchers.</p>",
-        "dataFigure": "645",
-        "dataLabel": "Pijak 2026 participants who reached intensive training, out of more than 39,000 registrants",
-        "dataSource": "Tribunnews, 13 November 2026",
-        "chart": {
-          "bars": [
-            {
-              "label": "Registered",
-              "value": 39000,
-              "display": "39k+"
-            },
-            {
-              "label": "Active",
-              "value": 20600,
-              "display": "20.6k+"
-            },
-            {
-              "label": "Intensive",
-              "value": 645,
-              "display": "645"
-            }
-          ]
-        },
-        "seoTitle": "Indonesia Prepares for AI Disruption; Pijak 2027 Eyes 40,000",
-        "seoDescription": "Indonesia's Manpower Ministry sets 3 priorities for AI disruption; IBM-Dicoding launch Pijak 2027 for 40,000 trainees. What it means for HR leaders.",
-        "audience": [
-          "HR Directors",
-          "Chief People Officers",
-          "CIOs",
-          "HR tech providers"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/kemnaker-prioritas-disrupsi-ai-pijak-2027-ibm-dicoding-40000-talenta-en.png"
-      },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/kemnaker-prioritas-disrupsi-ai-pijak-2027-ibm-dicoding-40000-talenta.png",
-      "ja": {
-        "title": "インドネシア労働省がAIの影響に3つの重点策、IBMとDicodingは4万人の研修を目標",
-        "dek": "Yassierli労働相はAIが労働に与える影響に対処する3つの重点策を示し、IBMとDicodingは4万人の参加を目標にAI研修プログラム「Pijak 2027」を始めた。昨年のプログラムのデータからは、本当の課題が研修の機会ではなく、何人が本格的な研修まで進むかにあることが見えてくる。",
-        "summaryHtml": "<ul><li>Yassierli労働相は2026年11月13日（金）、ジャカルタで、AIによる変化に対処する3つの重点プログラムとして、労働者の能力向上、生産性の向上、労働者の保護を示した。企業に職業訓練のカリキュラム設計への協力も求めた。（Disway）</li><li>生産性のプログラムはアジア生産性機構（APO）と組んで実施し、企業の業務プロセス改善の支援も含む。労働省は障害者の研修機会も広げている。（Disway）</li><li>Dicoding IndonesiaとIBMは、IBM SkillsBuildを通じて2026年11月12日、ジャカルタでAI研修の奨学金プログラム「Pijak 2027」を始めた。参加目標は4万人で、職業高校の生徒、職業専門学校の学生、18〜34歳が対象だ。（Tribunnews）</li><li>成績上位の800人は798時間の集中研修を受ける。2026年版では3万9000人超が登録し、2万600人超が実際に学習し、645人が集中研修に選ばれた。（Tribunnews）</li><li>IBMインドネシアのCTO、Wisu Suntoyo氏は、AIを効果的かつ責任をもって使う能力の必要性を強調した。DicodingのCEO、Narenda Wicaksono氏は、AIの能力はいまやテクノロジー職以外の専門職にも必要だと述べた。（Tribunnews）</li></ul>",
-        "analysisHtml": "<h3>研修の漏斗は急激に細くなる</h3><p>Pijak 2026の数字は、大規模なデジタル研修によくあるパターンを示している。3万9000人超の登録者のうち、実際に学んだのは約半数で、集中研修に進んだのは645人だけだった。2027年の目標も、4万人の参加者に対し集中研修の枠は800と、似た構造だ。したがってこのプログラムは、すぐ働けるAI人材を数万人生み出すものではなく、大規模なAIリテラシー教育と狭い人材育成コースの組み合わせと読むほうがよい。こうしたプログラムの修了生をそのまま採用したいと考える企業は、期待値を調整すべきだ。</p><h3>政府は企業にカリキュラム設計への協力を求めている</h3><p>人事責任者にとって労働省の最も重要なメッセージは、企業にカリキュラム設計と現場での実習への参加を求めたことだ。AIスキルのギャップは、政府や研修事業者だけに任せられない。積極的に関わる企業は自社のニーズに合った人材の供給を形作れるが、受け身の企業は同じ人材をより高いコストで奪い合うことになるだろう。</p><h3>説明されていないこと</h3><p>いずれの報道にも成果のデータがない。修了生のうち何人が就職したのか、どの職種なのか、何社が採用したのかは分からない。労働省も、3つの重点策の予算、数値目標、スケジュールを詳しく示していない。就職率のような成功の指標がなければ、これらのプログラムが実際に変化のリスクを減らしているのか、講座への機会を広げているだけなのかを判断するのは難しい。</p><h3>採用からリスキリングへの転換</h3><p>テクノロジー職以外の専門職にもAIの能力が必要だというDicodingの指摘は、企業が注目すべき変化と一致する。最大のニーズは、AIエンジニアを増やすことではなく、財務、マーケティング、顧客サービス、業務部門の従業員が日常業務でAIを安全に使えるようリスキリングすることになりそうだ。HRテックの提供企業にとっては、業績データと連動した社内学習基盤の需要が生まれる。</p>",
-        "actionHtml": "<h3>人事責任者・CPO（最高人事責任者）へ</h3><ol><li>AIの影響を最も受ける職種を洗い出し、全員に同じAI講座ではなく、職種ごとのリスキリングの道筋を作る。</li><li>研修の成果は、講座の修了者数だけでなく、生産性や仕事の質の変化で測る。</li><li>労働省の呼びかけに沿い、職業学校、ポリテクニック、政府の研修プログラムとのカリキュラム連携を探る。</li><li>研修の後に安全な実践が続くよう、社内のAI利用ルールを定める。</li></ol><h3>CIOへ</h3><p>研修を受けた従業員が管理外のツールに流れないよう、会社が承認したAI環境を用意する。</p><h3>HRテック・研修事業者へ</h3><p>業績データと連動した学習成果の測定を提供する。大規模研修で最も大きく欠けているのがこの部分だからだ。</p>",
-        "faqHtml": "<h3>AIの影響に対する労働省の3つの重点策とは</h3><p>労働者の能力向上、生産性の向上、労働者の保護である。Yassierli労働相が2026年11月13日に示した。</p><h3>AI奨学金プログラム「Pijak 2027」には誰が参加できるか</h3><p>職業高校の生徒、職業専門学校の学生、18〜34歳の人で、新卒者、求職者、若手社会人、専門職、転職希望者を含む。</p>",
-        "dataFigure": "645人",
-        "dataLabel": "Pijak 2026で集中研修に進んだ参加者（登録者3万9000人超のうち）",
-        "dataSource": "Tribunnews、2026年11月13日",
-        "seoTitle": "インドネシア労働省のAI対策とIBM・Dicoding研修",
-        "seoDescription": "インドネシア労働省がAIの影響に3つの重点策を示し、IBMとDicodingは4万人のAI研修を開始。人事責任者が押さえるべきリスキリングの要点を解説。",
-        "audience": [
-          "人事責任者",
-          "CPO",
-          "CIO",
-          "HRテック事業者"
-        ],
-        "chart": {
-          "bars": [
-            {
-              "label": "登録",
-              "value": 39000,
-              "display": "3.9万+"
-            },
-            {
-              "label": "学習",
-              "value": 20600,
-              "display": "2.06万+"
-            },
-            {
-              "label": "集中研修",
-              "value": 645,
-              "display": "645"
-            }
-          ]
-        },
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/kemnaker-prioritas-disrupsi-ai-pijak-2027-ibm-dicoding-40000-talenta-ja.png"
-      }
-    },
-    {
-      "slug": "empat-bank-sentral-asean-mou-transaksi-mata-uang-lokal-lct",
-      "title": "BI, BNM, BOT, dan BSP Teken MoU Transaksi Mata Uang Lokal: Filipina Masuk, Rupiah-Peso Tanpa Dolar",
-      "category": "FinTech & Financial Operations",
-      "articleType": "berita",
-      "dek": "Bank Indonesia, Bank Negara Malaysia, Bank of Thailand, dan Bangko Sentral ng Pilipinas meneken nota kesepahaman baru tentang transaksi mata uang lokal (LCT) pada 13 November 2026. Bagi CFO perusahaan yang berdagang dengan Filipina, Malaysia, dan Thailand, ini membuka opsi penyelesaian transaksi tanpa konversi ganda melalui dolar AS.",
-      "summaryHtml": "<ul><li>Pada 13 November 2026, Gubernur BI Destry Damayanti, Gubernur BNM Abdul Rasheed Ghaffour, Gubernur BOT Vitai Ratanakorn, dan Gubernur BSP Eli M. Remolona Jr. menandatangani MoU kerja sama dalam kerangka transaksi mata uang lokal. (Bank Indonesia)</li><li>MoU ini menjadi kerangka bagi keempat bank sentral untuk mendorong penggunaan mata uang lokal dalam transaksi bilateral lintas batas, termasuk perdagangan dan investasi. MoU baru menggantikan kesepakatan BI, BNM, dan BOT yang dibuat pada Agustus 2023. (Bank Indonesia, Bernama)</li><li>Tujuan yang dinyatakan: penyelesaian lintas batas yang lebih efisien, biaya konversi mata uang berlapis yang lebih rendah, dan fleksibilitas lebih besar bagi pelaku usaha dalam mengelola risiko nilai tukar. (Bank Indonesia, Bernama)</li><li>Pada hari yang sama, BI dan BSP juga menandatangani MoU bilateral yang lebih luas, mencakup sistem pembayaran, inovasi keuangan digital, keamanan siber, keuangan syariah, serta anti pencucian uang. Remolona menyebut kerja sama ini &ldquo;sangat krusial&rdquo; di tengah ketidakpastian yang meningkat. (CNBC Indonesia)</li><li>Rilis resmi tidak memuat data volume transaksi LCT maupun jadwal implementasi. (Bank Indonesia)</li></ul>",
-      "analysisHtml": "<h3>Dari tiga menjadi empat: koridor Filipina yang paling baru</h3><p>Kerangka LCT antara Indonesia, Malaysia, dan Thailand sudah berjalan sejak kesepakatan 2023. Hal baru dari MoU ini adalah masuknya Filipina dan penyatuan kerja sama ke satu kerangka empat pihak. Bagi perusahaan Indonesia, koridor rupiah-peso adalah yang paling relevan untuk dicermati, karena transaksi dengan mitra Filipina sebelumnya belum tercakup dalam kerangka LCT ini. Kerja sama bilateral BI-BSP yang ditandatangani bersamaan, yang mencakup sistem pembayaran dan keamanan siber, menunjukkan bahwa koneksi pembayaran kedua negara kemungkinan menjadi langkah berikutnya.</p><h3>Manfaat nyata bergantung pada bank dan likuiditas</h3><p>MoU bank sentral hanyalah kerangka. Manfaat bagi perusahaan baru terasa jika bank komersial menawarkan kuotasi kurs langsung rupiah-peso yang kompetitif, likuiditas cukup, dan produk lindung nilai. Rilis resmi tidak menyebut volume, bank pelaksana, maupun jadwal, sehingga perlu dicermati seberapa cepat kerangka ini diterjemahkan menjadi produk perbankan untuk koridor Filipina. Kemungkinan besar adopsinya akan bertahap.</p><h3>Bagian dari agenda yang lebih besar</h3><p>Penandatanganan ini terjadi sehari sebelum ASEAN meneken perjanjian ekonomi digital DEFA, yang juga menyasar sistem pembayaran lintas negara. Keduanya mengarah ke tujuan yang sama: transaksi intra-ASEAN yang lebih murah dan lebih sedikit bergantung pada dolar AS. Bagi fungsi keuangan perusahaan, ini berarti pengelolaan kas multi-mata uang regional akan menjadi kebutuhan, bukan lagi hanya urusan perusahaan besar.</p><h3>Siapa yang paling diuntungkan</h3><p>Eksportir dan importir menengah yang berdagang rutin dengan Malaysia, Thailand, dan Filipina paling diuntungkan, karena biaya konversi berlapis lebih terasa pada margin mereka. Penyedia pembayaran lintas negara dan perangkat lunak treasury juga mendapat ruang, sementara perusahaan yang seluruh kontraknya berdenominasi dolar AS perlu meninjau apakah struktur itu masih paling efisien.</p>",
-      "actionHtml": "<h3>Untuk CFO dan treasurer</h3><ol><li>Petakan transaksi dengan mitra di Malaysia, Thailand, dan Filipina, termasuk mata uang yang dipakai dan biaya konversinya saat ini.</li><li>Tanyakan kepada bank mitra apakah mereka menyediakan penyelesaian langsung dalam ringgit, baht, atau peso, beserta kurs dan produk lindung nilainya.</li><li>Pertimbangkan klausul mata uang lokal dalam kontrak baru jika biayanya lebih rendah.</li><li>Pastikan sistem ERP dan akuntansi siap mencatat dan merekonsiliasi transaksi multi-mata uang regional.</li></ol><h3>Untuk fintech dan penyedia pembayaran</h3><p>Siapkan produk pembayaran dan pengelolaan kas untuk koridor rupiah-peso, serta pantau tindak lanjut kerja sama sistem pembayaran BI-BSP.</p>",
-      "faqHtml": "<h3>Apa itu Local Currency Transaction (LCT)?</h3><p>LCT adalah kerangka yang mendorong transaksi lintas negara diselesaikan langsung dalam mata uang kedua negara, misalnya rupiah dan peso, tanpa melalui dolar AS.</p><h3>Apa bedanya MoU empat bank sentral dengan MoU BI-BSP?</h3><p>MoU empat bank sentral khusus mengatur kerangka LCT antara Indonesia, Malaysia, Thailand, dan Filipina. MoU BI-BSP bersifat bilateral dan lebih luas, mencakup sistem pembayaran, keamanan siber, hingga keuangan syariah.</p>",
-      "dataFigure": "4",
-      "dataLabel": "bank sentral ASEAN dalam kerangka baru transaksi mata uang lokal (LCT), setelah Filipina bergabung",
-      "dataSource": "Bank Indonesia, 13 November 2026",
-      "chart": {
-        "bars": [
-          {
-            "label": "MoU 2023",
-            "value": 3,
-            "display": "3"
-          },
-          {
-            "label": "MoU 2026",
-            "value": 4,
-            "display": "4"
-          }
-        ]
-      },
-      "audience": [
-        "CFO",
-        "Treasurer",
-        "Eksportir dan importir",
-        "Fintech pembayaran"
-      ],
-      "tags": [
-        "Bank Indonesia",
-        "LCT",
-        "Bangko Sentral ng Pilipinas",
-        "Pembayaran lintas negara",
-        "Treasury",
-        "ASEAN"
-      ],
-      "sources": [
-        {
-          "name": "Bank Indonesia",
-          "title": "Bank Indonesia, Bank Negara Malaysia, Bank of Thailand, dan Bangko Sentral ng Pilipinas Memperkuat Kerja Sama dalam Kerangka Mata Uang Lokal",
-          "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2824926.aspx",
-          "date": "2026-11-13"
-        },
-        {
-          "name": "Bernama",
-          "title": "Four ASEAN Central Banks Sign MoU On Local Currency Transaction Framework",
-          "url": "https://bernamabiz.com/news.php?id=2633915",
-          "date": "2026-11-13"
-        },
-        {
-          "name": "CNBC Indonesia",
-          "title": "Lindungi Rupiah-Peso, RI & Filipina Perkuat Transaksi Tanpa Dolar AS",
-          "url": "https://www.cnbcindonesia.com/news/20261113142023-4-785035/lindungi-rupiah-peso-ri-filipina-perkuat-transaksi-tanpa-dolar-as",
-          "date": "2026-11-13"
-        }
-      ],
-      "seoTitle": "MoU LCT 4 Bank Sentral ASEAN: Rupiah-Peso Tanpa Dolar",
-      "seoDescription": "BI, BNM, BOT, dan BSP teken MoU transaksi mata uang lokal 13 November 2026. Apa artinya bagi CFO, treasury, dan biaya konversi valas.",
-      "publishAt": "2026-11-16T09:00:00+07:00",
-      "language": "id",
-      "en": {
-        "title": "BI, BNM, BOT and BSP Sign Local Currency Transaction MoU: Philippines Joins, Rupiah-Peso Without the Dollar",
-        "dek": "Bank Indonesia, Bank Negara Malaysia, the Bank of Thailand and Bangko Sentral ng Pilipinas signed a new memorandum of understanding on local currency transactions (LCT) on 13 November 2026. For CFOs of companies trading with the Philippines, Malaysia and Thailand, it opens the option of settling without double conversion through the US dollar.",
-        "summaryHtml": "<ul><li>On 13 November 2026, BI Governor Destry Damayanti, BNM Governor Abdul Rasheed Ghaffour, BOT Governor Vitai Ratanakorn and BSP Governor Eli M. Remolona Jr. signed an MoU on cooperation under the local currency transaction framework. (Bank Indonesia)</li><li>The MoU sets a framework for the four central banks to promote local currency use in bilateral cross-border transactions, including trade and investment. It replaces the agreement made by BI, BNM and BOT in August 2023. (Bank Indonesia, Bernama)</li><li>The stated aims: more efficient cross-border settlement, lower costs from multiple currency conversions, and more flexibility for businesses in managing exchange rate risk. (Bank Indonesia, Bernama)</li><li>On the same day, BI and BSP also signed a broader bilateral MoU covering payment systems, digital financial innovation, cybersecurity, Islamic finance and anti-money laundering. Remolona called the cooperation crucial at a time of rising uncertainty. (CNBC Indonesia)</li><li>The official release contains no LCT volume data or implementation schedule. (Bank Indonesia)</li></ul>",
-        "analysisHtml": "<h3>From three to four: the Philippine corridor is the newest</h3><p>The LCT framework between Indonesia, Malaysia and Thailand has been running since the 2023 agreement. What is new in this MoU is the Philippines joining and the cooperation being brought into one four-party framework. For Indonesian companies, the rupiah-peso corridor is the one to watch, because transactions with Philippine partners were not previously covered by this LCT framework. The bilateral BI-BSP cooperation signed at the same time, covering payment systems and cybersecurity, suggests that a payment link between the two countries is likely to be a next step.</p><h3>Real benefits depend on banks and liquidity</h3><p>A central bank MoU is only a framework. Companies benefit only when commercial banks offer competitive direct rupiah-peso quotes, enough liquidity and hedging products. The official release mentions no volumes, implementing banks or schedule, so it is worth watching how quickly the framework turns into banking products for the Philippine corridor. Adoption is likely to be gradual.</p><h3>Part of a bigger agenda</h3><p>The signing came a day before ASEAN signed the DEFA digital economy agreement, which also targets cross-border payment systems. Both point to the same goal: cheaper intra-ASEAN transactions that depend less on the US dollar. For corporate finance functions, this means regional multi-currency cash management will become a need, no longer only a concern for large corporations.</p><h3>Who benefits most</h3><p>Mid-sized exporters and importers that trade regularly with Malaysia, Thailand and the Philippines benefit most, because multiple conversion costs weigh more on their margins. Cross-border payment providers and treasury software also gain room, while companies whose contracts are all denominated in US dollars should review whether that structure is still the most efficient.</p>",
-        "actionHtml": "<h3>For CFOs and treasurers</h3><ol><li>Map transactions with partners in Malaysia, Thailand and the Philippines, including the currencies used and current conversion costs.</li><li>Ask partner banks whether they offer direct settlement in ringgit, baht or peso, with rates and hedging products.</li><li>Consider local-currency clauses in new contracts if costs are lower.</li><li>Make sure ERP and accounting systems can record and reconcile regional multi-currency transactions.</li></ol><h3>For fintechs and payment providers</h3><p>Prepare payment and cash management products for the rupiah-peso corridor, and follow up on the BI-BSP payment system cooperation.</p>",
-        "faqHtml": "<h3>What is Local Currency Transaction (LCT)?</h3><p>LCT is a framework that encourages cross-border transactions to be settled directly in the two countries' currencies, such as rupiah and peso, without going through the US dollar.</p><h3>How does the four-central-bank MoU differ from the BI-BSP MoU?</h3><p>The four-party MoU covers only the LCT framework between Indonesia, Malaysia, Thailand and the Philippines. The BI-BSP MoU is bilateral and broader, covering payment systems, cybersecurity and Islamic finance, among others.</p>",
-        "dataFigure": "4",
-        "dataLabel": "ASEAN central banks in the new local currency transaction (LCT) framework, after the Philippines joined",
-        "dataSource": "Bank Indonesia, 13 November 2026",
-        "chart": {
-          "bars": [
-            {
-              "label": "2023 MoU",
-              "value": 3,
-              "display": "3"
-            },
-            {
-              "label": "2026 MoU",
-              "value": 4,
-              "display": "4"
-            }
-          ]
-        },
-        "seoTitle": "4 ASEAN Central Banks Sign LCT MoU: Rupiah-Peso Trade",
-        "seoDescription": "BI, BNM, BOT and BSP signed a local currency transaction MoU on 13 November 2026. What it means for CFOs, treasury and FX conversion costs.",
-        "audience": [
-          "CFOs",
-          "Treasurers",
-          "Exporters and importers",
-          "Payment fintechs"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/empat-bank-sentral-asean-mou-transaksi-mata-uang-lokal-lct-en.png"
-      },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/empat-bank-sentral-asean-mou-transaksi-mata-uang-lokal-lct.png",
-      "ja": {
-        "title": "インドネシア・マレーシア・タイ・フィリピンの中銀が現地通貨決済で覚書　ルピアとペソの直接決済へ",
-        "dek": "インドネシア銀行、マレーシア中央銀行、タイ中央銀行、フィリピン中央銀行は2026年11月13日、現地通貨決済（LCT）に関する新たな覚書に署名した。フィリピン、マレーシア、タイと取引する企業のCFOにとって、米ドルを介した二重の両替なしに決済する選択肢が開ける。",
-        "summaryHtml": "<ul><li>2026年11月13日、インドネシア銀行（BI）のDestry Damayanti総裁、マレーシア中央銀行（BNM）のAbdul Rasheed Ghaffour総裁、タイ中央銀行（BOT）のVitai Ratanakorn総裁、フィリピン中央銀行（BSP）のEli M. Remolona Jr.総裁が、現地通貨決済の枠組みでの協力に関する覚書に署名した。（Bank Indonesia）</li><li>覚書は、貿易や投資を含む2国間の越境取引で現地通貨の利用を促すための、4中銀の枠組みを定める。BI、BNM、BOTが2023年8月に結んだ合意に代わるものだ。（Bank Indonesia、Bernama）</li><li>目的として、越境決済の効率化、複数回の通貨両替に伴うコストの削減、企業の為替リスク管理の柔軟性向上が挙げられた。（Bank Indonesia、Bernama）</li><li>同じ日、BIとBSPは、決済システム、デジタル金融イノベーション、サイバーセキュリティ、イスラム金融、マネーロンダリング対策を含む、より幅広い2国間の覚書にも署名した。Remolona総裁は、不確実性が高まるなかでこの協力は極めて重要だと述べた。（CNBC Indonesia）</li><li>公式発表には、LCTの取引量のデータや実施スケジュールは含まれていない。（Bank Indonesia）</li></ul>",
-        "analysisHtml": "<h3>3カ国から4カ国へ：フィリピンが最新の回廊</h3><p>インドネシア、マレーシア、タイのLCTの枠組みは、2023年の合意以来動いている。今回の覚書で新しいのは、フィリピンが加わり、協力が1つの4者の枠組みにまとめられたことだ。インドネシア企業にとって注目すべきはルピアとペソの回廊である。フィリピンの取引先との取引は、これまでこのLCTの枠組みの対象外だったからだ。同時に署名された、決済システムやサイバーセキュリティを含むBIとBSPの2国間協力は、両国間の決済連携が次の段階になる可能性が高いことを示唆している。</p><h3>実際の恩恵は銀行と流動性次第</h3><p>中央銀行の覚書は枠組みにすぎない。企業が恩恵を受けるのは、市中銀行がルピアとペソの競争力ある直接の相場、十分な流動性、ヘッジ商品を提供したときだ。公式発表には取引量、実施銀行、スケジュールへの言及がないため、フィリピンの回廊で枠組みがどれだけ早く銀行の商品になるかを見守る価値がある。普及は段階的になる可能性が高い。</p><h3>より大きな課題の一部</h3><p>署名は、ASEANがデジタル経済協定DEFAに署名する前日に行われた。DEFAも越境決済システムを対象にしている。両者が目指すのは、米ドルへの依存を減らし、ASEAN域内の取引を安くするという同じ目標だ。企業の財務部門にとっては、地域の多通貨の資金管理が、大企業だけの関心事ではなく必要事項になることを意味する。</p><h3>最も恩恵を受けるのは誰か</h3><p>マレーシア、タイ、フィリピンと定期的に取引する中堅の輸出入企業が最も恩恵を受ける。複数回の両替のコストが利益率に重くのしかかっているからだ。越境決済の事業者や財務管理ソフトウェアにも余地が広がる。一方、契約をすべて米ドル建てにしている企業は、その構造がなお最も効率的かを見直すべきだ。</p>",
-        "actionHtml": "<h3>CFO・財務担当者へ</h3><ol><li>使っている通貨と現在の両替コストを含め、マレーシア、タイ、フィリピンの取引先との取引を洗い出す。</li><li>取引銀行に、リンギ、バーツ、ペソでの直接決済を、相場やヘッジ商品とともに提供しているか確認する。</li><li>コストが下がるなら、新しい契約に現地通貨建ての条項を入れることを検討する。</li><li>ERPと会計システムが、地域の多通貨取引を記帳し照合できることを確認する。</li></ol><h3>フィンテック・決済事業者へ</h3><p>ルピアとペソの回廊向けの決済・資金管理の商品を準備し、BIとBSPの決済システム協力の動きを追う。</p>",
-        "faqHtml": "<h3>現地通貨決済（LCT）とは何か</h3><p>LCTは、越境取引を米ドルを介さず、ルピアとペソのように2国の通貨で直接決済するよう促す枠組みである。</p><h3>4中銀の覚書とBI・BSPの覚書はどう違うのか</h3><p>4者の覚書は、インドネシア、マレーシア、タイ、フィリピンのLCTの枠組みだけを対象とする。BI・BSPの覚書は2国間でより幅広く、決済システム、サイバーセキュリティ、イスラム金融などを含む。</p>",
-        "dataFigure": "4中銀",
-        "dataLabel": "フィリピンの参加後、新たな現地通貨決済（LCT）の枠組みに加わるASEANの中央銀行",
-        "dataSource": "インドネシア銀行、2026年11月13日",
-        "seoTitle": "ASEAN4中銀が現地通貨決済で覚書、ペソも対象に",
-        "seoDescription": "インドネシア、マレーシア、タイ、フィリピンの中銀が現地通貨決済（LCT）の覚書に署名。ルピアとペソの直接決済が企業の財務に与える影響を解説。",
-        "audience": [
-          "CFO",
-          "財務担当者",
-          "輸出入企業",
-          "決済フィンテック"
-        ],
-        "chart": {
-          "bars": [
-            {
-              "label": "2023年覚書",
-              "value": 3,
-              "display": "3"
-            },
-            {
-              "label": "2026年覚書",
-              "value": 4,
-              "display": "4"
-            }
-          ]
-        },
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/empat-bank-sentral-asean-mou-transaksi-mata-uang-lokal-lct-ja.png"
       }
     }
   ]

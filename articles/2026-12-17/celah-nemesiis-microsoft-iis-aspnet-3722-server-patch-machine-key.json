@@ -1,0 +1,135 @@
+{
+  "slug": "celah-nemesiis-microsoft-iis-aspnet-3722-server-patch-machine-key",
+  "title": "Celah NemesIIS di Microsoft IIS Kompromikan 3.722 Server: Patch Saja Tak Cukup, Machine Key Harus Diganti",
+  "category": "Cybersecurity & Data Protection",
+  "articleType": "analisis",
+  "dek": "Kerentanan kritis NemesIIS (CVE-2026-142748) pada ASP.NET yang berjalan di IIS dieksploitasi massal sejak 9 Desember 2026, sehari setelah Microsoft merilis perbaikan. Peneliti memperingatkan bahwa penyerang mencuri ASP.NET machine key, sehingga server yang sudah di-patch masih bisa dimasuki kembali bila kunci tidak diganti. Ini relevan bagi perusahaan Indonesia yang masih menjalankan aplikasi web berbasis .NET Framework.",
+  "summaryHtml": "<ul><li>NemesIIS (CVE-2026-142748) adalah celah eksekusi kode jarak jauh tanpa autentikasi pada ASP.NET di .NET Framework yang berjalan di IIS, dengan skor CVSSv3 9,8. Celah ini dilaporkan ke Microsoft oleh Searchlight Labs dan OpenAI pada 2 Desember dan diperbaiki dalam pembaruan .NET Framework 8 Desember 2026 (Sophos).</li><li>Kode uji coba (PoC) terbit 8 Desember, CISA memasukkannya ke katalog kerentanan yang dieksploitasi aktif pada 9 Desember, dan Sophos mencatat pengintaian pertama pukul 08.51 UTC hari itu di Amerika Utara, Eropa, Asia-Pasifik, dan Amerika Latin (Sophos).</li><li>Huntress mencatat sedikitnya 3.722 server di sekitar 3.354 organisasi dalam basis pelanggannya telah dikompromikan per 15 Desember, naik dari 3.247 server per 10 Desember. Ransomware ditemukan sejak 12 Desember pada host Windows Server 2012 R2 (Huntress).</li><li>Penyerang mencari ASP.NET machine key untuk memalsukan payload ViewState. Sophos menegaskan, “Installing the .NET Framework update does not change the keys.” Huntress menyarankan memasang pembaruan .NET 8 Desember dan pembaruan IIS darurat 10 Desember (CVE-2026-105519), lalu reboot (Sophos, Huntress).</li><li>CNBC Indonesia, mengutip Politico, melaporkan lebih dari 80 lembaga pemerintah federal, negara bagian, dan kota di AS diserang lewat celah ini. USPTO mengonfirmasi upaya serangan pada 11 Desember yang kemungkinan besar tidak berhasil.</li></ul>",
+  "analysisHtml": "<h3>Jendela antara patch dan serangan nyaris nol</h3><p>Urutan waktunya menunjukkan pola yang makin umum: perbaikan dirilis 8 Desember, kode uji coba publik muncul di hari yang sama, dan eksploitasi massal dimulai pagi berikutnya. Puncaknya, menurut Huntress, sekitar 145 server baru dikompromikan per jam pada malam 9 Desember. Bagi perusahaan yang menjadwalkan patch server bulanan atau menunggu jendela pemeliharaan akhir pekan, siklus seperti itu sudah terlalu lambat untuk celah dengan skor 9,8 yang cukup dipicu satu permintaan HTTP. Huntress juga mencatat server yang dilepas dari karantina sebelum di-patch dikompromikan lagi dalam 5–15 menit.</p><h3>Mengapa patch saja tidak menutup pintu</h3><p>Pembeda NemesIIS dari celah biasa adalah pencurian machine key. Kunci ini dipakai ASP.NET untuk menandatangani data sesi dan ViewState. Bila kunci sudah dicuri, penyerang bisa membuat payload yang dianggap sah dan mengeksekusi kode lagi, meski server sudah diperbarui. Artinya, tim TI yang hanya memasang patch lalu menandai tiket selesai kemungkinan meninggalkan pintu belakang terbuka. Pemulihan yang benar mencakup penggantian kunci, pembatalan sesi, dan pencarian webshell yang mungkin sudah tertanam sejak 8 Desember.</p><h3>Server lama menjadi titik terlemah</h3><p>Ransomware yang diamati Huntress mengenai host Windows Server 2012 R2, sistem yang menurut Huntress sudah melewati pembaruan keamanan diperpanjang terakhirnya pada Oktober 2026. Di Indonesia, aplikasi internal, portal pelanggan, dan sistem lama berbasis .NET Framework masih umum di perbankan, BUMN, manufaktur, dan instansi pemerintah. Sumber yang dibaca tidak menyebut korban di Indonesia, dan kami tidak menemukan peringatan resmi BSSN terkait celah ini. Ketiadaan laporan bukan berarti tidak ada paparan; Sophos menyebut aktivitas di Asia-Pasifik.</p><h3>Peran AI di dua sisi</h3><p>Menurut analisis Searchlight yang dikutip Sophos, celah ini ditemukan dengan bantuan model AI OpenAI, dan Sophos mengonfirmasi penggunaan kerangka serangan berbasis agen dalam eksploitasinya. Perlu dicermati: AI mempercepat penemuan celah oleh pembela maupun penyerang, sehingga jarak antara pengumuman dan serangan kemungkinan akan terus menyempit.</p>",
+  "actionHtml": "<h3>Untuk CIO dan Kepala Infrastruktur TI</h3><ol><li>Inventarisasi semua server IIS/ASP.NET yang dapat diakses dari internet, termasuk milik anak usaha, vendor aplikasi, dan lingkungan uji.</li><li>Pasang pembaruan .NET Framework 8 Desember dan pembaruan IIS 10 Desember, lalu reboot; menurut Huntress, restart IIS atau recycle application pool tidak cukup.</li><li>Rencanakan migrasi atau isolasi server Windows Server 2012 R2 dan sistem lain yang tidak lagi menerima pembaruan keamanan.</li></ol><h3>Untuk CISO dan Tim SOC</h3><ol><li>Ganti ASP.NET machine key dan batalkan sesi aktif di semua server terdampak, termasuk yang sudah di-patch.</li><li>Cari tanda kompromi: w3wp.exe yang menjalankan cmd.exe atau PowerShell, serta file .aspx, .ashx, atau .asmx baru sejak 8 Desember.</li><li>Bila menemukan kompromi, isolasi host, simpan log, dan nilai kewajiban pelaporan insiden kepada regulator sektor dan berdasarkan UU PDP.</li></ol><h3>Untuk Vendor Aplikasi dan MSP</h3><ol><li>Beri tahu pelanggan secara proaktif aplikasi mana yang berjalan di ASP.NET/IIS dan status patch serta penggantian kunci masing-masing.</li></ol>",
+  "faqHtml": "<h3>Apa itu kerentanan NemesIIS?</h3><p>NemesIIS (CVE-2026-142748) adalah celah kritis pada ASP.NET di .NET Framework yang berjalan di Microsoft IIS. Celah ini memungkinkan penyerang tanpa autentikasi menjalankan kode di server, dan diperbaiki Microsoft pada 8 Desember 2026.</p><h3>Apakah cukup memasang patch Microsoft untuk NemesIIS?</h3><p>Tidak. Peneliti keamanan menyebut penyerang mencuri ASP.NET machine key, dan pembaruan tidak mengganti kunci tersebut. Server perlu di-patch, di-reboot, lalu kuncinya diganti.</p><h3>Bagaimana mengetahui server IIS sudah disusupi?</h3><p>Tanda yang disebut peneliti antara lain proses w3wp.exe yang menjalankan cmd.exe atau PowerShell, file web baru yang mencurigakan sejak 8 Desember, dan akun admin tersembunyi.</p>",
+  "dataFigure": "3.722",
+  "dataLabel": "server IIS/ASP.NET terkompromi NemesIIS yang tercatat Huntress per 15 Desember 2026",
+  "dataSource": "Huntress, 15 Desember 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "10 Des",
+        "value": 3247,
+        "display": "3.247"
+      },
+      {
+        "label": "15 Des",
+        "value": 3722,
+        "display": "3.722"
+      }
+    ]
+  },
+  "audience": [
+    "CIO",
+    "CISO",
+    "Kepala Infrastruktur TI",
+    "Tim SOC"
+  ],
+  "tags": [
+    "NemesIIS",
+    "Microsoft IIS",
+    "ASP.NET",
+    "CVE-2026-142748",
+    "Ransomware",
+    "Manajemen patch"
+  ],
+  "sources": [
+    {
+      "name": "Sophos",
+      "title": "NemesIIS (CVE-2026-142748) exploitation targets ASP.NET machine keys",
+      "url": "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Huntress",
+      "title": "Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET",
+      "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "title": "Hacker Incar Lembaga Pemerintah yang Pakai Microsoft, Dibobol AI",
+      "url": "https://www.cnbcindonesia.com/tech/20261215085241-37-794192/hacker-incar-lembaga-pemerintah-yang-pakai-microsoft-dibobol-ai",
+      "date": "2026-12-15"
+    }
+  ],
+  "seoTitle": "Celah NemesIIS Microsoft IIS: 3.722 Server Terkompromi",
+  "seoDescription": "Celah NemesIIS (CVE-2026-142748) di IIS/ASP.NET dieksploitasi massal sejak 9 Desember 2026. Patch saja tidak cukup, machine key harus diganti.",
+  "publishAt": "2026-12-17T07:30:00+07:00",
+  "en": {
+    "title": "NemesIIS Flaw in Microsoft IIS Compromises 3,722 Servers: Patching Alone Is Not Enough, Machine Keys Must Be Replaced",
+    "dek": "The critical NemesIIS vulnerability (CVE-2026-142748) in ASP.NET running on IIS has been mass-exploited since 9 December 2026, a day after Microsoft released a fix. Researchers warn that attackers are stealing ASP.NET machine keys, so patched servers can still be re-entered if the keys are not replaced. This matters for Indonesian companies still running web applications on .NET Framework.",
+    "summaryHtml": "<ul><li>NemesIIS (CVE-2026-142748) is an unauthenticated remote code execution flaw in ASP.NET on .NET Framework running under IIS, with a CVSSv3 score of 9.8. It was reported to Microsoft by Searchlight Labs and OpenAI on 2 December and fixed in the 8 December 2026 .NET Framework updates (Sophos).</li><li>Proof-of-concept code was published on 8 December, CISA added the flaw to its catalogue of actively exploited vulnerabilities on 9 December, and Sophos recorded the first reconnaissance at 08:51 UTC that day across North America, Europe, Asia-Pacific and Latin America (Sophos).</li><li>Huntress recorded at least 3,722 compromised servers in about 3,354 organisations within its customer base as of 15 December, up from 3,247 servers as of 10 December. Ransomware was found from 12 December on Windows Server 2012 R2 hosts (Huntress).</li><li>Attackers search for ASP.NET machine keys to forge ViewState payloads. Sophos stresses, “Installing the .NET Framework update does not change the keys.” Huntress advises installing the 8 December .NET update and the 10 December out-of-band IIS update (CVE-2026-105519), then rebooting (Sophos, Huntress).</li><li>CNBC Indonesia, citing Politico, reported that more than 80 US federal, state and city government bodies were attacked through the flaw. The USPTO confirmed an attack attempt on 11 December that was most likely unsuccessful.</li></ul>",
+    "analysisHtml": "<h3>The window between patch and attack is almost zero</h3><p>The timeline shows an increasingly common pattern: the fix was released on 8 December, public proof-of-concept code appeared the same day, and mass exploitation began the next morning. At its peak, according to Huntress, about 145 new servers were compromised per hour on the evening of 9 December. For companies that schedule server patching monthly or wait for a weekend maintenance window, that cycle is already too slow for a 9.8-rated flaw that can be triggered by a single HTTP request. Huntress also recorded servers released from quarantine before patching being compromised again within 5–15 minutes.</p><h3>Why patching alone does not close the door</h3><p>What sets NemesIIS apart is the theft of machine keys. ASP.NET uses these keys to sign session data and ViewState. Once a key is stolen, an attacker can build payloads that are treated as legitimate and execute code again, even after the server is updated. IT teams that only install the patch and close the ticket are likely to leave a back door open. Proper recovery includes replacing keys, invalidating sessions and hunting for webshells that may have been planted since 8 December.</p><h3>Old servers are the weakest point</h3><p>The ransomware Huntress observed hit Windows Server 2012 R2 hosts, systems that according to Huntress had passed their last extended security update in October 2026. In Indonesia, internal applications, customer portals and legacy systems built on .NET Framework are still common in banking, state-owned enterprises, manufacturing and government agencies. The sources do not mention victims in Indonesia, and we found no official BSSN warning on this flaw. The absence of reports does not mean there is no exposure; Sophos cites activity in Asia-Pacific.</p><h3>AI on both sides</h3><p>According to Searchlight's analysis cited by Sophos, the flaw was found with the help of OpenAI AI models, and Sophos confirmed the use of an agent-based attack framework in its exploitation. This deserves attention: AI speeds up vulnerability discovery for defenders and attackers alike, so the gap between disclosure and attack is likely to keep shrinking.</p>",
+    "actionHtml": "<h3>For CIOs and Heads of IT Infrastructure</h3><ol><li>Inventory every internet-facing IIS/ASP.NET server, including those of subsidiaries, application vendors and test environments.</li><li>Install the 8 December .NET Framework update and the 10 December IIS update, then reboot; according to Huntress, restarting IIS or recycling application pools is not enough.</li><li>Plan to migrate or isolate Windows Server 2012 R2 servers and other systems that no longer receive security updates.</li></ol><h3>For CISOs and SOC Teams</h3><ol><li>Replace ASP.NET machine keys and invalidate active sessions on all affected servers, including those already patched.</li><li>Hunt for signs of compromise: w3wp.exe launching cmd.exe or PowerShell, and new .aspx, .ashx or .asmx files since 8 December.</li><li>If you find a compromise, isolate the host, preserve logs and assess incident reporting obligations to sector regulators and under the PDP Law.</li></ol><h3>For Application Vendors and MSPs</h3><ol><li>Proactively tell customers which applications run on ASP.NET/IIS and the patch and key-rotation status of each.</li></ol>",
+    "faqHtml": "<h3>What is the NemesIIS vulnerability?</h3><p>NemesIIS (CVE-2026-142748) is a critical flaw in ASP.NET on .NET Framework running on Microsoft IIS. It lets an unauthenticated attacker run code on the server, and Microsoft fixed it on 8 December 2026.</p><h3>Is installing Microsoft's patch enough for NemesIIS?</h3><p>No. Security researchers say attackers steal ASP.NET machine keys, and the update does not replace those keys. Servers need to be patched, rebooted and then have their keys replaced.</p><h3>How can I tell whether an IIS server has been compromised?</h3><p>Signs cited by researchers include w3wp.exe launching cmd.exe or PowerShell, suspicious new web files since 8 December, and hidden admin accounts.</p>",
+    "dataFigure": "3,722",
+    "dataLabel": "IIS/ASP.NET servers compromised via NemesIIS recorded by Huntress as of 15 December 2026",
+    "dataSource": "Huntress, 15 December 2026",
+    "chart": {
+      "bars": [
+        {
+          "label": "10 Dec",
+          "value": 3247,
+          "display": "3,247"
+        },
+        {
+          "label": "15 Dec",
+          "value": 3722,
+          "display": "3,722"
+        }
+      ]
+    },
+    "seoTitle": "NemesIIS Microsoft IIS Flaw: 3,722 Servers Compromised",
+    "seoDescription": "NemesIIS (CVE-2026-142748) in IIS/ASP.NET has been mass-exploited since 9 December 2026. Patching is not enough; machine keys must be replaced.",
+    "audience": [
+      "CIO",
+      "CISO",
+      "Head of IT Infrastructure",
+      "SOC Team"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/celah-nemesiis-microsoft-iis-aspnet-3722-server-patch-machine-key-en.png"
+  },
+  "ja": {
+    "title": "Microsoft IISの脆弱性「NemesIIS」、1週間で3722台が侵害　パッチだけでは不十分、マシンキー交換が必須",
+    "dek": "IIS上で動作するASP.NETの重大な脆弱性NemesIIS（CVE-2026-142748）が、Microsoftが修正を公開した翌日の2026年12月9日から大規模に悪用されている。研究者は攻撃者がASP.NETのマシンキーを盗んでいると警告しており、キーを交換しなければパッチ適用済みのサーバーにも再侵入されうる。.NET Frameworkのウェブアプリを運用するインドネシア企業にも関係する問題だ。",
+    "summaryHtml": "<ul><li>NemesIIS（CVE-2026-142748）は、IIS上の.NET Frameworkで動くASP.NETにおける認証不要のリモートコード実行の脆弱性で、CVSSv3スコアは9.8。12月2日にSearchlight LabsとOpenAIがMicrosoftに報告し、2026年12月8日の.NET Framework更新で修正された（Sophos）。</li><li>概念実証（PoC）コードは12月8日に公開され、米CISAは9日に既知の悪用脆弱性カタログに追加した。Sophosは同日UTC8時51分に最初の偵察活動を北米、欧州、アジア太平洋、中南米で確認した（Sophos）。</li><li>Huntressによると、同社の顧客基盤で12月15日時点で約3354組織の少なくとも3722台のサーバーが侵害されており、12月10日時点の3247台から増えた。12月12日以降、Windows Server 2012 R2のホストでランサムウェアが見つかった（Huntress）。</li><li>攻撃者はViewStateペイロードを偽造するためASP.NETのマシンキーを探す。Sophosは.NET Frameworkの更新を適用してもキーは変わらないと強調した。Huntressは12月8日の.NET更新と12月10日のIIS緊急更新（CVE-2026-105519）を適用し、再起動するよう推奨している（Sophos、Huntress）。</li><li>CNBC IndonesiaはPoliticoを引用し、米国の連邦・州・市の80超の政府機関がこの脆弱性を通じて攻撃されたと報じた。米特許商標庁（USPTO）は12月11日の攻撃の試みを確認し、成功しなかった可能性が高いとした。</li></ul>",
+    "analysisHtml": "<h3>パッチから攻撃までの猶予はほぼゼロ</h3><p>時系列はますます一般的になったパターンを示す。修正は12月8日に公開され、同日に公開PoCが出回り、翌朝に大規模な悪用が始まった。Huntressによると、ピークの12月9日夜には1時間当たり約145台が新たに侵害された。サーバーのパッチ適用を月次で計画したり週末のメンテナンス枠を待ったりする企業にとって、1回のHTTPリクエストで突かれるスコア9.8の脆弱性にはもはや遅すぎる周期だ。Huntressは、パッチ前に隔離を解除したサーバーが5〜15分で再侵害された例も記録している。</p><h3>パッチだけでは扉は閉まらない理由</h3><p>NemesIISが通常の脆弱性と異なるのはマシンキーの窃取だ。ASP.NETはこのキーでセッションデータとViewStateに署名する。キーが盗まれれば、攻撃者は正規とみなされるペイロードを作成し、サーバー更新後も再びコードを実行できる。パッチを当ててチケットを閉じただけのIT部門は、裏口を開けたままにしている可能性が高い。適切な復旧には、キーの交換、セッションの無効化、12月8日以降に仕込まれた可能性のあるウェブシェルの探索が含まれる。</p><h3>古いサーバーが最も弱い</h3><p>Huntressが観測したランサムウェアはWindows Server 2012 R2のホストを襲った。Huntressによれば、同OSは2026年10月に最後の延長セキュリティ更新を終えている。インドネシアでは、.NET Frameworkで構築した社内アプリ、顧客ポータル、レガシーシステムが銀行、国営企業、製造業、政府機関でなお一般的だ。出典はインドネシアでの被害に触れておらず、国家サイバー暗号庁（BSSN）の公式警告も確認できなかった。報告がないことは露出がないことを意味しない。Sophosはアジア太平洋での活動を挙げている。</p><h3>攻守両面のAI</h3><p>Sophosが引用したSearchlightの分析によると、この脆弱性はOpenAIのAIモデルの助けを借りて発見され、Sophosは悪用にエージェント型の攻撃フレームワークが使われたことを確認した。AIは防御側と攻撃側の双方で脆弱性の発見を速めており、公表から攻撃までの間隔は今後も縮まる可能性が高い点に注意が必要だ。</p>",
+    "actionHtml": "<h3>CIO・ITインフラ責任者</h3><ol><li>子会社、アプリベンダー、テスト環境を含め、インターネットに公開されたIIS/ASP.NETサーバーをすべて洗い出す。</li><li>12月8日の.NET Framework更新と12月10日のIIS更新を適用して再起動する。Huntressによれば、IISの再起動やアプリケーションプールのリサイクルでは不十分だ。</li><li>セキュリティ更新が終了したWindows Server 2012 R2などのシステムの移行または隔離を計画する。</li></ol><h3>CISO・SOCチーム</h3><ol><li>パッチ適用済みのものを含め、影響を受けるすべてのサーバーでASP.NETマシンキーを交換し、有効なセッションを無効化する。</li><li>侵害の兆候を探す。w3wp.exeがcmd.exeやPowerShellを起動していないか、12月8日以降に新しい.aspx、.ashx、.asmxファイルがないかを確認する。</li><li>侵害を発見した場合はホストを隔離してログを保全し、業種別規制当局への報告義務と個人データ保護法（UU PDP）上の義務を評価する。</li></ol><h3>アプリベンダー・MSP</h3><ol><li>どのアプリがASP.NET/IISで動いているか、それぞれのパッチとキー交換の状況を顧客に先回りして知らせる。</li></ol>",
+    "faqHtml": "<h3>NemesIISとはどのような脆弱性か</h3><p>NemesIIS（CVE-2026-142748）は、Microsoft IIS上の.NET Frameworkで動くASP.NETの重大な脆弱性で、認証なしでサーバー上のコード実行を許す。Microsoftは2026年12月8日に修正した。</p><h3>MicrosoftのパッチだけでNemesIIS対策は十分か</h3><p>十分ではない。研究者によると攻撃者はASP.NETのマシンキーを盗んでおり、更新はキーを交換しない。パッチ適用と再起動に加え、キーの交換が必要だ。</p><h3>IISサーバーが侵害されたかどうかはどう確認するか</h3><p>研究者が挙げる兆候には、w3wp.exeによるcmd.exeやPowerShellの起動、12月8日以降の不審な新規ウェブファイル、隠し管理者アカウントがある。</p>",
+    "dataFigure": "3722台",
+    "dataLabel": "HuntressがNemesIISによる侵害を確認したIIS/ASP.NETサーバー数（2026年12月15日時点）",
+    "dataSource": "Huntress（2026年12月15日）",
+    "chart": {
+      "bars": [
+        {
+          "label": "12月10日",
+          "value": 3247,
+          "display": "3247台"
+        },
+        {
+          "label": "12月15日",
+          "value": 3722,
+          "display": "3722台"
+        }
+      ]
+    },
+    "seoTitle": "IIS脆弱性NemesIIS、3722台侵害　キー交換必須",
+    "seoDescription": "IIS/ASP.NETの脆弱性NemesIIS（CVE-2026-142748）が12月9日から大規模悪用。パッチだけでは不十分でマシンキー交換が必要。インドネシア企業の対応策。",
+    "audience": [
+      "CIO",
+      "CISO",
+      "ITインフラ責任者",
+      "SOCチーム"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/celah-nemesiis-microsoft-iis-aspnet-3722-server-patch-machine-key-ja.png"
+  },
+  "language": "id",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/celah-nemesiis-microsoft-iis-aspnet-3722-server-patch-machine-key.png"
+}
