@@ -1,7 +1,371 @@
 {
-  "generatedAt": "2026-12-15T03:02:36+07:00",
+  "generatedAt": "2026-12-16T08:07:07+07:00",
   "site": "B2B Tech Asia Review",
   "articles": [
+    {
+      "slug": "paylater-multifinance-oktober-2026-rp13-64-triliun-pertumbuhan-melambat",
+      "title": "Paylater Multifinance Rp13,64 Triliun per Oktober 2026: Pertumbuhan Melambat ke 25,70%, NPF Naik ke 3,23%",
+      "category": "FinTech & Financial Operations",
+      "articleType": "analisis",
+      "dek": "Data OJK menunjukkan pembiayaan paylater oleh perusahaan pembiayaan nyaris tidak bertambah sejak Juli 2026, sementara rasio pembiayaan bermasalahnya terus naik. Paylater perbankan juga melambat. Bagi merchant dan platform yang mengandalkan cicilan digital untuk mendorong penjualan, sinyalnya jelas: penyedia mulai lebih selektif menjelang 2027.",
+      "summaryHtml": "<ul><li>Pembiayaan buy now pay later (BNPL) oleh perusahaan pembiayaan mencapai Rp13,64 triliun per Oktober 2026, tumbuh 25,70% secara tahunan, melambat dari 31,35% pada September 2026 ketika nilainya Rp13,54 triliun. Pada Desember 2025, nilainya Rp11,94 triliun (Bisnis.com, Kontan).</li><li>Rasio pembiayaan bermasalah (NPF) gross BNPL multifinance naik menjadi 3,23% pada Oktober 2026 dari 3,12%; Kontan menyebut angka 3,12% itu milik bulan sebelumnya, sedangkan Bisnis.com menyebutnya data Agustus. Menurut Kontan, NPF BNPL berada di 2,77% pada Januari 2026, dan outstanding Rp13,62 triliun pada Juli 2026 hampir sama dengan posisi Oktober (Kontan, Bisnis.com).</li><li>Kredit BNPL perbankan mencapai Rp32,13 triliun per Oktober 2026, tumbuh 24,92% secara tahunan dengan 35,5 juta rekening. Kepala Eksekutif Pengawas Perbankan OJK Dian Ediana Rae menyatakan, “Pertumbuhan tersebut melambat dibandingkan September 2026,” saat pertumbuhannya 26,8% (Bisnis.com).</li><li>Kepala Eksekutif Pengawas PVML OJK Agusman menilai pembiayaan BNPL multifinance berpotensi tumbuh pada 2027, dengan peluang antara lain kerja sama dengan ekosistem digital; risiko yang disorot antara lain beban utang berlebih konsumen, dengan restrukturisasi sebagai salah satu respons (Kontan).</li><li>Direktur Eksekutif Indonesia ICT Institute Heru Sutadi menyebut, “Tantangan utama menurut saya meliputi risiko over-indebtedness konsumen” (Bisnis.com). Menurut Kontan, sekitar 66,47% pendanaan multifinance berasal dari pinjaman bank dalam negeri (Kontan).</li></ul>",
+      "analysisHtml": "<h3>Datar sejak Juli, bukan sekadar melambat</h3><p>Angka pertumbuhan tahunan 25,70% terdengar sehat, tetapi menyesatkan bila dibaca sendirian. Outstanding paylater multifinance Rp13,62 triliun pada Juli dan Rp13,64 triliun pada Oktober menunjukkan portofolio praktis tidak bertambah selama empat bulan. Pertumbuhan tahunan masih tinggi karena basis tahun lalu lebih rendah; bila kondisi datar ini berlanjut, angka tahunan kemungkinan terus turun dalam beberapa bulan ke depan. Pada saat yang sama, NPF naik dari 2,77% di awal tahun ke 3,23%. Kombinasi portofolio yang tidak tumbuh dan kualitas yang memburuk biasanya mendorong penyedia mengetatkan persetujuan, bukan memperluasnya.</p><h3>Bank kini dua kali lebih besar</h3><p>Paylater perbankan Rp32,13 triliun sudah lebih dari dua kali portofolio multifinance, dan juga melambat. Bagi multifinance, ada lapisan risiko tambahan: sebagian besar pendanaan mereka berasal dari pinjaman bank. Bila bank menilai risiko konsumen meningkat, biaya dan ketersediaan dana bagi multifinance kemungkinan ikut terdampak. Artinya, persaingan paylater pada 2027 kemungkinan tidak lagi soal siapa paling agresif menyalurkan, tetapi siapa yang punya pendanaan paling murah dan data risiko paling baik.</p><h3>Konteks ketenagakerjaan dan musim belanja</h3><p>OJK sendiri mengaitkan prospek BNPL dengan kondisi tenaga kerja, merujuk 80.801 pekerja terkena PHK hingga November 2026. Ini relevan karena paylater adalah kredit konsumsi tanpa agunan yang sangat sensitif terhadap pendapatan rumah tangga. Perlu dicermati bahwa data yang tersedia baru sampai Oktober, sebelum puncak belanja Harbolnas dan akhir tahun. Data November dan Desember akan menunjukkan apakah musim belanja menahan perlambatan atau justru menambah tekanan pada kualitas pembiayaan.</p><h3>Apa yang tidak dikatakan data</h3><p>Data OJK tidak memisahkan kinerja per penyedia, sehingga rata-rata 3,23% bisa menutupi perbedaan besar antarpemain. Kredivo misalnya menyatakan NPF-nya masih di bawah 5%, sebuah batas yang jauh di atas rata-rata industri. Proyeksi OJK bahwa BNPL berpotensi tumbuh pada 2027 juga belum disertai angka, sehingga lebih tepat dibaca sebagai arah kebijakan ketimbang target.</p>",
+      "actionHtml": "<h3>Untuk CFO dan Kepala E-Commerce di Sisi Merchant</h3><ol><li>Pantau tingkat persetujuan transaksi paylater per penyedia setiap bulan; penurunan persetujuan bisa langsung menekan konversi, terutama untuk produk bernilai tinggi.</li><li>Jangan bergantung pada satu penyedia paylater; siapkan beberapa opsi pembayaran cicilan, termasuk kartu kredit dan paylater perbankan.</li><li>Tinjau ulang perjanjian dengan penyedia: biaya merchant, waktu penyelesaian dana, dan siapa menanggung risiko pembatalan atau sengketa.</li></ol><h3>Untuk Direksi dan Kepala Risiko Perusahaan Pembiayaan</h3><ol><li>Uji ketahanan portofolio terhadap skenario kenaikan PHK dan penurunan pendapatan rumah tangga, dan siapkan kebijakan restrukturisasi yang jelas.</li><li>Perkuat data kemampuan bayar melalui kerja sama dengan ekosistem digital, sesuai arah yang disebut OJK, dengan tetap memperhatikan ketentuan pelindungan data pribadi.</li></ol><h3>Untuk Bank Pemberi Pinjaman ke Multifinance</h3><ol><li>Minta pelaporan kualitas portofolio BNPL yang lebih rinci dari debitur multifinance, bukan hanya rasio agregat.</li></ol>",
+      "faqHtml": "<h3>Berapa nilai pembiayaan paylater multifinance per Oktober 2026?</h3><p>Menurut OJK, pembiayaan BNPL oleh perusahaan pembiayaan mencapai Rp13,64 triliun per Oktober 2026, tumbuh 25,70% secara tahunan, melambat dari 31,35% pada September.</p><h3>Berapa tingkat kredit macet paylater multifinance?</h3><p>NPF gross BNPL multifinance tercatat 3,23% pada Oktober 2026, naik dari 3,12% pada periode sebelumnya dan dari 2,77% pada Januari 2026.</p><h3>Berapa kredit paylater perbankan?</h3><p>Kredit BNPL perbankan mencapai Rp32,13 triliun per Oktober 2026 dengan 35,5 juta rekening, tumbuh 24,92% secara tahunan.</p>",
+      "dataFigure": "25,70%",
+      "dataLabel": "pertumbuhan tahunan paylater multifinance per Oktober 2026, melambat dari 31,35% pada September",
+      "dataSource": "OJK via Bisnis.com dan Kontan, Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Des 2025",
+            "value": 11.94,
+            "display": "Rp11,94T"
+          },
+          {
+            "label": "Jul 2026",
+            "value": 13.62,
+            "display": "Rp13,62T"
+          },
+          {
+            "label": "Sep 2026",
+            "value": 13.54,
+            "display": "Rp13,54T"
+          },
+          {
+            "label": "Okt 2026",
+            "value": 13.64,
+            "display": "Rp13,64T"
+          }
+        ]
+      },
+      "audience": [
+        "CFO",
+        "Kepala E-Commerce",
+        "Direksi perusahaan pembiayaan",
+        "Kepala Risiko"
+      ],
+      "tags": [
+        "Paylater",
+        "BNPL",
+        "OJK",
+        "Multifinance",
+        "NPF",
+        "Kredivo"
+      ],
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "Pembiayaan Paylater Multifinance Sentuh Rp13,64 Triliun per Oktober 2026",
+          "url": "https://finansial.bisnis.com/read/20261211/89/2028787/pembiayaan-paylater-multifinance-sentuh-rp1364-triliun-per-oktober-2026",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "Kontan",
+          "title": "Pembiayaan Paylater Melambat, Industri Multifinance Mulai Lebih Selektif",
+          "url": "https://keuangan.kontan.co.id/news/pembiayaan-paylater-melambat-industri-multifinance-mulai-lebih-selektif",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Bisnis.com",
+          "title": "OJK: Kredit Paylater Bank Tembus Rp32,13 Triliun pada Oktober 2026",
+          "url": "https://finansial.bisnis.com/read/20261208/90/2027788/ojk-kredit-paylater-bank-tembus-rp3213-triliun-pada-oktober-2026",
+          "date": "2026-12-08"
+        },
+        {
+          "name": "Kontan",
+          "title": "OJK Proyeksikan Kinerja Pembiayaan Paylater Multifinance Berpotensi Tumbuh pada 2027",
+          "url": "https://keuangan.kontan.co.id/news/ojk-proyeksikan-kinerja-pembiayaan-paylater-multifinance-berpotensi-tumbuh-pada-2027",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "Paylater Multifinance Rp13,64 Triliun, NPF Naik ke 3,23%",
+      "seoDescription": "Pembiayaan paylater multifinance Rp13,64 triliun per Oktober 2026, tumbuh 25,70% dan nyaris datar sejak Juli. NPF naik ke 3,23%. Dampak bagi merchant.",
+      "publishAt": "2026-12-16T09:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Multifinance Paylater at Rp13.64 Trillion in October 2026: Growth Slows to 25.70%, NPF Rises to 3.23%",
+        "dek": "OJK data show paylater financing by finance companies has barely grown since July 2026, while its non-performing financing ratio keeps rising. Bank paylater is slowing too. For merchants and platforms that rely on digital instalments to drive sales, the signal is clear: providers are becoming more selective ahead of 2027.",
+        "summaryHtml": "<ul><li>Buy now pay later (BNPL) financing by finance companies reached Rp13.64 trillion as of October 2026, up 25.70% year on year, slowing from 31.35% in September 2026 when it stood at Rp13.54 trillion. In December 2025 it was Rp11.94 trillion (Bisnis.com, Kontan).</li><li>The gross non-performing financing (NPF) ratio for multifinance BNPL rose to 3.23% in October 2026 from 3.12%; Kontan describes the 3.12% figure as the previous month, while Bisnis.com attributes it to August. According to Kontan, BNPL NPF was 2.77% in January 2026, and outstanding financing of Rp13.62 trillion in July 2026 was almost the same as in October (Kontan, Bisnis.com).</li><li>Bank BNPL credit reached Rp32.13 trillion as of October 2026, up 24.92% year on year, across 35.5 million accounts. OJK Chief Executive of Banking Supervision Dian Ediana Rae said growth had slowed compared with September 2026, when it was 26.8% (Bisnis.com).</li><li>OJK Chief Executive of PVML Supervision Agusman said multifinance BNPL financing has the potential to grow in 2027, with opportunities including cooperation with digital ecosystems; the risks highlighted include consumer over-indebtedness, with restructuring as one response (Kontan).</li><li>Heru Sutadi, Executive Director of the Indonesia ICT Institute, said the main challenges include the risk of consumer over-indebtedness (Bisnis.com). According to Kontan, about 66.47% of multifinance funding comes from domestic bank loans (Kontan).</li></ul>",
+        "analysisHtml": "<h3>Flat since July, not just slowing</h3><p>Annual growth of 25.70% sounds healthy but is misleading on its own. Outstanding multifinance paylater of Rp13.62 trillion in July and Rp13.64 trillion in October shows the portfolio has practically not grown for four months. Annual growth is still high because last year's base was lower; if this flat trend continues, the annual figure is likely to keep falling in the coming months. At the same time, NPF rose from 2.77% at the start of the year to 3.23%. A combination of a non-growing portfolio and worsening quality usually pushes providers to tighten approvals rather than expand them.</p><h3>Banks are now twice as big</h3><p>Bank paylater at Rp32.13 trillion is already more than twice the multifinance portfolio, and is also slowing. For multifinance companies there is an extra layer of risk: most of their funding comes from bank loans. If banks see consumer risk rising, the cost and availability of funding for multifinance companies are likely to be affected too. Competition in paylater in 2027 is therefore likely to be less about who lends most aggressively and more about who has the cheapest funding and the best risk data.</p><h3>The employment and shopping-season context</h3><p>OJK itself links the BNPL outlook to labour conditions, citing 80,801 workers laid off through November 2026. This matters because paylater is unsecured consumer credit that is highly sensitive to household income. Note that available data only run to October, before the Harbolnas and year-end shopping peak. November and December data will show whether the shopping season holds back the slowdown or adds pressure on financing quality.</p><h3>What the data do not say</h3><p>OJK data do not break down performance by provider, so the 3.23% average may hide large differences between players. Kredivo, for example, says its NPF is still below 5%, a threshold well above the industry average. OJK's projection that BNPL could grow in 2027 also comes without figures, so it is better read as a policy direction than a target.</p>",
+        "actionHtml": "<h3>For CFOs and Heads of E-Commerce at Merchants</h3><ol><li>Track paylater approval rates by provider every month; falling approvals can directly hurt conversion, especially for high-value products.</li><li>Do not depend on a single paylater provider; offer several instalment options, including credit cards and bank paylater.</li><li>Review agreements with providers: merchant fees, settlement times and who bears cancellation or dispute risk.</li></ol><h3>For Boards and Chief Risk Officers of Finance Companies</h3><ol><li>Stress-test portfolios against scenarios of rising layoffs and falling household income, and prepare a clear restructuring policy.</li><li>Strengthen ability-to-pay data through cooperation with digital ecosystems, as OJK indicated, while complying with personal data protection rules.</li></ol><h3>For Banks Lending to Multifinance Companies</h3><ol><li>Ask multifinance borrowers for more detailed BNPL portfolio quality reporting, not just aggregate ratios.</li></ol>",
+        "faqHtml": "<h3>How large is multifinance paylater financing as of October 2026?</h3><p>According to OJK, BNPL financing by finance companies reached Rp13.64 trillion as of October 2026, up 25.70% year on year, slowing from 31.35% in September.</p><h3>What is the bad debt ratio for multifinance paylater?</h3><p>Gross NPF for multifinance BNPL was 3.23% in October 2026, up from 3.12% in the previous period and from 2.77% in January 2026.</p><h3>How large is bank paylater credit?</h3><p>Bank BNPL credit reached Rp32.13 trillion as of October 2026 across 35.5 million accounts, up 24.92% year on year.</p>",
+        "dataFigure": "25.70%",
+        "dataLabel": "annual growth of multifinance paylater as of October 2026, down from 31.35% in September",
+        "dataSource": "OJK via Bisnis.com and Kontan, December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "Dec 2025",
+              "value": 11.94,
+              "display": "Rp11.94T"
+            },
+            {
+              "label": "Jul 2026",
+              "value": 13.62,
+              "display": "Rp13.62T"
+            },
+            {
+              "label": "Sep 2026",
+              "value": 13.54,
+              "display": "Rp13.54T"
+            },
+            {
+              "label": "Oct 2026",
+              "value": 13.64,
+              "display": "Rp13.64T"
+            }
+          ]
+        },
+        "seoTitle": "Multifinance Paylater at Rp13.64 Trillion, NPF Up to 3.23%",
+        "seoDescription": "Indonesia multifinance paylater hit Rp13.64 trillion in October 2026, up 25.70% but flat since July. NPF rose to 3.23%. What it means for merchants.",
+        "audience": [
+          "CFO",
+          "Head of E-Commerce",
+          "Finance company boards",
+          "Chief Risk Officer"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/paylater-multifinance-oktober-2026-rp13-64-triliun-pertumbuhan-melambat-en.png"
+      },
+      "ja": {
+        "title": "ノンバンクの後払い融資残高13.64兆ルピア、伸び率25.70%に鈍化　不良債権比率は3.23%に上昇",
+        "dek": "インドネシア金融庁（OJK）のデータによると、ファイナンス会社による後払い（ペイレイター）融資は2026年7月以降ほぼ横ばいで、不良債権比率は上昇を続けている。銀行のペイレイターも減速している。分割決済で売上を伸ばしてきた加盟店やプラットフォームにとって、2027年に向けて事業者が審査を厳しくしつつあるという明確なシグナルだ。",
+        "summaryHtml": "<ul><li>ファイナンス会社による後払い（BNPL）融資残高は2026年10月時点でRp13兆6400億と前年同月比25.70%増だったが、Rp13兆5400億だった9月の31.35%増から伸びが鈍化した。2025年12月の残高はRp11兆9400億だった（Bisnis.com、Kontan）。</li><li>ファイナンス会社のBNPLの不良債権比率（NPF、グロス）は2026年10月に3.12%から3.23%へ上昇した。Kontanは3.12%を前月の数値とし、Bisnis.comは8月の数値としている。Kontanによると、BNPLのNPFは2026年1月に2.77%で、7月の残高Rp13兆6200億は10月とほぼ同水準だった（Kontan、Bisnis.com）。</li><li>銀行のBNPL融資は2026年10月時点でRp32兆1300億、前年同月比24.92%増、口座数は3550万件。OJKの銀行監督担当長官Dian Ediana Rae氏は、伸び率は26.8%だった2026年9月に比べて鈍化したと述べた（Bisnis.com）。</li><li>OJKのノンバンク（PVML）監督担当長官Agusman氏は、ファイナンス会社のBNPL融資は2027年に伸びる可能性があり、デジタルエコシステムとの協業などが機会になると指摘した。リスクとしては消費者の過剰債務などを挙げ、対応策の一つとしてリスケジュールに言及した（Kontan）。</li><li>Indonesia ICT InstituteのHeru Sutadi事務局長は、主な課題に消費者の過剰債務リスクが含まれると述べた（Bisnis.com）。Kontanによると、ファイナンス会社の資金調達の約66.47%は国内銀行からの借り入れである（Kontan）。</li></ul>",
+        "analysisHtml": "<h3>単なる減速ではなく7月以降は横ばい</h3><p>前年比25.70%増という数字は健全に見えるが、それだけを読むと誤解を招く。ファイナンス会社のペイレイター残高は7月がRp13兆6200億、10月がRp13兆6400億で、4カ月間ほとんど増えていない。前年比の伸びが高いのは前年の水準が低かったためで、横ばいが続けば、前年比の数字は今後数カ月にわたり低下を続ける可能性が高い。同時にNPFは年初の2.77%から3.23%へ上昇した。残高が伸びず質が悪化する組み合わせは、通常、事業者に融資拡大ではなく審査の厳格化を促す。</p><h3>銀行はすでに2倍の規模</h3><p>銀行のペイレイター残高Rp32兆1300億はファイナンス会社の2倍を超え、こちらも減速している。ファイナンス会社には追加のリスクがある。資金調達の大半を銀行借り入れに依存している点だ。銀行が消費者リスクの高まりを感じれば、ファイナンス会社の調達コストや資金の確保にも影響が及ぶ可能性が高い。2027年のペイレイター競争は、誰が最も積極的に貸すかではなく、誰が最も安い資金と最良のリスクデータを持つかの勝負になる可能性が高い。</p><h3>雇用環境と年末商戦</h3><p>OJK自身もBNPLの見通しを雇用環境と結び付け、2026年11月までに8万801人が解雇されたことに言及している。ペイレイターは担保のない消費者信用で、家計所得に非常に敏感なため、この点は重要だ。入手可能なデータは10月までで、年末商戦の国民オンラインショッピングデー（Harbolnas）前である点に留意が必要だ。11月と12月のデータで、商戦期が減速を食い止めたのか、それとも融資の質への圧力を強めたのかが明らかになる。</p><h3>データが語らないこと</h3><p>OJKのデータは事業者別の実績を示していないため、平均3.23%の裏に大きな差が隠れている可能性がある。例えばKredivoは自社のNPFが5%未満にとどまっているとしているが、この基準は業界平均を大きく上回る。2027年にBNPLが伸びる可能性があるとのOJKの見通しにも数値は伴っておらず、目標というより政策の方向性として読むのが適切だ。</p>",
+        "actionHtml": "<h3>加盟店のCFO・EC責任者</h3><ol><li>事業者別のペイレイター承認率を毎月確認する。承認率の低下は、特に高額商品で購入転換率を直接押し下げうる。</li><li>単一のペイレイター事業者に依存せず、クレジットカードや銀行のペイレイターを含む複数の分割払い手段を用意する。</li><li>事業者との契約を見直し、加盟店手数料、入金までの期間、キャンセルや紛争のリスク負担を確認する。</li></ol><h3>ファイナンス会社の経営陣・リスク管理責任者</h3><ol><li>解雇の増加や家計所得の減少を想定したストレステストを行い、明確なリスケジュール方針を準備する。</li><li>OJKが示した方向に沿い、個人データ保護規制を順守しつつ、デジタルエコシステムとの協業で返済能力データを強化する。</li></ol><h3>ファイナンス会社に融資する銀行</h3><ol><li>借り手のファイナンス会社に対し、総合比率だけでなく、より詳細なBNPLポートフォリオの質の報告を求める。</li></ol>",
+        "faqHtml": "<h3>2026年10月時点のファイナンス会社のペイレイター残高は</h3><p>OJKによると、ファイナンス会社のBNPL融資残高は2026年10月時点でRp13兆6400億、前年同月比25.70%増で、9月の31.35%増から鈍化した。</p><h3>ファイナンス会社のペイレイターの不良債権比率は</h3><p>BNPLのNPF（グロス）は2026年10月に3.23%で、前期の3.12%、2026年1月の2.77%から上昇した。</p><h3>銀行のペイレイター融資残高は</h3><p>銀行のBNPL融資は2026年10月時点でRp32兆1300億、口座数3550万件、前年同月比24.92%増だった。</p>",
+        "dataFigure": "25.70%",
+        "dataLabel": "ファイナンス会社のペイレイター残高の前年比伸び率（2026年10月、9月は31.35%）",
+        "dataSource": "OJK（Bisnis.com、Kontan経由）、2026年12月",
+        "chart": {
+          "bars": [
+            {
+              "label": "2025年12月",
+              "value": 11.94,
+              "display": "11.94兆"
+            },
+            {
+              "label": "2026年7月",
+              "value": 13.62,
+              "display": "13.62兆"
+            },
+            {
+              "label": "2026年9月",
+              "value": 13.54,
+              "display": "13.54兆"
+            },
+            {
+              "label": "2026年10月",
+              "value": 13.64,
+              "display": "13.64兆"
+            }
+          ]
+        },
+        "seoTitle": "後払い融資残高13.64兆ルピア、伸び鈍化",
+        "seoDescription": "インドネシアのファイナンス会社によるペイレイター残高は2026年10月にRp13兆6400億、7月以降ほぼ横ばい。NPFは3.23%に上昇。加盟店への影響を解説。",
+        "audience": [
+          "CFO",
+          "EC責任者",
+          "ファイナンス会社経営陣",
+          "リスク管理責任者"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/paylater-multifinance-oktober-2026-rp13-64-triliun-pertumbuhan-melambat-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/paylater-multifinance-oktober-2026-rp13-64-triliun-pertumbuhan-melambat.png"
+    },
+    {
+      "slug": "portal-nadi-dsi-ekspor-batu-bara-cpo-ferroalloy-1-januari-2027",
+      "title": "Ekspor Batu Bara, CPO, dan Ferroalloy Wajib Lewat Portal NADI per 1 Januari 2027: Tahapan dan Isu Biaya",
+      "category": "Legal, Compliance & Governance Tech",
+      "articleType": "penjelasan",
+      "dek": "PT Danantara Sumberdaya Indonesia (DSI) menjadwalkan registrasi eksportir di portal NADI dibuka 15 Desember 2026, dua pekan sebelum sistem ini menjadi pintu wajib ekspor batu bara, CPO, dan ferroalloy. Bagi eksportir, perubahan terbesarnya ada di dokumen: kontrak penjualan kini diperiksa sebelum dan sesudah barang dikapalkan, sementara besaran biaya layanan masih ditunggu.",
+      "summaryHtml": "<ul><li>DSI menargetkan portal NADI beroperasi penuh pada 1 Januari 2027 untuk ekspor batu bara, kelapa sawit (CPO), dan ferroalloy. Registrasi dijadwalkan dibuka 15 Desember 2026; Head of Commercial Ferroalloy DSI, Amando Bonito Kaligis, menyatakan, “Registrasi Nadi pun juga dijadwalkan mulai dibuka pada tanggal 15 Desember” (CNBC Indonesia, Kontan, Antara).</li><li>Alurnya empat tahap: registrasi satu akun per perusahaan, unggah dokumen komersial seperti kontrak, pengisian PEB yang dicocokkan dengan dokumen komersial sebelum diteruskan ke CEISA Bea Cukai, lalu unggah dokumen ekspor seperti CoA, CoW, dan invoice final untuk pemeriksaan harga, kuantitas, kualitas, dan kode HS setelah pengapalan (CNBC Indonesia).</li><li>Nilai ekspor ketiga komoditas pada 2025 mencapai US$66,1 miliar atau 23,4% dari ekspor nasional. Dalam uji coba, sekitar 110 dari sekitar 550 eksportir telah terdaftar, lebih dari 500 kontrak diunggah, dan cakupan nilai PEB mencapai 77%. NADI terintegrasi dengan LNSW dan BKPM (Kontan, Antara).</li><li>DSI memastikan ada biaya layanan, tetapi besarannya belum diumumkan dan direncanakan disampaikan pada Desember 2026. Direktur Manajemen Risiko DSI, Nur Hidayat Udin, menyatakan, “Fee yang kita kenakan itu kita nilai dan harus tidak membebani.” DSI juga menegaskan tidak memiliki komoditas dan tidak terlibat dalam negosiasi maupun pembayaran antara pembeli dan penjual (CNBC Indonesia).</li><li>Menurut Kontan, tarif akan mengacu pada Peraturan Pemerintah Nomor 24 Tahun 2026 dengan memperhatikan kewajaran margin (Kontan).</li></ul>",
+      "analysisHtml": "<h3>Dari formalitas kepabeanan menjadi verifikasi transaksi</h3><p>Selama ini, pengajuan PEB pada dasarnya adalah deklarasi eksportir yang diproses Bea Cukai. Dengan NADI, kontrak penjualan menjadi dokumen kunci: diunggah sejak awal, dipakai untuk mencocokkan PEB sebelum ke CEISA, dan dipakai lagi untuk memeriksa harga, kuantitas, kualitas, dan kode HS setelah kapal berangkat. Artinya, kepatuhan tidak lagi selesai saat barang keluar pelabuhan. Selisih antara kontrak, invoice final, dan dokumen mutu akan memicu permintaan penjelasan dari DSI, sehingga kualitas data internal perusahaan menjadi faktor risiko baru.</p><h3>Angka uji coba yang tidak seragam</h3><p>Sumber-sumber yang terbit pada hari yang sama, 27 November 2026, memuat angka uji coba berbeda. Kontan dan Antara mencatat sekitar 110 dari 550 eksportir terdaftar dengan lebih dari 500 kontrak dan cakupan 77% nilai PEB, sementara artikel CNBC Indonesia lain menyebut uji coba dengan 100 perusahaan yang mewakili 50% nilai ekspor dan sekitar 340 kontrak. Perbedaan ini kemungkinan mencerminkan tahap uji coba yang berbeda, tetapi intinya sama: masih ada ratusan eksportir yang perlu masuk sistem dalam waktu singkat, dan beban sosialisasi kemungkinan bertumpu pada PPJK yang mengurus dokumen banyak eksportir sekaligus.</p><h3>Biaya layanan: variabel yang belum diketahui</h3><p>Hal yang paling penting bagi perencanaan keuangan justru belum pasti. DSI memastikan ada biaya layanan, mengacu pada PP 24/2026, dan berjanji tidak membebani, tetapi besarannya belum diumumkan dalam sumber yang dibaca. Bagi eksportir dengan margin tipis atau kontrak jangka panjang berharga tetap, biaya per transaksi yang belum diketahui menyulitkan penyusunan anggaran 2027 dan negosiasi kontrak baru. Perlu dicermati juga apakah biaya dihitung per pengapalan, per volume, atau persentase nilai, karena dampaknya berbeda jauh bagi eksportir besar dan kecil.</p><h3>Yang belum dijawab sumber</h3><p>Sumber yang dibaca tidak menjelaskan sanksi bila eksportir belum terdaftar per 1 Januari, mekanisme penyelesaian bila hasil pencocokan DSI berbeda dengan penilaian eksportir, maupun standar keamanan dan kerahasiaan data kontrak yang diunggah. Data kontrak berisi harga, pembeli, dan syarat komersial yang sensitif secara bisnis, sehingga tata kelola akses atas data tersebut kemungkinan menjadi pertanyaan utama pelaku usaha dalam beberapa minggu ke depan.</p>",
+      "actionHtml": "<h3>Untuk CFO dan Direktur Ekspor</h3><ol><li>Pastikan perusahaan, atau PPJK yang ditunjuk, sudah melakukan registrasi di portal NADI sebelum 1 Januari 2027, dan tetapkan satu penanggung jawab akun perusahaan.</li><li>Sisihkan pos biaya layanan NADI dalam anggaran 2027 sebagai asumsi sementara, lalu perbarui setelah DSI mengumumkan tarif resmi.</li><li>Tinjau kontrak penjualan baru: pastikan klausul harga, spesifikasi mutu, dan kode HS konsisten dengan invoice dan dokumen surveyor.</li></ol><h3>Untuk Kepala Kepatuhan dan Legal</h3><ol><li>Susun prosedur internal untuk menjawab permintaan penjelasan DSI bila ada ketidaksesuaian setelah pengapalan, termasuk siapa yang berwenang menandatangani jawaban.</li><li>Tanyakan kepada DSI kebijakan kerahasiaan dan akses atas data kontrak yang diunggah.</li></ol><h3>Untuk CIO dan Tim Sistem ERP</h3><ol><li>Periksa apakah data kontrak, invoice, dan dokumen mutu di ERP dapat diekspor dengan format konsisten untuk diunggah ke NADI, agar tidak bergantung pada input manual.</li></ol>",
+      "faqHtml": "<h3>Apa itu portal NADI?</h3><p>NADI adalah portal yang dikelola PT Danantara Sumberdaya Indonesia (DSI) untuk ekspor batu bara, CPO, dan ferroalloy. Eksportir mengunggah kontrak dan dokumen ekspor, lalu PEB dicocokkan dengan dokumen komersial sebelum diteruskan ke CEISA Bea Cukai.</p><h3>Kapan registrasi dan penerapan NADI dimulai?</h3><p>Registrasi dijadwalkan dibuka 15 Desember 2026, dan NADI ditargetkan beroperasi penuh pada 1 Januari 2027.</p><h3>Berapa biaya layanan NADI?</h3><p>DSI memastikan ada biaya layanan yang mengacu pada PP 24/2026, tetapi besarannya belum diumumkan dalam sumber yang dirujuk dan direncanakan disampaikan pada Desember 2026.</p>",
+      "dataFigure": "77%",
+      "dataLabel": "cakupan nilai PEB dalam uji coba portal NADI menjelang 1 Januari 2027",
+      "dataSource": "DSI via Kontan dan Antara, 27 November 2026",
+      "audience": [
+        "CFO",
+        "Direktur Ekspor",
+        "Kepala Kepatuhan",
+        "CIO"
+      ],
+      "tags": [
+        "NADI",
+        "Danantara Sumberdaya Indonesia",
+        "Ekspor batu bara",
+        "CPO",
+        "Ferroalloy",
+        "Bea Cukai",
+        "CEISA"
+      ],
+      "sources": [
+        {
+          "name": "CNBC Indonesia",
+          "title": "Registrasi Ekspor Satu Pintu Batu Bara Cs Via NADI Dibuka 15 Desember",
+          "url": "https://www.cnbcindonesia.com/news/20261127132529-4-789045/registrasi-ekspor-satu-pintu-batu-bara-cs-via-nadi-dibuka-15-desember",
+          "date": "2026-11-27"
+        },
+        {
+          "name": "Kontan",
+          "title": "DSI Targetkan Portal NADI Beroperasi 1 Januari 2027, Ini Persiapannya",
+          "url": "https://nasional.kontan.co.id/news/dsi-targetkan-portal-nadi-beroperasi-1-januari-2027-ini-persiapannya",
+          "date": "2026-11-27"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Ekspor Satu Pintu Batu Bara Cs Dipungut Biaya, DSI Pastikan Hal Ini",
+          "url": "https://www.cnbcindonesia.com/news/20261127150445-4-789111/ekspor-satu-pintu-batu-bara-cs-dipungut-biaya-dsi-pastikan-hal-ini",
+          "date": "2026-11-27"
+        },
+        {
+          "name": "Antara",
+          "title": "DSI pastikan persiapan NADI berjalan sesuai rencana",
+          "url": "https://www.antaranews.com/berita/5882603/dsi-pastikan-persiapan-nadi-berjalan-sesuai-rencana",
+          "date": "2026-11-27"
+        }
+      ],
+      "seoTitle": "Portal NADI: Ekspor Batu Bara dan CPO Wajib per Januari 2027",
+      "seoDescription": "Registrasi portal NADI DSI dijadwalkan dibuka 15 Desember 2026. Tahapan wajib ekspor batu bara, CPO, dan ferroalloy, serta isu biaya layanan.",
+      "publishAt": "2026-12-16T07:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Coal, CPO and Ferroalloy Exports Must Go Through the NADI Portal from 1 January 2027: Steps and the Fee Question",
+        "dek": "PT Danantara Sumberdaya Indonesia (DSI) scheduled exporter registration on the NADI portal to open on 15 December 2026, two weeks before the system becomes the mandatory gateway for coal, CPO and ferroalloy exports. For exporters, the biggest change is in documentation: sales contracts are now checked before and after shipment, while the service fee is still awaited.",
+        "summaryHtml": "<ul><li>DSI is targeting full operation of the NADI portal on 1 January 2027 for exports of coal, palm oil (CPO) and ferroalloy. Registration is scheduled to open on 15 December 2026; DSI Head of Commercial Ferroalloy Amando Bonito Kaligis said registration was scheduled to open on that date (CNBC Indonesia, Kontan, Antara).</li><li>The process has four stages: registration of one account per company; upload of commercial documents such as contracts; filing of the export declaration (PEB), which is matched against the commercial documents before being forwarded to Customs' CEISA system; and upload of export documents such as the CoA, CoW and final invoice for post-shipment checks of price, quantity, quality and HS code (CNBC Indonesia).</li><li>Exports of the three commodities were worth US$66.1 billion in 2025, or 23.4% of national exports. In the trial, about 110 of roughly 550 exporters had registered, more than 500 contracts had been uploaded and PEB value coverage reached 77%. NADI is integrated with LNSW and BKPM (Kontan, Antara).</li><li>DSI confirmed there will be a service fee, but the amount has not been announced and is planned for December 2026. DSI Director of Risk Management Nur Hidayat Udin said the fee had been assessed and must not burden exporters. DSI also stressed that it does not own the commodities and is not involved in negotiations or payments between buyers and sellers (CNBC Indonesia).</li><li>According to Kontan, the tariff will refer to Government Regulation (PP) No. 24 of 2026, taking into account a reasonable margin (Kontan).</li></ul>",
+        "analysisHtml": "<h3>From customs formality to transaction verification</h3><p>Until now, filing a PEB has essentially been an exporter's declaration processed by Customs. With NADI, the sales contract becomes the key document: uploaded at the start, used to match the PEB before it reaches CEISA, and used again to check price, quantity, quality and HS code after the vessel departs. Compliance therefore no longer ends when goods leave the port. Discrepancies between the contract, final invoice and quality documents will trigger requests for explanation from DSI, making the quality of a company's internal data a new risk factor.</p><h3>Trial figures that do not match</h3><p>Sources published on the same day, 27 November 2026, give different trial figures. Kontan and Antara reported about 110 of 550 exporters registered, with more than 500 contracts and 77% PEB value coverage, while another CNBC Indonesia article cited a trial with 100 companies representing 50% of export value and about 340 contracts. The difference probably reflects different trial stages, but the point is the same: hundreds of exporters still need to join the system in a short time, and the burden of onboarding is likely to fall on customs brokers (PPJK) that handle documents for many exporters at once.</p><h3>Service fee: the unknown variable</h3><p>The item that matters most for financial planning is still uncertain. DSI has confirmed a service fee, referring to PP 24/2026, and promised it will not be burdensome, but the amount had not been announced in the sources read. For exporters with thin margins or fixed-price long-term contracts, an unknown per-transaction fee complicates 2027 budgeting and new contract negotiations. It is also worth watching whether the fee is charged per shipment, per volume or as a percentage of value, as the impact differs greatly between large and small exporters.</p><h3>What the sources do not answer</h3><p>The sources read do not explain sanctions for exporters not registered by 1 January, the dispute mechanism if DSI's matching results differ from the exporter's assessment, or security and confidentiality standards for uploaded contract data. Contract data contains commercially sensitive prices, buyers and terms, so governance of access to that data is likely to be a key question for businesses in the coming weeks.</p>",
+        "actionHtml": "<h3>For CFOs and Export Directors</h3><ol><li>Make sure the company, or its appointed customs broker (PPJK), has registered on the NADI portal before 1 January 2027, and assign one person responsible for the company account.</li><li>Set aside a provisional line for the NADI service fee in the 2027 budget, then update it once DSI announces the official tariff.</li><li>Review new sales contracts: ensure price clauses, quality specifications and HS codes are consistent with invoices and surveyor documents.</li></ol><h3>For Heads of Compliance and Legal</h3><ol><li>Draw up an internal procedure for responding to DSI requests for explanation when discrepancies arise after shipment, including who is authorised to sign responses.</li><li>Ask DSI about its confidentiality and access policy for uploaded contract data.</li></ol><h3>For CIOs and ERP Teams</h3><ol><li>Check whether contract, invoice and quality document data in the ERP can be exported in a consistent format for upload to NADI, to avoid reliance on manual input.</li></ol>",
+        "faqHtml": "<h3>What is the NADI portal?</h3><p>NADI is a portal run by PT Danantara Sumberdaya Indonesia (DSI) for coal, CPO and ferroalloy exports. Exporters upload contracts and export documents, and the PEB is matched against commercial documents before being forwarded to Customs' CEISA system.</p><h3>When do NADI registration and implementation start?</h3><p>Registration was scheduled to open on 15 December 2026, and NADI is targeted to be fully operational on 1 January 2027.</p><h3>How much is the NADI service fee?</h3><p>DSI has confirmed a service fee referring to PP 24/2026, but the amount had not been announced in the sources cited and was planned to be communicated in December 2026.</p>",
+        "dataFigure": "77%",
+        "dataLabel": "PEB value coverage in the NADI portal trial ahead of 1 January 2027",
+        "dataSource": "DSI via Kontan and Antara, 27 November 2026",
+        "seoTitle": "NADI Portal: Coal and CPO Exports Mandatory from 1 Jan 2027",
+        "seoDescription": "DSI's NADI portal registration was scheduled to open 15 December 2026. Steps for coal, CPO and ferroalloy exporters, and the open fee question.",
+        "audience": [
+          "CFO",
+          "Export Director",
+          "Head of Compliance",
+          "CIO"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/portal-nadi-dsi-ekspor-batu-bara-cpo-ferroalloy-1-januari-2027-en.png"
+      },
+      "ja": {
+        "title": "石炭・CPO・フェロアロイの輸出、2027年1月1日からNADIポータル経由が必須に　手続きと手数料の論点",
+        "dek": "PT Danantara Sumberdaya Indonesia（DSI）は、NADIポータルでの輸出業者登録を2026年12月15日に開始する予定とした。同システムが石炭、CPO（パーム原油）、フェロアロイ輸出の必須窓口となる2週間前である。輸出業者にとって最大の変化は書類面にあり、販売契約が船積みの前後で照合される一方、サービス手数料の水準はまだ示されていない。",
+        "summaryHtml": "<ul><li>DSIは石炭、パーム原油（CPO）、フェロアロイの輸出について、NADIポータルを2027年1月1日に全面稼働させる計画だ。登録は2026年12月15日に開始予定で、DSIのフェロアロイ商業部門責任者Amando Bonito Kaligis氏は同日に登録受付を始める予定だと述べた（CNBC Indonesia、Kontan、Antara）。</li><li>手続きは4段階。企業ごとに1アカウントを登録し、契約書などの商業書類をアップロードする。次に輸出申告書（PEB）を作成し、商業書類と照合したうえで税関のCEISAシステムに送る。船積み後にはCoA、CoW、最終インボイスなどをアップロードし、価格、数量、品質、HSコードの事後確認を受ける（CNBC Indonesia）。</li><li>3品目の2025年の輸出額はUS$661億で、全国輸出の23.4%を占めた。試行段階では約550社のうち約110社が登録し、500件超の契約がアップロードされ、PEB金額ベースのカバー率は77%に達した。NADIはLNSW（国家シングルウィンドウ庁）およびBKPMと連携している（Kontan、Antara）。</li><li>DSIはサービス手数料を課すことを確認したが、金額は未発表で、2026年12月に公表する予定としていた。DSIのリスク管理担当取締役Nur Hidayat Udin氏は、手数料は検討済みで輸出業者の負担になってはならないと述べた。DSIはまた、商品を所有せず、買い手と売り手の交渉や決済にも関与しないと強調した（CNBC Indonesia）。</li><li>Kontanによると、料金は2026年政令（PP）第24号を参照し、妥当な利幅を考慮して設定される（Kontan）。</li></ul>",
+        "analysisHtml": "<h3>通関手続きから取引の検証へ</h3><p>これまでPEBの提出は、基本的に輸出業者の申告を税関が処理するものだった。NADIでは販売契約が中核書類となる。最初にアップロードされ、CEISAに送る前のPEB照合に使われ、船の出港後にも価格、数量、品質、HSコードの確認に再び使われる。つまりコンプライアンスは貨物が港を出た時点で終わらない。契約、最終インボイス、品質書類の間に食い違いがあればDSIから説明を求められるため、社内データの質が新たなリスク要因となる。</p><h3>一致しない試行の数字</h3><p>2026年11月27日の同じ日に出た報道でも、試行の数字は異なる。KontanとAntaraは550社中約110社が登録し、契約500件超、PEB金額カバー率77%と報じたが、CNBC Indonesiaの別の記事は、輸出額の50%を占める100社と約340件の契約による試行としている。差異は試行段階の違いによるとみられるが、要点は同じだ。数百社の輸出業者が短期間でシステムに参加する必要があり、多数の輸出業者の書類を扱う通関業者（PPJK）に周知の負担がかかる可能性が高い。</p><h3>サービス手数料という未知数</h3><p>財務計画上最も重要な点はまだ確定していない。DSIはPP第24号に基づく手数料を課すことを確認し、負担にならないと約束したが、参照した報道の時点で金額は公表されていなかった。利幅が薄い輸出業者や固定価格の長期契約を持つ企業にとって、取引ごとの手数料が不明なままでは2027年予算の策定や新規契約の交渉が難しい。手数料が船積みごとか、数量ベースか、金額に対する比率かも注視が必要だ。大手と中小の輸出業者で影響が大きく異なるためである。</p><h3>報道が答えていないこと</h3><p>参照した報道は、1月1日までに登録していない輸出業者への制裁、DSIの照合結果が輸出業者の判断と異なる場合の解決手続き、アップロードされた契約データの安全性と機密保持の基準について説明していない。契約データには価格、買い手、取引条件といった商業上の機密情報が含まれるため、データへのアクセス管理が今後数週間の企業側の主要な関心事になる可能性が高い。</p>",
+        "actionHtml": "<h3>CFO・輸出担当役員</h3><ol><li>自社または委託先の通関業者（PPJK）が2027年1月1日までにNADIポータルへの登録を済ませているか確認し、企業アカウントの責任者を1人決める。</li><li>2027年予算にNADI手数料の暫定枠を設け、DSIが正式料金を公表した時点で更新する。</li><li>新規の販売契約を見直し、価格条項、品質仕様、HSコードがインボイスや検査機関の書類と一致しているか確認する。</li></ol><h3>コンプライアンス・法務責任者</h3><ol><li>船積み後に食い違いが生じた際のDSIからの説明要求に対応する社内手順を整え、回答の署名権者を明確にする。</li><li>アップロードした契約データの機密保持とアクセスに関する方針をDSIに確認する。</li></ol><h3>CIO・ERP担当</h3><ol><li>ERP上の契約、インボイス、品質書類のデータを、NADIへのアップロード用に一貫した形式で出力できるか確認し、手入力への依存を避ける。</li></ol>",
+        "faqHtml": "<h3>NADIポータルとは何か</h3><p>NADIはPT Danantara Sumberdaya Indonesia（DSI）が運営する石炭、CPO、フェロアロイ輸出のためのポータルだ。輸出業者が契約と輸出書類をアップロードし、PEBは商業書類と照合されたうえで税関のCEISAに送られる。</p><h3>登録と運用はいつ始まるのか</h3><p>登録は2026年12月15日に開始予定とされ、NADIは2027年1月1日の全面稼働を目指している。</p><h3>NADIの手数料はいくらか</h3><p>DSIはPP第24号に基づく手数料を課すことを確認したが、参照した報道の時点で金額は未発表で、2026年12月に公表予定とされていた。</p>",
+        "dataFigure": "77%",
+        "dataLabel": "2027年1月1日の稼働を前にしたNADI試行でのPEB金額カバー率",
+        "dataSource": "DSI（Kontan、Antara経由）、2026年11月27日",
+        "seoTitle": "NADIポータル、石炭・CPO輸出で2027年1月から必須",
+        "seoDescription": "DSIのNADIポータル登録は2026年12月15日開始予定。石炭・CPO・フェロアロイ輸出の4段階の手続きと、未定のサービス手数料の論点を解説。",
+        "audience": [
+          "CFO",
+          "輸出担当役員",
+          "コンプライアンス責任者",
+          "CIO"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/portal-nadi-dsi-ekspor-batu-bara-cpo-ferroalloy-1-januari-2027-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/portal-nadi-dsi-ekspor-batu-bara-cpo-ferroalloy-1-januari-2027.png"
+    },
+    {
+      "slug": "biznet-gio-cloud-ransomware-data-pelanggan-backup-internal-terdampak",
+      "title": "Biznet Gio Cloud Konfirmasi Serangan Ransomware: Backup Internal Ikut Terdampak, Data Pelanggan Berisiko Hilang",
+      "category": "Cloud & IT Infrastructure",
+      "articleType": "analisis",
+      "dek": "Penyedia cloud lokal Biznet Gio mengonfirmasi sejumlah layanannya lumpuh akibat ransomware sejak Senin, 14 Desember 2026, termasuk sistem pencadangan internalnya. CEO perusahaan menyatakan pemulihan data mungkin tidak bisa 100%, sehingga insiden ini menjadi ujian nyata bagi asumsi banyak perusahaan bahwa data di cloud otomatis aman.",
+      "summaryHtml": "<ul><li>Biznet Gio mendeteksi gangguan pada layanan Object Storage pukul 06.45 WIB, Senin, 14 Desember 2026, dan sekitar satu jam kemudian GIO Enterprise Cloud ikut terdampak, menurut kronologi resmi perusahaan yang dikutip Bisnis.com. CNN Indonesia menyebut gangguan terjadi pada Senin siang, sehingga laporan waktu awal insiden berbeda antarsumber.</li><li>Layanan yang terdampak langsung antara lain GIO Enterprise Cloud, NEO Elastic Storage, NEO Virtual Compute, NEO Backup, GIO Backup, NEO Lite, NEO Apps, sebagian NEO Dedicated Hosting dan NEO Web Hosting, serta portal dan situs perusahaan. NEO Lite Pro, NEO Metal, NEO GPU, NEO Spark, dan GIO Private terdampak tidak langsung akibat pembatasan trafik internasional (Bisnis.com, CNN Indonesia).</li><li>CEO PT Biznet Gio Nusantara, Dondy Bappedyanto, mengonfirmasi melalui akun Threads bahwa perusahaan terkena ransomware dan menulis, “Kami mungkin tidak bisa melakukan 100% recovery data” (CNBC Indonesia).</li><li>Perusahaan menyatakan serangan mengenai infrastruktur manajemen server dan sistem pencadangan internal, cakupan kehilangan data belum dapat dipastikan, dan Cisometric dilibatkan untuk investigasi forensik. Pelanggan yang layanannya tidak terdampak langsung diimbau segera mencadangkan data (Bisnis.com).</li><li>Hingga pukul 18.00 WIB, Selasa, 15 Desember 2026, halaman status masih menunjukkan gangguan besar yang belum tuntas. Biznet Gio menjanjikan kompensasi dan restitusi setelah penanganan selesai sesuai syarat dan ketentuan yang berlaku, tanpa merinci besarannya (CNN Indonesia, CNBC Indonesia).</li></ul>",
+      "analysisHtml": "<h3>Yang paling mengkhawatirkan: cadangan ikut terkena</h3><p>Gangguan layanan cloud bukan hal baru. Yang membedakan kasus Biznet Gio adalah pengakuan bahwa sistem pencadangan internal ikut terdampak. Dalam pola serangan ransomware modern, penyerang memang cenderung menyasar cadangan lebih dulu agar korban tidak bisa memulihkan diri tanpa membayar. Bagi pelanggan, ini berarti layanan backup yang dibeli dari penyedia yang sama dengan layanan utamanya tidak memberikan perlindungan terhadap skenario seperti ini, karena keduanya berbagi titik kegagalan yang sama.</p><h3>Model tanggung jawab bersama diuji di lapangan</h3><p>Hampir semua penyedia cloud menganut model tanggung jawab bersama: penyedia menjaga infrastruktur, pelanggan menjaga data dan konfigurasinya. Dalam praktik, banyak perusahaan menengah di Indonesia menganggap membeli layanan backup dari penyedia sudah memenuhi kewajiban mereka. Insiden ini menunjukkan celahnya. Perusahaan yang hanya memiliki salinan data di satu penyedia kemungkinan menghadapi kehilangan permanen, sementara yang menyimpan salinan terpisah di lokasi atau penyedia lain dapat memulihkan operasi lebih cepat begitu infrastruktur tersedia.</p><h3>Yang belum dijelaskan</h3><p>Hingga Selasa petang, sejumlah hal penting belum diungkap: berapa pelanggan yang terdampak, apakah ada data yang dicuri selain dienkripsi, kelompok mana di balik serangan, dan kapan pemulihan penuh ditargetkan. Sumber yang dibaca juga tidak menyebut keterlibatan BSSN atau Komdigi. Poin kedua perlu dicermati karena menentukan kewajiban hukum lanjutan: bila data pribadi ikut keluar, pelanggan Biznet Gio sebagai pengendali data kemungkinan juga perlu menilai kewajiban notifikasi mereka sendiri berdasarkan UU PDP. Janji kompensasi dengan syarat dan ketentuan yang berlaku juga perlu dibaca bersama kontrak dan SLA masing-masing pelanggan, yang biasanya membatasi ganti rugi pada potongan biaya layanan, bukan nilai data atau kerugian bisnis.</p><h3>Dampak bagi pasar cloud lokal</h3><p>Penyedia cloud lokal selama ini bersaing dengan hyperscaler global antara lain lewat lokasi data di Indonesia, tagihan rupiah, dan dukungan yang lebih dekat. Insiden ini kemungkinan membuat pembeli korporasi lebih ketat menanyakan arsitektur keamanan, pemisahan jaringan manajemen, dan bukti pengujian pemulihan, tidak hanya harga dan lokasi. Transparansi pembaruan berkala yang dijanjikan perusahaan akan menjadi faktor penting dalam menjaga kepercayaan pelanggan.</p>",
+      "actionHtml": "<h3>Untuk CIO dan Kepala Infrastruktur TI</h3><ol><li>Periksa apakah ada sistem atau data perusahaan, termasuk milik anak usaha dan vendor aplikasi, yang berjalan di Biznet Gio, lalu ikuti imbauan perusahaan untuk mencadangkan data yang masih dapat diakses.</li><li>Pastikan setiap beban kerja penting memiliki salinan cadangan di luar penyedia utama, idealnya tidak dapat diubah (immutable) dan terpisah secara jaringan.</li><li>Jalankan uji pemulihan nyata, bukan hanya laporan backup berhasil: berapa lama sistem inti bisa hidup kembali bila penyedia utama tidak tersedia beberapa hari.</li></ol><h3>Untuk CISO dan Tim Legal</h3><ol><li>Bila terdampak, dokumentasikan kronologi, komunikasi penyedia, dan data yang mungkin hilang, lalu nilai kewajiban notifikasi berdasarkan UU PDP dan regulator sektor.</li><li>Tinjau kontrak cloud: klausul notifikasi insiden, hak audit, batas kompensasi, dan kewajiban penyedia menyerahkan hasil forensik.</li></ol><h3>Untuk Penyedia Cloud dan MSP</h3><ol><li>Pisahkan jaringan manajemen dan sistem cadangan dari lingkungan produksi, dan tawarkan backup lintas penyedia sebagai opsi standar.</li></ol>",
+      "faqHtml": "<h3>Apa yang terjadi pada Biznet Gio Cloud?</h3><p>Biznet Gio mengonfirmasi sejumlah layanannya terkena ransomware sejak 14 Desember 2026. Serangan mengenai infrastruktur manajemen server dan sistem pencadangan internal, dan perusahaan menyatakan kemungkinan ada data pelanggan yang hilang.</p><h3>Apakah data pelanggan Biznet Gio bisa dipulihkan?</h3><p>Perusahaan menyatakan cakupan kehilangan data dan kemungkinan pemulihannya belum dapat dipastikan. CEO Biznet Gio menyebut pemulihan data mungkin tidak bisa 100%.</p><h3>Apa yang harus dilakukan pelanggan cloud untuk mencegah kehilangan data akibat ransomware?</h3><p>Simpan salinan cadangan di luar penyedia utama, gunakan backup yang tidak dapat diubah, dan uji pemulihan secara berkala agar data tetap tersedia meski penyedia utama lumpuh.</p>",
+      "dataFigure": "06.45 WIB",
+      "dataLabel": "deteksi awal gangguan Object Storage Biznet Gio, Senin 14 Desember 2026",
+      "dataSource": "Biznet Gio via Bisnis.com, 15 Desember 2026",
+      "audience": [
+        "CIO",
+        "CISO",
+        "Kepala Infrastruktur TI",
+        "Penyedia cloud"
+      ],
+      "tags": [
+        "Biznet Gio",
+        "Ransomware",
+        "Cloud lokal",
+        "Backup",
+        "Ketahanan TI",
+        "UU PDP"
+      ],
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "Biznet Gio Cloud Kena Ransomware, Sejumlah Layanan Lumpuh Sejak Senin (14/12)",
+          "url": "https://teknologi.bisnis.com/read/20261215/101/2029740/biznet-gio-cloud-kena-ransomware-sejumlah-layanan-lumpuh-sejak-senin-1412",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Biznet Gio Cloud Kena Ransomware, Data Pelanggan Bisa Hilang",
+          "url": "https://www.cnbcindonesia.com/tech/20261215162918-37-794451/biznet-gio-cloud-kena-ransomware-data-pelanggan-bisa-hilang",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "CNN Indonesia",
+          "title": "Biznet Gio Cloud Down, CEO Ngaku Gara-gara Kena Ransomware",
+          "url": "https://www.cnnindonesia.com/teknologi/20261215180457-185-1439227/biznet-gio-cloud-down-ceo-ngaku-gara-gara-kena-ransomware",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "Biznet Gio Cloud Kena Ransomware, Backup Internal Terdampak",
+      "seoDescription": "Biznet Gio konfirmasi ransomware sejak 14 Desember 2026, backup internal ikut terdampak dan data pelanggan berisiko hilang. Langkah bagi CIO dan CISO.",
+      "publishAt": "2026-12-16T06:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Biznet Gio Cloud Confirms Ransomware Attack: Internal Backups Also Hit, Customer Data at Risk of Loss",
+        "dek": "Local cloud provider Biznet Gio has confirmed that several of its services have been down because of ransomware since Monday, 14 December 2026, including its internal backup systems. The company's CEO said data recovery may not reach 100%, making the incident a real test of many companies' assumption that data in the cloud is automatically safe.",
+        "summaryHtml": "<ul><li>Biznet Gio detected a disruption to its Object Storage service at 06:45 WIB on Monday, 14 December 2026, and about an hour later GIO Enterprise Cloud was also affected, according to the company's official timeline cited by Bisnis.com. CNN Indonesia said the disruption occurred on Monday afternoon, so reports of the start time differ between sources.</li><li>Directly affected services include GIO Enterprise Cloud, NEO Elastic Storage, NEO Virtual Compute, NEO Backup, GIO Backup, NEO Lite, NEO Apps, parts of NEO Dedicated Hosting and NEO Web Hosting, and the company portal and website. NEO Lite Pro, NEO Metal, NEO GPU, NEO Spark and GIO Private were indirectly affected by international traffic restrictions (Bisnis.com, CNN Indonesia).</li><li>The CEO of PT Biznet Gio Nusantara, Dondy Bappedyanto, confirmed on Threads that the company had been hit by ransomware and said it may not be able to recover 100% of the data (CNBC Indonesia).</li><li>The company said the attack hit its server management infrastructure and internal backup systems, the extent of data loss is not yet certain, and Cisometric has been engaged for a forensic investigation. Customers whose services were not directly affected were urged to back up their data immediately (Bisnis.com).</li><li>As of 18:00 WIB on Tuesday, 15 December 2026, the status page still showed unresolved major outages. Biznet Gio promised compensation and restitution once handling is complete, subject to applicable terms and conditions, without giving amounts (CNN Indonesia, CNBC Indonesia).</li></ul>",
+        "analysisHtml": "<h3>The most worrying part: backups were hit too</h3><p>Cloud outages are not new. What sets the Biznet Gio case apart is the admission that internal backup systems were also affected. In modern ransomware attacks, attackers tend to target backups first so victims cannot recover without paying. For customers, this means a backup service bought from the same provider as the main service offers no protection in a scenario like this, because both share the same point of failure.</p><h3>The shared responsibility model tested in practice</h3><p>Almost all cloud providers follow a shared responsibility model: the provider protects the infrastructure, the customer protects its data and configuration. In practice, many mid-sized Indonesian companies assume that buying a backup service from the provider fulfils their obligation. This incident shows the gap. Companies that only hold copies of data with one provider may face permanent loss, while those that keep separate copies at another site or provider can restore operations faster once infrastructure is available.</p><h3>What has not been explained</h3><p>As of Tuesday evening, several important points had not been disclosed: how many customers were affected, whether any data was stolen as well as encrypted, which group is behind the attack, and when full recovery is targeted. The sources read also did not mention any involvement of BSSN or Komdigi. The second point deserves attention because it determines further legal obligations: if personal data was exfiltrated, Biznet Gio's customers, as data controllers, may also need to assess their own notification duties under the Personal Data Protection Law (UU PDP). The promise of compensation subject to terms and conditions should also be read alongside each customer's contract and SLA, which usually limit compensation to service fee credits rather than the value of data or business losses.</p><h3>Impact on the local cloud market</h3><p>Local cloud providers have competed with global hyperscalers through in-country data location, rupiah billing and closer support. This incident is likely to make corporate buyers ask more rigorously about security architecture, separation of management networks and proof of recovery testing, not just price and location. The transparency of the regular updates the company has promised will be an important factor in maintaining customer trust.</p>",
+        "actionHtml": "<h3>For CIOs and Heads of IT Infrastructure</h3><ol><li>Check whether any company systems or data, including those of subsidiaries and application vendors, run on Biznet Gio, and follow the company's advice to back up data that is still accessible.</li><li>Make sure every critical workload has a backup copy outside the main provider, ideally immutable and network-isolated.</li><li>Run real recovery tests, not just backup success reports: how long core systems take to come back if the main provider is unavailable for several days.</li></ol><h3>For CISOs and Legal Teams</h3><ol><li>If affected, document the timeline, provider communications and data that may have been lost, then assess notification duties under UU PDP and sector regulators.</li><li>Review cloud contracts: incident notification clauses, audit rights, compensation caps and the provider's obligation to share forensic results.</li></ol><h3>For Cloud Providers and MSPs</h3><ol><li>Separate management networks and backup systems from production environments, and offer cross-provider backup as a standard option.</li></ol>",
+        "faqHtml": "<h3>What happened to Biznet Gio Cloud?</h3><p>Biznet Gio confirmed that several of its services were hit by ransomware from 14 December 2026. The attack hit server management infrastructure and internal backup systems, and the company said some customer data may have been lost.</p><h3>Can Biznet Gio customer data be recovered?</h3><p>The company said the extent of data loss and the possibility of recovery are not yet certain. Biznet Gio's CEO said data recovery may not reach 100%.</p><h3>What should cloud customers do to avoid losing data to ransomware?</h3><p>Keep backup copies outside the main provider, use immutable backups and test recovery regularly so data remains available even if the main provider goes down.</p>",
+        "dataFigure": "06:45 WIB",
+        "dataLabel": "first detection of Biznet Gio Object Storage disruption, Monday 14 December 2026",
+        "dataSource": "Biznet Gio via Bisnis.com, 15 December 2026",
+        "seoTitle": "Biznet Gio Cloud Hit by Ransomware, Internal Backups Hit Too",
+        "seoDescription": "Biznet Gio confirms ransomware since 14 December 2026; internal backups hit and customer data at risk. What CIOs and CISOs in Indonesia should do now.",
+        "audience": [
+          "CIO",
+          "CISO",
+          "Head of IT Infrastructure",
+          "Cloud providers"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/biznet-gio-cloud-ransomware-data-pelanggan-backup-internal-terdampak-en.png"
+      },
+      "ja": {
+        "title": "Biznet Gioクラウドがランサムウェア被害を認める、社内バックアップも影響で顧客データ消失の恐れ",
+        "dek": "インドネシアの地場クラウド事業者Biznet Gioは、2026年12月14日（月）以降、社内バックアップシステムを含む複数のサービスがランサムウェアにより停止していることを認めた。同社CEOはデータの完全復旧は難しい可能性があると表明しており、クラウド上のデータは自動的に安全だという多くの企業の前提が試されている。",
+        "summaryHtml": "<ul><li>Bisnis.comが引用した同社の公式経緯によると、Biznet Gioは2026年12月14日（月）午前6時45分（西部インドネシア時間）にObject Storageの障害を検知し、約1時間後にGIO Enterprise Cloudにも影響が広がった。CNN Indonesiaは障害発生を月曜日の昼としており、発生時刻の報道は情報源によって異なる。</li><li>直接影響を受けたのはGIO Enterprise Cloud、NEO Elastic Storage、NEO Virtual Compute、NEO Backup、GIO Backup、NEO Lite、NEO Apps、NEO Dedicated HostingとNEO Web Hostingの一部、同社ポータルとウェブサイトなど。NEO Lite Pro、NEO Metal、NEO GPU、NEO Spark、GIO Privateは国際トラフィック制限により間接的な影響を受けた（Bisnis.com、CNN Indonesia）。</li><li>PT Biznet Gio NusantaraのCEO、Dondy Bappedyanto氏はThreadsでランサムウェア被害を認め、データを100%復旧できない可能性があると述べた（CNBC Indonesia）。</li><li>同社によると、攻撃はサーバー管理基盤と社内バックアップシステムに及び、データ消失の範囲はまだ確定していない。フォレンジック調査にはCisometricが参加している。直接影響を受けていない顧客には直ちにデータをバックアップするよう呼びかけた（Bisnis.com）。</li><li>12月15日（火）午後6時時点でも、ステータスページは未解決の大規模障害を示していた。Biznet Gioは対応完了後に所定の条件に基づき補償と返金を行うとしたが、金額は明らかにしていない（CNN Indonesia、CNBC Indonesia）。</li></ul>",
+        "analysisHtml": "<h3>最も懸念されるのはバックアップも被害を受けた点だ</h3><p>クラウド障害自体は珍しくない。Biznet Gioの事案が異なるのは、社内バックアップシステムも影響を受けたと認めた点である。近年のランサムウェア攻撃では、被害者が身代金を払わずに復旧できないよう、攻撃者がまずバックアップを狙う傾向がある。顧客にとっては、主サービスと同じ事業者から購入したバックアップは、このような事態では保護にならないことを意味する。両者が同じ障害点を共有しているためだ。</p><h3>責任共有モデルが現場で試される</h3><p>ほぼすべてのクラウド事業者は責任共有モデルを採用している。事業者が基盤を守り、顧客がデータと設定を守るという考え方だ。実際には、インドネシアの中堅企業の多くが、事業者のバックアップサービスを購入すれば義務を果たしたと考えている。今回の事案はその隙を示した。データの複製を1社にしか置いていない企業は恒久的な消失に直面する可能性がある一方、別拠点や別事業者に複製を持つ企業は、基盤が使えるようになり次第、より早く業務を再開できる。</p><h3>まだ説明されていないこと</h3><p>火曜日夕方時点で、影響を受けた顧客数、データが暗号化に加えて窃取されたかどうか、攻撃の背後にいるグループ、完全復旧の目標時期といった重要な点は明らかにされていない。参照した報道には国家サイバー暗号庁（BSSN）や通信デジタル省（Komdigi）の関与も記されていない。2点目は今後の法的義務を左右するため注視が必要だ。個人データが流出していれば、データ管理者であるBiznet Gioの顧客自身も個人データ保護法（UU PDP）に基づく通知義務を検討する必要が生じる可能性がある。所定の条件付きとされる補償の約束も、各顧客の契約やSLAと照らして読むべきだ。SLAは通常、補償をサービス料金の減額に限定し、データの価値や事業損失は対象外としている。</p><h3>地場クラウド市場への影響</h3><p>地場クラウド事業者はこれまで、国内でのデータ保管、ルピア建て請求、きめ細かなサポートなどでグローバルなハイパースケーラーと競ってきた。今回の事案を受け、法人顧客は価格や所在地だけでなく、セキュリティ設計、管理ネットワークの分離、復旧テストの実績をより厳しく問うようになる可能性が高い。同社が約束した定期的な情報開示の透明性が、顧客の信頼維持の重要な要素となる。</p>",
+        "actionHtml": "<h3>CIO・ITインフラ責任者</h3><ol><li>子会社やアプリケーションベンダーを含め、自社のシステムやデータがBiznet Gio上で稼働していないか確認し、アクセス可能なデータはBiznet Gioの呼びかけに従ってバックアップする。</li><li>重要な業務システムはすべて主要事業者の外にバックアップを持ち、可能であれば変更不可（イミュータブル）でネットワーク的に分離された形にする。</li><li>バックアップ成功の報告だけでなく、主要事業者が数日間使えない場合に基幹システムがどれだけで復旧するか、実際の復旧テストを行う。</li></ol><h3>CISO・法務部門</h3><ol><li>影響を受けた場合は、経緯、事業者とのやり取り、消失した可能性のあるデータを記録し、UU PDPと業界規制当局への通知義務を評価する。</li><li>クラウド契約のインシデント通知条項、監査権、補償上限、フォレンジック結果の提供義務を見直す。</li></ol><h3>クラウド事業者・MSP</h3><ol><li>管理ネットワークとバックアップシステムを本番環境から分離し、事業者をまたぐバックアップを標準オプションとして提供する。</li></ol>",
+        "faqHtml": "<h3>Biznet Gioクラウドで何が起きたのか</h3><p>Biznet Gioは2026年12月14日以降、複数のサービスがランサムウェアの被害を受けたと認めた。攻撃はサーバー管理基盤と社内バックアップシステムに及び、同社は顧客データの一部が失われた可能性があるとしている。</p><h3>顧客データは復旧できるのか</h3><p>同社はデータ消失の範囲と復旧の可能性はまだ確定していないとしている。CEOはデータの100%復旧は難しい可能性があると述べた。</p><h3>ランサムウェアによるデータ消失を防ぐには</h3><p>主要事業者の外にバックアップを置き、変更不可のバックアップを使い、定期的に復旧テストを行うことで、主要事業者が停止してもデータを利用できる状態を保つ。</p>",
+        "dataFigure": "6時45分",
+        "dataLabel": "Biznet Gio Object Storageの障害を最初に検知した時刻（2026年12月14日、西部インドネシア時間）",
+        "dataSource": "Biznet Gio（Bisnis.com経由）、2026年12月15日",
+        "seoTitle": "Biznet Gioクラウドがランサムウェア被害、バックアップも影響",
+        "seoDescription": "インドネシアのBiznet Gioが12月14日からのランサムウェア被害を認めた。社内バックアップも影響を受け顧客データ消失の恐れ。CIO・CISOが取るべき対応を解説。",
+        "audience": [
+          "CIO",
+          "CISO",
+          "ITインフラ責任者",
+          "クラウド事業者"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/biznet-gio-cloud-ransomware-data-pelanggan-backup-internal-terdampak-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/biznet-gio-cloud-ransomware-data-pelanggan-backup-internal-terdampak.png"
+    },
     {
       "slug": "fortinet-prediksi-2027-agen-ai-target-serangan-siber-akses-tepercaya",
       "title": "Fortinet: Agen AI, Layanan Kejahatan Siber Berbasis AI, dan Akses Tepercaya Jadi 3 Ancaman Utama 2027",
@@ -10536,968 +10900,6 @@
           ]
         },
         "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/empat-bank-sentral-asean-mou-transaksi-mata-uang-lokal-lct-ja.png"
-      }
-    },
-    {
-      "slug": "gangguan-microsoft-365-november-2026-pelajaran-ketergantungan-saas",
-      "title": "Gangguan Global Microsoft 365 Lumpuhkan 8 Layanan, BSSN Ingatkan Serangan Susulan: Pelajaran Ketergantungan SaaS",
-      "category": "Enterprise Software & ERP",
-      "articleType": "analisis",
-      "dek": "Gangguan global Microsoft 365 sejak dini hari 13 November 2026 WIB mengganggu email, kolaborasi, hingga konsol keamanan di instansi pemerintah dan perusahaan Indonesia. Microsoft menyatakan tidak ada bukti serangan, tetapi BSSN mengingatkan bahwa kepanikan saat layanan mati adalah celah bagi phishing.",
-      "summaryHtml": "<ul><li>Gangguan berawal Kamis, 12 November 2026 waktu Amerika Serikat, atau sejak sekitar pukul 01.00 WIB Jumat, 13 November, dan berlanjut hingga Jumat. Microsoft mencatatnya dalam insiden MO1550821 dan EX1550543. (SecurityWeek, CNBC Indonesia)</li><li>Layanan yang terdampak antara lain Exchange Online, Microsoft Teams, SharePoint Online, OneDrive, Microsoft 365 Copilot, Microsoft Defender XDR, Intune, dan portal Microsoft 365. Di Indonesia, gangguan menyentuh email, ruang kerja kolaborasi, dan sinkronisasi server di instansi pemerintah maupun swasta. (CNBC Indonesia, tvOnenews)</li><li>Menurut Microsoft, banyak server menjadi tidak tersedia meski lalu lintas tidak naik; proses yang membangun koneksi aman kewalahan sehingga server gagal dalam pemeriksaan kesehatan otomatis. Microsoft mulai membatalkan perubahan konfigurasi jaringan terbaru dan menyatakan tidak menemukan bukti aktivitas berbahaya. Laporan pasca-insiden dijanjikan setelah mitigasi. (SecurityWeek)</li><li>BSSN menerbitkan imbauan keamanan yang memperingatkan email phishing palsu, situs login tiruan, MFA fatigue, vishing dan smishing, business email compromise, serta malware yang menyamar sebagai alat pemulihan. (CNBC Indonesia)</li><li>BSSN merekomendasikan MFA tahan phishing (FIDO2 atau passkey), penerapan SPF, DKIM, dan DMARC, pemblokiran domain tiruan, jalur komunikasi cadangan di luar Microsoft, pemantauan log login, serta pengecekan status hanya lewat kanal resmi status.cloud.microsoft. (tvOnenews, CNBC Indonesia)</li></ul>",
-      "analysisHtml": "<h3>Satu platform, dua fungsi kritis tumbang bersamaan</h3><p>Yang menonjol dari daftar layanan terdampak bukan hanya email dan Teams, tetapi juga Defender XDR dan Intune, yakni alat keamanan dan manajemen perangkat. Banyak perusahaan Indonesia menyatukan produktivitas, kolaborasi, dan keamanan dalam satu langganan karena lebih murah dan mudah dikelola. Gangguan ini menunjukkan sisi lainnya: ketika platform bermasalah, tim TI kehilangan alat kerja sekaligus sebagian visibilitas keamanan, tepat saat penyerang paling mungkin memanfaatkan kebingungan.</p><h3>Bukan serangan, tetapi jendela serangan</h3><p>Microsoft menyatakan tidak ada bukti aktivitas berbahaya. Namun imbauan BSSN menggeser fokus ke risiko berikutnya: karyawan yang sedang menunggu layanan pulih lebih mudah percaya email &ldquo;pemulihan akun&rdquo; palsu atau menyetujui permintaan MFA yang tidak mereka kenali. Pola ini membuat gangguan teknis biasa berpotensi berubah menjadi insiden keamanan, terutama di organisasi yang masih memakai MFA berbasis notifikasi atau SMS.</p><h3>Yang belum diketahui</h3><p>Hingga sumber terakhir, akar masalah belum dikonfirmasi, durasi total gangguan tidak disebut, dan tidak ada data berapa organisasi di Indonesia yang terdampak. Laporan pasca-insiden Microsoft perlu dicermati: apakah perubahan konfigurasi jaringan memang pemicunya, dan apa yang diubah agar tidak terulang. Perusahaan juga perlu memeriksa apakah kontrak mereka memberi hak atas kompensasi tingkat layanan dan bagaimana klaimnya diajukan.</p><h3>Dampak pada keputusan pembelian perangkat lunak</h3><p>Kemungkinan besar gangguan ini tidak membuat perusahaan meninggalkan SaaS, tetapi akan mengubah pertanyaan dalam pengadaan: bagaimana rencana kelangsungan bisnis jika penyedia utama mati beberapa jam, kanal komunikasi apa yang tetap hidup, dan apakah alat keamanan inti sebaiknya berada di platform yang sama dengan sistem yang dilindunginya. Bagi penyedia lokal dan regional, ini membuka ruang untuk menawarkan komunikasi darurat, pencadangan, dan pemantauan independen sebagai pelengkap, bukan pengganti.</p>",
-      "actionHtml": "<h3>Untuk CIO</h3><ol><li>Petakan proses bisnis yang berhenti jika email, Teams, dan penyimpanan file mati bersamaan; tetapkan prioritas pemulihannya.</li><li>Siapkan jalur komunikasi darurat di luar platform utama dan uji pemakaiannya minimal sekali per kuartal.</li><li>Minta laporan pasca-insiden dari penyedia dan tinjau ketentuan tingkat layanan dalam kontrak.</li></ol><h3>Untuk CISO</h3><ol><li>Kirim peringatan phishing kepada karyawan setiap kali layanan besar terganggu; jangan menunggu insiden.</li><li>Prioritaskan MFA tahan phishing (FIDO2 atau passkey) untuk admin dan pengguna berisiko tinggi.</li><li>Pastikan SPF, DKIM, dan DMARC aktif, dan pantau log login yang tidak wajar selama dan setelah gangguan.</li></ol><h3>Untuk vendor</h3><p>Tawarkan pencadangan data SaaS, komunikasi darurat, dan pemantauan keamanan independen dengan narasi kelangsungan bisnis yang konkret, bukan sekadar migrasi platform.</p>",
-      "faqHtml": "<h3>Apa penyebab gangguan Microsoft 365 pada 12–13 November 2026?</h3><p>Microsoft menyebut banyak server tidak tersedia dan proses pembentuk koneksi aman kewalahan, lalu mulai membatalkan perubahan konfigurasi jaringan terbaru. Akar masalah resmi akan dimuat dalam laporan pasca-insiden.</p><h3>Apakah gangguan Microsoft 365 ini serangan siber?</h3><p>Microsoft menyatakan tidak menemukan bukti aktivitas berbahaya. BSSN tetap mengingatkan potensi serangan susulan seperti phishing yang memanfaatkan gangguan.</p><h3>Apa yang sebaiknya dilakukan karyawan saat Microsoft 365 down?</h3><p>Cek status hanya lewat status.cloud.microsoft atau pengumuman TI internal, jangan klik tautan atau lampiran email yang mengaku dari Microsoft, dan tolak permintaan MFA yang tidak dikenali.</p>",
-      "dataFigure": "8",
-      "dataLabel": "layanan Microsoft 365 terdampak, dari Exchange Online hingga Defender XDR dan Intune",
-      "dataSource": "CNBC Indonesia, 13 November 2026",
-      "audience": [
-        "CIO",
-        "CISO",
-        "IT Operations",
-        "Vendor SaaS dan keamanan"
-      ],
-      "tags": [
-        "Microsoft 365",
-        "BSSN",
-        "SaaS",
-        "Kelangsungan bisnis",
-        "Phishing",
-        "Exchange Online"
-      ],
-      "sources": [
-        {
-          "name": "SecurityWeek",
-          "title": "Microsoft 365 Outage Disrupts Outlook, Exchange Online and Teams",
-          "url": "https://www.securityweek.com/microsoft-365-outage-disrupts-outlook-exchange-online-and-teams/",
-          "date": "2026-11-12"
-        },
-        {
-          "name": "CNBC Indonesia",
-          "title": "BSSN Minta Warga RI Waspada Modus Penipuan Baru Usai Microsoft Down",
-          "url": "https://www.cnbcindonesia.com/tech/20261113163411-37-785110/bssn-minta-warga-ri-waspada-modus-penipuan-baru-usai-microsoft-down",
-          "date": "2026-11-13"
-        },
-        {
-          "name": "tvOnenews",
-          "title": "Microsoft Alami Gangguan Global, BSSN Terbitkan Peringatan Keamanan Nasional",
-          "url": "https://www.tvonenews.com/berita/nasional/478217-microsoft-alami-gangguan-global-bssn-terbitkan-peringatan-keamanan-nasional",
-          "date": "2026-11-13"
-        }
-      ],
-      "seoTitle": "Gangguan Microsoft 365: Pelajaran Ketergantungan SaaS",
-      "seoDescription": "Microsoft 365 down 13 November 2026: 8 layanan terdampak, BSSN ingatkan phishing susulan. Langkah CIO dan CISO untuk kelangsungan bisnis.",
-      "publishAt": "2026-11-16T07:30:00+07:00",
-      "language": "id",
-      "en": {
-        "title": "Global Microsoft 365 Outage Hits 8 Services as BSSN Warns of Follow-up Attacks: Lessons on SaaS Dependence",
-        "dek": "A global Microsoft 365 outage from the early hours of 13 November 2026 (Jakarta time) disrupted email, collaboration and even security consoles at Indonesian government agencies and companies. Microsoft said there was no evidence of an attack, but Indonesia's cyber agency BSSN warned that the panic during an outage is an opening for phishing.",
-        "summaryHtml": "<ul><li>The outage began on Thursday, 12 November 2026, US time, or from around 01:00 WIB on Friday, 13 November, and continued into Friday. Microsoft logged it under incidents MO1550821 and EX1550543. (SecurityWeek, CNBC Indonesia)</li><li>Affected services included Exchange Online, Microsoft Teams, SharePoint Online, OneDrive, Microsoft 365 Copilot, Microsoft Defender XDR, Intune and the Microsoft 365 portal. In Indonesia, the disruption hit email, collaboration workspaces and server synchronization at government agencies and private companies. (CNBC Indonesia, tvOnenews)</li><li>According to Microsoft, a large number of servers became unavailable although traffic had not increased; a process that establishes secure connections was overwhelmed, so servers failed automated health checks. Microsoft began rolling back a recent network configuration change and said it had no evidence of malicious activity. It promised a post-incident report after mitigation. (SecurityWeek)</li><li>BSSN issued a security advisory warning of fake phishing emails, lookalike login sites, MFA fatigue, vishing and smishing, business email compromise, and malware disguised as recovery tools. (CNBC Indonesia)</li><li>BSSN recommended phishing-resistant MFA (FIDO2 or passkeys), SPF, DKIM and DMARC, blocking lookalike domains, backup communication channels outside Microsoft, monitoring login logs, and checking status only through the official status.cloud.microsoft channel. (tvOnenews, CNBC Indonesia)</li></ul>",
-        "analysisHtml": "<h3>One platform, two critical functions down at once</h3><p>What stands out in the list of affected services is not only email and Teams but also Defender XDR and Intune, the security and device-management tools. Many Indonesian companies combine productivity, collaboration and security in one subscription because it is cheaper and easier to manage. This outage shows the other side: when the platform fails, IT teams lose their working tools and part of their security visibility at the same time, exactly when attackers are most likely to exploit the confusion.</p><h3>Not an attack, but an attack window</h3><p>Microsoft said there was no evidence of malicious activity. BSSN's advisory, however, shifts the focus to the next risk: employees waiting for services to return are more likely to trust a fake &ldquo;account recovery&rdquo; email or approve an MFA request they do not recognise. This pattern can turn an ordinary technical failure into a security incident, especially in organisations that still use push-notification or SMS-based MFA.</p><h3>What is still unknown</h3><p>As of the latest sources, the root cause had not been confirmed, the total duration was not stated, and there was no data on how many organisations in Indonesia were affected. Microsoft's post-incident report deserves close reading: whether the network configuration change was indeed the trigger, and what will change to prevent a repeat. Companies should also check whether their contracts entitle them to service-level credits and how to claim them.</p><h3>The impact on software buying decisions</h3><p>The outage is unlikely to make companies abandon SaaS, but it will likely change the questions asked in procurement: what is the business continuity plan if the main provider is down for hours, which communication channels stay up, and should core security tools sit on the same platform as the systems they protect. For local and regional providers, this opens room to offer emergency communication, backup and independent monitoring as complements, not replacements.</p>",
-        "actionHtml": "<h3>For CIOs</h3><ol><li>Map the business processes that stop if email, Teams and file storage go down together; set their recovery priorities.</li><li>Set up an emergency communication channel outside the main platform and test it at least once a quarter.</li><li>Request the post-incident report from the provider and review the service-level terms in the contract.</li></ol><h3>For CISOs</h3><ol><li>Send employees a phishing alert whenever a major service is disrupted; do not wait for an incident.</li><li>Prioritise phishing-resistant MFA (FIDO2 or passkeys) for admins and high-risk users.</li><li>Make sure SPF, DKIM and DMARC are enforced, and watch for unusual logins during and after the outage.</li></ol><h3>For vendors</h3><p>Offer SaaS data backup, emergency communication and independent security monitoring with a concrete business continuity story, not just platform migration.</p>",
-        "faqHtml": "<h3>What caused the Microsoft 365 outage on 12–13 November 2026?</h3><p>Microsoft said many servers became unavailable and a process that establishes secure connections was overwhelmed, then began rolling back a recent network configuration change. The official root cause will be in the post-incident report.</p><h3>Was the Microsoft 365 outage a cyberattack?</h3><p>Microsoft said it found no evidence of malicious activity. BSSN still warned of possible follow-up attacks such as phishing that exploits the outage.</p><h3>What should employees do when Microsoft 365 is down?</h3><p>Check status only via status.cloud.microsoft or internal IT announcements, do not click links or attachments in emails claiming to be from Microsoft, and reject MFA requests you do not recognise.</p>",
-        "dataFigure": "8",
-        "dataLabel": "Microsoft 365 services affected, from Exchange Online to Defender XDR and Intune",
-        "dataSource": "CNBC Indonesia, 13 November 2026",
-        "seoTitle": "Microsoft 365 Outage: Lessons on SaaS Dependence",
-        "seoDescription": "Microsoft 365 went down on 13 November 2026: 8 services hit, BSSN warns of follow-up phishing. Steps for CIOs and CISOs on business continuity.",
-        "audience": [
-          "CIOs",
-          "CISOs",
-          "IT Operations",
-          "SaaS and security vendors"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/gangguan-microsoft-365-november-2026-pelajaran-ketergantungan-saas-en.png"
-      },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/gangguan-microsoft-365-november-2026-pelajaran-ketergantungan-saas.png",
-      "ja": {
-        "title": "Microsoft 365の世界的障害で8サービス停止、BSSNは便乗攻撃を警告　SaaS依存の教訓",
-        "dek": "2026年11月13日未明（ジャカルタ時間）からのMicrosoft 365の世界的な障害で、インドネシアの政府機関や企業のメール、コラボレーション、さらにセキュリティ管理画面までが影響を受けた。Microsoftは攻撃の証拠はないとしたが、国家サイバー暗号庁（BSSN）は、障害中の混乱がフィッシングの隙になると警告した。",
-        "summaryHtml": "<ul><li>障害は米国時間の2026年11月12日（木）、ジャカルタ時間では13日（金）午前1時ごろから始まり、金曜日まで続いた。Microsoftはインシデント番号MO1550821とEX1550543で記録した。（SecurityWeek、CNBC Indonesia）</li><li>影響を受けたのは、Exchange Online、Microsoft Teams、SharePoint Online、OneDrive、Microsoft 365 Copilot、Microsoft Defender XDR、Intune、Microsoft 365ポータルだ。インドネシアでは、政府機関や民間企業のメール、共同作業の環境、サーバーの同期が影響を受けた。（CNBC Indonesia、tvOnenews）</li><li>Microsoftによると、通信量は増えていないのに多数のサーバーが利用できなくなった。安全な接続を確立する処理が過負荷になり、サーバーが自動のヘルスチェックに失敗したという。Microsoftは直近のネットワーク設定の変更を元に戻し始め、悪意ある活動の証拠はないと説明した。復旧後に事後報告書を出すとしている。（SecurityWeek）</li><li>BSSNはセキュリティ勧告を出し、偽のフィッシングメール、ログイン画面を模した偽サイト、MFA疲労攻撃、ビッシングやスミッシング、ビジネスメール詐欺、復旧ツールを装ったマルウェアに注意を呼びかけた。（CNBC Indonesia）</li><li>BSSNは、フィッシングに強いMFA（FIDO2またはパスキー）、SPF・DKIM・DMARC、類似ドメインのブロック、Microsoft以外の予備の連絡手段、ログイン記録の監視、状況確認は公式のstatus.cloud.microsoftのみで行うことを推奨した。（tvOnenews、CNBC Indonesia）</li></ul>",
-        "analysisHtml": "<h3>1つの基盤で、2つの重要機能が同時に停止</h3><p>影響を受けたサービスの一覧で目を引くのは、メールやTeamsだけでなく、セキュリティと端末管理のツールであるDefender XDRとIntuneが含まれていることだ。多くのインドネシア企業は、安く管理しやすいことから、業務ツール、コラボレーション、セキュリティを1つの契約にまとめている。今回の障害はその裏面を示した。基盤が止まると、IT部門は仕事の道具とセキュリティの可視性の一部を同時に失う。攻撃者が混乱に付け込みやすい、まさにそのときにである。</p><h3>攻撃ではないが、攻撃の隙は生まれる</h3><p>Microsoftは悪意ある活動の証拠はないとした。だがBSSNの勧告は、焦点を次のリスクに移している。サービスの復旧を待つ従業員は、偽の「アカウント復旧」メールを信じたり、覚えのないMFAの要求を承認したりしやすい。このパターンは、ありふれた技術的な故障をセキュリティ事故に変えかねない。プッシュ通知やSMSによるMFAをまだ使っている組織では特にそうだ。</p><h3>まだ分かっていないこと</h3><p>最新の報道の時点で、根本原因は確定しておらず、障害の総時間も示されず、インドネシアで影響を受けた組織の数のデータもない。Microsoftの事後報告書は注意深く読む価値がある。ネットワーク設定の変更が本当に引き金だったのか、再発防止のために何が変わるのか。企業は、契約上サービスレベルのクレジットを受け取れるか、どう請求するかも確認すべきだ。</p><h3>ソフトウェア購入の判断への影響</h3><p>今回の障害で企業がSaaSを捨てることは考えにくいが、調達で問われる質問は変わりそうだ。主要な提供事業者が数時間止まった場合の事業継続計画は何か、どの連絡手段が生き残るのか、中核のセキュリティツールを、それが守るシステムと同じ基盤に置くべきか。地場や地域の提供事業者にとっては、緊急時の連絡、バックアップ、独立した監視を、置き換えではなく補完として提案する余地が生まれる。</p>",
-        "actionHtml": "<h3>CIOへ</h3><ol><li>メール、Teams、ファイル保管が同時に止まった場合に止まる業務プロセスを洗い出し、復旧の優先順位を決める。</li><li>主要な基盤とは別の緊急連絡手段を用意し、少なくとも四半期に1度テストする。</li><li>提供事業者に事後報告書を求め、契約のサービスレベル条項を見直す。</li></ol><h3>CISOへ</h3><ol><li>主要なサービスに障害が起きたときは、インシデントを待たずに従業員へフィッシングの注意喚起を送る。</li><li>管理者と高リスクの利用者には、フィッシングに強いMFA（FIDO2またはパスキー）を優先して導入する。</li><li>SPF、DKIM、DMARCが強制されていることを確認し、障害中と障害後の不審なログインを監視する。</li></ol><h3>ベンダーへ</h3><p>基盤の移行だけでなく、具体的な事業継続のシナリオとともに、SaaSのデータバックアップ、緊急連絡、独立したセキュリティ監視を提案する。</p>",
-        "faqHtml": "<h3>2026年11月12〜13日のMicrosoft 365の障害の原因は何か</h3><p>Microsoftは、多数のサーバーが利用できなくなり、安全な接続を確立する処理が過負荷になったと説明し、直近のネットワーク設定の変更を元に戻し始めた。公式の根本原因は事後報告書で示される。</p><h3>Microsoft 365の障害はサイバー攻撃だったのか</h3><p>Microsoftは悪意ある活動の証拠は見つかっていないとした。BSSNはそれでも、障害に便乗したフィッシングなどの攻撃の可能性を警告した。</p><h3>Microsoft 365が止まったとき、従業員は何をすべきか</h3><p>状況の確認はstatus.cloud.microsoftか社内IT部門の告知だけで行い、Microsoftを名乗るメールのリンクや添付ファイルを開かず、覚えのないMFAの要求は拒否する。</p>",
-        "dataFigure": "8",
-        "dataLabel": "影響を受けたMicrosoft 365のサービス（Exchange OnlineからDefender XDR、Intuneまで）",
-        "dataSource": "CNBC Indonesia、2026年11月13日",
-        "seoTitle": "Microsoft 365の世界的障害、SaaS依存の教訓",
-        "seoDescription": "2026年11月のMicrosoft 365の世界的障害でメールやDefender XDRなど8サービスが停止。BSSNが警告する便乗フィッシングと、CIO・CISOの対策を解説。",
-        "audience": [
-          "CIO",
-          "CISO",
-          "IT運用",
-          "SaaS・セキュリティベンダー"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/gangguan-microsoft-365-november-2026-pelajaran-ketergantungan-saas-ja.png"
-      }
-    },
-    {
-      "slug": "asean-defa-ditandatangani-dampak-ecommerce-perusahaan-indonesia",
-      "title": "ASEAN Teken DEFA di Manila: Aturan Data, Pembayaran, dan AI Lintas Negara yang Mengikat 11 Negara",
-      "category": "E-Commerce & Retail Tech",
-      "articleType": "analisis",
-      "dek": "Negara-negara ASEAN menandatangani Digital Economy Framework Agreement (DEFA) di Manila pada 14 November 2026, perjanjian ekonomi digital pertama kawasan yang berdiri sendiri dan mengikat secara hukum. Bagi perusahaan Indonesia yang menjual atau membayar lintas negara, DEFA menggeser aturan main dari sekadar e-commerce ke data, pembayaran, identitas digital, dan AI.",
-      "summaryHtml": "<ul><li>Negara anggota ASEAN resmi menandatangani DEFA pada Sabtu, 14 November 2026, di Manila dalam pertemuan Dewan Masyarakat Ekonomi ASEAN (AECC). Indonesia menggagas perjanjian ini saat memegang keketuaan ASEAN pada 2023. (ANTARA)</li><li>DEFA disebut sebagai perjanjian ekonomi digital ASEAN pertama yang berdiri sendiri dan mengikat secara hukum. Isinya mencakup perdagangan digital, aliran data lintas batas, pembayaran elektronik, keamanan siber, dan kecerdasan artifisial. Proyek prioritas yang dibidik antara lain sistem pembayaran digital, identitas digital untuk pelaku usaha, dan dokumen perdagangan elektronik. (The Star)</li><li>DEFA akan menggantikan perjanjian e-commerce ASEAN tahun 2019, yang diratifikasi Indonesia melalui UU Nomor 4 Tahun 2021. Indonesia akan meratifikasi DEFA lewat panitia antarkementerian. (ANTARA)</li><li>Soal mulai berlakunya, sumber berbeda: ANTARA menyebut 180 hari setelah negara anggota terakhir menandatangani, sedangkan The Star mengutip Kementerian Ekonomi Jepang (METI) yang menyebut 180 hari setelah penandatanganan. ASEAN menargetkan proyek pertama bergulir awal 2027. (ANTARA, The Star)</li><li>Studi BCG memperkirakan implementasi penuh DEFA dapat menaikkan nilai ekonomi digital ASEAN dari sekitar US$1 triliun menjadi US$2 triliun pada 2030. Presiden Prabowo Subianto mengulang angka ini di KTT ASEAN ke-49, 15 November 2026. Menko Perekonomian Airlangga Hartarto menyebut penandatanganan ini &ldquo;langkah strategis&rdquo;. (ANTARA)</li></ul>",
-      "analysisHtml": "<h3>Dari aturan toko online ke aturan infrastruktur digital</h3><p>Perjanjian e-commerce ASEAN 2019 pada dasarnya mengatur jual beli daring. DEFA melangkah lebih jauh: aliran data, pembayaran, identitas digital pelaku usaha, keamanan siber, dan AI masuk ke satu kerangka yang mengikat. Bagi perusahaan, artinya keputusan teknologi seperti di mana data pelanggan disimpan, gerbang pembayaran apa yang dipakai di checkout lintas negara, dan bagaimana verifikasi mitra dagang dilakukan, ke depan akan dinilai juga terhadap komitmen regional, bukan hanya aturan domestik.</p><h3>Yang belum dikatakan berita: isi komitmen dan tanggal berlaku</h3><p>Sumber yang tersedia belum merinci kewajiban spesifik, misalnya pengecualian untuk penyimpanan data di dalam negeri atau seberapa jauh aliran data lintas batas dibuka. Tanggal berlakunya pun dijelaskan berbeda oleh dua sumber. Bagi Indonesia, ada satu tahap tambahan: ratifikasi lewat panitia antarkementerian. Karena itu, kemungkinan besar dampak praktis bagi perusahaan Indonesia baru terasa bertahap mulai paruh kedua 2027, dan bergantung pada aturan turunan. Perusahaan sebaiknya tidak mengubah arsitektur data hanya berdasarkan judul berita.</p><h3>Angka US$2 triliun perlu dibaca hati-hati</h3><p>US$2 triliun adalah potensi dari studi BCG dengan asumsi implementasi penuh, bukan proyeksi dasar. Angka ini juga tidak bisa dibandingkan langsung dengan nilai transaksi bruto (GMV) ekonomi digital yang biasa dikutip dari laporan Google, Temasek, dan Bain, karena metodenya berbeda. Yang lebih penting bagi pelaku usaha adalah mekanisme fleksibel DEFA: negara yang siap boleh jalan lebih dulu dalam inisiatif tertentu. Artinya, kemudahan lintas negara kemungkinan tidak merata; koridor tertentu bisa lebih cepat terbuka dibanding yang lain.</p><h3>Siapa diuntungkan, siapa tertekan</h3><p>Penjual dan merek yang sudah atau ingin menjual ke negara ASEAN lain, penyedia pembayaran lintas negara, serta penyedia dokumen perdagangan elektronik berpotensi paling diuntungkan jika proyek prioritas berjalan. Di sisi lain, aturan yang lebih seragam juga memudahkan pemain dari negara tetangga masuk ke pasar Indonesia, pasar ekonomi digital terbesar di kawasan menurut e-Conomy SEA 2025. Pelaku lokal yang selama ini terlindungi oleh perbedaan aturan perlu mencermati hal ini.</p>",
-      "actionHtml": "<h3>Untuk Head of E-Commerce dan CMO</h3><ol><li>Petakan pasar ASEAN yang realistis untuk ekspansi daring 2027–2028 dan pantau koridor mana yang lebih dulu menjalankan proyek DEFA.</li><li>Siapkan opsi pembayaran lintas negara di checkout dan uji biayanya sebelum kerangka pembayaran regional berjalan.</li></ol><h3>Untuk CIO, Legal, dan Compliance</h3><ol><li>Inventarisasi data pelanggan yang mengalir ke luar negeri (cloud, CRM, analitik) dan dasar hukumnya saat ini.</li><li>Pantau proses ratifikasi di Indonesia dan aturan turunannya; libatkan asosiasi industri untuk memberi masukan.</li><li>Siapkan proses verifikasi mitra yang kompatibel dengan identitas digital pelaku usaha, jika skema itu diterapkan.</li></ol><h3>Untuk penyedia teknologi</h3><p>Peluang ada pada pembayaran lintas negara, dokumen perdagangan elektronik, verifikasi identitas usaha, dan alat kepatuhan data multi-negara. Bangun produk yang bisa menyesuaikan diri dengan negara yang bergabung lebih dulu.</p>",
-      "faqHtml": "<h3>Apa itu ASEAN DEFA?</h3><p>Digital Economy Framework Agreement adalah perjanjian ekonomi digital ASEAN yang mengikat secara hukum, mencakup perdagangan digital, aliran data lintas batas, pembayaran elektronik, keamanan siber, dan AI. Perjanjian ini ditandatangani di Manila pada 14 November 2026.</p><h3>Kapan DEFA mulai berlaku?</h3><p>Sumber berbeda: 180 hari setelah penandatanganan menurut METI Jepang, atau 180 hari setelah negara anggota terakhir menandatangani menurut ANTARA. Indonesia masih perlu meratifikasinya.</p><h3>Apakah DEFA menggantikan perjanjian e-commerce ASEAN?</h3><p>Ya. DEFA menggantikan perjanjian e-commerce ASEAN 2019 yang diratifikasi Indonesia melalui UU Nomor 4 Tahun 2021.</p>",
-      "dataFigure": "US$2 T",
-      "dataLabel": "potensi nilai ekonomi digital ASEAN pada 2030 jika DEFA diterapkan penuh",
-      "dataSource": "Studi BCG, dikutip ANTARA, 13 November 2026",
-      "chart": {
-        "bars": [
-          {
-            "label": "Saat ini",
-            "value": 1,
-            "display": "US$1 T"
-          },
-          {
-            "label": "2030 (DEFA)",
-            "value": 2,
-            "display": "US$2 T"
-          }
-        ]
-      },
-      "audience": [
-        "Head of E-Commerce",
-        "CMO",
-        "CIO dan Legal",
-        "Penyedia pembayaran"
-      ],
-      "tags": [
-        "ASEAN DEFA",
-        "Perdagangan digital",
-        "Aliran data lintas batas",
-        "Pembayaran lintas negara",
-        "Airlangga Hartarto",
-        "Regulasi"
-      ],
-      "sources": [
-        {
-          "name": "ANTARA",
-          "title": "Indonesia siap tandatangani ASEAN DEFA pada 14 November 2026",
-          "url": "https://www.antaranews.com/berita/5852259/indonesia-siap-tandatangani-asean-defa-pada-14-november-2026",
-          "date": "2026-11-13"
-        },
-        {
-          "name": "The Star",
-          "title": "Asean states sign Digital Economy Framework Agreement, which kicks in from early 2027",
-          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/14/asean-states-sign-digital-economy-framework-agreement-which-kicks-in-from-early-2027",
-          "date": "2026-11-14"
-        },
-        {
-          "name": "ANTARA News",
-          "title": "ASEAN digital economy could reach US$2 trillion through DEFA: Prabowo",
-          "url": "https://en.antaranews.com/news/442811/asean-digital-economy-could-reach-us2-trillion-through-defa-prabowo",
-          "date": "2026-11-15"
-        }
-      ],
-      "seoTitle": "ASEAN DEFA Diteken: Dampak bagi E-Commerce dan Data",
-      "seoDescription": "ASEAN menandatangani DEFA di Manila, 14 November 2026: aturan data lintas batas, pembayaran, dan AI. Apa artinya bagi perusahaan Indonesia.",
-      "publishAt": "2026-11-16T06:00:00+07:00",
-      "language": "id",
-      "en": {
-        "title": "ASEAN Signs DEFA in Manila: Binding Cross-Border Rules on Data, Payments and AI for 11 Countries",
-        "dek": "ASEAN member states signed the Digital Economy Framework Agreement (DEFA) in Manila on 14 November 2026, the region's first standalone, legally binding digital economy agreement. For Indonesian companies that sell or pay across borders, DEFA shifts the rules from e-commerce alone to data, payments, digital identity and AI.",
-        "summaryHtml": "<ul><li>ASEAN member states officially signed DEFA on Saturday, 14 November 2026, in Manila during the ASEAN Economic Community Council (AECC) meeting. Indonesia initiated the agreement during its 2023 ASEAN chairmanship. (ANTARA)</li><li>DEFA is described as ASEAN's first standalone, legally binding digital economy agreement. It covers digital trade, cross-border data flows, electronic payments, cybersecurity and artificial intelligence. Priority projects could include digital payment systems, digital identities for businesses and electronic trade documents. (The Star)</li><li>DEFA will replace the 2019 ASEAN e-commerce agreement, which Indonesia ratified through Law No. 4 of 2021. Indonesia will ratify DEFA through an inter-ministerial committee. (ANTARA)</li><li>Sources differ on entry into force: ANTARA says 180 days after the last member state signs, while The Star cites Japan's Ministry of Economy, Trade and Industry (METI) as saying 180 days after signing. ASEAN aims to roll out the first projects in early 2027. (ANTARA, The Star)</li><li>A BCG study estimates full DEFA implementation could raise the value of ASEAN's digital economy from about US$1 trillion to US$2 trillion by 2030. President Prabowo Subianto repeated the figure at the 49th ASEAN Summit on 15 November 2026. Coordinating Minister for Economic Affairs Airlangga Hartarto called the signing a strategic step. (ANTARA)</li></ul>",
-        "analysisHtml": "<h3>From online-store rules to digital-infrastructure rules</h3><p>The 2019 ASEAN e-commerce agreement mainly governed online buying and selling. DEFA goes further: data flows, payments, business digital identity, cybersecurity and AI come under one binding framework. For companies, technology decisions such as where customer data is stored, which payment gateway runs cross-border checkout and how trading partners are verified will increasingly be judged against regional commitments, not only domestic rules.</p><h3>What the news does not say: the commitments and the start date</h3><p>The available sources do not yet detail specific obligations, such as exceptions for storing data in-country or how far cross-border data flows will be opened. Two sources also describe the entry-into-force date differently. For Indonesia there is an extra step: ratification through an inter-ministerial committee. The practical impact on Indonesian companies is therefore likely to arrive gradually from the second half of 2027 and depend on implementing rules. Companies should not change their data architecture on the strength of headlines alone.</p><h3>The US$2 trillion figure needs careful reading</h3><p>US$2 trillion is a BCG estimate that assumes full implementation, not a baseline projection. It also cannot be compared directly with the gross merchandise value (GMV) figures usually cited from the Google, Temasek and Bain reports, because the methods differ. More important for business is DEFA's flexible mechanism: countries that are ready may move first on specific initiatives. Cross-border ease is therefore likely to be uneven, with some corridors opening faster than others.</p><h3>Who gains, who is squeezed</h3><p>Sellers and brands that already sell, or want to sell, into other ASEAN countries, cross-border payment providers and electronic trade-document providers stand to gain most if the priority projects move ahead. On the other hand, more uniform rules also make it easier for players from neighbouring countries to enter Indonesia, the region's largest digital economy according to e-Conomy SEA 2025. Local players that have been shielded by differences in rules should watch this closely.</p>",
-        "actionHtml": "<h3>For Heads of E-Commerce and CMOs</h3><ol><li>Map realistic ASEAN markets for online expansion in 2027–2028 and track which corridors run DEFA projects first.</li><li>Prepare cross-border payment options at checkout and test their costs before the regional payments framework is in place.</li></ol><h3>For CIOs, Legal and Compliance</h3><ol><li>Inventory customer data that flows abroad (cloud, CRM, analytics) and its current legal basis.</li><li>Follow Indonesia's ratification process and implementing rules; work through industry associations to give input.</li><li>Prepare partner-verification processes compatible with business digital identity, if such a scheme is adopted.</li></ol><h3>For technology providers</h3><p>Opportunities lie in cross-border payments, electronic trade documents, business identity verification and multi-country data compliance tools. Build products that can adapt to the countries that join first.</p>",
-        "faqHtml": "<h3>What is ASEAN DEFA?</h3><p>The Digital Economy Framework Agreement is a legally binding ASEAN digital economy agreement covering digital trade, cross-border data flows, electronic payments, cybersecurity and AI. It was signed in Manila on 14 November 2026.</p><h3>When does DEFA take effect?</h3><p>Sources differ: 180 days after signing according to Japan's METI, or 180 days after the last member state signs according to ANTARA. Indonesia still needs to ratify it.</p><h3>Does DEFA replace the ASEAN e-commerce agreement?</h3><p>Yes. DEFA replaces the 2019 ASEAN e-commerce agreement, which Indonesia ratified through Law No. 4 of 2021.</p>",
-        "dataFigure": "US$2T",
-        "dataLabel": "potential value of ASEAN's digital economy in 2030 with full DEFA implementation",
-        "dataSource": "BCG study, cited by ANTARA, 13 November 2026",
-        "chart": {
-          "bars": [
-            {
-              "label": "Today",
-              "value": 1,
-              "display": "US$1T"
-            },
-            {
-              "label": "2030 (DEFA)",
-              "value": 2,
-              "display": "US$2T"
-            }
-          ]
-        },
-        "seoTitle": "ASEAN Signs DEFA: What It Means for E-Commerce and Data",
-        "seoDescription": "ASEAN signed DEFA in Manila on 14 November 2026: rules on cross-border data, payments and AI. What it means for companies in Indonesia.",
-        "audience": [
-          "Heads of E-Commerce",
-          "CMOs",
-          "CIOs and Legal",
-          "Payment providers"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/asean-defa-ditandatangani-dampak-ecommerce-perusahaan-indonesia-en.png"
-      },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/asean-defa-ditandatangani-dampak-ecommerce-perusahaan-indonesia.png",
-      "ja": {
-        "title": "ASEAN、マニラでDEFAに署名　データ・決済・AIの越境ルールが11カ国を拘束へ",
-        "dek": "ASEAN加盟国は2026年11月14日、マニラでデジタル経済枠組み協定（DEFA）に署名した。域内で初めての、単独で法的拘束力を持つデジタル経済協定だ。国境を越えて販売や決済を行うインドネシア企業にとって、ルールの対象は電子商取引だけでなく、データ、決済、デジタルID、AIへと広がる。",
-        "summaryHtml": "<ul><li>ASEAN加盟国は2026年11月14日（土）、マニラでのASEAN経済共同体理事会（AECC）の会合で、DEFAに正式に署名した。協定はインドネシアが2023年のASEAN議長国のときに提唱したものだ。（ANTARA）</li><li>DEFAはASEAN初の、単独で法的拘束力を持つデジタル経済協定とされる。デジタル貿易、越境データ流通、電子決済、サイバーセキュリティ、人工知能を対象とし、優先プロジェクトにはデジタル決済システム、企業のデジタルID、電子貿易書類が含まれ得る。（The Star）</li><li>DEFAは、インドネシアが2021年法律第4号で批准した2019年のASEAN電子商取引協定に代わる。インドネシアは省庁間委員会を通じてDEFAを批准する。（ANTARA）</li><li>発効時期は報道によって異なる。ANTARAは最後の加盟国の署名から180日後とし、The Starは日本の経済産業省の説明として署名から180日後としている。ASEANは2027年初めに最初のプロジェクトを始める目標だ。（ANTARA、The Star）</li><li>BCGの試算によると、DEFAが完全に実施されれば、ASEANのデジタル経済の規模は2030年までに約1兆ドルから2兆ドルに拡大し得る。プラボウォ・スビアント大統領は2026年11月15日の第49回ASEAN首脳会議でこの数字に言及した。アイルランガ・ハルタルト経済担当調整相は、署名を戦略的な一歩と評価した。（ANTARA）</li></ul>",
-        "analysisHtml": "<h3>ネット通販のルールから、デジタル基盤のルールへ</h3><p>2019年のASEAN電子商取引協定は、主にオンラインでの売買を対象としていた。DEFAはさらに踏み込み、データ流通、決済、企業のデジタルID、サイバーセキュリティ、AIを1つの拘束力ある枠組みに収める。企業にとっては、顧客データの保管場所、越境の決済にどの決済ゲートウェイを使うか、取引先をどう確認するかといった技術上の判断が、国内のルールだけでなく地域の約束事に照らして評価されるようになる。</p><h3>報道が語っていないこと：具体的な義務と開始時期</h3><p>現時点の報道は、データの国内保管の例外や越境データ流通をどこまで開くかといった具体的な義務を、まだ詳しく伝えていない。2つの報道は発効日の説明も異なる。インドネシアには省庁間委員会を通じた批准というもう1つの手続きもある。このため、インドネシア企業への実務上の影響は2027年後半から段階的に表れ、施行規則次第になる可能性が高い。見出しだけを根拠にデータのアーキテクチャを変えるべきではない。</p><h3>2兆ドルという数字は慎重に読む必要がある</h3><p>2兆ドルは完全実施を前提にしたBCGの試算であり、基本シナリオの予測ではない。算出方法が違うため、Google、Temasek、Bainの報告書でよく引用される流通取引総額（GMV）とも直接比べられない。ビジネスにとってより重要なのは、DEFAの柔軟な仕組みだ。準備の整った国が個別の取り組みで先行できる。このため越境の円滑化は均一には進まず、一部の回廊が他より早く開く可能性が高い。</p><h3>誰が得をし、誰が押されるか</h3><p>すでに他のASEAN諸国に販売している、あるいは販売したい販売事業者やブランド、越境決済の事業者、電子貿易書類の事業者は、優先プロジェクトが進めば最も恩恵を受ける。一方で、ルールの統一が進めば、e-Conomy SEA 2025で域内最大のデジタル経済とされるインドネシアに、近隣国の事業者が参入しやすくもなる。ルールの違いに守られてきた地場の事業者は注意深く見ておくべきだ。</p>",
-        "actionHtml": "<h3>EC責任者・CMOへ</h3><ol><li>2027〜2028年のオンライン展開で現実的なASEAN市場を洗い出し、どの回廊でDEFAのプロジェクトが先に動くかを追う。</li><li>域内の決済枠組みが整う前に、チェックアウトでの越境決済の選択肢を用意し、コストを試算する。</li></ol><h3>CIO・法務・コンプライアンス部門へ</h3><ol><li>海外に流れている顧客データ（クラウド、CRM、分析）と、その現在の法的根拠を棚卸しする。</li><li>インドネシアの批准手続きと施行規則を追い、業界団体を通じて意見を出す。</li><li>企業のデジタルIDの仕組みが採用された場合に対応できる、取引先の確認手順を準備する。</li></ol><h3>テクノロジー提供企業へ</h3><p>機会は、越境決済、電子貿易書類、企業の本人確認、複数国のデータコンプライアンスのツールにある。先行して参加する国に合わせて調整できる製品を作るべきだ。</p>",
-        "faqHtml": "<h3>ASEANのDEFAとは何か</h3><p>デジタル経済枠組み協定（DEFA）は、デジタル貿易、越境データ流通、電子決済、サイバーセキュリティ、AIを対象とする、法的拘束力を持つASEANのデジタル経済協定である。2026年11月14日にマニラで署名された。</p><h3>DEFAはいつ発効するのか</h3><p>報道によって異なる。日本の経済産業省の説明では署名から180日後、ANTARAによれば最後の加盟国の署名から180日後だ。インドネシアは別途批准が必要である。</p><h3>DEFAはASEAN電子商取引協定に代わるのか</h3><p>代わる。DEFAは、インドネシアが2021年法律第4号で批准した2019年のASEAN電子商取引協定を置き換える。</p>",
-        "dataFigure": "2兆ドル",
-        "dataLabel": "DEFAが完全に実施された場合の2030年のASEANデジタル経済の潜在規模",
-        "dataSource": "BCG試算、ANTARA報道、2026年11月13日",
-        "seoTitle": "ASEANがDEFAに署名、インドネシア企業への影響",
-        "seoDescription": "ASEANがマニラでデジタル経済枠組み協定（DEFA）に署名。データ、決済、AIの越境ルールがインドネシア企業のEC・決済・データ管理に与える影響を解説。",
-        "audience": [
-          "EC責任者",
-          "CMO",
-          "CIO・法務",
-          "決済事業者"
-        ],
-        "chart": {
-          "bars": [
-            {
-              "label": "現在",
-              "value": 1,
-              "display": "1兆ドル"
-            },
-            {
-              "label": "2030年(DEFA)",
-              "value": 2,
-              "display": "2兆ドル"
-            }
-          ]
-        },
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/asean-defa-ditandatangani-dampak-ecommerce-perusahaan-indonesia-ja.png"
-      }
-    },
-    {
-      "slug": "pendanaan-startup-teknologi-indonesia-9m-2026-tracxn",
-      "title": "Pendanaan Teknologi Indonesia Naik 111%, tetapi Satu Kesepakatan Menyumbang 74%",
-      "category": "FinTech & Financial Operations",
-      "articleType": "berita",
-      "dek": "Laporan Tracxn mencatat pendanaan perusahaan teknologi Indonesia mencapai US$365 juta pada Januari–September 2026. Kenaikannya hampir seluruhnya berasal dari putaran Seri C Ajaib. Di bawah permukaan, jumlah putaran, investor, dan pendanaan tahap awal justru menyusut tajam.",
-      "summaryHtml": "<ul><li>Menurut laporan Tracxn &ldquo;Indonesia Tech &ndash; 9M 2026&rdquo;, total pendanaan perusahaan teknologi Indonesia mencapai US$365 juta, naik 111% dari US$173 juta pada periode yang sama 2025. Jumlah putaran turun 56% menjadi 14. (Katadata)</li><li>Ajaib meraih US$270 juta dalam putaran Seri C pada Agustus 2026 bersama SBI Group, setara sekitar 74% dari total pendanaan sembilan bulan. Waresix memperoleh US$27 juta (Seri B) dan Green Rebel US$13 juta (Seri A). (Katadata)</li><li>Pendanaan tahap akhir mencapai US$280 juta atau 77% dari total. Pendanaan tahap awal turun 16% menjadi US$83 juta, dan pendanaan seed anjlok 92% menjadi US$2 juta dari hanya 4 putaran. (Katadata)</li><li>Investor aktif turun menjadi 27, terdiri dari 20 investor asing dan 7 domestik. Tidak ada IPO perusahaan teknologi dan hanya satu akuisisi, yaitu NOBI oleh Bybit. (Katadata)</li><li>Di tingkat Asia Tenggara, pendanaan teknologi naik 176% menjadi US$13,5 miliar, sementara jumlah putaran turun 28% menjadi 189. Kenaikan juga terkonsentrasi pada beberapa kesepakatan besar. (TechNode Global)</li></ul>",
-      "analysisHtml": "<h3>Tanpa Ajaib, pendanaan justru turun</h3><p>Jika putaran Ajaib dikeluarkan, pendanaan teknologi Indonesia sembilan bulan pertama 2026 hanya sekitar US$95 juta, sekitar 45% lebih rendah dari US$173 juta tahun lalu (hitungan redaksi). Angka utama &ldquo;naik 111%&rdquo; menggambarkan satu kesepakatan besar, bukan pemulihan pasar secara luas.</p><h3>Seed hampir hilang, pipa startup B2B menipis</h3><p>Putaran seed turun dari 23 menjadi 4. Artinya, jauh lebih sedikit perusahaan perangkat lunak baru yang lahir dengan modal ventura tahun ini. Bagi perusahaan pembeli, pilihan vendor lokal baru akan lebih sedikit. Bagi vendor yang sudah ada, persaingan dari pendatang baru berkurang, tetapi akses ke modal untuk ekspansi juga lebih sulit.</p><h3>Modal asing mendominasi</h3><p>Dengan 20 dari 27 investor berasal dari luar negeri, arah pendanaan sangat dipengaruhi minat investor regional dan global. Pola Asia Tenggara yang sama, yaitu nilai naik tetapi jumlah transaksi turun, menunjukkan investor memilih sedikit perusahaan yang dianggap paling kuat.</p>",
-      "actionHtml": "<h3>Untuk perusahaan yang membeli solusi dari startup</h3><ol><li>Tambahkan pemeriksaan kesehatan keuangan vendor, termasuk sisa runway dan sumber pendanaan, ke proses pengadaan.</li><li>Pastikan kontrak memuat hak ekspor data dan rencana kelanjutan layanan jika vendor berhenti beroperasi.</li><li>Pertimbangkan kontrak jangka lebih panjang dengan vendor yang sehat sebagai posisi tawar harga.</li></ol><h3>Untuk startup dan penyedia solusi B2B</h3><p>Dengan pendanaan tahap awal yang menipis, pendapatan dari kontrak enterprise menjadi sumber pertumbuhan yang paling realistis. Studi kasus dengan pelanggan korporasi dan rekam jejak kepatuhan akan lebih meyakinkan investor maupun pembeli.</p>",
-      "faqHtml": "<h3>Mengapa pendanaan naik padahal jumlah transaksi turun?</h3><p>Karena satu putaran besar, yaitu Seri C Ajaib senilai US$270 juta, menyumbang sekitar 74% dari total pendanaan sembilan bulan pertama 2026.</p>",
-      "dataFigure": "74%",
-      "dataLabel": "porsi putaran Ajaib dari total pendanaan teknologi Indonesia Januari–September 2026",
-      "dataSource": "Tracxn, Indonesia Tech – 9M 2026, via Katadata",
-      "audience": [
-        "Pengadaan / Procurement",
-        "Founder B2B",
-        "Investor"
-      ],
-      "tags": [
-        "Deals",
-        "Tracxn",
-        "Pendanaan startup",
-        "Ajaib",
-        "Waresix",
-        "Venture capital"
-      ],
-      "sources": [
-        {
-          "name": "Katadata",
-          "title": "Jumlah Investor yang Berinvestasi di Startup Indonesia Berkurang, IPO Juga Lesu",
-          "url": "https://katadata.co.id/digital/startup/6ae19792d25d5/jumlah-investor-yang-berinvestasi-di-startup-indonesia-berkurang-ipo-juga-lesu",
-          "date": "2026-10-28"
-        },
-        {
-          "name": "TechNode Global",
-          "title": "Southeast Asia tech funding jumps 176% to $13.5B, 3 deals drive growth: Tracxn",
-          "url": "https://technode.global/2026/10/05/southeast-asia-tech-funding-jumps-176-to-13-5b-3-deals-drive-growth-tracxn/",
-          "date": "2026-10-05"
-        },
-        {
-          "name": "FinTech Global",
-          "title": "SBI invests $270m in Indonesia's Ajaib in record round",
-          "url": "https://fintech.global/2026/08/31/sbi-invests-270m-in-indonesias-ajaib-in-record-round/",
-          "date": "2026-08-31"
-        }
-      ],
-      "seoTitle": "Pendanaan Startup Indonesia 9M 2026 Naik 111% Berkat Ajaib",
-      "seoDescription": "Tracxn: pendanaan teknologi Indonesia naik 111% ke US$365 juta, tetapi 74% dari Ajaib. Seed anjlok 92%. Ini artinya bagi pembeli dan vendor B2B.",
-      "publishAt": "2026-11-15T16:00:00+07:00",
-      "language": "id",
-      "chart": {
-        "bars": [
-          {
-            "label": "9M 2025",
-            "value": 173,
-            "display": "US$173jt"
-          },
-          {
-            "label": "9M 2026",
-            "value": 365,
-            "display": "US$365jt"
-          }
-        ]
-      },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pendanaan-startup-teknologi-indonesia-9m-2026-tracxn.png",
-      "en": {
-        "title": "Indonesian Tech Funding Up 111%, but One Deal Accounts for 74%",
-        "dek": "A Tracxn report puts funding for Indonesian tech companies at US$365 million in January–September 2026. Almost all of the increase came from Ajaib's Series C round. Beneath the surface, the number of rounds, investors and early-stage funding shrank sharply.",
-        "dataFigure": "74%",
-        "dataLabel": "Ajaib's share of total Indonesian tech funding, January–September 2026",
-        "dataSource": "Tracxn, Indonesia Tech – 9M 2026, via Katadata",
-        "seoTitle": "Indonesia Startup Funding 9M 2026 Up 111% on Ajaib",
-        "seoDescription": "Tracxn: Indonesian tech funding rose 111% to US$365 million, but 74% came from Ajaib. Seed fell 92%. What it means for B2B buyers and vendors.",
-        "summaryHtml": "<ul><li>According to Tracxn's report &ldquo;Indonesia Tech &ndash; 9M 2026&rdquo;, total funding for Indonesian tech companies reached US$365 million, up 111% from US$173 million in the same period of 2025. The number of rounds fell 56% to 14. (Katadata)</li><li>Ajaib raised US$270 million in a Series C round in August 2026 with SBI Group, equal to about 74% of nine-month funding. Waresix raised US$27 million (Series B) and Green Rebel US$13 million (Series A). (Katadata)</li><li>Late-stage funding reached US$280 million, or 77% of the total. Early-stage funding fell 16% to US$83 million, and seed funding plunged 92% to US$2 million from just 4 rounds. (Katadata)</li><li>Active investors fell to 27: 20 foreign and 7 domestic. There were no tech IPOs and only one acquisition, NOBI by Bybit. (Katadata)</li><li>Across Southeast Asia, tech funding rose 176% to US$13.5 billion while the number of rounds fell 28% to 189. The increase was also concentrated in a few large deals. (TechNode Global)</li></ul>",
-        "analysisHtml": "<h3>Without Ajaib, funding actually fell</h3><p>Excluding the Ajaib round, Indonesian tech funding in the first nine months of 2026 was only about US$95 million, roughly 45% lower than last year's US$173 million (our calculation). The headline &ldquo;up 111%&rdquo; describes one large deal, not a broad market recovery.</p><h3>Seed has nearly vanished, and the B2B startup pipeline is thinning</h3><p>Seed rounds fell from 23 to 4. Far fewer new software companies were born with venture capital this year. For buyers, there will be fewer new local vendors to choose from. For existing vendors, competition from newcomers falls, but access to capital for expansion is also harder.</p><h3>Foreign capital dominates</h3><p>With 20 of the 27 investors from abroad, the direction of funding depends heavily on regional and global investor appetite. The same Southeast Asian pattern, with values up but deal counts down, shows investors picking a few companies they consider strongest.</p>",
-        "actionHtml": "<h3>For companies buying from startups</h3><ol><li>Add vendor financial health checks, including remaining runway and funding sources, to procurement.</li><li>Make sure contracts include data export rights and a service continuity plan in case the vendor shuts down.</li><li>Consider longer contracts with healthy vendors as leverage on price.</li></ol><h3>For startups and B2B solution providers</h3><p>With early-stage funding thinning, revenue from enterprise contracts is the most realistic source of growth. Case studies with corporate customers and a compliance track record will be more convincing to investors and buyers alike.</p>",
-        "faqHtml": "<h3>Why did funding rise while the number of deals fell?</h3><p>Because one large round, Ajaib's US$270 million Series C, accounted for about 74% of total funding in the first nine months of 2026.</p>",
-        "chart": {
-          "bars": [
-            {
-              "label": "9M 2025",
-              "value": 173,
-              "display": "US$173M"
-            },
-            {
-              "label": "9M 2026",
-              "value": 365,
-              "display": "US$365M"
-            }
-          ]
-        },
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pendanaan-startup-teknologi-indonesia-9m-2026-tracxn-en.png",
-        "audience": [
-          "Procurement",
-          "B2B founders",
-          "Investors"
-        ]
-      },
-      "ja": {
-        "title": "インドネシアのテック資金調達は111%増、だが1件の案件が全体の74%を占める",
-        "dek": "Tracxnの報告書によると、2026年1〜9月のインドネシアのテック企業の資金調達額は3億6500万ドルだった。増加分のほぼすべてはAjaibのシリーズCによるものだ。その陰で、案件数、投資家数、アーリーステージの調達額は大きく縮んだ。",
-        "summaryHtml": "<ul><li>Tracxnの報告書『Indonesia Tech – 9M 2026』によると、インドネシアのテック企業の資金調達総額は3億6500万ドルで、2025年同期の1億7300万ドルから111%増えた。案件数は56%減の14件だった。（Katadata）</li><li>Ajaibは2026年8月、シリーズC（SBIグループが参加）で2億7000万ドルを調達した。9カ月間の調達額の約74%に相当する。Waresixは2700万ドル（シリーズB）、Green Rebelは1300万ドル（シリーズA）を調達した。（Katadata）</li><li>レイターステージの調達額は2億8000万ドルで全体の77%。アーリーステージは16%減の8300万ドル、シードは92%減の200万ドルで、案件はわずか4件だった。（Katadata）</li><li>活動した投資家は27社に減り、うち海外が20社、国内が7社だった。テック企業のIPOはなく、買収はBybitによるNOBIの1件のみだった。（Katadata）</li><li>東南アジア全体では、テック分野の資金調達額は176%増の135億ドル、案件数は28%減の189件だった。増加はやはり少数の大型案件に集中している。（TechNode Global）</li></ul>",
-        "analysisHtml": "<h3>Ajaibを除けば、調達額はむしろ減った</h3><p>Ajaibの案件を除くと、2026年1〜9月のインドネシアのテック資金調達額は約9500万ドルにとどまり、前年の1億7300万ドルより約45%少ない（本紙試算）。「111%増」という見出しは、市場の幅広い回復ではなく、1件の大型案件を表している。</p><h3>シードはほぼ消え、B2Bスタートアップの層が薄くなる</h3><p>シード案件は23件から4件に減った。今年ベンチャー資金を得て生まれた新しいソフトウェア企業は大幅に少ない。買い手にとっては、選べる新しい地場ベンダーが減ることになる。既存ベンダーにとっては新規参入との競争が和らぐ一方、事業拡大のための資金調達も難しくなる。</p><h3>海外資本が主導</h3><p>投資家27社のうち20社が海外勢であり、資金の流れは地域や世界の投資家の意欲に大きく左右される。金額は増えても件数は減るという東南アジア全体の同じ傾向は、投資家が最も強いとみる少数の企業を選別していることを示している。</p>",
-        "actionHtml": "<h3>スタートアップから製品を購入する企業へ</h3><ol><li>資金の残存期間（ランウェイ）や調達元など、ベンダーの財務健全性の確認を調達手続きに加える。</li><li>ベンダーが事業を終えた場合に備え、データの持ち出し権とサービス継続計画を契約に盛り込む。</li><li>健全なベンダーとは、価格交渉の材料として長期契約も検討する。</li></ol><h3>スタートアップ・B2Bソリューション提供企業へ</h3><p>アーリーステージの資金が細るなか、大企業との契約による売上が最も現実的な成長の源泉だ。法人顧客との導入事例やコンプライアンスの実績は、投資家と買い手の双方にとって説得力を増す。</p>",
-        "faqHtml": "<h3>案件数が減ったのに、なぜ調達額は増えたのか</h3><p>Ajaibの2億7000万ドルのシリーズCという1件の大型案件が、2026年1〜9月の調達総額の約74%を占めたためである。</p>",
-        "dataFigure": "74%",
-        "dataLabel": "2026年1〜9月のインドネシアのテック資金調達総額に占めるAjaibの比率",
-        "dataSource": "Tracxn『Indonesia Tech – 9M 2026』、Katadata経由",
-        "seoTitle": "インドネシアのテック資金調達、111%増の実像",
-        "seoDescription": "2026年1〜9月のインドネシアのテック資金調達は3億6500万ドルと111%増。だがAjaib1件が74%を占め、シードは92%減。調達側・買い手への影響を解説。",
-        "audience": [
-          "調達部門",
-          "B2B企業の創業者",
-          "投資家"
-        ],
-        "chart": {
-          "bars": [
-            {
-              "label": "2025年1-9月",
-              "value": 173,
-              "display": "1.73億ドル"
-            },
-            {
-              "label": "2026年1-9月",
-              "value": 365,
-              "display": "3.65億ドル"
-            }
-          ]
-        },
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pendanaan-startup-teknologi-indonesia-9m-2026-tracxn-ja.png"
-      }
-    },
-    {
-      "slug": "perpres-ai-etika-peta-jalan-yang-perlu-disiapkan-perusahaan",
-      "title": "Perpres AI Tinggal Menunggu Tanda Tangan: 5 Hal yang Perlu Disiapkan Perusahaan dari Sekarang",
-      "category": "Legal, Compliance & Governance Tech",
-      "articleType": "penjelasan",
-      "dek": "Dua rancangan Peraturan Presiden tentang AI, yaitu Peta Jalan AI Nasional 2026–2029 dan Etika AI, telah rampung dibahas lintas kementerian. Perusahaan yang memakai AI untuk data pribadi, layanan publik, atau keputusan berdampak besar sebaiknya bersiap sebelum aturan teknisnya terbit.",
-      "summaryHtml": "<ul><li>Komdigi bersama kementerian lintas sektor menyelesaikan pembahasan RPerpres Etika Kecerdasan Artifisial dan RPerpres Peta Jalan Kecerdasan Artifisial Nasional 2026&ndash;2029 pada 5 Mei 2026. (JDIH Komdigi)</li><li>Pada 3 September 2026, Dirjen Ekosistem Digital Komdigi Edwin Hidayat Abdullah menyebut kedua Perpres tinggal menunggu tanda tangan Presiden. Hingga artikel ini ditulis pada 15 November 2026, redaksi belum menemukan laporan bahwa keduanya telah ditandatangani. (Selular.ID)</li><li>Menkomdigi Meutya Hafid menyatakan Komdigi menyiapkan aturan payung, sementara aturan teknis disusun oleh masing-masing sektor. Peta jalan memuat 10 sektor prioritas, termasuk kesehatan, pendidikan, serta ekonomi dan keuangan. (detikInet)</li><li>Rancangan Perpres Etika AI membagi risiko AI ke dalam tiga kategori: rendah, tinggi, dan tidak dapat diterima. Sistem berisiko tinggi wajib menjalani penilaian risiko sejak tahap desain, dan konten buatan AI direncanakan wajib diberi label. (Katadata)</li><li>Komdigi mempertahankan ketentuan yang mewajibkan pelaporan seluruh jenis insiden operasional AI, tanpa memandang skala risikonya. (Bisnis.com)</li></ul>",
-      "analysisHtml": "<h3>Siapa yang paling terdampak</h3><p>Menurut rancangan yang dilaporkan, sistem berisiko tinggi adalah AI yang memakai data pribadi tertentu atau berdampak besar pada hak asasi, keselamatan, dan layanan publik penting. Kategori ini kemungkinan mencakup penilaian kredit, rekrutmen, layanan kesehatan, dan verifikasi identitas. Perusahaan di sektor keuangan, kesehatan, dan telekomunikasi perlu memperhatikannya lebih dulu.</p><h3>Kewajiban pelaporan insiden sering terlewat</h3><p>Banyak perusahaan sudah punya prosedur insiden keamanan siber, tetapi belum punya prosedur untuk insiden AI, misalnya chatbot yang memberi informasi keliru atau model yang menolak nasabah secara tidak wajar. Jika semua insiden operasional AI wajib dilaporkan, perusahaan perlu mendefinisikan apa yang dihitung sebagai insiden dan siapa yang bertanggung jawab melaporkannya.</p><h3>Aturan sektoral akan menentukan detailnya</h3><p>Perpres hanya menjadi payung. Detail teknis dan sanksi akan datang dari regulator sektor, seperti OJK untuk jasa keuangan, serta peraturan menteri Komdigi untuk pelabelan konten. Perusahaan yang menunggu aturan sektoral terbit baru bergerak akan memiliki waktu persiapan yang sempit.</p>",
-      "actionHtml": "<h3>5 hal yang perlu disiapkan perusahaan</h3><ol><li><strong>Inventarisasi sistem AI</strong> dan klasifikasikan masing-masing ke kategori risiko rendah, tinggi, atau tidak dapat diterima.</li><li><strong>Penilaian risiko sejak desain</strong> untuk sistem yang memakai data pribadi atau memengaruhi keputusan penting tentang orang.</li><li><strong>Label dan transparansi</strong>: siapkan cara memberi tahu pengguna bahwa mereka berinteraksi dengan AI dan menandai konten buatan AI.</li><li><strong>Prosedur insiden AI</strong>: definisi insiden, jalur eskalasi, dan penanggung jawab pelaporan.</li><li><strong>Pemantauan regulasi sektor</strong>: tunjuk satu pemilik yang memantau aturan turunan dari Komdigi dan regulator sektor Anda.</li></ol><h3>Untuk penyedia solusi</h3><p>Fitur yang mendukung kepatuhan, seperti log audit, penjelasan keputusan model, dan pelabelan otomatis, akan menjadi syarat dalam pengadaan enterprise setelah Perpres berlaku.</p>",
-      "faqHtml": "<h3>Apakah Perpres AI sudah berlaku?</h3><p>Hingga 15 November 2026, redaksi belum menemukan laporan bahwa kedua Perpres telah ditandatangani. Komdigi menyatakan keduanya tinggal menunggu tanda tangan Presiden.</p><h3>Apakah ada sanksi?</h3><p>Rencana sanksi untuk pelanggaran pelabelan konten AI akan diatur dalam peraturan menteri yang terpisah. Detailnya belum diterbitkan.</p>",
-      "dataFigure": "3",
-      "dataLabel": "kategori risiko AI dalam rancangan Perpres Etika AI: rendah, tinggi, tidak dapat diterima",
-      "dataSource": "Rancangan Perpres Etika AI, sebagaimana dilaporkan Katadata, Agustus 2026",
-      "audience": [
-        "Direksi",
-        "Legal dan kepatuhan",
-        "CIO / CDO"
-      ],
-      "tags": [
-        "Perpres AI",
-        "Etika AI",
-        "Komdigi",
-        "Regulasi",
-        "Kepatuhan"
-      ],
-      "sources": [
-        {
-          "name": "JDIH Komdigi",
-          "title": "Pembahasan RPerpres Etika KA dan Peta Jalan KA Nasional selesai",
-          "url": "https://jdih.komdigi.go.id/berita/view/116",
-          "date": "2026-05-05"
-        },
-        {
-          "name": "Selular.ID",
-          "title": "Dua Perpres AI Tunggu Tanda Tangan Presiden Prabowo",
-          "url": "https://selular.id/2026/09/dua-perpres-ai-tunggu-tanda-tangan-presiden-prabowo/",
-          "date": "2026-09-03"
-        },
-        {
-          "name": "detikInet",
-          "title": "Tak Mau AI Lepas Kendali, Pemerintah Pastikan Perpres AI Terbit Tahun Ini",
-          "url": "https://inet.detik.com/law-and-policy/d-8529010/tak-mau-ai-lepas-kendali-pemerintah-pastikan-perpres-ai-terbit-tahun-ini",
-          "date": "2026-06-12"
-        },
-        {
-          "name": "Katadata",
-          "title": "Bocoran Aturan AI yang Segera Terbit: Label, MBG, Tiga Tingkat Risiko",
-          "url": "https://katadata.co.id/digital/teknologi/6a7568af9df16/bocoran-perpres-ai-yang-segera-terbit-label-mbg-tiga-tingkat-risiko",
-          "date": "2026-08-07"
-        },
-        {
-          "name": "Bisnis.com",
-          "title": "Jawab Keraguan AS, Komdigi Pastikan Prinsip Etika AI Mengacu Standar Internasional",
-          "url": "https://teknologi.bisnis.com/read/20260618/84/1981574/jawab-keraguan-as-komdigi-pastikan-prinsip-etika-ai-mengacu-standar-internasional/All",
-          "date": "2026-06-18"
-        }
-      ],
-      "seoTitle": "Perpres AI: 5 Hal yang Perlu Disiapkan Perusahaan",
-      "seoDescription": "Perpres Etika AI dan Peta Jalan AI tinggal menunggu tanda tangan. Ini kategori risiko, kewajiban label, dan langkah persiapan bagi perusahaan.",
-      "publishAt": "2026-11-15T14:30:00+07:00",
-      "language": "id",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/perpres-ai-etika-peta-jalan-yang-perlu-disiapkan-perusahaan.png",
-      "en": {
-        "title": "Indonesia's AI Regulations Await a Signature: 5 Things Companies Should Prepare Now",
-        "dek": "Two draft Presidential Regulations on AI, the 2026–2029 National AI Roadmap and AI Ethics, have completed inter-ministerial review. Companies that use AI for personal data, public services or high-impact decisions should prepare before the technical rules are issued.",
-        "dataFigure": "3",
-        "dataLabel": "AI risk categories in the draft AI Ethics regulation: low, high, unacceptable",
-        "dataSource": "Draft Presidential Regulation on AI Ethics, as reported by Katadata, August 2026",
-        "seoTitle": "Indonesia AI Regulation: 5 Things Companies Should Prepare",
-        "seoDescription": "Indonesia's AI Ethics and AI Roadmap regulations await the President's signature. Risk categories, labeling duties and how companies should prepare.",
-        "summaryHtml": "<ul><li>Komdigi and ministries across sectors completed review of the draft Presidential Regulation on Artificial Intelligence Ethics and the draft Presidential Regulation on the 2026&ndash;2029 National AI Roadmap on 5 May 2026. (JDIH Komdigi)</li><li>On 3 September 2026, Edwin Hidayat Abdullah, Komdigi's Director General of Digital Ecosystem, said both regulations were awaiting the President's signature. As of 15 November 2026, we have found no report that either has been signed. (Selular.ID)</li><li>Minister Meutya Hafid said Komdigi is preparing the umbrella rules, while technical rules will be drafted by each sector. The roadmap covers 10 priority sectors, including health, education, and economy and finance. (detikInet)</li><li>The draft AI Ethics regulation divides AI risk into three categories: low, high and unacceptable. High-risk systems must undergo risk assessment from the design stage, and AI-generated content is planned to require labels. (Katadata)</li><li>Komdigi kept a provision requiring every type of AI operational incident to be reported, regardless of risk level. (Bisnis.com)</li></ul>",
-        "analysisHtml": "<h3>Who is most affected</h3><p>According to the reported draft, high-risk systems are AI that uses certain personal data or has a major impact on human rights, safety and essential public services. This category is likely to cover credit scoring, recruitment, health services and identity verification. Companies in financial services, health and telecommunications should pay attention first.</p><h3>Incident reporting duties are easy to miss</h3><p>Many companies have procedures for cybersecurity incidents but none for AI incidents, such as a chatbot giving wrong information or a model rejecting customers unreasonably. If every AI operational incident must be reported, companies need to define what counts as an incident and who is responsible for reporting it.</p><h3>Sector rules will set the details</h3><p>The Presidential Regulations are only an umbrella. Technical details and sanctions will come from sector regulators, such as OJK for financial services, and from Komdigi ministerial regulations on content labeling. Companies that wait for sector rules before acting will have little time to prepare.</p>",
-        "actionHtml": "<h3>5 things companies should prepare</h3><ol><li><strong>Inventory AI systems</strong> and classify each as low, high or unacceptable risk.</li><li><strong>Risk assessment by design</strong> for systems that use personal data or affect important decisions about people.</li><li><strong>Labels and transparency</strong>: prepare ways to tell users they are interacting with AI and to mark AI-generated content.</li><li><strong>AI incident procedures</strong>: an incident definition, an escalation path and an owner for reporting.</li><li><strong>Sector regulation monitoring</strong>: name one owner to track implementing rules from Komdigi and your sector regulator.</li></ol><h3>For solution providers</h3><p>Compliance features such as audit logs, explanations of model decisions and automatic labeling will become requirements in enterprise procurement once the regulations take effect.</p>",
-        "faqHtml": "<h3>Are Indonesia's AI regulations in force?</h3><p>As of 15 November 2026, we have found no report that either regulation has been signed. Komdigi said both are awaiting the President's signature.</p><h3>Are there sanctions?</h3><p>Planned sanctions for violations of AI content labeling will be set out in a separate ministerial regulation. The details have not been published.</p>",
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/perpres-ai-etika-peta-jalan-yang-perlu-disiapkan-perusahaan-en.png",
-        "audience": [
-          "Board of directors",
-          "Legal and compliance",
-          "CIO / CDO"
-        ]
-      },
-      "ja": {
-        "title": "インドネシアのAI規制、大統領の署名待ち　企業が今から備えるべき5つのこと",
-        "dek": "AIに関する2本の大統領令案、「2026〜2029年国家AIロードマップ」と「AI倫理」は、省庁間の調整を終えた。個人データや公共サービス、影響の大きい判断にAIを使う企業は、技術的な細則が出る前に準備を始めるべきだ。",
-        "summaryHtml": "<ul><li>通信デジタル省（Komdigi）と各省庁は2026年5月5日、人工知能倫理に関する大統領令案と、2026〜2029年国家AIロードマップに関する大統領令案の協議を終えた。（JDIH Komdigi）</li><li>Komdigiのデジタルエコシステム総局長、Edwin Hidayat Abdullah氏は2026年9月3日、両規則が大統領の署名待ちだと述べた。2026年11月15日時点で、本紙はいずれかが署名されたとの報道を確認していない。（Selular.ID）</li><li>Meutya Hafid大臣は、Komdigiが包括的な規則を準備し、技術的な細則は各セクターが作ると述べた。ロードマップは保健、教育、経済・金融など10の優先分野を対象とする。（detikInet）</li><li>AI倫理の大統領令案は、AIのリスクを低リスク、高リスク、許容できないリスクの3区分に分ける。高リスクのシステムには設計段階からのリスク評価が求められ、AI生成コンテンツには表示（ラベル）を義務付ける予定だ。（Katadata）</li><li>Komdigiは、リスクの水準にかかわらず、あらゆる種類のAIの運用インシデントの報告を求める規定を残した。（Bisnis.com）</li></ul>",
-        "analysisHtml": "<h3>最も影響を受けるのは誰か</h3><p>報じられた草案によると、高リスクのシステムとは、特定の個人データを使うAIや、人権、安全、不可欠な公共サービスに大きな影響を与えるAIを指す。この区分には、信用スコアリング、採用、医療サービス、本人確認が含まれる可能性が高い。金融サービス、医療、通信の企業がまず注意を払うべきだ。</p><h3>見落としやすいインシデント報告義務</h3><p>多くの企業はサイバーセキュリティ事故の手順を持っているが、チャットボットが誤情報を伝えた、モデルが不当に顧客を拒否したといったAIのインシデントの手順は持っていない。あらゆるAIの運用インシデントを報告しなければならないのであれば、企業は何をインシデントとみなすか、誰が報告の責任を負うかを定める必要がある。</p><h3>詳細はセクター別の規則で決まる</h3><p>大統領令はあくまで包括的な枠組みだ。技術的な詳細や罰則は、金融サービスにおけるインドネシア金融庁（OJK）のようなセクターの規制当局や、コンテンツ表示に関するKomdigiの省令から示される。セクターの規則を待ってから動く企業には、準備の時間がほとんど残らない。</p>",
-        "actionHtml": "<h3>企業が備えるべき5つのこと</h3><ol><li><strong>AIシステムの棚卸し</strong>：それぞれを低リスク、高リスク、許容できないリスクに分類する。</li><li><strong>設計段階からのリスク評価</strong>：個人データを使うシステムや、人に関する重要な判断に影響するシステムが対象。</li><li><strong>表示と透明性</strong>：利用者がAIとやり取りしていることを伝え、AI生成コンテンツを明示する方法を準備する。</li><li><strong>AIインシデントの手順</strong>：インシデントの定義、エスカレーションの経路、報告の責任者を決める。</li><li><strong>セクター規制の監視</strong>：Komdigiと所管の規制当局が出す施行規則を追う責任者を1人決める。</li></ol><h3>ソリューション提供企業へ</h3><p>監査ログ、モデルの判断の説明、自動ラベル付けといったコンプライアンス機能は、規則の施行後、企業の調達における必須要件になる。</p>",
-        "faqHtml": "<h3>インドネシアのAI規制はすでに施行されているか</h3><p>2026年11月15日時点で、本紙はいずれかの規則が署名されたとの報道を確認していない。Komdigiは、両規則とも大統領の署名待ちだとしている。</p><h3>罰則はあるのか</h3><p>AIコンテンツの表示義務に違反した場合の罰則は、別の省令で定める予定だ。詳細は公表されていない。</p>",
-        "dataFigure": "3区分",
-        "dataLabel": "AI倫理の大統領令案が定めるAIのリスク区分：低リスク、高リスク、許容できないリスク",
-        "dataSource": "AI倫理に関する大統領令案、Katadata報道、2026年8月",
-        "seoTitle": "インドネシアのAI規制、企業が備える5つのこと",
-        "seoDescription": "インドネシアのAI倫理と国家AIロードマップの大統領令案は署名待ち。リスク3区分やインシデント報告義務など、企業が今から準備すべき5つのことを解説。",
-        "audience": [
-          "取締役会",
-          "法務・コンプライアンス",
-          "CIO・CDO"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/perpres-ai-etika-peta-jalan-yang-perlu-disiapkan-perusahaan-ja.png"
-      }
-    },
-    {
-      "slug": "bank-indonesia-adopsi-ai-tata-kelola-4-persen",
-      "title": "88% Bank Sudah Menjajal AI, Baru 4% Punya Tata Kelola Formal: Celah yang Disorot BI",
-      "category": "AI & Automation",
-      "articleType": "berita",
-      "dek": "Studi IBM dan Perbanas menemukan hampir semua bank di Indonesia sudah menjajal AI, tetapi hanya 4% yang memasukkannya ke tata kelola perusahaan secara formal. Bank Indonesia mengingatkan risiko yang belum ada di buku manual risiko lama, termasuk perilaku seragam agen AI.",
-      "summaryHtml": "<ul><li>Studi IBM dan Perbanas menunjukkan 88% bank di Indonesia sudah menjajal teknologi AI, sementara 12% belum memulai. Hanya 4% yang telah mengintegrasikan AI secara formal ke tata kelola perusahaan. (Indonesia Business Post)</li><li>Temuan ini dirilis bersama white paper &ldquo;Digital Sovereign AI and the Future of Trusted Banking&rdquo; dari IBM, Perbanas, dan Kiantara &amp; Associates pada 27 Oktober 2026. (Indonesia Business Post)</li><li>Managing Partner IBM Consulting Indonesia Juvanus Tjandra menilai penerapan AI di industri masih terfragmentasi dan banyak bank belum punya arsitektur terpusat. Penggunaan masih terkonsentrasi di layanan nasabah seperti chatbot. (Indonesia Business Post)</li><li>Ricky Satria dari Bank Indonesia mengingatkan penipuan dengan suara dan wajah sintetis, serta serangan yang kini berlangsung dalam hitungan jam. &ldquo;Serangan sangat cepat, bukan lagi berminggu-minggu,&rdquo; ujarnya. (Katadata)</li><li>BI juga menyoroti risiko herding: banyak agen AI yang memakai model dan penyedia cloud yang sama bisa memberi rekomendasi serupa pada saat bersamaan. BI mendorong bank memegang kendali penuh atas AI yang dipakai. (Katadata)</li></ul>",
-      "analysisHtml": "<h3>AI masuk lewat pintu depan, tata kelola tertinggal di belakang</h3><p>Selisih antara 88% dan 4% menunjukkan pola yang umum: AI pertama kali dipakai di chatbot dan layanan nasabah karena cepat terlihat hasilnya. Tata kelola baru dipikirkan setelah penggunaan menyebar. Di bank, urutan ini berisiko karena model AI yang menyentuh data nasabah dan keputusan kredit tunduk pada pengawasan ketat.</p><h3>Herding adalah risiko baru yang belum ada di manual risiko lama</h3><p>Manajemen risiko tradisional menilai satu model pada satu bank. Risiko herding muncul dari banyak bank yang memakai model dan sumber data yang sama. Jika model keliru, kesalahannya terjadi serentak. Karena itu, keragaman penyedia dan kemampuan mematikan agen AI dengan cepat akan menjadi bagian dari pengawasan.</p><h3>Sovereign AI akan mengubah cara bank membeli teknologi</h3><p>Dorongan BI agar bank memegang kendali penuh atas AI berarti preferensi pada model yang bisa dijalankan di infrastruktur sendiri atau di dalam negeri. BNI, misalnya, sudah mengembangkan AI generatif secara on-premise berbasis model open-source bersama Cloudera. Vendor yang hanya menawarkan layanan dari luar negeri akan menghadapi pertanyaan lebih banyak dalam proses pengadaan.</p>",
-      "actionHtml": "<h3>Untuk bank dan perusahaan jasa keuangan</h3><ol><li>Buat daftar seluruh sistem AI yang dipakai, termasuk yang dibeli unit bisnis secara terpisah.</li><li>Masukkan model AI ke kerangka manajemen risiko model, lengkap dengan pemilik, pengujian, dan pemantauan.</li><li>Batasi hak akses agen AI ke data dan transaksi nasabah, serta siapkan tombol darurat untuk menghentikannya.</li><li>Tinjau ketergantungan pada satu penyedia model atau cloud.</li></ol><h3>Untuk penyedia solusi</h3><p>Kebutuhan terbesar ada pada perangkat tata kelola AI, pemantauan model, deteksi deepfake untuk verifikasi nasabah, dan penerapan AI di infrastruktur lokal yang memenuhi tuntutan kedaulatan data.</p>",
-      "faqHtml": "<h3>Apa itu risiko herding dalam AI?</h3><p>Risiko ketika banyak sistem AI memakai model dan data yang sama sehingga mengambil keputusan serupa pada saat bersamaan. Dalam kondisi pasar tertekan, hal ini dapat memperbesar guncangan.</p>",
-      "dataFigure": "4%",
-      "dataLabel": "bank di Indonesia yang sudah mengintegrasikan AI secara formal ke tata kelola perusahaan",
-      "dataSource": "Studi IBM dan Perbanas, Oktober 2026",
-      "audience": [
-        "Direksi bank",
-        "CRO / Manajemen risiko",
-        "Vendor AI dan keamanan"
-      ],
-      "tags": [
-        "Enterprise Adoption",
-        "Perbankan",
-        "IBM",
-        "Perbanas",
-        "Bank Indonesia",
-        "Tata kelola AI",
-        "Sovereign AI"
-      ],
-      "sources": [
-        {
-          "name": "Indonesia Business Post",
-          "title": "Indonesia lags behind AI banking adoption prompting new framework, study says",
-          "url": "https://indonesiabusinesspost.com/7696/markets-and-finance/indonesia-lags-behind-ai-banking-adoption-prompting-new-framework-study-says",
-          "date": "2026-10-29"
-        },
-        {
-          "name": "Katadata",
-          "title": "BI Ingatkan Risiko AI di Perbankan: Penipuan hingga Ancaman Tarik Uang Massal",
-          "url": "https://katadata.co.id/digital/fintech/6ae06cfd314ed/bi-ingatkan-risiko-ai-di-perbankan-penipuan-hingga-ancaman-penarikan-massal",
-          "date": "2026-10-27"
-        },
-        {
-          "name": "Infobank",
-          "title": "BNI Perluas Pemanfaatan AI, Perkuat Operasional hingga Keamanan Data",
-          "url": "https://infobanknews.com/bni-perluas-pemanfaatan-ai-perkuat-operasional-hingga-keamanan-data/",
-          "date": "2026"
-        }
-      ],
-      "seoTitle": "88% Bank Menjajal AI, Baru 4% Punya Tata Kelola Formal",
-      "seoDescription": "Studi IBM-Perbanas: hampir semua bank di Indonesia menjajal AI, tetapi tata kelola tertinggal. BI menyoroti risiko deepfake dan herding.",
-      "publishAt": "2026-11-15T13:00:00+07:00",
-      "language": "id",
-      "chart": {
-        "bars": [
-          {
-            "label": "Menjajal AI",
-            "value": 88,
-            "display": "88%"
-          },
-          {
-            "label": "Tata kelola",
-            "value": 4,
-            "display": "4%"
-          }
-        ]
-      },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bank-indonesia-adopsi-ai-tata-kelola-4-persen.png",
-      "en": {
-        "title": "88% of Banks Have Tried AI, Only 4% Have Formal Governance: The Gap Bank Indonesia Flags",
-        "dek": "An IBM and Perbanas study found that almost every bank in Indonesia has tried AI, but only 4% have formally built it into corporate governance. Bank Indonesia warns of risks missing from older risk manuals, including AI agents behaving in lockstep.",
-        "dataFigure": "4%",
-        "dataLabel": "of banks in Indonesia have formally integrated AI into corporate governance",
-        "dataSource": "IBM and Perbanas study, October 2026",
-        "seoTitle": "88% of Indonesian Banks Try AI, Only 4% Have Governance",
-        "seoDescription": "IBM-Perbanas study: almost every Indonesian bank has tried AI, but governance lags. Bank Indonesia flags deepfake and herding risks.",
-        "summaryHtml": "<ul><li>An IBM and Perbanas study shows 88% of banks in Indonesia have tried AI technology, while 12% have not started. Only 4% have formally integrated AI into corporate governance. (Indonesia Business Post)</li><li>The findings were released with the white paper &ldquo;Digital Sovereign AI and the Future of Trusted Banking&rdquo; by IBM, Perbanas and Kiantara &amp; Associates on 27 October 2026. (Indonesia Business Post)</li><li>Juvanus Tjandra, Managing Partner of IBM Consulting Indonesia, said AI adoption in the industry is still fragmented and many banks lack a centralized architecture. Use is concentrated in customer service, such as chatbots. (Indonesia Business Post)</li><li>Ricky Satria of Bank Indonesia warned of fraud using synthetic voices and faces, and of attacks that now unfold within hours rather than weeks. (Katadata)</li><li>Bank Indonesia also highlighted herding risk: many AI agents using the same models and cloud providers can give similar recommendations at the same time. It urged banks to keep full control over the AI they use. (Katadata)</li></ul>",
-        "analysisHtml": "<h3>AI came in through the front door; governance is trailing behind</h3><p>The gap between 88% and 4% shows a common pattern: AI is first used in chatbots and customer service because results show quickly. Governance is considered only after use has spread. In banking this order is risky, because AI models that touch customer data and credit decisions are under strict supervision.</p><h3>Herding is a new risk missing from older risk manuals</h3><p>Traditional risk management assesses one model at one bank. Herding risk comes from many banks using the same models and data sources. If the model is wrong, the error happens everywhere at once. Provider diversity and the ability to switch off AI agents quickly are therefore likely to become part of supervision.</p><h3>Sovereign AI will change how banks buy technology</h3><p>Bank Indonesia's push for banks to keep full control over AI points to a preference for models that can run on their own or domestic infrastructure. BNI, for example, has already developed on-premise generative AI based on open-source models with Cloudera. Vendors that only offer services from abroad will face more questions in procurement.</p>",
-        "actionHtml": "<h3>For banks and financial services firms</h3><ol><li>List every AI system in use, including those bought separately by business units.</li><li>Bring AI models into the model risk management framework, with owners, testing and monitoring.</li><li>Limit AI agents' access to customer data and transactions, and prepare a kill switch to stop them.</li><li>Review dependence on a single model or cloud provider.</li></ol><h3>For solution providers</h3><p>The biggest needs are AI governance tools, model monitoring, deepfake detection for customer verification, and deploying AI on local infrastructure that meets data sovereignty requirements.</p>",
-        "faqHtml": "<h3>What is herding risk in AI?</h3><p>The risk that many AI systems using the same models and data make similar decisions at the same time. Under market stress, this can amplify shocks.</p>",
-        "chart": {
-          "bars": [
-            {
-              "label": "Tried AI",
-              "value": 88,
-              "display": "88%"
-            },
-            {
-              "label": "Governance",
-              "value": 4,
-              "display": "4%"
-            }
-          ]
-        },
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bank-indonesia-adopsi-ai-tata-kelola-4-persen-en.png",
-        "audience": [
-          "Bank directors",
-          "CRO / Risk management",
-          "AI and security vendors"
-        ]
-      },
-      "ja": {
-        "title": "AIを試した銀行は88%、正式なガバナンスはわずか4%　インドネシア銀行が警鐘",
-        "dek": "IBMとインドネシア銀行協会（Perbanas）の調査で、インドネシアのほぼすべての銀行がAIを試している一方、企業統治に正式に組み込んだ銀行は4%にとどまることが分かった。インドネシア銀行は、AIエージェントが一斉に同じ動きをするなど、従来のリスク管理の手引きにはないリスクに注意を促している。",
-        "summaryHtml": "<ul><li>IBMとPerbanasの調査によると、インドネシアの銀行の88%がAI技術を試しており、12%はまだ着手していない。AIを企業統治に正式に組み込んだ銀行は4%にすぎない。（Indonesia Business Post）</li><li>調査結果は、IBM、Perbanas、Kiantara & Associatesが2026年10月27日に公表したホワイトペーパー『Digital Sovereign AI and the Future of Trusted Banking』とともに発表された。（Indonesia Business Post）</li><li>IBMコンサルティング・インドネシアのマネージングパートナー、Juvanus Tjandra氏は、業界のAI導入はまだ断片的で、中央集約型のアーキテクチャを持たない銀行が多いと述べた。用途はチャットボットなど顧客対応に集中している。（Indonesia Business Post）</li><li>インドネシア銀行のRicky Satria氏は、合成音声や合成顔を使った詐欺や、数週間ではなく数時間で展開する攻撃に警鐘を鳴らした。（Katadata）</li><li>インドネシア銀行はハーディング（群集行動）リスクも指摘した。同じモデルとクラウド事業者を使う多数のAIエージェントが、同時に似た判断を示しかねないというもので、銀行に対し、使用するAIを完全に管理下に置くよう求めた。（Katadata）</li></ul>",
-        "analysisHtml": "<h3>AIは表玄関から入り、ガバナンスが後から追いかけている</h3><p>88%と4%の差は、よくあるパターンを示している。成果がすぐ見えるため、AIはまずチャットボットや顧客対応で使われる。ガバナンスが検討されるのは、利用が広がった後だ。銀行業ではこの順序は危うい。顧客データや与信判断に関わるAIモデルは、厳しい監督の対象だからである。</p><h3>ハーディングは従来のリスク管理の手引きにない新しいリスク</h3><p>従来のリスク管理は、1つの銀行の1つのモデルを評価する。ハーディングリスクは、多くの銀行が同じモデルとデータソースを使うことから生じる。モデルが誤れば、その誤りは一斉にあらゆる場所で起きる。このため、提供事業者の分散や、AIエージェントを素早く停止できる仕組みが、今後監督の対象になる可能性が高い。</p><h3>ソブリンAIが銀行のIT調達を変える</h3><p>インドネシア銀行が銀行にAIの完全な管理を求めていることは、自前または国内のインフラで動かせるモデルが好まれる方向を示している。たとえばBNIは、Clouderaと組んでオープンソースモデルをベースにしたオンプレミスの生成AIをすでに開発した。海外からのサービス提供しかできないベンダーは、調達の場でより多くの質問を受けることになるだろう。</p>",
-        "actionHtml": "<h3>銀行・金融機関へ</h3><ol><li>事業部門が個別に購入したものも含め、使用中のAIシステムをすべて洗い出す。</li><li>AIモデルをモデルリスク管理の枠組みに組み込み、責任者、テスト、監視を定める。</li><li>AIエージェントが顧客データや取引にアクセスできる範囲を限定し、停止のためのキルスイッチを用意する。</li><li>単一のモデルやクラウド事業者への依存度を見直す。</li></ol><h3>ソリューション提供企業へ</h3><p>最も需要が大きいのは、AIガバナンスのツール、モデル監視、顧客の本人確認におけるディープフェイク検知、そしてデータ主権の要件を満たす国内インフラ上でのAI運用である。</p>",
-        "faqHtml": "<h3>AIのハーディングリスクとは何か</h3><p>同じモデルとデータを使う多数のAIシステムが、同時に似た判断を下すリスクである。市場にストレスがかかった局面では、ショックを増幅しかねない。</p>",
-        "dataFigure": "4%",
-        "dataLabel": "AIを企業統治に正式に組み込んだインドネシアの銀行の割合",
-        "dataSource": "IBM・Perbanas調査、2026年10月",
-        "seoTitle": "インドネシアの銀行、AIガバナンス整備は4%",
-        "seoDescription": "インドネシアの銀行の88%がAIを試す一方、正式なガバナンスは4%。インドネシア銀行が警告するハーディングリスクと、銀行・ベンダーが取るべき対応を解説。",
-        "audience": [
-          "銀行経営陣",
-          "CRO・リスク管理",
-          "AI・セキュリティベンダー"
-        ],
-        "chart": {
-          "bars": [
-            {
-              "label": "AI導入",
-              "value": 88,
-              "display": "88%"
-            },
-            {
-              "label": "ガバナンス",
-              "value": 4,
-              "display": "4%"
-            }
-          ]
-        },
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bank-indonesia-adopsi-ai-tata-kelola-4-persen-ja.png"
-      }
-    },
-    {
-      "slug": "biaya-token-ai-perusahaan-indonesia-cloudera-2026",
-      "title": "Biaya Token Melonjak, 89% Perusahaan Rancang Ulang AI: Apa Artinya bagi Perusahaan Indonesia",
-      "category": "AI & Automation",
-      "articleType": "berita",
-      "dek": "Survei Cloudera terhadap 1.500 pemimpin TI menemukan 89% perusahaan membatasi atau merancang ulang kasus penggunaan AI karena konsumsi token meningkat. Di Indonesia, investasi AI justru terus naik. Pertanyaannya bergeser dari apakah memakai AI menjadi berapa biaya untuk setiap hasil.",
-      "summaryHtml": "<ul><li>Laporan Cloudera &ldquo;The State of Enterprise AI 2026: The New Rules of Scale&rdquo; menyurvei 1.500 pemimpin TI di sejumlah negara. Survei dilakukan Wakefield Research pada September 2026. (IndoTelko)</li><li>Secara global, 89% responden membatasi atau merancang ulang kasus penggunaan AI karena konsumsi token meningkat, dan 45% memindahkan beban kerja AI karena biaya yang lebih tinggi atau berfluktuasi. (IndoTelko)</li><li>Di Indonesia, 88% perusahaan menambah investasi AI dibanding tahun sebelumnya, dan 70% mengalokasikan setidaknya US$500.000 per tahun. Hambatan terbesar adalah tata kelola dan kepatuhan (65%), kekurangan keahlian (55%), serta integrasi data (45%). (IndoTelko)</li><li>Lokasi dan yurisdiksi data memengaruhi penempatan beban kerja AI bagi 88% organisasi Indonesia. (IndoTelko)</li><li>Survei CEO PwC Indonesia 2026 menunjukkan 22% CEO melihat kenaikan pendapatan dari AI dan 28% melihat penurunan biaya, tetapi hanya 10% merasakan keduanya. (Fortune IDN)</li></ul>",
-      "analysisHtml": "<h3>Biaya inferensi adalah biaya operasional baru</h3><p>Lisensi perangkat lunak biasanya tetap per pengguna. Biaya model AI berbeda: setiap pertanyaan, setiap dokumen yang dibaca, dan setiap langkah agen AI memakan token. Ketika penggunaan meluas ke seluruh perusahaan, tagihan ikut membesar. Agen AI yang menjalankan banyak langkah otomatis bisa melipatgandakan konsumsi tanpa terlihat oleh pengguna.</p><h3>Investasi naik, tetapi hasil belum merata</h3><p>Angka 88% perusahaan Indonesia yang menambah investasi AI terlihat positif. Namun, data PwC menunjukkan baru 10% CEO yang merasakan kenaikan pendapatan sekaligus penurunan biaya. Selisih ini menandakan banyak proyek AI belum diukur dengan satuan ekonomi yang jelas, misalnya biaya per tiket layanan yang terselesaikan.</p><h3>Kedaulatan data ikut menentukan biaya</h3><p>Bagi 88% organisasi Indonesia, lokasi data memengaruhi di mana AI dijalankan. Model yang harus berjalan di dalam negeri atau di infrastruktur sendiri punya struktur biaya berbeda dari layanan cloud publik. Keputusan arsitektur ini sebaiknya dibuat bersama tim keuangan, bukan hanya tim TI.</p>",
-      "actionHtml": "<h3>Untuk CIO, CDO, dan CFO</h3><ol><li>Tetapkan metrik biaya per hasil untuk setiap kasus penggunaan AI, bukan hanya total anggaran.</li><li>Gunakan model kecil untuk tugas sederhana dan model besar hanya untuk tugas yang memang membutuhkannya.</li><li>Pasang pemantauan konsumsi token per aplikasi dan per tim sebelum skala diperluas.</li><li>Bangun tata kelola sejak awal: 49% responden global mengatakan akan melakukannya jika bisa mengulang dari awal.</li></ol><h3>Untuk penyedia solusi AI</h3><p>Pembeli enterprise akan semakin menuntut prediktabilitas biaya. Paket harga yang jelas, opsi penerapan di infrastruktur lokal, serta dasbor pemakaian akan menjadi pembeda dalam proses pengadaan.</p>",
-      "faqHtml": "<h3>Apa itu token dalam AI?</h3><p>Token adalah satuan teks yang diproses model AI. Biaya layanan model bahasa umumnya dihitung berdasarkan jumlah token yang masuk dan keluar.</p>",
-      "dataFigure": "89%",
-      "dataLabel": "perusahaan membatasi atau merancang ulang kasus penggunaan AI karena konsumsi token meningkat",
-      "dataSource": "Cloudera, The State of Enterprise AI 2026 (survei 1.500 pemimpin TI)",
-      "audience": [
-        "CIO / CDO",
-        "CFO",
-        "Vendor AI"
-      ],
-      "tags": [
-        "Cloudera",
-        "Biaya AI",
-        "Token",
-        "Tata kelola AI",
-        "PwC"
-      ],
-      "sources": [
-        {
-          "name": "IndoTelko",
-          "title": "89% perusahaan rancang ulang penggunaan AI akibat lonjakan biaya",
-          "url": "https://www.indotelko.com/read/1793799577/IndoTelko.com",
-          "date": "2026-11-07"
-        },
-        {
-          "name": "Fortune IDN",
-          "title": "Adopsi AI Kian Masif, Fondasi Data Jadi Tantangan Bisnis",
-          "url": "https://www.fortuneidn.com/tech/adopsi-ai-kian-masif-fondasi-data-jadi-tantangan-bisnis-00-4vfn9-tgjn8s",
-          "date": "2026"
-        }
-      ],
-      "seoTitle": "89% Perusahaan Rancang Ulang AI karena Biaya Token Melonjak",
-      "seoDescription": "Survei Cloudera: biaya token memaksa perusahaan merancang ulang AI, sementara investasi AI di Indonesia terus naik. Ini langkah yang perlu diambil.",
-      "publishAt": "2026-11-15T11:30:00+07:00",
-      "language": "id",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/biaya-token-ai-perusahaan-indonesia-cloudera-2026.png",
-      "en": {
-        "title": "Token Costs Soar, 89% of Companies Redesign AI: What It Means for Indonesian Enterprises",
-        "dek": "A Cloudera survey of 1,500 IT leaders found that 89% of companies are limiting or redesigning AI use cases as token consumption rises. In Indonesia, AI investment keeps climbing. The question is shifting from whether to use AI to what each result costs.",
-        "dataFigure": "89%",
-        "dataLabel": "of companies limit or redesign AI use cases as token consumption rises",
-        "dataSource": "Cloudera, The State of Enterprise AI 2026 (survey of 1,500 IT leaders)",
-        "seoTitle": "89% of Firms Redesign AI as Token Costs Soar",
-        "seoDescription": "Cloudera survey: token costs force companies to redesign AI, while AI investment in Indonesia keeps rising. The steps enterprises should take.",
-        "summaryHtml": "<ul><li>Cloudera's report &ldquo;The State of Enterprise AI 2026: The New Rules of Scale&rdquo; surveyed 1,500 IT leaders in several countries. Wakefield Research conducted the survey in September 2026. (IndoTelko)</li><li>Globally, 89% of respondents are limiting or redesigning AI use cases as token consumption rises, and 45% have moved AI workloads because of higher or fluctuating costs. (IndoTelko)</li><li>In Indonesia, 88% of companies increased AI investment from the previous year, and 70% allocate at least US$500,000 a year. The biggest obstacles are governance and compliance (65%), skills shortages (55%) and data integration (45%). (IndoTelko)</li><li>Data location and jurisdiction affect where AI workloads are placed for 88% of Indonesian organizations. (IndoTelko)</li><li>PwC Indonesia's 2026 CEO Survey shows 22% of CEOs see revenue gains from AI and 28% see cost reductions, but only 10% see both. (Fortune IDN)</li></ul>",
-        "analysisHtml": "<h3>Inference costs are a new operating expense</h3><p>Software licenses are usually fixed per user. AI model costs are different: every question, every document read and every step an AI agent takes consumes tokens. As use spreads across the company, the bill grows with it. AI agents that run many automated steps can multiply consumption without users noticing.</p><h3>Investment is rising, but results are uneven</h3><p>The 88% of Indonesian companies increasing AI investment looks positive. Yet PwC's data shows only 10% of CEOs see higher revenue and lower costs at the same time. The gap suggests many AI projects are not yet measured in clear unit economics, such as the cost per resolved service ticket.</p><h3>Data sovereignty also shapes cost</h3><p>For 88% of Indonesian organizations, data location affects where AI runs. Models that must run in the country or on in-house infrastructure have a different cost structure from public cloud services. This architecture decision is best made together with finance, not by IT alone.</p>",
-        "actionHtml": "<h3>For CIOs, CDOs and CFOs</h3><ol><li>Set a cost-per-outcome metric for every AI use case, not just a total budget.</li><li>Use small models for simple tasks and large models only where they are really needed.</li><li>Monitor token consumption per application and per team before scaling up.</li><li>Build governance from the start: 49% of global respondents say they would do so if they could start over.</li></ol><h3>For AI solution providers</h3><p>Enterprise buyers will increasingly demand predictable costs. Clear pricing, options to deploy on local infrastructure and usage dashboards will set vendors apart in procurement.</p>",
-        "faqHtml": "<h3>What is a token in AI?</h3><p>A token is a unit of text processed by an AI model. Language model services are usually priced by the number of tokens going in and out.</p>",
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/biaya-token-ai-perusahaan-indonesia-cloudera-2026-en.png",
-        "audience": [
-          "CIO / CDO",
-          "CFO",
-          "AI vendors"
-        ]
-      },
-      "ja": {
-        "title": "トークン費用が膨張、89%の企業がAI活用を見直し　インドネシア企業への示唆",
-        "dek": "Clouderaが1500人のIT責任者を対象に行った調査で、トークン消費の増加を受けて89%の企業がAIのユースケースを制限または再設計していることが分かった。インドネシアではAI投資が増え続けている。問いは「AIを使うか」から「成果1件あたりいくらかかるか」に移りつつある。",
-        "summaryHtml": "<ul><li>Clouderaの報告書『The State of Enterprise AI 2026: The New Rules of Scale』は、複数国の1500人のIT責任者を対象にしたもので、調査は2026年9月にWakefield Researchが実施した。（IndoTelko）</li><li>世界全体では、回答者の89%がトークン消費の増加を受けてAIのユースケースを制限または再設計し、45%がコストの上昇や変動を理由にAIの処理基盤を移した。（IndoTelko）</li><li>インドネシアでは、88%の企業が前年よりAI投資を増やし、70%が年50万ドル以上を充てている。最大の障害はガバナンスとコンプライアンス（65%）、人材不足（55%）、データ統合（45%）だ。（IndoTelko）</li><li>インドネシアの組織の88%では、データの所在地と管轄がAI処理の配置先に影響している。（IndoTelko）</li><li>PwCインドネシアの2026年CEO調査では、AIで増収を実感するCEOは22%、コスト削減を実感するCEOは28%だが、両方を実感しているのは10%にとどまる。（Fortune IDN）</li></ul>",
-        "analysisHtml": "<h3>推論コストは新しい営業費用</h3><p>ソフトウェアのライセンスは通常、利用者1人あたりの固定費だ。AIモデルの費用は違う。質問1つ、読み込む文書1件、AIエージェントが進める処理の一歩ごとにトークンを消費する。社内で利用が広がれば、請求額も比例して膨らむ。多数の処理を自動で進めるAIエージェントは、利用者が気づかないうちに消費量を何倍にもしかねない。</p><h3>投資は増えているが、成果はまだら</h3><p>インドネシア企業の88%がAI投資を増やしているのは前向きに見える。だがPwCのデータでは、増収とコスト削減を同時に実感しているCEOは10%しかいない。この差は、多くのAIプロジェクトが、解決したサービスチケット1件あたりのコストといった明確な単位経済性でまだ測られていないことを示唆する。</p><h3>データ主権もコストを左右する</h3><p>インドネシアの組織の88%にとって、データの所在地はAIをどこで動かすかに影響する。国内や自社インフラで動かさなければならないモデルは、パブリッククラウドのサービスとはコスト構造が異なる。このアーキテクチャの判断は、IT部門だけでなく財務部門と一緒に下すのが望ましい。</p>",
-        "actionHtml": "<h3>CIO・CDO・CFOへ</h3><ol><li>総予算だけでなく、AIのユースケースごとに成果1件あたりのコスト指標を設ける。</li><li>単純な作業には小型モデルを使い、大型モデルは本当に必要な場面に限る。</li><li>規模を拡大する前に、アプリケーション別・チーム別のトークン消費を監視する。</li><li>ガバナンスは最初から組み込む。世界の回答者の49%が、やり直せるならそうすると答えている。</li></ol><h3>AIソリューション提供企業へ</h3><p>企業の買い手は、予測可能なコストをますます求めるようになる。明快な料金体系、国内インフラでの導入オプション、利用状況のダッシュボードが、調達の場で差を生む。</p>",
-        "faqHtml": "<h3>AIのトークンとは何か</h3><p>AIモデルが処理するテキストの単位である。言語モデルのサービスは通常、入出力のトークン数に応じて課金される。</p>",
-        "dataFigure": "89%",
-        "dataLabel": "トークン消費の増加を受けてAIのユースケースを制限・再設計した企業の割合",
-        "dataSource": "Cloudera『The State of Enterprise AI 2026』（IT責任者1500人の調査）",
-        "seoTitle": "AIのトークン費用増、89%の企業が活用を見直し",
-        "seoDescription": "Cloudera調査で89%の企業がトークン費用増を受けAI活用を見直し。AI投資が増えるインドネシア企業が成果あたりのコストをどう管理すべきかを解説。",
-        "audience": [
-          "CIO・CDO",
-          "CFO",
-          "AIベンダー"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/biaya-token-ai-perusahaan-indonesia-cloudera-2026-ja.png"
-      }
-    },
-    {
-      "slug": "equinix-jk1-phase-2-kapasitas-data-center-jakarta",
-      "title": "Equinix Tambah 1.125 Kabinet di JK1 Jakarta: Kapasitas Data Center Siap AI Mulai Jadi Rebutan",
-      "category": "Cloud & IT Infrastructure",
-      "articleType": "berita",
-      "dek": "Equinix meresmikan JK1 Phase 2 di Jakarta dengan tambahan sekitar 1.125 kabinet berpendingin cair. Equinix memperkirakan sebagian besar ruang data hall terisi dalam enam bulan. Bagi perusahaan yang berencana menjalankan beban kerja AI, ini sinyal untuk mengamankan kapasitas lebih awal.",
-      "summaryHtml": "<ul><li>Equinix meresmikan JK1 Phase 2 di Jakarta pada 10 November 2026. Ekspansi ini menambah sekitar 1.125 kabinet sehingga total JK1 mencapai sekitar 1.660 kabinet. Belanja modal tahap ini diperkirakan US$39 juta, dan total komitmen investasi Equinix di Indonesia menjadi US$94 juta. (Bisnis.com)</li><li>JK1 Phase 2 dilengkapi kapasitas siap AI dengan pendingin cair (liquid cooling) dan ditargetkan beroperasi pada kuartal IV/2026. (Bisnis.com)</li><li>Managing Director Equinix Indonesia Haris Izmee memperkirakan sebagian besar data hall akan terisi dalam enam bulan. Permintaan datang dari AI, minyak dan gas, pertambangan, serta perbankan. (Fortune IDN)</li><li>Menurut Haris, &ldquo;AI mendorong permintaan akan infrastruktur siap AI yang saling terkoneksi dan berdekatan dengan cloud.&rdquo; JK1 terhubung ke AWS, Microsoft Azure, Google Cloud, dan Alibaba Cloud. (Katadata)</li><li>Komdigi menyebut kapasitas pusat data Indonesia saat ini sekitar 600 MW. Wamenkomdigi Nezar Patria membandingkannya dengan Malaysia, yang menurutnya sudah mencapai sekitar 3 GW. (Katadata, Fortune IDN)</li></ul>",
-      "analysisHtml": "<h3>Yang penting bukan jumlah kabinet, melainkan pendingin cair</h3><p>Server GPU untuk AI menghasilkan panas jauh lebih besar per rak dibanding server biasa. Pendingin udara konvensional sulit menanganinya. Karena itu, label &ldquo;siap AI&rdquo; pada JK1 Phase 2 lebih bermakna daripada angka 1.125 kabinet. Tidak semua fasilitas di Jakarta mampu menampung rak AI berdaya tinggi.</p><h3>Kapasitas bisa habis lebih cepat dari rencana TI perusahaan</h3><p>Perkiraan bahwa data hall terisi dalam enam bulan menunjukkan permintaan sudah ada sebelum gedung beroperasi. Permintaan juga tidak hanya dari perusahaan AI, tetapi dari sektor tradisional seperti pertambangan dan perbankan. Perusahaan yang baru mulai merencanakan beban kerja AI tahun depan bisa mendapati kapasitas siap AI di lokasi strategis sudah dipesan pihak lain.</p><h3>600 MW versus 3 GW: Indonesia masih mengejar Malaysia</h3><p>Selisih kapasitas dengan Malaysia menjelaskan mengapa sebagian beban kerja regional dilayani dari Johor. Namun, aturan kedaulatan dan lokasi data mendorong banyak perusahaan Indonesia menjalankan beban kerja sensitif di dalam negeri. Kedua faktor ini membuat kapasitas domestik yang siap AI menjadi aset yang langka dalam dua sampai tiga tahun ke depan.</p>",
-      "actionHtml": "<h3>Untuk CIO dan kepala infrastruktur</h3><ol><li>Petakan beban kerja AI yang wajib berada di Indonesia karena alasan data pribadi atau regulasi sektor.</li><li>Hitung kebutuhan rak berdaya tinggi untuk 12&ndash;24 bulan ke depan, lalu bicarakan reservasi kapasitas lebih awal.</li><li>Rancang konektivitas langsung ke penyedia cloud yang sudah dipakai untuk menekan latensi dan biaya transfer data.</li><li>Minta bukti klaim keberlanjutan, seperti sistem pendingin tertutup dan sumber energi, untuk kebutuhan pelaporan ESG.</li></ol><h3>Untuk penyedia solusi</h3><p>Peluang terbesar ada pada layanan yang mengurangi beban perusahaan untuk membangun sendiri: GPU sebagai layanan, migrasi beban kerja ke colocation, manajemen jaringan hybrid cloud, serta dukungan teknis untuk sistem pendingin cair.</p>",
-      "faqHtml": "<h3>Kapan JK1 Phase 2 mulai beroperasi?</h3><p>Equinix menargetkan JK1 Phase 2 beroperasi pada kuartal IV/2026.</p><h3>Berapa total investasi Equinix di Indonesia?</h3><p>Dengan ekspansi ini, total komitmen investasi Equinix di Indonesia menjadi US$94 juta.</p>",
-      "dataFigure": "1.125",
-      "dataLabel": "kabinet baru berpendingin cair di Equinix JK1 Phase 2",
-      "dataSource": "Equinix, peluncuran JK1 Phase 2, 10 November 2026",
-      "audience": [
-        "CIO",
-        "Kepala infrastruktur",
-        "Penyedia cloud dan colocation"
-      ],
-      "tags": [
-        "Equinix",
-        "Data center",
-        "Liquid cooling",
-        "Komdigi",
-        "AI infrastructure"
-      ],
-      "sources": [
-        {
-          "name": "Bisnis.com",
-          "title": "Equinix Ekspansi Data Center JK1, Tambah Kapasitas 1.125 Kabinet",
-          "url": "https://teknologi.bisnis.com/read/20261110/101/2020077/equinix-ekspansi-data-center-jk1-tambah-kapasitas-1125-kabinet",
-          "date": "2026-11-10"
-        },
-        {
-          "name": "Bisnis.com",
-          "title": "Equinix Buka Peluang Ekspansi Data Center ke Luar Jakarta",
-          "url": "https://teknologi.bisnis.com/read/20261110/84/2020115/equinix-buka-peluang-ekspansi-data-center-ke-luar-jakarta",
-          "date": "2026-11-10"
-        },
-        {
-          "name": "Katadata",
-          "title": "Equinix Investasi Rp 1,7 Triliun untuk Tambah Kapasitas Data Center di Jakarta",
-          "url": "https://katadata.co.id/digital/teknologi/6af2f23f0582b/equinix-investasi-rp-1-7-triliun-untuk-tambah-kapasitas-data-center-di-jakarta",
-          "date": "2026-11-10"
-        },
-        {
-          "name": "Fortune IDN",
-          "title": "Equinix Ekspansi Data Center JK1, Tambah Kapasitas 1.125 Kabinet",
-          "url": "https://www.fortuneidn.com/tech/equinix-ekspansi-data-center-jk1-tambah-kapasitas-1-125-kabinet-00-6cmtl-0pzb78",
-          "date": "2026-11-10"
-        }
-      ],
-      "seoTitle": "Equinix JK1 Phase 2: Data Center Siap AI di Jakarta",
-      "seoDescription": "Equinix menambah 1.125 kabinet berpendingin cair di JK1 Jakarta. Apa artinya bagi perusahaan yang merencanakan beban kerja AI di Indonesia.",
-      "publishAt": "2026-11-15T10:00:00+07:00",
-      "language": "id",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/equinix-jk1-phase-2-kapasitas-data-center-jakarta.png",
-      "en": {
-        "title": "Equinix Adds 1,125 Cabinets at JK1 Jakarta: AI-Ready Data Center Capacity Becomes Contested",
-        "dek": "Equinix opened JK1 Phase 2 in Jakarta, adding about 1,125 liquid-cooled cabinets. Equinix expects most of the data hall space to be filled within six months. For companies planning AI workloads, it is a signal to secure capacity early.",
-        "dataFigure": "1,125",
-        "dataLabel": "new liquid-cooled cabinets at Equinix JK1 Phase 2",
-        "dataSource": "Equinix, JK1 Phase 2 launch, 10 November 2026",
-        "seoTitle": "Equinix JK1 Phase 2: AI-Ready Data Center in Jakarta",
-        "seoDescription": "Equinix adds 1,125 liquid-cooled cabinets at JK1 Jakarta. What it means for companies planning AI workloads in Indonesia.",
-        "summaryHtml": "<ul><li>Equinix opened JK1 Phase 2 in Jakarta on 10 November 2026. The expansion adds about 1,125 cabinets, bringing JK1 to about 1,660 cabinets in total. Capital expenditure for this phase is estimated at US$39 million, and Equinix's total investment commitment in Indonesia reaches US$94 million. (Bisnis.com)</li><li>JK1 Phase 2 includes AI-ready capacity with liquid cooling and is targeted to operate in Q4 2026. (Bisnis.com)</li><li>Haris Izmee, Managing Director of Equinix Indonesia, expects most of the data hall to be filled within six months. Demand comes from AI, oil and gas, mining and banking. (Fortune IDN)</li><li>According to Haris, AI is driving demand for AI-ready infrastructure that is interconnected and close to the cloud. JK1 connects to AWS, Microsoft Azure, Google Cloud and Alibaba Cloud. (Katadata)</li><li>Komdigi puts Indonesia's current data center capacity at about 600 MW. Deputy Minister Nezar Patria compared it with Malaysia, which he said has reached about 3 GW. (Katadata, Fortune IDN)</li></ul>",
-        "analysisHtml": "<h3>What matters is not the cabinet count but the liquid cooling</h3><p>GPU servers for AI generate far more heat per rack than ordinary servers. Conventional air cooling struggles to handle it. The &ldquo;AI-ready&rdquo; label on JK1 Phase 2 therefore means more than the figure of 1,125 cabinets. Not every facility in Jakarta can host high-power AI racks.</p><h3>Capacity may run out faster than companies' IT plans</h3><p>The expectation that the data hall fills within six months shows demand existed before the building opened. Demand also comes not only from AI companies but from traditional sectors such as mining and banking. Companies that only start planning AI workloads for next year may find AI-ready capacity in strategic locations already booked.</p><h3>600 MW versus 3 GW: Indonesia is still catching up with Malaysia</h3><p>The capacity gap with Malaysia explains why some regional workloads are served from Johor. However, data sovereignty and location rules push many Indonesian companies to run sensitive workloads in the country. Together, these factors make domestic AI-ready capacity a scarce asset over the next two to three years.</p>",
-        "actionHtml": "<h3>For CIOs and heads of infrastructure</h3><ol><li>Map the AI workloads that must stay in Indonesia for personal data or sector regulation reasons.</li><li>Estimate high-power rack needs for the next 12&ndash;24 months, then discuss capacity reservations early.</li><li>Design direct connectivity to the cloud providers already in use to cut latency and data transfer costs.</li><li>Ask for evidence behind sustainability claims, such as closed-loop cooling and energy sources, for ESG reporting.</li></ol><h3>For solution providers</h3><p>The biggest opportunities are in services that spare companies from building it themselves: GPU as a service, migrating workloads to colocation, hybrid cloud network management and technical support for liquid cooling systems.</p>",
-        "faqHtml": "<h3>When does JK1 Phase 2 start operating?</h3><p>Equinix targets operation of JK1 Phase 2 in Q4 2026.</p><h3>How much has Equinix invested in Indonesia?</h3><p>With this expansion, Equinix's total investment commitment in Indonesia reaches US$94 million.</p>",
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/equinix-jk1-phase-2-kapasitas-data-center-jakarta-en.png",
-        "audience": [
-          "CIO",
-          "Head of infrastructure",
-          "Cloud and colocation providers"
-        ]
-      },
-      "ja": {
-        "title": "Equinix、ジャカルタJK1に1125ラック増設　AI対応データセンターの争奪が始まる",
-        "dek": "Equinixはジャカルタでデータセンター「JK1」の第2期を開設し、液冷対応のラック（キャビネット）を約1125基増やした。同社はデータホールの大半が6カ月以内に埋まるとみている。AIの処理基盤を計画する企業にとって、早めに容量を確保すべきだという合図だ。",
-        "summaryHtml": "<ul><li>Equinixは2026年11月10日、ジャカルタでJK1第2期を開設した。増設は約1125キャビネットで、JK1全体では約1660キャビネットになる。今期の設備投資は約3900万ドルと見積もられ、Equinixのインドネシアへの投資コミットメントは総額9400万ドルに達する。（Bisnis.com）</li><li>JK1第2期には液冷を備えたAI対応の容量が含まれ、2026年第4四半期の稼働を目指す。（Bisnis.com）</li><li>Equinixインドネシアのマネージングディレクター、Haris Izmee氏は、データホールの大半が6カ月以内に埋まると見込む。需要はAI、石油・ガス、鉱業、銀行から来ている。（Fortune IDN）</li><li>Haris氏によると、AIが、相互接続されクラウドに近いAI対応インフラの需要を押し上げている。JK1はAWS、Microsoft Azure、Google Cloud、Alibaba Cloudにつながっている。（Katadata）</li><li>通信デジタル省（Komdigi）は、インドネシアの現在のデータセンター容量を約600MWとしている。Nezar Patria副大臣は、約3GWに達したとするマレーシアと比較した。（Katadata、Fortune IDN）</li></ul>",
-        "analysisHtml": "<h3>重要なのはラック数ではなく液冷</h3><p>AI向けのGPUサーバーは、通常のサーバーよりラックあたりの発熱がはるかに大きい。従来の空冷では処理しきれない。JK1第2期の「AI対応」という表示は、したがって1125キャビネットという数字以上の意味を持つ。ジャカルタのすべての施設が高出力のAIラックを収容できるわけではない。</p><h3>容量は企業のIT計画より早く尽きるかもしれない</h3><p>データホールが6カ月以内に埋まるという見通しは、建物の開設前から需要があったことを示している。需要はAI企業だけでなく、鉱業や銀行といった伝統的な業種からも来ている。来年のAI処理基盤の計画をこれから始める企業は、戦略的な立地のAI対応容量がすでに予約で埋まっていることに気づくかもしれない。</p><h3>600MW対3GW：インドネシアはなおマレーシアを追う立場</h3><p>マレーシアとの容量差は、地域向けの処理の一部がジョホールから提供されている理由を説明する。一方で、データ主権や所在地に関する規制により、多くのインドネシア企業は機微な処理を国内で動かす必要がある。これらの要因が重なり、国内のAI対応容量は今後2〜3年、希少な資産になる。</p>",
-        "actionHtml": "<h3>CIO・インフラ責任者へ</h3><ol><li>個人データや業種規制の理由でインドネシア国内にとどめる必要があるAI処理を洗い出す。</li><li>今後12〜24カ月の高出力ラックの必要量を見積もり、早めに容量予約を協議する。</li><li>遅延とデータ転送コストを減らすため、すでに使っているクラウド事業者との直接接続を設計する。</li><li>ESG報告のため、閉ループ冷却やエネルギー源など、持続可能性の主張の裏付けを求める。</li></ol><h3>ソリューション提供企業へ</h3><p>最大の機会は、企業が自前で構築しなくて済むサービスにある。GPU as a Service、コロケーションへの処理基盤の移行、ハイブリッドクラウドのネットワーク管理、液冷システムの技術支援だ。</p>",
-        "faqHtml": "<h3>JK1第2期はいつ稼働するのか</h3><p>Equinixは2026年第4四半期の稼働を目指している。</p><h3>Equinixのインドネシアへの投資額は</h3><p>今回の増設で、Equinixのインドネシアへの投資コミットメントは総額9400万ドルに達する。</p>",
-        "dataFigure": "1125基",
-        "dataLabel": "Equinix JK1第2期で増える液冷対応キャビネット",
-        "dataSource": "Equinix、JK1第2期開設、2026年11月10日",
-        "seoTitle": "Equinix、ジャカルタJK1に1125ラック増設",
-        "seoDescription": "EquinixがジャカルタのJK1第2期で液冷対応の約1125キャビネットを増設。AI対応データセンター容量が逼迫する中、企業が取るべき準備を解説。",
-        "audience": [
-          "CIO",
-          "インフラ責任者",
-          "クラウド・コロケーション事業者"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/equinix-jk1-phase-2-kapasitas-data-center-jakarta-ja.png"
-      }
-    },
-    {
-      "slug": "serangan-siber-2-2-juta-indonesia-analisis",
-      "title": "2,2 Juta Serangan Siber ke Indonesia dalam 24 Jam: Membaca Angka di Balik Kepanikan",
-      "category": "Cybersecurity & Data Protection",
-      "articleType": "analisis",
-      "dek": "Jumlah percobaan serangan siber ke Indonesia di dashboard FortiGuard Labs naik dari sekitar 350.600 menjadi 2,2 juta dalam tiga hari. Angka itu nyata, tetapi bukan jumlah sistem yang jebol. Risiko terbesar bagi perusahaan justru ada di tempat lain.",
-      "summaryHtml": "<ul><li>Dashboard FortiGuard Labs mencatat sekitar 350.600 percobaan serangan dalam 24 jam per 7 November 2026, sekitar 657.000 pada 8 November, sekitar 1,6 juta pada 9 November, dan sekitar 2,2 juta dalam 24 jam hingga 10 November pukul 07.30 WIB. Sekitar 1 juta di antaranya menyasar sektor keuangan. (Bisnis.com, Gebrak.id, Fortune IDN, Katadata)</li><li>Alfons Tanujaya dari Vaksincom menjelaskan bahwa angka tersebut adalah upaya serangan yang terdeteksi dan diblokir sensor Fortinet, &ldquo;bukan jumlah sistem yang berhasil dibobol&rdquo;. (Bisnis.com)</li><li>BSSN menerbitkan Security Advisory pada 8 November. Ancaman yang beredar dikaitkan dengan penolakan terhadap SPP-TDLN, kebijakan pajak transaksi digital luar negeri, dan belum terverifikasi. (Katadata)</li><li>Komdigi mengirim tiga surat imbauan pada 9 November kepada pengguna PDN dan Cloud Pemerintah, pengelola domain instansi, serta PSE lingkup publik. Aries Kusdaryono menegaskan, &ldquo;Kita tidak boleh mengabaikan potensi risiko ancaman serangan tersebut.&rdquo; (Katadata)</li><li>OJK dan BI mengaktifkan Tim Tanggap Insiden Siber (TTIS) dan meminta bank menahan transaksi yang anomali untuk diverifikasi. (The Star / The Jakarta Post)</li></ul>",
-      "analysisHtml": "<h3>1. Angka dashboard adalah telemetri satu vendor, bukan jumlah insiden</h3><p>Dashboard FortiGuard menghitung lalu lintas mencurigakan yang terlihat oleh sensor Fortinet. Besar kecilnya angka dipengaruhi jumlah perangkat yang terpasang dan cara log dihitung. Angka ini lebih tepat dibaca sebagai &ldquo;suhu&rdquo; internet Indonesia, bukan daftar korban. Lonjakan enam kali lipat dalam tiga hari biasanya berarti pemindaian otomatis sedang meningkat tajam.</p><h3>2. Separuh serangan memakai celah lama dari tahun 2021</h3><p>Pada 9 November, serangan yang memanfaatkan celah Apache Log4j tercatat sekitar 774.000 kali, atau 53% dari total. Log4j adalah kerentanan yang diumumkan pada akhir 2021. Sebagian besar lalu lintas ini adalah pemindaian massal yang mencari server yang belum ditambal, bukan serangan canggih yang menargetkan satu bank.</p><h3>3. Masalah sebenarnya: 96,7% server .co.id yang terdeteksi memakai PHP kedaluwarsa</h3><p>Pemindaian Vaksincom per 23 Oktober 2026 menemukan 4.650 server .co.id yang versi PHP-nya terbaca. Sebanyak 4.495 di antaranya (96,7%) memakai versi yang sudah tidak mendapat pembaruan keamanan. Hanya 0,2% server PHP yang terdeteksi sudah menambal celah kritis PHP2Shell. Situs perusahaan, portal pelanggan, dan sistem lama yang terhubung ke internet adalah pintu masuk yang paling mungkin.</p><h3>4. Pola hacktivisme: yang diincar perhatian publik, bukan uang</h3><p>Senjata khas hacktivis adalah DDoS dan deface pada target yang terlihat publik. Sistem inti perbankan jarang menjadi korban kampanye semacam ini. Namun, aplikasi dan situs yang menghadap publik bisa terganggu, dan itu cukup untuk merusak reputasi.</p><h3>5. Gelombang kedua: penipuan yang menunggangi kepanikan</h3><p>Berita besar soal serangan siber biasanya diikuti phishing yang menyamar sebagai pemberitahuan bank. Bank Indonesia sebelumnya memproyeksikan kerugian akibat serangan siber di Indonesia mencapai sekitar US$6,2 miliar pada 2026.</p>",
-      "actionHtml": "<h3>Untuk CIO dan CISO</h3><ol><li>Inventarisasi semua sistem yang menghadap internet, termasuk subdomain yang terlupakan.</li><li>Perbarui PHP, Java (Log4j), dan CMS yang kedaluwarsa, mulai dari sistem yang menyimpan data pelanggan.</li><li>Aktifkan proteksi DDoS dan WAF pada situs dan API publik.</li><li>Wajibkan MFA untuk semua akun administrator.</li><li>Uji pemulihan dari backup, bukan hanya memastikan backup ada.</li><li>Siapkan pesan resmi untuk pelanggan agar penipu tidak mengisi kekosongan informasi.</li></ol><p>OJK sudah mewajibkan bank menjalankan uji penetrasi, simulasi serangan, dan audit teknologi secara rutin. RUU Keamanan dan Ketahanan Siber juga masuk Prolegnas Prioritas 2026. Keamanan siber kini menjadi urusan direksi.</p><h3>Untuk penyedia solusi keamanan</h3><p>Kebutuhan paling mendesak ada di empat area: modernisasi aplikasi web dan patch management, proteksi DDoS dan WAF, SOC dan Managed Detection &amp; Response, serta anti-fraud dan edukasi phishing. Pendekatan yang efektif bukan menakut-nakuti dengan angka 2,2 juta, melainkan menawarkan pemeriksaan cepat atas sistem yang menghadap internet.</p>",
-      "faqHtml": "<h3>Apakah 2,2 juta serangan berarti 2,2 juta sistem diretas?</h3><p>Tidak. Angka itu adalah percobaan serangan yang terdeteksi dan diblokir sensor FortiGuard Labs dalam 24 jam.</p><h3>Apakah dana nasabah bank aman?</h3><p>OJK dan BI telah mengaktifkan tim tanggap insiden. Nasabah diminta tetap bertransaksi seperti biasa melalui kanal resmi bank.</p><h3>Apa langkah pertama yang perlu dilakukan perusahaan?</h3><p>Periksa dan perbarui semua sistem yang menghadap internet, terutama yang memakai PHP, Java, atau CMS versi lama.</p>",
-      "dataFigure": "2,2 juta",
-      "dataLabel": "percobaan serangan siber ke Indonesia dalam 24 jam",
-      "dataSource": "Dashboard FortiGuard Labs, snapshot 24 jam per 10 November 2026",
-      "audience": [
-        "CIO / CISO",
-        "Direksi",
-        "Perbankan",
-        "Vendor keamanan"
-      ],
-      "tags": [
-        "FortiGuard",
-        "BSSN",
-        "OJK",
-        "Komdigi",
-        "Perbankan",
-        "DDoS",
-        "PHP EOL"
-      ],
-      "sources": [
-        {
-          "name": "Bisnis.com",
-          "title": "RI Digempur 350.600 Percobaan Serangan Siber, Pakar Bilang Begini",
-          "url": "https://teknologi.bisnis.com/read/20261109/84/2019498/ri-digempur-350600-percobaan-serangan-siber-pakar-bilang-begini",
-          "date": "2026-11-09"
-        },
-        {
-          "name": "Katadata",
-          "title": "Komdigi Terbitkan Tiga Surat Imbauan Antisipasi Serangan Hacker ke Pemerintah",
-          "url": "https://katadata.co.id/digital/teknologi/6af3052abb008/komdigi-terbitkan-tiga-surat-imbauan-antisipasi-serangan-hacker-ke-pemerintah",
-          "date": "2026-11-10"
-        },
-        {
-          "name": "Katadata",
-          "title": "Komdigi Minta Instansi Pemerintah Waspada Ancaman Serangan Hacker",
-          "url": "https://katadata.co.id/digital/teknologi/6af3003ae8088/komdigi-minta-instansi-pemerintah-waspada-ancaman-serangan-hacker",
-          "date": "2026-11-10"
-        },
-        {
-          "name": "The Star / The Jakarta Post",
-          "title": "Indonesian banks face surge in cyberattacks",
-          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/09/indonesian-banks-face-surge-in-cyberattacks-with-12-million-attempts-in-24-hours",
-          "date": "2026-11-09"
-        },
-        {
-          "name": "Gebrak.id",
-          "title": "657.000 Serangan Siber Hantam Indonesia dalam 24 Jam",
-          "url": "https://www.gebrak.id/?p=62159",
-          "date": "2026-11-08"
-        },
-        {
-          "name": "Journal Arta",
-          "title": "Serangan Siber Indonesia Capai 1,6 Juta dalam 24 Jam",
-          "url": "https://journalarta.com/news/2026/11/09/serangan-siber-indonesia-16-juta-24-jam/?jpage=2",
-          "date": "2026-11-09"
-        },
-        {
-          "name": "Indonesia Business Post",
-          "title": "Bank Indonesia projects cyberattack losses to surpass Rp110T in 2026",
-          "url": "https://indonesiabusinesspost.com/7446/cyber-and-espionage/bank-indonesia-projects-cyberattack-losses-to-surpass-rp110t-in-2026",
-          "date": "2026-09-24"
-        }
-      ],
-      "seoTitle": "2,2 Juta Serangan Siber ke Indonesia: Apa Artinya bagi Bank",
-      "seoDescription": "Angka FortiGuard melonjak dari 350 ribu ke 2,2 juta dalam tiga hari. Ini yang sebenarnya terjadi dan langkah yang perlu diambil perusahaan.",
-      "publishAt": "2026-11-15T09:00:00+07:00",
-      "language": "id",
-      "chart": {
-        "bars": [
-          {
-            "label": "7 Nov",
-            "value": 350600,
-            "display": "351rb"
-          },
-          {
-            "label": "8 Nov",
-            "value": 657000,
-            "display": "657rb"
-          },
-          {
-            "label": "9 Nov",
-            "value": 1600000,
-            "display": "1,6jt"
-          },
-          {
-            "label": "10 Nov",
-            "value": 2200000,
-            "display": "2,2jt"
-          }
-        ]
-      },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/serangan-siber-2-2-juta-indonesia-analisis.png",
-      "en": {
-        "title": "2.2 Million Cyberattacks on Indonesia in 24 Hours: Reading the Numbers Behind the Panic",
-        "dek": "Attempted cyberattacks on Indonesia shown on the FortiGuard Labs dashboard rose from about 350,600 to 2.2 million in three days. The number is real, but it is not a count of breached systems. The biggest risk for companies lies elsewhere.",
-        "dataFigure": "2.2 million",
-        "dataLabel": "attempted cyberattacks on Indonesia in 24 hours",
-        "dataSource": "FortiGuard Labs dashboard, 24-hour snapshot as of 10 November 2026",
-        "seoTitle": "2.2M Cyberattacks on Indonesia: What It Means for Banks",
-        "seoDescription": "FortiGuard's count jumped from 350,000 to 2.2 million in three days. What actually happened, and the steps Indonesian companies should take now.",
-        "summaryHtml": "<ul><li>The FortiGuard Labs dashboard recorded about 350,600 attempted attacks in the 24 hours to 7 November 2026, about 657,000 on 8 November, about 1.6 million on 9 November and about 2.2 million in the 24 hours to 07:30 WIB on 10 November. About 1 million of them targeted the financial sector. (Bisnis.com, Gebrak.id, Fortune IDN, Katadata)</li><li>Alfons Tanujaya of Vaksincom explained that the figure counts attack attempts detected and blocked by Fortinet sensors, &ldquo;not the number of systems that were breached&rdquo;. (Bisnis.com)</li><li>BSSN issued a Security Advisory on 8 November. The threats in circulation are linked to opposition to SPP-TDLN, a tax policy on foreign digital transactions, and have not been verified. (Katadata)</li><li>Komdigi sent three advisory letters on 9 November to users of the National Data Center and Government Cloud, government domain managers and public-sector electronic system operators. Aries Kusdaryono stressed that the potential risk of these attacks must not be ignored. (Katadata)</li><li>OJK and Bank Indonesia activated the Cyber Incident Response Team (TTIS) and asked banks to hold anomalous transactions for verification. (The Star / The Jakarta Post)</li></ul>",
-        "analysisHtml": "<h3>1. The dashboard figure is one vendor's telemetry, not an incident count</h3><p>The FortiGuard dashboard counts suspicious traffic seen by Fortinet sensors. The size of the number depends on how many devices are installed and how logs are counted. It is better read as the &ldquo;temperature&rdquo; of Indonesia's internet than as a list of victims. A sixfold jump in three days usually means automated scanning is rising sharply.</p><h3>2. Half of the attacks used an old flaw from 2021</h3><p>On 9 November, attacks exploiting the Apache Log4j flaw were recorded about 774,000 times, or 53% of the total. Log4j is a vulnerability disclosed at the end of 2021. Most of this traffic is mass scanning for unpatched servers, not a sophisticated attack aimed at one bank.</p><h3>3. The real problem: 96.7% of detected .co.id servers run outdated PHP</h3><p>A Vaksincom scan as of 23 October 2026 found 4,650 .co.id servers whose PHP version could be read. Of these, 4,495 (96.7%) run versions that no longer receive security updates. Only 0.2% of the detected PHP servers had patched the critical PHP2Shell flaw. Company websites, customer portals and legacy systems connected to the internet are the most likely entry points.</p><h3>4. The hacktivist pattern: the target is public attention, not money</h3><p>Hacktivists typically use DDoS and website defacement against highly visible targets. Core banking systems are rarely the victims of such campaigns. Public-facing applications and websites can still be disrupted, and that is enough to damage a reputation.</p><h3>5. The second wave: fraud riding on the panic</h3><p>Big news about cyberattacks is usually followed by phishing disguised as bank notifications. Bank Indonesia had earlier projected losses from cyberattacks in Indonesia of about US$6.2 billion in 2026.</p>",
-        "actionHtml": "<h3>For CIOs and CISOs</h3><ol><li>Inventory every internet-facing system, including forgotten subdomains.</li><li>Update outdated PHP, Java (Log4j) and CMS installations, starting with systems that hold customer data.</li><li>Turn on DDoS protection and a WAF for public websites and APIs.</li><li>Require MFA for every administrator account.</li><li>Test restoring from backup, not just that backups exist.</li><li>Prepare official customer messages so that fraudsters cannot fill the information gap.</li></ol><p>OJK already requires banks to run regular penetration tests, attack simulations and technology audits. The Cyber Security and Resilience Bill is also on the 2026 Priority National Legislation Program. Cybersecurity is now a board-level matter.</p><h3>For security solution providers</h3><p>The most urgent needs are in four areas: web application modernization and patch management, DDoS protection and WAF, SOC and Managed Detection &amp; Response, and anti-fraud and phishing education. The effective approach is not to scare buyers with the 2.2 million figure but to offer a quick check of their internet-facing systems.</p>",
-        "faqHtml": "<h3>Do 2.2 million attacks mean 2.2 million systems were hacked?</h3><p>No. The figure counts attack attempts detected and blocked by FortiGuard Labs sensors over 24 hours.</p><h3>Are bank customers' funds safe?</h3><p>OJK and Bank Indonesia have activated an incident response team. Customers are asked to keep transacting as usual through the banks' official channels.</p><h3>What should a company do first?</h3><p>Check and update every internet-facing system, especially those running old versions of PHP, Java or a CMS.</p>",
-        "chart": {
-          "bars": [
-            {
-              "label": "7 Nov",
-              "value": 350600,
-              "display": "351K"
-            },
-            {
-              "label": "8 Nov",
-              "value": 657000,
-              "display": "657K"
-            },
-            {
-              "label": "9 Nov",
-              "value": 1600000,
-              "display": "1.6M"
-            },
-            {
-              "label": "10 Nov",
-              "value": 2200000,
-              "display": "2.2M"
-            }
-          ]
-        },
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/serangan-siber-2-2-juta-indonesia-analisis-en.png",
-        "audience": [
-          "CIO / CISO",
-          "Board of directors",
-          "Banking",
-          "Security vendors"
-        ]
-      },
-      "ja": {
-        "title": "インドネシアへのサイバー攻撃、24時間で220万件　数字が示すものと示さないもの",
-        "dek": "FortiGuard Labsのダッシュボードに表示されたインドネシアへの攻撃の試みは、3日間で約35万件から220万件に急増した。数字自体は実在するが、侵害されたシステムの数ではない。企業にとっての最大のリスクは別のところにある。",
-        "summaryHtml": "<ul><li>FortiGuard Labsのダッシュボードによると、攻撃の試みは11月7日までの24時間で約35万600件、8日に約65万7000件、9日に約160万件、10日午前7時30分（ジャカルタ時間）までの24時間で約220万件に達した。うち約100万件は金融セクターが標的だった。（Bisnis.com、Gebrak.id、Fortune IDN、Katadata）</li><li>VaksincomのAlfons Tanujaya氏は、この数字はFortinetのセンサーが検知・遮断した攻撃の試みの件数であり、侵害されたシステムの数ではないと説明した。（Bisnis.com）</li><li>国家サイバー暗号庁（BSSN）は11月8日にセキュリティ勧告を出した。出回っている脅迫は、海外デジタル取引への課税政策（SPP-TDLN）への反対と結び付けられているが、真偽は確認されていない。（Katadata）</li><li>通信デジタル省（Komdigi）は11月9日、国家データセンターと政府クラウドの利用者、政府ドメインの管理者、公的部門の電子システム運営者に3通の注意喚起を送った。Aries Kusdaryono氏は、攻撃の潜在的なリスクを軽視すべきではないと強調した。（Katadata）</li><li>インドネシア金融庁（OJK）とインドネシア銀行（BI）はサイバーインシデント対応チーム（TTIS）を始動させ、銀行に異常な取引を保留して確認するよう求めた。（The Star／The Jakarta Post）</li></ul>",
-        "analysisHtml": "<h3>1. ダッシュボードの数字は1社のテレメトリーであり、被害件数ではない</h3><p>FortiGuardのダッシュボードが数えているのは、Fortinetのセンサーが観測した不審な通信だ。数字の大きさは、設置された機器の台数やログの数え方に左右される。被害者のリストというより、インドネシアのインターネットの「体温」として読むほうが適切だ。3日で6倍という急増は、通常、自動化されたスキャンが急激に増えていることを意味する。</p><h3>2. 攻撃の半分は2021年の古い脆弱性を突いたもの</h3><p>11月9日には、Apache Log4jの脆弱性を狙った攻撃が約77万4000件記録され、全体の53%を占めた。Log4jは2021年末に公表された脆弱性である。この通信の大半は、特定の銀行を狙った高度な攻撃ではなく、パッチ未適用のサーバーを探す大量のスキャンだ。</p><h3>3. 本当の問題：検出された.co.idサーバーの96.7%が古いPHPで稼働</h3><p>Vaksincomが2026年10月23日時点で行ったスキャンでは、PHPのバージョンを読み取れた.co.idサーバーが4650台あった。このうち4495台（96.7%）が、セキュリティ更新の提供が終わったバージョンで動いていた。重大な脆弱性PHP2Shellに対処済みのサーバーは、検出されたPHPサーバーのわずか0.2%だった。企業のウェブサイト、顧客ポータル、インターネットにつながったレガシーシステムが、最も侵入口になりやすい。</p><h3>4. ハクティビストの狙いは金銭ではなく世間の注目</h3><p>ハクティビストは通常、目立つ標的に対してDDoS攻撃やウェブサイトの改ざんを仕掛ける。勘定系システムがこうした攻撃の被害を受けることはまれだ。それでも、公開されているアプリケーションやウェブサイトは停止し得るし、それだけで評判は傷つく。</p><h3>5. 第2波：混乱に便乗した詐欺</h3><p>サイバー攻撃の大きなニュースの後には、銀行の通知を装ったフィッシングが続くのが通例だ。インドネシア銀行は以前、2026年のインドネシアにおけるサイバー攻撃による損失を約62億ドルと見込んでいた。</p>",
-        "actionHtml": "<h3>CIO・CISOへ</h3><ol><li>忘れられたサブドメインも含め、インターネットに公開しているすべてのシステムを洗い出す。</li><li>古いPHP、Java（Log4j）、CMSを、顧客データを持つシステムから優先して更新する。</li><li>公開ウェブサイトとAPIにDDoS対策とWAFを導入する。</li><li>すべての管理者アカウントで多要素認証（MFA）を必須にする。</li><li>バックアップがあることだけでなく、実際に復元できるかを試す。</li><li>詐欺師が情報の空白を埋められないよう、顧客向けの公式メッセージを準備しておく。</li></ol><p>OJKは銀行に対し、定期的な侵入テスト、攻撃シミュレーション、技術監査をすでに義務付けている。サイバーセキュリティ・レジリエンス法案も2026年の優先国家立法計画に入っている。サイバーセキュリティは、いまや取締役会レベルの課題だ。</p><h3>セキュリティ製品・サービスのベンダーへ</h3><p>最も切迫した需要は4つの分野にある。ウェブアプリケーションの刷新とパッチ管理、DDoS対策とWAF、SOCとMDR（マネージド検知・対応）、そして詐欺・フィッシング対策の教育だ。220万件という数字で買い手を脅すのではなく、公開システムの簡易診断を提案するほうが効果的である。</p>",
-        "faqHtml": "<h3>220万件の攻撃とは、220万のシステムがハッキングされたということか</h3><p>違う。この数字は、FortiGuard Labsのセンサーが24時間に検知・遮断した攻撃の試みの件数である。</p><h3>銀行の預金は安全か</h3><p>OJKとインドネシア銀行はインシデント対応チームを始動させた。利用者には、銀行の公式チャネルを通じて通常どおり取引を続けるよう呼びかけている。</p><h3>企業はまず何をすべきか</h3><p>インターネットに公開しているすべてのシステム、特に古いPHP、Java、CMSで動くシステムを点検し、更新することだ。</p>",
-        "dataFigure": "220万件",
-        "dataLabel": "24時間にインドネシアに向けられたサイバー攻撃の試み",
-        "dataSource": "FortiGuard Labsダッシュボード、2026年11月10日時点の24時間集計",
-        "seoTitle": "インドネシアへのサイバー攻撃220万件の実像",
-        "seoDescription": "FortiGuardが示したインドネシアへの攻撃220万件は被害件数ではない。古いPHPやLog4jなど企業が本当に備えるべきリスクと、CIO・CISOが取るべき対策を解説。",
-        "audience": [
-          "CIO・CISO",
-          "取締役会",
-          "銀行",
-          "セキュリティベンダー"
-        ],
-        "chart": {
-          "bars": [
-            {
-              "label": "11/7",
-              "value": 350600,
-              "display": "35万"
-            },
-            {
-              "label": "11/8",
-              "value": 657000,
-              "display": "66万"
-            },
-            {
-              "label": "11/9",
-              "value": 1600000,
-              "display": "160万"
-            },
-            {
-              "label": "11/10",
-              "value": 2200000,
-              "display": "220万"
-            }
-          ]
-        },
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/serangan-siber-2-2-juta-indonesia-analisis-ja.png"
       }
     }
   ]
