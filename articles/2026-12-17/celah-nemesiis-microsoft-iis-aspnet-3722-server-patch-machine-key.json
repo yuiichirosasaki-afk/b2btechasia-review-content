@@ -94,7 +94,7 @@
       "Head of IT Infrastructure",
       "SOC Team"
     ],
-    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/celah-nemesiis-microsoft-iis-aspnet-3722-server-patch-machine-key-en.png"
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/celah-nemesiis-microsoft-iis-aspnet-3722-server-patch-machine-key-en.jpg"
   },
   "ja": {
     "title": "Microsoft IISの脆弱性「NemesIIS」、1週間で3722台が侵害　パッチだけでは不十分、マシンキー交換が必須",
@@ -128,8 +128,8 @@
       "ITインフラ責任者",
       "SOCチーム"
     ],
-    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/celah-nemesiis-microsoft-iis-aspnet-3722-server-patch-machine-key-ja.png"
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/celah-nemesiis-microsoft-iis-aspnet-3722-server-patch-machine-key-ja.jpg"
   },
   "language": "id",
-  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/celah-nemesiis-microsoft-iis-aspnet-3722-server-patch-machine-key.png"
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/celah-nemesiis-microsoft-iis-aspnet-3722-server-patch-machine-key.jpg"
 }

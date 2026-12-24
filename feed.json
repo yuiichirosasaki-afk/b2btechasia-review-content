@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T08:04:37+07:00",
+  "generatedAt": "2026-12-24T08:16:28+07:00",
   "site": "B2B Tech Asia Review",
   "articles": [
     {
@@ -64,7 +64,7 @@
           "Government agency leaders",
           "Strategy Director"
         ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/telkom-luncurkan-ai-smart-dashboard-bigbox-korporasi-pemerintah-en.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/telkom-luncurkan-ai-smart-dashboard-bigbox-korporasi-pemerintah-en.jpg"
       },
       "ja": {
         "title": "Telkom、企業・政府向け「AI Smart Dashboard」を発表　政策シミュレーションや災害監視を搭載",
@@ -84,10 +84,10 @@
           "政府機関幹部",
           "経営企画担当役員"
         ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/telkom-luncurkan-ai-smart-dashboard-bigbox-korporasi-pemerintah-ja.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/telkom-luncurkan-ai-smart-dashboard-bigbox-korporasi-pemerintah-ja.jpg"
       },
       "language": "id",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/telkom-luncurkan-ai-smart-dashboard-bigbox-korporasi-pemerintah.png"
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/telkom-luncurkan-ai-smart-dashboard-bigbox-korporasi-pemerintah.jpg"
     },
     {
       "slug": "ovo-blokir-8000-akun-judi-online-2026-qris-nominal-kecil-67-persen",
@@ -185,7 +185,7 @@
           "CFO",
           "Head of Payments"
         ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ovo-blokir-8000-akun-judi-online-2026-qris-nominal-kecil-67-persen-en.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ovo-blokir-8000-akun-judi-online-2026-qris-nominal-kecil-67-persen-en.jpg"
       },
       "ja": {
         "title": "OVO、2026年にオンライン賭博関連の8000口座を凍結　2万ルピア未満のQRIS決済が67%に",
@@ -219,10 +219,10 @@
           "CFO",
           "決済責任者"
         ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ovo-blokir-8000-akun-judi-online-2026-qris-nominal-kecil-67-persen-ja.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ovo-blokir-8000-akun-judi-online-2026-qris-nominal-kecil-67-persen-ja.jpg"
       },
       "language": "id",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ovo-blokir-8000-akun-judi-online-2026-qris-nominal-kecil-67-persen.png"
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ovo-blokir-8000-akun-judi-online-2026-qris-nominal-kecil-67-persen.jpg"
     },
     {
       "slug": "cma-inggris-perintahkan-meta-buka-whatsapp-agen-ai-pesaing",
@@ -292,7 +292,7 @@
           "CIO",
           "AI agent vendors"
         ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cma-inggris-perintahkan-meta-buka-whatsapp-agen-ai-pesaing-en.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cma-inggris-perintahkan-meta-buka-whatsapp-agen-ai-pesaing-en.jpg"
       },
       "ja": {
         "title": "英当局、MetaにWhatsAppの他社AIエージェント開放を命令　違反なら世界売上高の最大5%の制裁金",
@@ -312,10 +312,10 @@
           "CIO",
           "AIエージェントベンダー"
         ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cma-inggris-perintahkan-meta-buka-whatsapp-agen-ai-pesaing-ja.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cma-inggris-perintahkan-meta-buka-whatsapp-agen-ai-pesaing-ja.jpg"
       },
       "language": "id",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cma-inggris-perintahkan-meta-buka-whatsapp-agen-ai-pesaing.png"
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cma-inggris-perintahkan-meta-buka-whatsapp-agen-ai-pesaing.jpg"
     },
     {
       "slug": "celah-nemesiis-microsoft-iis-aspnet-3722-server-patch-machine-key",
@@ -413,7 +413,7 @@
           "Head of IT Infrastructure",
           "SOC Team"
         ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/celah-nemesiis-microsoft-iis-aspnet-3722-server-patch-machine-key-en.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/celah-nemesiis-microsoft-iis-aspnet-3722-server-patch-machine-key-en.jpg"
       },
       "ja": {
         "title": "Microsoft IISの脆弱性「NemesIIS」、1週間で3722台が侵害　パッチだけでは不十分、マシンキー交換が必須",
@@ -447,10 +447,10 @@
           "ITインフラ責任者",
           "SOCチーム"
         ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/celah-nemesiis-microsoft-iis-aspnet-3722-server-patch-machine-key-ja.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/celah-nemesiis-microsoft-iis-aspnet-3722-server-patch-machine-key-ja.jpg"
       },
       "language": "id",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/celah-nemesiis-microsoft-iis-aspnet-3722-server-patch-machine-key.png"
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/celah-nemesiis-microsoft-iis-aspnet-3722-server-patch-machine-key.jpg"
     },
     {
       "slug": "zero-odol-1-januari-2027-tilang-etle-hub-pemilik-truk-perusahaan",
@@ -798,7 +798,7 @@
           "Head of Compliance",
           "CIO"
         ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/portal-nadi-dsi-ekspor-batu-bara-cpo-ferroalloy-1-januari-2027-en.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/portal-nadi-dsi-ekspor-batu-bara-cpo-ferroalloy-1-januari-2027-en.jpg"
       },
       "ja": {
         "title": "石炭・CPO・フェロアロイの輸出、2027年1月1日からNADIポータル経由が必須に　手続きと手数料の論点",
@@ -818,9 +818,9 @@
           "コンプライアンス責任者",
           "CIO"
         ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/portal-nadi-dsi-ekspor-batu-bara-cpo-ferroalloy-1-januari-2027-ja.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/portal-nadi-dsi-ekspor-batu-bara-cpo-ferroalloy-1-januari-2027-ja.jpg"
       },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/portal-nadi-dsi-ekspor-batu-bara-cpo-ferroalloy-1-januari-2027.png"
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/portal-nadi-dsi-ekspor-batu-bara-cpo-ferroalloy-1-januari-2027.jpg"
     },
     {
       "slug": "biznet-gio-cloud-ransomware-data-pelanggan-backup-internal-terdampak",
@@ -978,7 +978,7 @@
           "Head of IT Procurement",
           "CTO"
         ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/fortinet-prediksi-2027-agen-ai-target-serangan-siber-akses-tepercaya-en.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/fortinet-prediksi-2027-agen-ai-target-serangan-siber-akses-tepercaya-en.jpg"
       },
       "ja": {
         "title": "Fortinet、2027年の3大脅威にAIエージェント、AI型サイバー犯罪サービス、信頼されたアクセスを挙げる",
@@ -998,9 +998,9 @@
           "IT調達責任者",
           "CTO"
         ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/fortinet-prediksi-2027-agen-ai-target-serangan-siber-akses-tepercaya-ja.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/fortinet-prediksi-2027-agen-ai-target-serangan-siber-akses-tepercaya-ja.jpg"
       },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/fortinet-prediksi-2027-agen-ai-target-serangan-siber-akses-tepercaya.png"
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/fortinet-prediksi-2027-agen-ai-target-serangan-siber-akses-tepercaya.jpg"
     },
     {
       "slug": "se-menaker-wfa-nataru-23-desember-4-januari-2027-upah-cuti-utuh",
@@ -1077,7 +1077,7 @@
           "Head of Payroll",
           "CIO"
         ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/se-menaker-wfa-nataru-23-desember-4-januari-2027-upah-cuti-utuh-en.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/se-menaker-wfa-nataru-23-desember-4-januari-2027-upah-cuti-utuh-en.jpg"
       },
       "ja": {
         "title": "労働相通達M/11/2026　民間に12月23日と1月4日の在宅・遠隔勤務を要請、賃金・休暇の削減は不可",
@@ -1097,9 +1097,9 @@
           "給与計算責任者",
           "CIO"
         ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/se-menaker-wfa-nataru-23-desember-4-januari-2027-upah-cuti-utuh-ja.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/se-menaker-wfa-nataru-23-desember-4-januari-2027-upah-cuti-utuh-ja.jpg"
       },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/se-menaker-wfa-nataru-23-desember-4-januari-2027-upah-cuti-utuh.png"
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/se-menaker-wfa-nataru-23-desember-4-januari-2027-upah-cuti-utuh.jpg"
     },
     {
       "slug": "gangguan-whatsapp-instagram-facebook-14-desember-layanan-pelanggan",
@@ -1182,7 +1182,7 @@
           "Head of Sales",
           "CIO"
         ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/gangguan-whatsapp-instagram-facebook-14-desember-layanan-pelanggan-en.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/gangguan-whatsapp-instagram-facebook-14-desember-layanan-pelanggan-en.jpg"
       },
       "ja": {
         "title": "WhatsApp・Instagram・Facebookで12月14日に障害　ファイル送信が約3時間不能、Metaが謝罪",
@@ -1202,9 +1202,9 @@
           "営業責任者",
           "CIO"
         ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/gangguan-whatsapp-instagram-facebook-14-desember-layanan-pelanggan-ja.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/gangguan-whatsapp-instagram-facebook-14-desember-layanan-pelanggan-ja.jpg"
       },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/gangguan-whatsapp-instagram-facebook-14-desember-layanan-pelanggan.png"
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/gangguan-whatsapp-instagram-facebook-14-desember-layanan-pelanggan.jpg"
     },
     {
       "slug": "gangguan-microsoft-azure-13-desember-indigo-ratusan-penerbangan-batal",
@@ -1710,7 +1710,7 @@
             }
           ]
         },
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/sushi-tei-sistem-membership-diretas-vaksincom-61-klaim-peretasan-2026-en.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/sushi-tei-sistem-membership-diretas-vaksincom-61-klaim-peretasan-2026-en.jpg"
       },
       "ja": {
         "title": "Sushi Tei、会員システムへの不正アクセスを公表　2026年のインドネシアのハッキング主張は61件",
@@ -1749,9 +1749,9 @@
             }
           ]
         },
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/sushi-tei-sistem-membership-diretas-vaksincom-61-klaim-peretasan-2026-ja.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/sushi-tei-sistem-membership-diretas-vaksincom-61-klaim-peretasan-2026-ja.jpg"
       },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/sushi-tei-sistem-membership-diretas-vaksincom-61-klaim-peretasan-2026.png"
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/sushi-tei-sistem-membership-diretas-vaksincom-61-klaim-peretasan-2026.jpg"
     },
     {
       "slug": "ajaib-icex-kaji-tokenisasi-saham-indonesia-investor-global",
@@ -4147,7 +4147,7 @@
           "CFO",
           "Head of Procurement"
         ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/toyota-indonesia-tmmin-serangan-siber-everest-klaim-1-8-tb-data-operasional-en.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/toyota-indonesia-tmmin-serangan-siber-everest-klaim-1-8-tb-data-operasional-en.jpg"
       },
       "ja": {
         "title": "トヨタ・インドネシア（TMMIN）がサイバー攻撃を確認　犯行集団Everestは1.8TBのデータ保有を主張",
@@ -4167,9 +4167,9 @@
           "CFO",
           "調達責任者"
         ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/toyota-indonesia-tmmin-serangan-siber-everest-klaim-1-8-tb-data-operasional-ja.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/toyota-indonesia-tmmin-serangan-siber-everest-klaim-1-8-tb-data-operasional-ja.jpg"
       },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/toyota-indonesia-tmmin-serangan-siber-everest-klaim-1-8-tb-data-operasional.png"
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/toyota-indonesia-tmmin-serangan-siber-everest-klaim-1-8-tb-data-operasional.jpg"
     },
     {
       "slug": "kemnaker-80801-pekerja-phk-januari-november-2026-jawa-barat-data-jkp",
