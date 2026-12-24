@@ -1,0 +1,100 @@
+{
+  "slug": "telkomsigma-jual-70-persen-collega-vela-core-banking-bpd",
+  "category": "Enterprise Software & ERP",
+  "articleType": "analisis",
+  "title": "Telkomsigma Lepas 70% Saham Collega ke Vela Software Rp304,9 Miliar, Core Banking BPD Berganti Pemilik",
+  "dek": "Anak usaha Telkom, Telkomsigma, menuntaskan penjualan 70% saham PT Collega Inti Pratama kepada unit Vela Software asal Kanada pada 21 Desember 2026. Collega memasok sistem core banking OLIBs yang dipakai lembaga keuangan, termasuk Bank Pembangunan Daerah. Bagi bank pengguna, pertanyaannya bergeser dari harga saham ke kelanjutan produk, dukungan, dan kontrak.",
+  "summaryHtml": "<ul><li>Telkomsigma menyelesaikan divestasi seluruh kepemilikannya, yakni 70% saham Collega, kepada PT Vela Indonesia One senilai Rp304,9 miliar. Akta pengambilalihan diteken pada 21 Desember 2026, menindaklanjuti perjanjian bersyarat 8 Desember (IDX Channel, CNBC Indonesia).</li><li>Collega berdiri pada 2001 dan menyediakan core banking OLIBs, aplikasi perbankan digital, dan solusi pelaporan regulasi bagi lembaga keuangan, termasuk Bank Pembangunan Daerah atau BPD (CNBC Indonesia).</li><li>Pembeli merupakan bagian dari Vela Software Group di bawah Constellation Software Inc. yang tercatat di Bursa Efek Toronto dan berfokus mengakuisisi serta mengelola perusahaan perangkat lunak khusus industri (CNBC Indonesia).</li><li>Telkomsigma berinvestasi sejak Desember 2018 dan mencatat multiple on invested capital 1,85 kali. Pendapatan Collega tumbuh hampir dua kali lipat pada periode itu (IDX Channel).</li><li>Telkom menyebut penjualan ini bagian dari strategi TLKM30 untuk menyederhanakan portofolio dan fokus pada telekomunikasi serta infrastruktur digital (IDX Channel, Koran Jakarta).</li></ul>",
+  "analysisHtml": "<h3>Yang berpindah adalah sistem inti bank</h3><p>Core banking mencatat rekening, saldo, dan transaksi. Mengganti sistem semacam ini umumnya mahal dan berisiko, sehingga bank cenderung bertahan lama dengan satu pemasok. Karena itu, perubahan pemilik pemasok bagi BPD bukan sekadar berita pasar modal. Tidak ada sumber yang menyebut layanan akan terganggu, dan CEO Vela Software Southeast Asia My Le justru menyampaikan rencana memperkuat produk core banking yang digunakan BPD. Namun, janji strategis tetap perlu diterjemahkan ke dalam peta jalan produk dan komitmen layanan tertulis.</p><h3>Pemilik baru dengan model bisnis berbeda</h3><p>Bagi Telkom, Collega adalah salah satu bagian dari portofolio besar. Bagi Constellation, perusahaan perangkat lunak khusus industri adalah bisnis intinya. Perbedaan ini dapat menguntungkan pengguna: perhatian manajemen lebih terfokus dan pengalaman mengelola produk serupa lebih luas. Di sisi lain, pemilik yang hidup dari pendapatan perangkat lunak kemungkinan akan meninjau harga pemeliharaan, lisensi, dan prioritas pengembangan. Belum ada informasi mengenai hal itu, sehingga bank sebaiknya bertanya sekarang, bukan saat perpanjangan kontrak.</p><h3>Membaca nilai transaksi</h3><p>Dengan Rp304,9 miliar untuk 70% saham, nilai tersirat seluruh perusahaan sekitar Rp436 miliar menurut hitungan kami. Angka itu tidak dapat dinilai mahal atau murah karena pendapatan, laba, dan utang Collega tidak diungkap dalam sumber yang kami baca. Kelipatan 1,85 kali juga merupakan angka yang disampaikan perusahaan, tanpa rincian perhitungan.</p><h3>Apa yang belum jelas</h3><p>Pemegang 30% saham sisanya tidak disebut. Sumber juga berbeda: SWA menulis seluruh saham Collega kini dikuasai Vela, sedangkan IDX Channel dan Koran Jakarta menyebut kepemilikan Vela 70%. Jumlah bank pengguna OLIBs, nasib manajemen lama, serta kelanjutan kerja sama infrastruktur dengan Telkomsigma juga tidak dijelaskan. Bagi bank yang sistemnya terkait dengan kedua perusahaan, butir terakhir ini yang paling perlu ditanyakan.</p>",
+  "actionHtml": "<h3>Untuk CIO dan Direktur Operasional BPD</h3><ol><li>Minta Collega menyampaikan secara tertulis peta jalan OLIBs, daftar kontak dukungan, dan komitmen tingkat layanan setelah perubahan pemilik.</li><li>Periksa klausul perubahan pengendalian, escrow kode sumber, dan bantuan transisi dalam kontrak yang berjalan.</li><li>Pastikan apakah hosting, jaringan, atau layanan lain dari Telkomsigma terikat pada kontrak Collega.</li></ol><h3>Untuk Kepala Manajemen Risiko dan Kepatuhan</h3><ol><li>Perbarui penilaian risiko pihak ketiga, termasuk struktur kepemilikan baru, lokasi data, dan akses dari luar negeri bila ada.</li></ol><h3>Untuk Vendor Core Banking dan Integrator</h3><ol><li>Siapkan penawaran yang menekankan migrasi bertahap dan integrasi, bukan penggantian menyeluruh; bank jarang mengganti sistem inti hanya karena pemilik pemasok berubah.</li></ol>",
+  "faqHtml": "<h3>Siapa pemilik baru Collega Inti Pratama?</h3><p>PT Vela Indonesia One, bagian dari Vela Software Group di bawah Constellation Software Inc. asal Kanada, membeli 70% saham yang sebelumnya dimiliki Telkomsigma.</p><h3>Apa itu OLIBs?</h3><p>OLIBs adalah platform core banking milik Collega yang mendukung kebutuhan operasional perbankan, termasuk di lingkungan Bank Pembangunan Daerah.</p><h3>Mengapa Telkom menjual Collega?</h3><p>Telkom menyebutnya bagian dari strategi TLKM30, yaitu menyederhanakan portofolio dan memfokuskan sumber daya pada telekomunikasi dan infrastruktur digital.</p>",
+  "dataFigure": "Rp304,9 M",
+  "dataLabel": "nilai penjualan 70% saham Collega Inti Pratama oleh Telkomsigma",
+  "dataSource": "Keterbukaan informasi Telkom, dikutip CNBC Indonesia, 22 Desember 2026",
+  "seoTitle": "Telkomsigma Jual 70% Collega ke Vela Rp304,9 Miliar",
+  "seoDescription": "Telkomsigma menjual 70% saham Collega, pemasok core banking BPD, ke Vela Software senilai Rp304,9 miliar. Apa yang perlu diperiksa bank pengguna OLIBs?",
+  "audience": [
+    "CIO",
+    "Direktur Operasional",
+    "Kepala Manajemen Risiko",
+    "Vendor teknologi"
+  ],
+  "tags": [
+    "Telkomsigma",
+    "Collega Inti Pratama",
+    "Vela Software",
+    "Constellation Software",
+    "Core banking",
+    "BPD",
+    "Deals"
+  ],
+  "sources": [
+    {
+      "name": "CNBC Indonesia",
+      "title": "Anak Telkom (TLKM) Jual Bisnis Teknologi Ini ke Kanada, Cuan Rp304,9 M",
+      "url": "https://www.cnbcindonesia.com/market/20261222095112-17-796238/anak-telkom--tlkm--jual-bisnis-teknologi-ini-ke-kanada-cuan-rp3049-m",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "IDX Channel",
+      "title": "Telkomsigma Tuntaskan Divestasi Saham Collega Senilai Rp305 Miliar",
+      "url": "https://www.idxchannel.com/market-news/telkomsigma-tuntaskan-divestasi-saham-collega-senilai-rp305-miliar/all",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "SWA",
+      "title": "Telkom (TLKM) Rampungkan Divestasi Saham Collega, Pindah ke Tangan Vela Indonesia",
+      "url": "https://swa.co.id/read/480970/telkom-tlkm-rampungkan-divestasi-saham-collega-pindah-ke-tangan-vela-indonesia",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "Koran Jakarta",
+      "title": "Telkomsigma Divestasi 70 Persen Saham Collega Senilai Rp304,9 Miliar",
+      "url": "https://koran-jakarta.com/2026-12-21/telkomsigma-divestasi-70-persen-saham-collega-senilai-rp3049-miliar",
+      "date": "2026-12-21"
+    }
+  ],
+  "publishAt": "2026-12-24T07:30:00+07:00",
+  "en": {
+    "title": "Telkomsigma Sells 70% of Collega to Vela Software for Rp304.9 Billion, Putting Regional Banks’ Core System Under New Ownership",
+    "dek": "Telkom subsidiary Telkomsigma completed the sale of 70% of PT Collega Inti Pratama to a unit of Canada’s Vela Software on 21 December 2026. Collega supplies the OLIBs core banking system used by financial institutions, including regional development banks (BPD). For user banks, the question shifts from the share price to the continuity of the product, support and contracts.",
+    "summaryHtml": "<ul><li>Telkomsigma completed the divestment of its entire holding, 70% of Collega, to PT Vela Indonesia One for Rp304.9 billion. The acquisition deed was signed on 21 December 2026, following a conditional agreement on 8 December (IDX Channel, CNBC Indonesia).</li><li>Collega was founded in 2001 and provides the OLIBs core banking platform, digital banking applications and regulatory reporting solutions to financial institutions, including regional development banks (CNBC Indonesia).</li><li>The buyer is part of Vela Software Group under Constellation Software Inc., which is listed in Toronto and focuses on acquiring and managing industry-specific software companies (CNBC Indonesia).</li><li>Telkomsigma had invested since December 2018 and recorded a multiple on invested capital of 1.85 times. Collega’s revenue nearly doubled over the period (IDX Channel).</li><li>Telkom describes the sale as part of its TLKM30 strategy to simplify the portfolio and focus on telecommunications and digital infrastructure (IDX Channel, Koran Jakarta).</li></ul>",
+    "analysisHtml": "<h3>What changes hands is a bank’s core system</h3><p>Core banking records accounts, balances and transactions. Replacing such a system is generally costly and risky, so banks tend to stay with one supplier for a long time. For regional banks, a change in the supplier’s ownership is therefore more than capital-market news. No source says services will be disrupted, and My Le, CEO of Vela Software Southeast Asia, instead set out plans to strengthen the core banking product used by regional banks. Strategic promises still need to be turned into a product roadmap and written service commitments.</p><h3>A new owner with a different business model</h3><p>For Telkom, Collega was one part of a large portfolio. For Constellation, industry-specific software companies are the core business. The difference may benefit users: more focused management attention and wider experience with similar products. On the other hand, an owner that lives off software revenue is likely to review maintenance prices, licences and development priorities. There is no information on this yet, so banks should ask now rather than at contract renewal.</p><h3>Reading the price</h3><p>At Rp304.9 billion for 70%, the implied value of the whole company is about Rp436 billion by our calculation. It cannot be judged expensive or cheap, because Collega’s revenue, profit and debt are not disclosed in the sources we read. The 1.85-times multiple is also a figure given by the company, without details of the calculation.</p><h3>What is still unclear</h3><p>The holder of the remaining 30% is not named. Sources also differ: SWA writes that all Collega shares are now controlled by Vela, while IDX Channel and Koran Jakarta put Vela’s stake at 70%. The number of banks using OLIBs, the future of the existing management and the continuation of infrastructure cooperation with Telkomsigma are not explained either. For banks whose systems are tied to both companies, the last point is the most important to ask about.</p>",
+    "actionHtml": "<h3>For CIOs and Operations Directors at Regional Banks</h3><ol><li>Ask Collega for a written OLIBs roadmap, support contacts and service-level commitments after the change of ownership.</li><li>Check change-of-control, source-code escrow and transition-assistance clauses in current contracts.</li><li>Establish whether hosting, network or other Telkomsigma services are tied to the Collega contract.</li></ol><h3>For Heads of Risk and Compliance</h3><ol><li>Update the third-party risk assessment, including the new ownership structure, data location and any access from abroad.</li></ol><h3>For Core Banking Vendors and Integrators</h3><ol><li>Prepare offers built on phased migration and integration rather than full replacement; banks rarely change a core system just because the supplier’s owner has changed.</li></ol>",
+    "faqHtml": "<h3>Who is the new owner of Collega Inti Pratama?</h3><p>PT Vela Indonesia One, part of Vela Software Group under Canada’s Constellation Software Inc., bought the 70% stake previously held by Telkomsigma.</p><h3>What is OLIBs?</h3><p>OLIBs is Collega’s core banking platform, which supports banking operations, including at regional development banks.</p><h3>Why did Telkom sell Collega?</h3><p>Telkom says it is part of the TLKM30 strategy to simplify the portfolio and focus resources on telecommunications and digital infrastructure.</p>",
+    "dataFigure": "Rp304.9 bn",
+    "dataLabel": "value of Telkomsigma’s sale of 70% of Collega Inti Pratama",
+    "dataSource": "Telkom disclosure cited by CNBC Indonesia, 22 December 2026",
+    "seoTitle": "Telkomsigma Sells 70% of Collega to Vela for Rp304.9bn",
+    "seoDescription": "Telkomsigma sold 70% of Collega, a core banking supplier to regional banks, to Vela Software for Rp304.9 billion. What OLIBs user banks should check.",
+    "audience": [
+      "CIO",
+      "Operations Director",
+      "Head of Risk Management",
+      "Technology Vendor"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/telkomsigma-jual-70-persen-collega-vela-core-banking-bpd-en.jpg"
+  },
+  "ja": {
+    "title": "テルコムシグマ、銀行システムのCollega株70%をカナダVelaに売却　3049億ルピア、地方銀行の基幹系が新たな傘下に",
+    "dek": "国営通信テルコム・インドネシアの子会社テルコムシグマ（Telkomsigma）は2026年12月21日、PT Collega Inti Pratamaの株式70%をカナダ系Vela Softwareのインドネシア法人に売却する取引を完了した。Collegaは地方開発銀行（BPD）を含む金融機関に勘定系システム「OLIBs」を供給する。利用銀行にとっての論点は、株価ではなく製品、サポート、契約の継続性である。",
+    "summaryHtml": "<ul><li>テルコムシグマは保有するCollega株のすべてに当たる70%を、PT Vela Indonesia Oneに3049億ルピアで売却した。12月8日の条件付き契約を受け、12月21日に株式取得証書に署名した（IDX Channel、CNBC Indonesia）。</li><li>Collegaは2001年設立で、勘定系基盤OLIBs、デジタルバンキングアプリ、規制報告ソリューションを、BPDを含む金融機関に提供している（CNBC Indonesia）。</li><li>買い手はトロント証券取引所上場のConstellation Software傘下にあるVela Software Groupの一員で、業種特化型ソフトウエア企業の買収と運営に注力する（CNBC Indonesia）。</li><li>テルコムシグマは2018年12月に出資を始め、投下資本倍率（MOIC）は1.85倍だった。この間にCollegaの売上高は2倍近くに伸びた（IDX Channel）。</li><li>テルコムは今回の売却を、事業構成を簡素化し、通信とデジタルインフラに集中する「TLKM30」戦略の一環と説明している（IDX Channel、Koran Jakarta）。</li></ul>",
+    "analysisHtml": "<h3>移るのは銀行の心臓部</h3><p>勘定系は口座、残高、取引を記録する。その刷新は一般に費用もリスクも大きく、銀行は一つの供給元を長く使い続ける傾向がある。このためBPDにとって供給元の所有者交代は、単なる資本市場のニュースではない。サービスに支障が出るとした出典はなく、Vela Software Southeast Asiaのミー・レー（My Le）最高経営責任者（CEO）はむしろ、BPDが使う勘定系製品を強化する方針を示した。もっとも、戦略上の約束は製品ロードマップと書面によるサービス保証に落とし込まれる必要がある。</p><h3>事業モデルの異なる新オーナー</h3><p>テルコムにとってCollegaは大きな事業群の一部だった。Constellationにとっては業種特化型ソフト企業こそが本業である。この違いは利用者に有利に働きうる。経営の関心が集中し、類似製品の運営経験も豊富だからだ。一方で、ソフトの収益で成り立つオーナーは、保守料金、ライセンス、開発の優先順位を見直す可能性が高い。現時点で情報はなく、銀行は契約更新時ではなく今のうちに確認すべきだ。</p><h3>取引額の読み方</h3><p>70%で3049億ルピアという価格から、全体の企業価値は約4360億ルピアと単純計算できる。ただし、確認した出典ではCollegaの売上高、利益、負債が開示されておらず、割高か割安かは判断できない。1.85倍という倍率も会社側の説明であり、計算の内訳は示されていない。</p><h3>まだ分からないこと</h3><p>残る30%の株主は明らかにされていない。出典間の食い違いもある。SWAはCollegaの全株式がVelaの支配下に入ったと書くが、IDX ChannelとKoran JakartaはVelaの持ち分を70%とする。OLIBsの利用銀行数、現経営陣の処遇、テルコムシグマとのインフラ面の協力が続くかどうかも説明がない。両社にシステムが関わる銀行にとっては、最後の点が最も確認を要する。</p>",
+    "actionHtml": "<h3>BPDのCIO・業務担当取締役</h3><ol><li>所有者交代後のOLIBsのロードマップ、サポート窓口、サービス水準の保証を書面で示すようCollegaに求める。</li><li>現行契約の支配権変更条項、ソースコード・エスクロー、移行支援の条項を点検する。</li><li>テルコムシグマのホスティングや回線などがCollegaの契約とひも付いているかを確認する。</li></ol><h3>リスク管理・コンプライアンス責任者</h3><ol><li>新たな所有構造、データの所在、国外からのアクセスの有無を含め、第三者リスク評価を更新する。</li></ol><h3>勘定系ベンダー・システムインテグレーター</h3><ol><li>全面刷新ではなく段階的移行と連携を軸にした提案を用意する。供給元の所有者が変わっただけで基幹系を入れ替える銀行はまれだ。</li></ol>",
+    "faqHtml": "<h3>Collega Inti Pratamaの新しい所有者は誰か</h3><p>カナダのConstellation Software傘下のVela Software Groupに属するPT Vela Indonesia Oneが、テルコムシグマの保有していた70%を取得した。</p><h3>OLIBsとは何か</h3><p>Collegaの勘定系基盤で、地方開発銀行を含む銀行の業務運営を支えている。</p><h3>テルコムはなぜCollegaを売却したのか</h3><p>事業構成を簡素化し、経営資源を通信とデジタルインフラに集中する「TLKM30」戦略の一環だと説明している。</p>",
+    "dataFigure": "Rp3049億",
+    "dataLabel": "テルコムシグマによるCollega Inti Pratama株70%の売却額",
+    "dataSource": "テルコムの適時開示（CNBC Indonesia、2026年12月22日）",
+    "seoTitle": "テルコムシグマ、Collega株70%をVelaに売却",
+    "seoDescription": "地方銀行の勘定系を担うCollegaの株式70%を、テルコムシグマがカナダ系Velaに3049億ルピアで売却。OLIBs利用銀行が確認すべき点を解説。",
+    "audience": [
+      "CIO",
+      "業務担当取締役",
+      "リスク管理責任者",
+      "ITベンダー"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/telkomsigma-jual-70-persen-collega-vela-core-banking-bpd-ja.jpg"
+  },
+  "language": "id",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/telkomsigma-jual-70-persen-collega-vela-core-banking-bpd.jpg"
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "ojk-bi-siaga-siber-bank-nataru-tanggung-jawab-vendor",
+  "category": "Cybersecurity & Data Protection",
+  "articleType": "analisis",
+  "title": "OJK dan BI Minta Bank Siaga Siber 24/7 Saat Nataru: Tanggung Jawab Tetap di Bank, Bukan di Vendor",
+  "dek": "Dalam tiga hari, OJK dan Bank Indonesia meminta bank serta penyelenggara sistem pembayaran memperketat pengamanan siber selama libur Natal dan Tahun Baru. OJK menegaskan pemakaian vendor tidak memindahkan tanggung jawab bank atas keamanan sistem dan data nasabah. Pesan ini penting bagi bank yang menjalankan sebagian operasional TI lewat pihak ketiga, dan bagi vendor yang melayaninya.",
+  "summaryHtml": "<ul><li>Pada 21 Desember 2026, OJK meminta bank memantau keamanan sistem 24 jam setiap hari, memperkuat deteksi dini melalui Security Operations Center (SOC) dan Fraud Detection System (FDS), serta menguji kesiapan penanganan insiden secara berkala (detikFinance).</li><li>Kepala Eksekutif Pengawas Perbankan OJK Dian Ediana Rae menyatakan bank tetap bertanggung jawab penuh atas penyelenggaraan TI, termasuk pengelolaan risiko, keamanan sistem, dan pelindungan data nasabah, meski memakai pihak ketiga (CNBC Indonesia).</li><li>OJK meminta bank memiliki mekanisme penundaan transaksi atau penutupan sementara kanal pembayaran bila terdeteksi indikasi fraud atau kejahatan siber berisiko tinggi, serta mekanisme untuk menindak rekening penampungan (mule account) (detikFinance).</li><li>Pada 23 Desember, Bank Indonesia meminta industri sistem pembayaran menerapkan manajemen risiko sesuai PBI Nomor 10 Tahun 2025. Langkahnya dapat berupa pembatasan limit dan waktu transaksi bila risiko tereskalasi atau tidak sesuai profil pengguna (CNBC Indonesia).</li><li>Acuan OJK adalah POJK 11/POJK.03/2022, SEOJK 29/SEOJK.03/2022, dan PADK OJK 1/2026. Arahan serupa disampaikan lewat diskusi kelompok terarah pada 3 Desember serta surat kepada seluruh bank pada Februari, Agustus, dan November 2026 (detikFinance).</li></ul>",
+  "analysisHtml": "<h3>Bukan aturan baru, tetapi pengingat yang berulang</h3><p>Tidak ada kewajiban hukum baru dalam pernyataan pekan ini; OJK merujuk pada ketentuan yang sudah berlaku. Yang patut dicatat adalah frekuensinya: tiga gelombang surat ke seluruh bank dalam setahun, satu forum pada awal Desember, lalu siaran pers menjelang libur. Pola itu kemungkinan menunjukkan bahwa otoritas menilai penerapan di lapangan belum merata. Bagi direksi, konsekuensinya sederhana: setelah diingatkan berkali-kali, alasan belum siap akan makin sulit diterima bila insiden terjadi.</p><h3>Kontrak vendor tidak memindahkan risiko</h3><p>Bank dapat mengalihdayakan pekerjaan, tetapi menurut OJK tidak dapat mengalihdayakan akuntabilitas. Ini mengubah cara membaca kontrak layanan. Klausul ganti rugi dari vendor mungkin menutup sebagian kerugian finansial, tetapi tidak menghapus kewajiban bank kepada nasabah dan pengawas. OJK juga mensyaratkan bank memastikan kualifikasi penyedia jasa, termasuk tenaga ahli bersertifikat. Artinya, pertanyaan yang relevan pada libur panjang bukan hanya apakah bank punya petugas jaga, melainkan apakah vendor juga punya, dan siapa yang berwenang mengambil keputusan pada pukul tiga pagi.</p><h3>Ketergantungan pada satu orang adalah celah</h3><p>OJK meminta fungsi pemantauan dan penanganan insiden berjalan tanpa bergantung pada personel tertentu. Libur akhir tahun adalah ujian nyata untuk syarat ini, karena staf senior yang memegang akses dan pengetahuan kunci biasanya mengambil cuti pada saat transaksi berpotensi naik. Prosedur yang hanya ada di kepala satu administrator adalah risiko operasional, betapapun canggih perangkat keamanannya.</p><h3>Menghentikan transaksi juga punya harga</h3><p>OJK dan BI sama-sama membuka ruang untuk menunda atau membatasi transaksi. Bagi keamanan, langkah ini masuk akal. Bagi pelaku usaha, transaksi sah yang tertahan pada puncak belanja dapat berarti pembayaran pemasok atau penjualan yang tertunda. Ambang batas FDS karena itu perlu diuji sebelum dipakai, dan nasabah korporasi perlu jalur konfirmasi cepat. Sumber yang kami baca tidak memuat jumlah serangan, ambang batas yang seragam, maupun sanksi khusus untuk periode libur ini.</p>",
+  "actionHtml": "<h3>Untuk CIO dan CISO Bank</h3><ol><li>Susun daftar jaga hingga awal Januari yang mencakup tim internal dan setiap vendor kritis, lengkap dengan pengganti dan nomor eskalasi.</li><li>Uji satu skenario insiden bersama vendor utama: siapa memutus akses, siapa menutup kanal, dan siapa melapor ke OJK.</li><li>Tinjau akses istimewa milik vendor dan nonaktifkan yang tidak diperlukan selama libur.</li></ol><h3>Untuk Kepala Manajemen Risiko dan Kepatuhan</h3><ol><li>Petakan kontrak vendor TI terhadap POJK 11/POJK.03/2022 dan PADK OJK 1/2026, terutama hak audit, waktu pelaporan insiden, dan kualifikasi tenaga ahli.</li><li>Tetapkan secara tertulis kriteria penundaan transaksi dan pejabat yang berwenang menyetujuinya.</li></ol><h3>Untuk CFO dan Bendahara Perusahaan</h3><ol><li>Majukan pembayaran penting sebelum hari libur dan siapkan kanal cadangan bila satu bank membatasi transaksi.</li></ol><h3>Untuk Vendor TI Perbankan</h3><ol><li>Kirimkan lebih dahulu daftar kontak siaga, bukti sertifikasi tenaga ahli, dan prosedur pelaporan insiden kepada bank klien.</li></ol>",
+  "faqHtml": "<h3>Apakah bank tetap bertanggung jawab jika serangan siber terjadi lewat vendor?</h3><p>Ya. OJK menyatakan penggunaan pihak ketiga tidak mengalihkan tanggung jawab bank atas keamanan sistem dan pelindungan data nasabah.</p><h3>Aturan apa yang mengatur keamanan siber bank umum di Indonesia?</h3><p>OJK merujuk antara lain pada POJK 11/POJK.03/2022, SEOJK 29/SEOJK.03/2022 tentang ketahanan dan keamanan siber, serta PADK OJK Nomor 1 Tahun 2026.</p><h3>Mengapa transaksi bisa dibatasi selama libur Nataru?</h3><p>OJK dan BI meminta penyelenggara dapat menunda atau membatasi transaksi ketika mendeteksi risiko tinggi atau pola yang tidak sesuai dengan profil pengguna.</p>",
+  "dataFigure": "24/7",
+  "dataLabel": "pemantauan keamanan sistem yang diminta OJK kepada bank menjelang libur akhir tahun",
+  "dataSource": "OJK, 21 Desember 2026",
+  "seoTitle": "OJK: Tanggung Jawab Siber Bank Tak Beralih ke Vendor",
+  "seoDescription": "OJK dan BI minta bank siaga siber 24/7 selama Nataru. Pemakaian vendor tidak memindahkan tanggung jawab bank. Ini langkah untuk CIO, CISO, dan vendor.",
+  "audience": [
+    "CIO",
+    "CISO",
+    "Kepala Manajemen Risiko",
+    "CFO"
+  ],
+  "tags": [
+    "OJK",
+    "Bank Indonesia",
+    "Keamanan siber",
+    "Perbankan",
+    "Risiko pihak ketiga",
+    "Fraud Detection System",
+    "Nataru"
+  ],
+  "sources": [
+    {
+      "name": "CNBC Indonesia",
+      "title": "OJK Ingatkan Bank: Tanggung Jawab Siber Tak Bisa Dilempar ke Vendor",
+      "url": "https://www.cnbcindonesia.com/market/20261222071603-17-796189/ojk-ingatkan-bank-tanggung-jawab-siber-tak-bisa-dilempar-ke-vendor",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "detikFinance",
+      "title": "Wanti-wanti Serangan Siber, OJK Minta Bank Siaga 24 Jam!",
+      "url": "https://finance.detik.com/moneter/d-8808284/wanti-wanti-serangan-siber-ojk-minta-bank-siaga-24-jam",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "title": "Waspada! BI Ingatkan Risiko Serangan Siber Saat Nataru",
+      "url": "https://www.cnbcindonesia.com/news/20261223195752-4-796944/waspada-bi-ingatkan-risiko-serangan-siber-saat-nataru",
+      "date": "2026-12-23"
+    }
+  ],
+  "publishAt": "2026-12-24T06:00:00+07:00",
+  "en": {
+    "title": "OJK and Bank Indonesia Ask Banks for 24/7 Cyber Readiness Over the Holidays: Banks, Not Vendors, Stay Responsible",
+    "dek": "Within three days, the Financial Services Authority (OJK) and Bank Indonesia asked banks and payment system operators to tighten cyber security over the Christmas and New Year holidays. OJK stressed that using vendors does not shift a bank’s responsibility for system security and customer data. The message matters to banks that run part of their IT operations through third parties, and to the vendors serving them.",
+    "summaryHtml": "<ul><li>On 21 December 2026, OJK asked banks to monitor system security 24 hours a day, strengthen early detection through security operations centres (SOC) and fraud detection systems (FDS), and test incident readiness regularly (detikFinance).</li><li>OJK’s chief executive for banking supervision, Dian Ediana Rae, said banks remain fully responsible for running their IT, including risk management, system security and customer data protection, even when they use third parties (CNBC Indonesia).</li><li>OJK asked banks to have mechanisms to delay transactions or temporarily close payment channels when high-risk fraud or cybercrime is detected, and to act on mule accounts (detikFinance).</li><li>On 23 December, Bank Indonesia asked the payment system industry to apply risk management under Regulation PBI 10/2025. Measures may include limits on transaction amounts and hours when risk escalates or does not match a user’s profile (CNBC Indonesia).</li><li>OJK refers to POJK 11/POJK.03/2022, SEOJK 29/SEOJK.03/2022 and PADK OJK 1/2026. Similar guidance was given at a focus group discussion on 3 December and in letters to all banks in February, August and November 2026 (detikFinance).</li></ul>",
+    "analysisHtml": "<h3>Not a new rule, but a repeated reminder</h3><p>This week’s statements create no new legal obligation; OJK refers to rules already in force. What stands out is the frequency: three rounds of letters to all banks in a year, a forum in early December, then a press release before the holidays. The pattern probably indicates that the authority sees uneven implementation. For boards the consequence is simple: after repeated reminders, not being ready will be harder to accept as an explanation if an incident occurs.</p><h3>A vendor contract does not move the risk</h3><p>Banks can outsource work but, according to OJK, not accountability. This changes how a service contract should be read. A vendor’s indemnity clause may cover part of the financial loss, but it does not remove the bank’s obligations to customers and supervisors. OJK also requires banks to verify the qualifications of providers, including certified experts. The relevant question over a long holiday is therefore not only whether the bank has staff on duty, but whether the vendor does too, and who has the authority to decide at three in the morning.</p><h3>Dependence on one person is a gap</h3><p>OJK wants monitoring and incident handling to run without depending on particular staff. The year-end holiday is a real test, because senior staff who hold key access and knowledge usually take leave just when transactions may rise. A procedure that exists only in one administrator’s head is an operational risk, however advanced the security tools.</p><h3>Stopping transactions also has a price</h3><p>Both OJK and BI leave room to delay or limit transactions. For security this makes sense. For businesses, a legitimate transaction held up at peak shopping time can mean a delayed supplier payment or sale. FDS thresholds therefore need testing before use, and corporate customers need a fast confirmation channel. The sources we read give no number of attacks, no uniform threshold and no specific sanction for this holiday period.</p>",
+    "actionHtml": "<h3>For Bank CIOs and CISOs</h3><ol><li>Draw up a duty roster until early January covering the internal team and every critical vendor, with backups and escalation numbers.</li><li>Test one incident scenario with the main vendor: who cuts access, who closes channels and who reports to OJK.</li><li>Review vendors’ privileged access and disable what is not needed over the holidays.</li></ol><h3>For Heads of Risk and Compliance</h3><ol><li>Map IT vendor contracts against POJK 11/POJK.03/2022 and PADK OJK 1/2026, especially audit rights, incident reporting times and expert qualifications.</li><li>Set out in writing the criteria for delaying transactions and who may approve it.</li></ol><h3>For CFOs and Corporate Treasurers</h3><ol><li>Bring forward important payments before the holidays and prepare a backup channel in case one bank limits transactions.</li></ol><h3>For Banking IT Vendors</h3><ol><li>Proactively send client banks your on-call contacts, proof of expert certification and incident reporting procedure.</li></ol>",
+    "faqHtml": "<h3>Is a bank still responsible if a cyberattack comes through a vendor?</h3><p>Yes. OJK says using third parties does not shift a bank’s responsibility for system security and customer data protection.</p><h3>Which rules govern cyber security at Indonesian commercial banks?</h3><p>OJK refers among others to POJK 11/POJK.03/2022, SEOJK 29/SEOJK.03/2022 on cyber resilience and security, and PADK OJK 1/2026.</p><h3>Why might transactions be limited over the holidays?</h3><p>OJK and BI want operators to be able to delay or limit transactions when they detect high risk or patterns that do not match a user’s profile.</p>",
+    "dataFigure": "24/7",
+    "dataLabel": "system security monitoring OJK asked of banks ahead of the year-end holidays",
+    "dataSource": "OJK, 21 December 2026",
+    "seoTitle": "OJK: Banks Stay Liable for Cyber Security, Not Vendors",
+    "seoDescription": "OJK and BI ask banks for 24/7 cyber readiness over the holidays. Using vendors does not shift responsibility. Steps for CIOs, CISOs and vendors.",
+    "audience": [
+      "CIO",
+      "CISO",
+      "Head of Risk Management",
+      "CFO"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ojk-bi-siaga-siber-bank-nataru-tanggung-jawab-vendor-en.jpg"
+  },
+  "ja": {
+    "title": "インドネシア金融当局、年末年始の銀行に24時間のサイバー警戒を要請　「外部委託でも責任は銀行」",
+    "dek": "インドネシア金融庁（OJK）とインドネシア銀行（BI、中央銀行）は3日の間に相次ぎ、銀行と決済事業者に対し年末年始のサイバー対策強化を求めた。OJKは、ベンダーを使ってもシステムの安全と顧客データに対する銀行の責任は移らないと明言した。IT運用の一部を外部に委ねる銀行と、それを支えるベンダーの双方に関わる。",
+    "summaryHtml": "<ul><li>OJKは2026年12月21日、銀行に対し、システムの24時間監視、セキュリティー監視センター（SOC）と不正検知システム（FDS）による早期検知の強化、インシデント対応態勢の定期的な検証を求めた（detikFinance）。</li><li>OJKのディアン・エディアナ・ラエ銀行監督担当長官は、第三者を利用する場合でも、リスク管理、システムの安全、顧客データ保護を含むIT運営の責任は全面的に銀行が負うと述べた（CNBC Indonesia）。</li><li>OJKは、高リスクの不正やサイバー犯罪の兆候を検知した際に取引を保留し、または決済チャネルを一時閉鎖する仕組みと、不正資金の受け皿口座（ミュールアカウント）への対処の仕組みを備えるよう求めた（detikFinance）。</li><li>BIは12月23日、決済業界に対し、中銀規則PBI 2025年第10号に沿ったリスク管理を要請した。リスクが高まった場合や利用者の属性に合わない場合には、取引の上限額や時間帯の制限もありうるとした（CNBC Indonesia）。</li><li>OJKが根拠に挙げるのはPOJK 11/POJK.03/2022、SEOJK 29/SEOJK.03/2022、PADK OJK 2026年第1号である。同様の指示は12月3日の討議会と、2月、8月、11月の全銀行宛て書簡でも伝えていた（detikFinance）。</li></ul>",
+    "analysisHtml": "<h3>新規則ではなく、繰り返される念押し</h3><p>今週の発表に新たな法的義務はなく、OJKは既存の規定を引用している。注目すべきは頻度だ。1年に3度の全銀行宛て書簡、12月初めの会合、そして休暇前の声明と続いた。現場での実施にばらつきがあると当局がみている可能性が高い。経営陣にとっての帰結は明快で、何度も注意を受けた後では、事故が起きた際に「準備不足」という説明は通りにくくなる。</p><h3>ベンダー契約ではリスクは移せない</h3><p>OJKの立場では、銀行は業務を外部委託できても説明責任は委託できない。これは業務委託契約の読み方を変える。ベンダーの補償条項は金銭的損失の一部を補うかもしれないが、顧客と監督当局に対する銀行の義務は消えない。OJKは、有資格の専門人材を含め、委託先の適格性を確認することも銀行に求めている。長期休暇中に問うべきは、銀行に当直がいるかだけではない。ベンダー側にもいるか、午前3時に誰が決断する権限を持つかである。</p><h3>特定の個人への依存が弱点になる</h3><p>OJKは、監視と事故対応が特定の人員に依存せずに機能することを求めている。年末休暇はその実地試験となる。重要な権限と知識を持つベテランが、取引が増えかねない時期に休みを取ることが多いためだ。一人の管理者の頭の中にしかない手順は、どれほど高度な防御製品を導入していても業務上のリスクである。</p><h3>取引停止にも代償がある</h3><p>OJKとBIはともに、取引の保留や制限の余地を認めている。安全の観点では合理的だ。一方、企業にとっては、繁忙期に正当な取引が止まれば、仕入れ先への支払いや販売が遅れかねない。FDSの閾値は運用前に検証し、法人顧客には迅速な確認窓口を用意する必要がある。なお、確認した出典には攻撃件数、統一的な閾値、今回の休暇期間に特有の制裁についての記載はない。</p>",
+    "actionHtml": "<h3>銀行のCIO・CISO</h3><ol><li>社内チームと重要ベンダーのすべてを含む1月初めまでの当直表を、代替要員と緊急連絡先とともに作成する。</li><li>主要ベンダーと合同で一つの事故シナリオを訓練し、誰がアクセスを遮断し、誰がチャネルを閉じ、誰がOJKに報告するかを確かめる。</li><li>ベンダーの特権アクセスを点検し、休暇中に不要なものを無効にする。</li></ol><h3>リスク管理・コンプライアンス責任者</h3><ol><li>ITベンダー契約をPOJK 11/POJK.03/2022とPADK OJK 2026年第1号に照らし、特に監査権、事故報告の期限、専門人材の資格を確認する。</li><li>取引を保留する基準と承認権限者を文書で定める。</li></ol><h3>CFO・財務責任者</h3><ol><li>重要な支払いは休暇前に前倒しし、取引銀行の一つが取引を制限した場合の代替手段を用意する。</li></ol><h3>銀行向けITベンダー</h3><ol><li>緊急連絡先、専門人材の資格証明、事故報告手順を、顧客の銀行に先回りして提出する。</li></ol>",
+    "faqHtml": "<h3>ベンダー経由でサイバー攻撃を受けた場合も銀行が責任を負うのか</h3><p>負う。OJKは、第三者の利用によってシステムの安全と顧客データ保護に関する銀行の責任は移転しないとしている。</p><h3>インドネシアの商業銀行のサイバーセキュリティーを定める規則は何か</h3><p>OJKは、POJK 11/POJK.03/2022、サイバー耐性と安全に関するSEOJK 29/SEOJK.03/2022、PADK OJK 2026年第1号などを挙げている。</p><h3>年末年始に取引が制限されることがあるのはなぜか</h3><p>高いリスクや利用者の属性に合わない取引を検知した際に、事業者が保留や制限をできるようOJKとBIが求めているためだ。</p>",
+    "dataFigure": "24時間",
+    "dataLabel": "OJKが年末休暇を前に銀行に求めたシステム監視体制（年中無休）",
+    "dataSource": "OJK（2026年12月21日）",
+    "seoTitle": "OJK「外部委託でもサイバー責任は銀行」",
+    "seoDescription": "インドネシア金融庁と中銀が年末年始の24時間サイバー警戒を銀行に要請。ベンダー利用でも責任は銀行に残る。CIO・CISOの対応策を解説。",
+    "audience": [
+      "CIO",
+      "CISO",
+      "リスク管理責任者",
+      "CFO"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ojk-bi-siaga-siber-bank-nataru-tanggung-jawab-vendor-ja.jpg"
+  },
+  "language": "id",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ojk-bi-siaga-siber-bank-nataru-tanggung-jawab-vendor.jpg"
+}

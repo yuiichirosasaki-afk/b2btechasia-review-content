@@ -1,0 +1,100 @@
+{
+  "slug": "biaya-nadi-dsi-05-persen-nilai-ekspor-batu-bara-sawit-ferroalloy",
+  "category": "Legal, Compliance & Governance Tech",
+  "articleType": "analisis",
+  "title": "Biaya Portal NADI Ditetapkan 0,5% Nilai Ekspor plus Rp2,5 Juta per Kontrak, Pengusaha Nikel Minta Ditinjau",
+  "dek": "PT Danantara Sumberdaya Indonesia (DSI) mengumumkan tarif layanan ekspor batu bara, sawit, dan ferroalloy yang berlaku mulai 1 Januari 2027. Ini menjawab pertanyaan yang tersisa sejak jadwal portal NADI diumumkan. Bagi eksportir bermargin tipis, dampaknya terasa pada laba, sementara penagihan sebelum dokumen masuk ke Bea Cukai menambah titik kritis baru dalam proses ekspor.",
+  "summaryHtml": "<ul><li>DSI menetapkan dua komponen: Rp2,5 juta sekali untuk setiap kontrak penjualan yang diterima setelah validasi, dan 0,5% dari nilai ekspor FOB dalam Pemberitahuan Ekspor Barang (PEB), minimum Rp10.000 per PEB (CNBC Indonesia, 22 Desember 2026).</li><li>Penagihan dilakukan setelah PEB lolos pemeriksaan DSI dan sebelum dokumen diteruskan ke sistem CEISA Bea Cukai. Selama uji coba 15–31 Desember 2026, kedua tarif ditetapkan Rp0 (CNBC Indonesia).</li><li>Tiga peraturan Menteri Perdagangan, yaitu Permendag 36, 37, dan 38 Tahun 2026, diundangkan pada 16 Desember. Kewajiban menyampaikan kontrak dan dokumen ekspor lewat NADI berlaku mulai 1 Januari 2027 (SWA).</li><li>Forum Industri Nikel Indonesia (FINI) meminta tarif 0,5% ditinjau. Menurut hitungannya, pada ekspor US$100 juta dengan margin 5%, biaya itu menyerap sekitar 10% keuntungan; pada margin 2%, sekitar 25% (CNBC Indonesia, 23 Desember).</li><li>Asosiasi Pertambangan Batubara Indonesia (APBI) mendukung perbaikan tata kelola, tetapi anggotanya sedang menghitung ulang biaya. DSI menyatakan dana juga dipakai untuk pelatihan, sertifikasi, dan perluasan akses pasar (CNBC Indonesia).</li></ul>",
+  "analysisHtml": "<h3>Persentase kecil, dasar pengenaan besar</h3><p>Tarif 0,5% terlihat ringan karena dibandingkan dengan nilai penjualan. Padahal, biaya itu dibayar dari margin. Itulah inti hitungan FINI: semakin tipis margin, semakin besar bagian laba yang terserap. Skala totalnya juga tidak kecil. Kontan mencatat ekspor ketiga komoditas pada 2025 mencapai US$66,1 miliar. Jika nilai yang sama dikenai 0,5%, penerimaan DSI secara kasar sekitar US$330 juta setahun. Ini ilustrasi kami, bukan proyeksi DSI; sumber yang kami baca tidak memuat target penerimaan.</p><h3>Biaya mengikuti harga, bukan beban kerja</h3><p>FINI mempertanyakan apakah transaksi US$10 juta benar-benar sepuluh kali lebih rumit diperiksa daripada transaksi US$1 juta. APBI menyoroti hal serupa: bila harga atau volume naik, biaya ikut naik. Dari sisi DSI, tarif disebut mempertimbangkan manfaat, struktur biaya, dan profitabilitas tiap industri, serta diposisikan sebagai pendanaan bersama untuk ekosistem ekspor. Perdebatan berikutnya kemungkinan bergeser dari besaran tarif ke transparansi: berapa yang terkumpul, untuk apa, dan kapan dievaluasi.</p><h3>Titik kritis baru sebelum Bea Cukai</h3><p>Bagi tim operasional, waktu penagihan mungkin lebih penting daripada tarifnya. Tagihan terbit setelah PEB lolos pemeriksaan DSI dan sebelum diteruskan ke CEISA. Sumber tidak merinci apakah pelunasan menjadi syarat penerusan dokumen, tetapi urutan itu berarti persetujuan pembayaran internal yang lambat berpotensi menahan pengapalan. Perusahaan dengan banyak kontrak kecil juga menanggung biaya tetap berulang, sehingga struktur kontrak kini punya konsekuensi biaya.</p><h3>Yang belum terjawab</h3><p>Belum jelas perlakuan pajak atas biaya ini, mekanisme pengembalian bila ekspor batal, prosedur ketika portal terganggu, dan jadwal evaluasi tarif. DSI menjanjikan pendampingan 24 jam bila terjadi kendala teknis. Hingga 23 Desember, sumber tidak menyebut adanya perubahan tarif atas permintaan asosiasi.</p>",
+  "actionHtml": "<h3>Untuk CFO dan Kepala Keuangan</h3><ol><li>Hitung ulang margin per kontrak dengan biaya 0,5% FOB dan Rp2,5 juta per kontrak, lalu tentukan apakah harga jual baru perlu disesuaikan.</li><li>Siapkan jalur persetujuan pembayaran cepat untuk tagihan NADI agar tidak menahan penerusan PEB.</li></ol><h3>Untuk Kepala Ekspor dan Kepatuhan</h3><ol><li>Selesaikan registrasi akun dan uji unggah kontrak sebelum 31 Desember, selama tarif masih Rp0.</li><li>Samakan data kontrak, PEB, dan invoice, karena DSI memeriksa kesesuaian sebelum dokumen diteruskan.</li><li>Tetapkan pembagian tugas dan akses dengan perusahaan pengurusan jasa kepabeanan (PPJK).</li></ol><h3>Untuk CIO dan Vendor Perangkat Lunak</h3><ol><li>Tambahkan nomor kontrak NADI, status validasi, dan biaya layanan sebagai data di ERP agar rekonsiliasi per pengapalan dapat dilakukan otomatis.</li></ol>",
+  "faqHtml": "<h3>Berapa biaya ekspor melalui portal NADI?</h3><p>Rp2,5 juta untuk setiap kontrak penjualan yang diterima, ditambah 0,5% dari nilai ekspor FOB dalam PEB dengan minimum Rp10.000 per PEB.</p><h3>Kapan biaya NADI mulai berlaku?</h3><p>Mulai 1 Januari 2027. Selama masa uji coba 15–31 Desember 2026, tarifnya Rp0.</p><h3>Komoditas apa yang wajib melalui NADI?</h3><p>Batu bara, kelapa sawit, dan paduan besi (ferroalloy). Eksportir tetap dapat bertransaksi dengan pembelinya, tetapi kontrak dan dokumen ekspor wajib disampaikan lewat portal.</p>",
+  "dataFigure": "0,5%",
+  "dataLabel": "dari nilai ekspor FOB: biaya variabel layanan portal NADI mulai 1 Januari 2027",
+  "dataSource": "PT DSI, dikutip CNBC Indonesia, 22 Desember 2026",
+  "seoTitle": "Biaya Portal NADI: 0,5% Nilai Ekspor + Rp2,5 Juta",
+  "seoDescription": "DSI menetapkan biaya NADI 0,5% nilai ekspor plus Rp2,5 juta per kontrak mulai 1 Januari 2027 untuk batu bara, sawit, dan ferroalloy. Ini dampaknya.",
+  "audience": [
+    "CFO",
+    "Kepala Ekspor",
+    "Kepala Kepatuhan",
+    "CIO"
+  ],
+  "tags": [
+    "NADI",
+    "Danantara Sumberdaya Indonesia",
+    "Ekspor",
+    "PEB",
+    "CEISA",
+    "FINI",
+    "APBI"
+  ],
+  "sources": [
+    {
+      "name": "CNBC Indonesia",
+      "title": "Resmi! Ini Rincian Fee Ekspor Batu Bara, CPO & Ferroalloy Lewat PT DSI",
+      "url": "https://www.cnbcindonesia.com/news/20261222162525-4-796421/resmi-ini-rincian-fee-ekspor-batu-bara-cpo-ferroalloy-lewat-pt-dsi",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "title": "Dikenakan Biaya Rp2,5 Juta & 0,5% Nilai Ekspor, Ini Reaksi Pengusaha",
+      "url": "https://www.cnbcindonesia.com/news/20261223132045-4-796752/dikenakan-biaya-rp25-juta-05-nilai-ekspor-ini-reaksi-pengusaha",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "SWA",
+      "title": "Kemendag Terbitkan Tiga Aturan Perubahan Ekspor SDA Strategis",
+      "url": "https://swa.co.id/read/480974/kemendag-terbitkan-tiga-aturan-perubahan-ekspor-sda-strategis",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "Kontan",
+      "title": "DSI Targetkan Portal NADI Beroperasi 1 Januari 2027, Ini Persiapannya",
+      "url": "https://nasional.kontan.co.id/news/dsi-targetkan-portal-nadi-beroperasi-1-januari-2027-ini-persiapannya",
+      "date": "2026-11-27"
+    }
+  ],
+  "publishAt": "2026-12-24T09:00:00+07:00",
+  "en": {
+    "title": "NADI Export Portal Fee Set at 0.5% of Export Value plus Rp2.5 Million per Contract; Nickel Industry Asks for a Review",
+    "dek": "PT Danantara Sumberdaya Indonesia (DSI) has announced the service fees for coal, palm oil and ferroalloy exports that apply from 1 January 2027. This answers the question left open since the NADI portal timetable was announced. For exporters with thin margins the effect shows up in profit, while billing before documents reach Customs adds a new critical point in the export process.",
+    "summaryHtml": "<ul><li>DSI set two components: Rp2.5 million once for each sales contract accepted after validation, and 0.5% of the FOB export value in the export declaration (PEB), with a minimum of Rp10,000 per declaration (CNBC Indonesia, 22 December 2026).</li><li>Billing takes place after the declaration passes DSI’s check and before it is forwarded to Customs’ CEISA system. During the trial from 15 to 31 December 2026, both fees are set at zero (CNBC Indonesia).</li><li>Three Trade Ministry regulations, numbers 36, 37 and 38 of 2026, were promulgated on 16 December. The obligation to submit contracts and export documents through NADI applies from 1 January 2027 (SWA).</li><li>The Indonesian Nickel Industry Forum (FINI) asked for the 0.5% fee to be reviewed. By its calculation, on exports of US$100 million with a 5% margin the fee absorbs about 10% of profit; at a 2% margin, about 25% (CNBC Indonesia, 23 December).</li><li>The Indonesian Coal Mining Association (APBI) supports better governance, but its members are recalculating costs. DSI says the funds will also go to training, certification and wider market access (CNBC Indonesia).</li></ul>",
+    "analysisHtml": "<h3>A small percentage on a large base</h3><p>A 0.5% fee looks light because it is compared with sales value. It is paid, however, out of margin. That is the core of FINI’s calculation: the thinner the margin, the larger the share of profit absorbed. The total is not small either. Kontan reported that exports of the three commodities reached US$66.1 billion in 2025. If the same value were charged 0.5%, DSI’s revenue would be roughly US$330 million a year. This is our illustration, not a DSI projection; the sources we read contain no revenue target.</p><h3>The fee follows price, not workload</h3><p>FINI questions whether a US$10 million transaction is really ten times harder to check than a US$1 million one. APBI makes a similar point: if prices or volumes rise, so does the fee. DSI says the tariff takes into account benefits, cost structure and each industry’s profitability, and presents it as joint funding for the export ecosystem. The debate will probably shift from the rate to transparency: how much is collected, what it is used for and when it is reviewed.</p><h3>A new critical point before Customs</h3><p>For operations teams, the timing of billing may matter more than the rate. The bill is issued after the declaration passes DSI’s check and before it is forwarded to CEISA. The sources do not specify whether payment is a condition for forwarding, but the sequence means slow internal payment approval could hold up a shipment. Companies with many small contracts also bear a repeated fixed cost, so contract structure now has cost consequences.</p><h3>What remains unanswered</h3><p>Still unclear are the tax treatment of the fee, refunds if an export is cancelled, the procedure when the portal is down and the timetable for reviewing the tariff. DSI promises 24-hour assistance for technical problems. As of 23 December, the sources mention no change to the tariff in response to the associations’ requests.</p>",
+    "actionHtml": "<h3>For CFOs and Finance Heads</h3><ol><li>Recalculate margin per contract with 0.5% of FOB value and Rp2.5 million per contract, then decide whether new selling prices need adjusting.</li><li>Set up a fast payment approval route for NADI bills so they do not delay forwarding of declarations.</li></ol><h3>For Heads of Export and Compliance</h3><ol><li>Complete account registration and test contract uploads before 31 December, while the fees are still zero.</li><li>Align data across contracts, declarations and invoices, because DSI checks consistency before forwarding documents.</li><li>Agree on division of tasks and access with your customs broker (PPJK).</li></ol><h3>For CIOs and Software Vendors</h3><ol><li>Add the NADI contract number, validation status and service fee as ERP data so reconciliation per shipment can be automated.</li></ol>",
+    "faqHtml": "<h3>How much does it cost to export through the NADI portal?</h3><p>Rp2.5 million for each accepted sales contract, plus 0.5% of the FOB export value in the declaration, with a minimum of Rp10,000 per declaration.</p><h3>When do NADI fees take effect?</h3><p>From 1 January 2027. During the trial period of 15–31 December 2026 the fees are zero.</p><h3>Which commodities must go through NADI?</h3><p>Coal, palm oil and ferroalloys. Exporters can still deal with their own buyers, but contracts and export documents must be submitted through the portal.</p>",
+    "dataFigure": "0.5%",
+    "dataLabel": "of FOB export value: variable service fee of the NADI portal from 1 January 2027",
+    "dataSource": "PT DSI, cited by CNBC Indonesia, 22 December 2026",
+    "seoTitle": "NADI Portal Fee: 0.5% of Export Value + Rp2.5 Million",
+    "seoDescription": "DSI sets NADI fees at 0.5% of export value plus Rp2.5 million per contract from 1 January 2027 for coal, palm oil and ferroalloys. What it means.",
+    "audience": [
+      "CFO",
+      "Head of Export",
+      "Head of Compliance",
+      "CIO"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/biaya-nadi-dsi-05-persen-nilai-ekspor-batu-bara-sawit-ferroalloy-en.jpg"
+  },
+  "ja": {
+    "title": "インドネシアの輸出窓口「NADI」、手数料は輸出額の0.5%＋契約ごとに250万ルピア　ニッケル業界は見直し要求",
+    "dek": "国営輸出会社PT Danantara Sumberdaya Indonesia（DSI）は、2027年1月1日から石炭、パーム油、合金鉄の輸出に課すサービス手数料を公表した。NADIポータルの日程発表以来、残されていた疑問への答えとなる。利幅の薄い輸出企業では利益に響くうえ、税関に書類が届く前に請求が生じるため、輸出手続きに新たな要所が加わる。",
+    "summaryHtml": "<ul><li>手数料は二本立てである。検証を経て受理された売買契約1件につき1回250万ルピア、そして輸出申告書（PEB）記載のFOB輸出額の0.5%（申告1件につき最低1万ルピア）を徴収する（CNBC Indonesia、2026年12月22日）。</li><li>請求は、申告書がDSIの審査を通過した後、税関システムCEISAに転送される前に行われる。12月15〜31日の試行期間中は両手数料ともゼロとする（CNBC Indonesia）。</li><li>商業相規則2026年第36号、37号、38号が12月16日に公布された。契約書と輸出書類をNADI経由で提出する義務は2027年1月1日に始まる（SWA）。</li><li>インドネシア・ニッケル産業フォーラム（FINI）は0.5%の見直しを求めた。輸出額1億ドル、利益率5%の場合、手数料は利益の約10%、利益率2%なら約25%を吸収すると試算する（CNBC Indonesia、12月23日）。</li><li>インドネシア石炭鉱業協会（APBI）は統治の改善を支持する一方、会員企業が費用を再計算しているとした。DSIは手数料収入を研修、認証支援、市場開拓にも充てると説明する（CNBC Indonesia）。</li></ul>",
+    "analysisHtml": "<h3>率は小さいが、課される土台は大きい</h3><p>0.5%が軽く見えるのは売上高と比べるからだ。実際には利幅の中から支払う。FINIの試算の核心はここにあり、利幅が薄いほど利益に占める負担は重くなる。総額も小さくない。Kontanによると、3品目の輸出額は2025年に661億ドルに達した。同額に0.5%を課せば、DSIの収入は大まかに年3億3000万ドルとなる。これは単純計算による例示であり、DSIの見通しではない。確認した出典に収入目標の記載はなかった。</p><h3>手数料は作業量ではなく価格に連動する</h3><p>FINIは、1000万ドルの取引の審査が100万ドルの取引より本当に10倍複雑なのかと疑問を呈する。APBIも、価格や数量が上がれば手数料も増えると指摘した。DSI側は、便益、費用構造、各産業の収益性を考慮した料率であり、輸出の生態系への共同投資だと位置づける。今後の論点は料率そのものから、いくら集まり、何に使い、いつ見直すのかという透明性に移る可能性が高い。</p><h3>税関の手前に生じる新たな要所</h3><p>実務担当者にとっては、料率より請求の時期のほうが重要かもしれない。請求書はDSIの審査通過後、CEISAへの転送前に発行される。支払いが転送の条件になるのかは出典に明記されていないが、この順序では社内の支払い承認の遅れが船積みを止めかねない。小口契約を多く抱える企業は固定費を繰り返し負担することにもなり、契約の組み方が費用を左右するようになる。</p><h3>まだ答えのない点</h3><p>手数料の税務上の扱い、輸出中止時の返金、ポータル障害時の手順、料率の見直し時期は明らかになっていない。DSIは技術的な問題に24時間体制で対応するとしている。12月23日時点の報道に、業界団体の要望を受けた料率変更の記述はない。</p>",
+    "actionHtml": "<h3>CFO・財務責任者</h3><ol><li>FOB輸出額の0.5%と契約1件250万ルピアを織り込んで契約ごとの利益率を再計算し、新規の販売価格を見直すか判断する。</li><li>NADIの請求が申告書の転送を遅らせないよう、迅速な支払い承認の経路を整える。</li></ol><h3>輸出・コンプライアンス責任者</h3><ol><li>手数料がゼロの12月31日までにアカウント登録を済ませ、契約書のアップロードを試す。</li><li>DSIが転送前に整合性を審査するため、契約書、申告書、請求書のデータを一致させる。</li><li>通関業者（PPJK）との役割分担とアクセス権限を取り決める。</li></ol><h3>CIO・ソフトウエアベンダー</h3><ol><li>NADIの契約番号、検証状況、手数料をERPのデータ項目に加え、船積みごとの照合を自動化する。</li></ol>",
+    "faqHtml": "<h3>NADIポータル経由の輸出にはいくらかかるか</h3><p>受理された売買契約1件につき250万ルピアに加え、申告書記載のFOB輸出額の0.5%がかかる。申告1件当たりの最低額は1万ルピアである。</p><h3>NADIの手数料はいつから適用されるか</h3><p>2027年1月1日からである。2026年12月15〜31日の試行期間中はゼロとなる。</p><h3>NADIの利用が義務となる品目は何か</h3><p>石炭、パーム油、合金鉄（フェロアロイ）である。輸出企業は従来どおり買い手と取引できるが、契約書と輸出書類はポータル経由で提出しなければならない。</p>",
+    "dataFigure": "0.5%",
+    "dataLabel": "NADIポータルの変動手数料（FOB輸出額に対する比率、2027年1月1日から）",
+    "dataSource": "PT DSI（CNBC Indonesia、2026年12月22日）",
+    "seoTitle": "NADI手数料、輸出額の0.5%＋契約250万ルピア",
+    "seoDescription": "DSIが石炭・パーム油・合金鉄の輸出手数料を公表。2027年1月から輸出額の0.5%と契約ごとに250万ルピア。利益と実務への影響を解説。",
+    "audience": [
+      "CFO",
+      "輸出責任者",
+      "コンプライアンス責任者",
+      "CIO"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/biaya-nadi-dsi-05-persen-nilai-ekspor-batu-bara-sawit-ferroalloy-ja.jpg"
+  },
+  "language": "id",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/biaya-nadi-dsi-05-persen-nilai-ekspor-batu-bara-sawit-ferroalloy.jpg"
+}
