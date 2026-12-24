@@ -67,9 +67,9 @@
       "IT Operations",
       "SaaS and security vendors"
     ],
-    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/gangguan-microsoft-365-november-2026-pelajaran-ketergantungan-saas-en.png"
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/gangguan-microsoft-365-november-2026-pelajaran-ketergantungan-saas-en.jpg"
   },
-  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/gangguan-microsoft-365-november-2026-pelajaran-ketergantungan-saas.png",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/gangguan-microsoft-365-november-2026-pelajaran-ketergantungan-saas.jpg",
   "ja": {
     "title": "Microsoft 365の世界的障害で8サービス停止、BSSNは便乗攻撃を警告　SaaS依存の教訓",
     "dek": "2026年11月13日未明（ジャカルタ時間）からのMicrosoft 365の世界的な障害で、インドネシアの政府機関や企業のメール、コラボレーション、さらにセキュリティ管理画面までが影響を受けた。Microsoftは攻撃の証拠はないとしたが、国家サイバー暗号庁（BSSN）は、障害中の混乱がフィッシングの隙になると警告した。",
@@ -88,6 +88,6 @@
       "IT運用",
       "SaaS・セキュリティベンダー"
     ],
-    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/gangguan-microsoft-365-november-2026-pelajaran-ketergantungan-saas-ja.png"
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/gangguan-microsoft-365-november-2026-pelajaran-ketergantungan-saas-ja.jpg"
   }
 }

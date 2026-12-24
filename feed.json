@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T08:44:38+07:00",
+  "generatedAt": "2026-12-24T08:48:09+07:00",
   "site": "B2B Tech Asia Review",
   "articles": [
     {
@@ -11413,9 +11413,9 @@
           "Exporters and importers",
           "Payment fintechs"
         ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/empat-bank-sentral-asean-mou-transaksi-mata-uang-lokal-lct-en.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/empat-bank-sentral-asean-mou-transaksi-mata-uang-lokal-lct-en.jpg"
       },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/empat-bank-sentral-asean-mou-transaksi-mata-uang-lokal-lct.png",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/empat-bank-sentral-asean-mou-transaksi-mata-uang-lokal-lct.jpg",
       "ja": {
         "title": "インドネシア・マレーシア・タイ・フィリピンの中銀が現地通貨決済で覚書　ルピアとペソの直接決済へ",
         "dek": "インドネシア銀行、マレーシア中央銀行、タイ中央銀行、フィリピン中央銀行は2026年11月13日、現地通貨決済（LCT）に関する新たな覚書に署名した。フィリピン、マレーシア、タイと取引する企業のCFOにとって、米ドルを介した二重の両替なしに決済する選択肢が開ける。",
@@ -11448,7 +11448,7 @@
             }
           ]
         },
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/empat-bank-sentral-asean-mou-transaksi-mata-uang-lokal-lct-ja.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/empat-bank-sentral-asean-mou-transaksi-mata-uang-lokal-lct-ja.jpg"
       }
     },
     {
@@ -11520,9 +11520,9 @@
           "IT Operations",
           "SaaS and security vendors"
         ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/gangguan-microsoft-365-november-2026-pelajaran-ketergantungan-saas-en.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/gangguan-microsoft-365-november-2026-pelajaran-ketergantungan-saas-en.jpg"
       },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/gangguan-microsoft-365-november-2026-pelajaran-ketergantungan-saas.png",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/gangguan-microsoft-365-november-2026-pelajaran-ketergantungan-saas.jpg",
       "ja": {
         "title": "Microsoft 365の世界的障害で8サービス停止、BSSNは便乗攻撃を警告　SaaS依存の教訓",
         "dek": "2026年11月13日未明（ジャカルタ時間）からのMicrosoft 365の世界的な障害で、インドネシアの政府機関や企業のメール、コラボレーション、さらにセキュリティ管理画面までが影響を受けた。Microsoftは攻撃の証拠はないとしたが、国家サイバー暗号庁（BSSN）は、障害中の混乱がフィッシングの隙になると警告した。",
@@ -11541,7 +11541,7 @@
           "IT運用",
           "SaaS・セキュリティベンダー"
         ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/gangguan-microsoft-365-november-2026-pelajaran-ketergantungan-saas-ja.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/gangguan-microsoft-365-november-2026-pelajaran-ketergantungan-saas-ja.jpg"
       }
     },
     {
@@ -11641,9 +11641,9 @@
           "CIOs and Legal",
           "Payment providers"
         ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/asean-defa-ditandatangani-dampak-ecommerce-perusahaan-indonesia-en.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/asean-defa-ditandatangani-dampak-ecommerce-perusahaan-indonesia-en.jpg"
       },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/asean-defa-ditandatangani-dampak-ecommerce-perusahaan-indonesia.png",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/asean-defa-ditandatangani-dampak-ecommerce-perusahaan-indonesia.jpg",
       "ja": {
         "title": "ASEAN、マニラでDEFAに署名　データ・決済・AIの越境ルールが11カ国を拘束へ",
         "dek": "ASEAN加盟国は2026年11月14日、マニラでデジタル経済枠組み協定（DEFA）に署名した。域内で初めての、単独で法的拘束力を持つデジタル経済協定だ。国境を越えて販売や決済を行うインドネシア企業にとって、ルールの対象は電子商取引だけでなく、データ、決済、デジタルID、AIへと広がる。",
@@ -11676,7 +11676,7 @@
             }
           ]
         },
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/asean-defa-ditandatangani-dampak-ecommerce-perusahaan-indonesia-ja.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/asean-defa-ditandatangani-dampak-ecommerce-perusahaan-indonesia-ja.jpg"
       }
     },
     {
@@ -12323,7 +12323,7 @@
           }
         ]
       },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/serangan-siber-2-2-juta-indonesia-analisis.png",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/serangan-siber-2-2-juta-indonesia-analisis.jpg",
       "en": {
         "title": "2.2 Million Cyberattacks on Indonesia in 24 Hours: Reading the Numbers Behind the Panic",
         "dek": "Attempted cyberattacks on Indonesia shown on the FortiGuard Labs dashboard rose from about 350,600 to 2.2 million in three days. The number is real, but it is not a count of breached systems. The biggest risk for companies lies elsewhere.",
@@ -12360,7 +12360,7 @@
             }
           ]
         },
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/serangan-siber-2-2-juta-indonesia-analisis-en.png",
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/serangan-siber-2-2-juta-indonesia-analisis-en.jpg",
         "audience": [
           "CIO / CISO",
           "Board of directors",
@@ -12410,7 +12410,7 @@
             }
           ]
         },
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/serangan-siber-2-2-juta-indonesia-analisis-ja.png"
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/serangan-siber-2-2-juta-indonesia-analisis-ja.jpg"
       }
     }
   ]

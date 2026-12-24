@@ -98,7 +98,7 @@
       }
     ]
   },
-  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/serangan-siber-2-2-juta-indonesia-analisis.png",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/serangan-siber-2-2-juta-indonesia-analisis.jpg",
   "en": {
     "title": "2.2 Million Cyberattacks on Indonesia in 24 Hours: Reading the Numbers Behind the Panic",
     "dek": "Attempted cyberattacks on Indonesia shown on the FortiGuard Labs dashboard rose from about 350,600 to 2.2 million in three days. The number is real, but it is not a count of breached systems. The biggest risk for companies lies elsewhere.",
@@ -135,7 +135,7 @@
         }
       ]
     },
-    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/serangan-siber-2-2-juta-indonesia-analisis-en.png",
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/serangan-siber-2-2-juta-indonesia-analisis-en.jpg",
     "audience": [
       "CIO / CISO",
       "Board of directors",
@@ -185,6 +185,6 @@
         }
       ]
     },
-    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/serangan-siber-2-2-juta-indonesia-analisis-ja.png"
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/serangan-siber-2-2-juta-indonesia-analisis-ja.jpg"
   }
 }
