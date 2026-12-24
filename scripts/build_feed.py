@@ -1,12 +1,17 @@
 #!/usr/bin/env python3
-"""Rebuild feed.json from articles/ (last 30 days by publishAt, newest first)."""
+"""Rebuild feed.json from articles/ (last 30 days by publishAt, newest first).
+
+FEED_DAYS=120 python3 scripts/build_feed.py widens the window once, so that a change to older
+articles (e.g. a new hero image) reaches Wix. The next daily run goes back to 30 days.
+"""
 import json
+import os
 from pathlib import Path
 from datetime import datetime, timedelta, timezone
 
 ROOT = Path(__file__).resolve().parent.parent
 WIB = timezone(timedelta(hours=7))
-DAYS = 30
+DAYS = int(os.environ.get("FEED_DAYS", "30"))
 
 now = datetime.now(WIB)
 items = []
