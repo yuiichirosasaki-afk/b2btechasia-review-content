@@ -1,0 +1,93 @@
+{
+  "slug": "tarif-batas-bawah-angkutan-barang-kemenhub-zero-odol-2027",
+  "category": "Logistics & Supply Chain Tech",
+  "articleType": "analisis",
+  "title": "Tarif Batas Bawah Angkutan Barang Dikaji Jelang Zero ODOL 1 Januari, ALFI: Pemilik Barang Ikut Menekan Harga",
+  "dek": "Menteri Perhubungan Dudy Purwagandhi meminta kajian tarif batas bawah angkutan logistik untuk menekan praktik kelebihan dimensi dan muatan (ODOL). Kebijakan Zero ODOL sendiri tetap berjalan pada 1 Januari 2027. Karena tarif belum ditetapkan, pemilik barang dan pengusaha truk harus merundingkan sendiri kenaikan biaya.",
+  "summaryHtml": "<ul><li>Dudy mengatakan pada 18 Desember 2026 bahwa ia sudah meminta Badan Kebijakan Transportasi mengkaji tarif batas bawah. Selama ini tarif angkutan barang mengikuti mekanisme pasar (detikFinance).</li><li>Dudy mencontohkan truk berkapasitas 10 ton yang dipaksa membawa 20 ton (detikFinance, kumparan).</li><li>Penindakan Zero ODOL lewat sekitar 51 titik ETLE mulai memberi sanksi pada 1 Januari 2027. Operasi gabungan dimulai 6 Januari, selama 10 hari setiap bulan hingga April (kumparan).</li><li>Pelanggaran dimensi kendaraan diproses secara pidana, berbeda dengan kelebihan muatan (kumparan).</li><li>Wakil Ketua Umum ALFI Harry Sutanto mendukung pengaturan tarif, tetapi menilai persoalan tidak langsung selesai karena pemilik barang ikut menekan harga (Kontan).</li></ul>",
+  "analysisHtml": "<h3>Sanksi datang lebih dulu, tarif menyusul</h3><p>Urutan waktunya menentukan siapa yang menanggung beban. Penindakan dimulai 1 Januari, sedangkan tarif batas bawah baru berupa kajian tanpa angka maupun tanggal. Dalam masa antara itu, pengusaha truk yang patuh membawa muatan lebih sedikit per perjalanan. Dalam contoh menteri, muatan 20 ton yang tadinya sekali jalan menjadi dua kali jalan. Biaya per ton naik, tetapi tidak ada aturan yang memaksa pelanggan membayar lebih.</p><h3>Pesaing termurah belum tentu paling efisien</h3><p>Harry menjelaskan operator dengan truk lama sudah selesai menanggung penyusutan, sehingga dapat menawar lebih murah daripada pemilik truk baru. Tarif minimum akan mempersempit selisih itu dan menguntungkan perusahaan yang sudah meremajakan armada. Namun, bila batasnya terlalu rendah, praktik lama akan bertahan. Bila terlalu tinggi, pemilik barang kemungkinan beralih ke armada sendiri atau moda lain.</p><h3>Pengawasan tarif lebih sulit daripada pengawasan muatan</h3><p>Muatan dapat ditimbang dan dimensi dapat diukur. Tarif tersembunyi dalam kontrak, potongan harga, dan subkontrak berlapis. Tanpa data kontrak atau dokumen angkut digital, batas bawah mudah dilanggar di atas kertas. Ini penilaian kami; sumber belum menjelaskan cara pengawasannya. ALFI sendiri memperkirakan penerapannya bertahap menurut kesiapan wilayah.</p><h3>Yang belum dijawab</h3><p>Sumber berbeda dalam cakupan: detikFinance menulis tarif batas bawah, sedangkan kumparan menyebut batas bawah dan batas atas. Integrasi data kendaraan dengan kepolisian juga masih ditargetkan rampung 31 Desember. Permintaan ALFI agar tarif tol kendaraan niaga dievaluasi belum mendapat jawaban dalam berita tersebut.</p>",
+  "actionHtml": "<h3>Untuk Kepala Rantai Pasok dan Pemilik Barang</h3><ol><li>Hitung ulang biaya per ton dengan muatan sesuai ketentuan, bukan muatan yang biasa dibawa.</li><li>Masukkan klausul penyesuaian harga bila tarif batas bawah terbit pada masa kontrak.</li><li>Minta bukti kepatuhan dimensi dan muatan dari setiap vendor angkutan.</li></ol><h3>Untuk Perusahaan Angkutan</h3><ol><li>Siapkan rincian biaya operasional per rute sebagai dasar negosiasi.</li><li>Periksa dimensi seluruh armada sebelum 1 Januari karena pelanggarannya dapat berujung pidana.</li></ol><h3>Untuk Vendor Teknologi Logistik</h3><ol><li>Tawarkan pencatatan muatan dan biaya per perjalanan yang dapat dipakai sebagai bukti kepatuhan.</li></ol>",
+  "faqHtml": "<h3>Kapan tarif batas bawah angkutan barang berlaku?</h3><p>Belum ada tanggalnya. Kementerian Perhubungan masih mengkajinya.</p><h3>Kapan sanksi Zero ODOL dimulai?</h3><p>Penindakan lewat ETLE dimulai 1 Januari 2027, disusul operasi gabungan mulai 6 Januari.</p><h3>Apa beda sanksi kelebihan muatan dan kelebihan dimensi?</h3><p>Kelebihan dimensi diproses lewat jalur pidana, sedangkan kelebihan muatan diperlakukan sebagai pelanggaran.</p>",
+  "dataFigure": "51 titik",
+  "dataLabel": "ETLE yang mulai memberi sanksi pelanggaran ODOL pada 1 Januari 2027",
+  "dataSource": "Kemenhub via kumparan, 18 Desember 2026",
+  "seoTitle": "Tarif Batas Bawah Angkutan Barang Dikaji Jelang Zero ODOL",
+  "seoDescription": "Kemenhub kaji tarif batas bawah angkutan barang, sanksi Zero ODOL mulai 1 Januari 2027. Ini dampak bagi pemilik barang dan pengusaha truk.",
+  "audience": [
+    "Kepala Rantai Pasok",
+    "Kepala Operasional",
+    "CFO",
+    "Pengusaha Angkutan"
+  ],
+  "tags": [
+    "Tarif batas bawah",
+    "Zero ODOL",
+    "Kemenhub",
+    "ALFI",
+    "Angkutan barang",
+    "ETLE"
+  ],
+  "sources": [
+    {
+      "name": "Kontan",
+      "title": "ALFI: Aturan Tarif Batas Bawah Tak Cukup untuk Atasi Praktik ODOL",
+      "url": "https://industri.kontan.co.id/news/alfi-aturan-tarif-batas-bawah-tak-cukup-untuk-atasi-praktik-odol",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "detikFinance",
+      "title": "Pemerintah Mau Atur Tarif Batas Bawah Angkutan Logistik",
+      "url": "https://finance.detik.com/energi/d-8804341/pemerintah-mau-atur-tarif-batas-bawah-angkutan-logistik",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "kumparan",
+      "title": "Menhub Kaji Tarif Batas Bawah Logistik, Zero ODOL Berlaku 2027",
+      "url": "https://kumparan.com/ave-gunanto/menhub-kaji-tarif-batas-bawah-logistik-zero-odol-berlaku-2027-28mxYDf5cg8",
+      "date": "2026-12-18"
+    }
+  ],
+  "publishAt": "2026-12-25T12:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Indonesia Studies Freight Price Floor as Zero ODOL Starts January 1; Forwarders Say Cargo Owners Also Push Prices Down",
+    "dek": "Transport Minister Dudy Purwagandhi has asked for a study of a minimum tariff for freight transport to curb over-dimension and overloaded trucks (ODOL). The Zero ODOL policy itself still starts on January 1, 2027. With no tariff set, cargo owners and truckers must negotiate the higher costs themselves.",
+    "summaryHtml": "<ul><li>Dudy said on December 18, 2026 that he had asked the Transportation Policy Agency to study a minimum tariff. Freight rates have so far followed the market (detikFinance).</li><li>He gave the example of a truck with a 10-ton capacity being made to carry 20 tons (detikFinance, kumparan).</li><li>Around 51 electronic enforcement (ETLE) points will begin issuing Zero ODOL sanctions on January 1, 2027. Joint operations start on January 6, for 10 days each month until April (kumparan).</li><li>Vehicle dimension violations are handled as criminal cases, unlike overloading (kumparan).</li><li>Harry Sutanto, deputy chair of the forwarders’ association ALFI, supports regulating tariffs but says it will not settle the matter at once because cargo owners also push prices down (Kontan).</li></ul>",
+    "analysisHtml": "<h3>Sanctions come first, tariffs later</h3><p>The order of events decides who carries the burden. Enforcement begins on January 1, while the price floor is only a study with no figure or date. In between, compliant truckers carry less per trip. In the minister’s example, 20 tons that used to move in one trip would need two. Cost per ton rises, but no rule obliges customers to pay more.</p><h3>The cheapest rival is not always the most efficient</h3><p>Harry explains that operators with old trucks have finished paying depreciation and can bid lower than owners of new ones. A minimum tariff would narrow that gap and favor companies that have renewed their fleets. If the floor is too low, old practices will survive. If it is too high, cargo owners may turn to their own fleets or other modes.</p><h3>Policing prices is harder than policing loads</h3><p>Loads can be weighed and dimensions measured. Prices are hidden in contracts, discounts and layers of subcontracting. Without contract data or digital transport documents, a floor is easily broken on paper. This is our assessment; the sources do not explain how it would be supervised. ALFI itself expects a phased rollout according to each region’s readiness.</p><h3>What remains unanswered</h3><p>Sources differ on scope: detikFinance writes of a minimum tariff, while kumparan mentions both a floor and a ceiling. Integration of vehicle data with the police is still targeted for completion on December 31. ALFI’s request for a review of toll rates for commercial vehicles received no answer in these reports.</p>",
+    "actionHtml": "<h3>For Heads of Supply Chain and Cargo Owners</h3><ol><li>Recalculate cost per ton using legal loads, not the loads usually carried.</li><li>Add a price adjustment clause in case a minimum tariff is issued during the contract.</li><li>Ask every trucking vendor for proof of compliance on dimensions and loads.</li></ol><h3>For Trucking Companies</h3><ol><li>Prepare a breakdown of operating costs by route as a basis for negotiation.</li><li>Check the dimensions of the whole fleet before January 1, because violations can lead to criminal proceedings.</li></ol><h3>For Logistics Technology Vendors</h3><ol><li>Offer load and cost records per trip that can serve as proof of compliance.</li></ol>",
+    "faqHtml": "<h3>When will the freight price floor take effect?</h3><p>There is no date yet. The Transport Ministry is still studying it.</p><h3>When do Zero ODOL sanctions start?</h3><p>Enforcement through ETLE starts on January 1, 2027, followed by joint operations from January 6.</p><h3>How do sanctions differ for overloading and over-dimension?</h3><p>Over-dimension cases follow the criminal route, while overloading is treated as an infraction.</p>",
+    "dataFigure": "51 points",
+    "dataLabel": "Electronic enforcement points that begin sanctioning ODOL violations on January 1, 2027",
+    "dataSource": "Transport Ministry via kumparan, December 18, 2026",
+    "seoTitle": "Indonesia Weighs Freight Price Floor Before Zero ODOL",
+    "seoDescription": "Indonesia is studying a freight price floor as Zero ODOL sanctions start January 1, 2027. What it means for cargo owners and trucking companies.",
+    "audience": [
+      "Head of Supply Chain",
+      "Head of Operations",
+      "CFO",
+      "Trucking Company"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/tarif-batas-bawah-angkutan-barang-kemenhub-zero-odol-2027-en.jpg"
+  },
+  "ja": {
+    "title": "インドネシア、貨物運賃の下限設定を検討　過積載ゼロ政策は1月1日開始、業界は「荷主も価格を圧迫」",
+    "dek": "インドネシアのドゥディ・プルワガンディ運輸相は、過大寸法・過積載（ODOL）を抑えるため、貨物運賃の下限設定の検討を指示した。「ゼロODOL」政策自体は予定通り2027年1月1日に始まる。運賃の規則が無いまま、荷主と運送会社は費用の上昇分を自ら交渉することになる。",
+    "summaryHtml": "<ul><li>ドゥディ運輸相は2026年12月18日、運輸政策庁（BKT）に運賃の下限の検討を求めたと述べた。貨物運賃はこれまで市場に委ねられてきた（detikFinance）。</li><li>同相は、積載量10トンのトラックに20トンを積む例を挙げた（detikFinance、kumparan）。</li><li>約51カ所の電子取り締まり設備（ETLE）が2027年1月1日からゼロODOLの制裁を始める。合同取り締まりは1月6日に始まり、4月まで毎月10日間行う（kumparan）。</li><li>車両寸法の違反は、過積載とは異なり刑事手続きで扱われる（kumparan）。</li><li>物流・フォワーダー協会（ALFI）のハリー・スタント副会長は運賃規制を支持しつつ、荷主も価格を圧迫しているため、すぐに解決するわけではないとの見方を示した（Kontan）。</li></ul>",
+    "analysisHtml": "<h3>制裁が先、運賃は後</h3><p>時間の順序が、誰が負担を負うかを決める。取り締まりは1月1日に始まるが、運賃の下限は金額も日程も無い検討段階にある。その間、規則を守る運送会社は1回に運べる量が減る。運輸相の例では、1回で運んでいた20トンに2回の運行が必要になる。トン当たりの費用は上がるが、顧客に値上げを受け入れさせる規則は無い。</p><h3>最も安い競合が最も効率的とは限らない</h3><p>ハリー氏によると、古いトラックを使う事業者は減価償却が終わっており、新車を持つ会社より安い価格を出せる。下限運賃はこの差を縮め、車両を更新した会社に有利に働く。ただし、下限が低すぎれば従来の慣行が残り、高すぎれば荷主が自社便やほかの輸送手段に移る可能性がある。</p><h3>運賃の監視は積載量の監視より難しい</h3><p>積載量は量れ、寸法は測れる。一方、運賃は契約や値引き、多重の下請けの中に隠れる。契約データや電子的な輸送書類が無ければ、下限は書面の上で容易に破られる。これは本稿の評価であり、監視の方法は出典に示されていない。ALFI自身は、地域の準備状況に応じた段階的な導入を見込む。</p><h3>残された疑問</h3><p>対象範囲は報道によって異なる。detikFinanceは下限運賃と伝え、kumparanは下限と上限の双方に触れた。警察との車両データの統合も、12月31日の完了を目指す段階にある。商用車の高速道路料金を見直すというALFIの要望について、これらの記事に回答は見当たらない。</p>",
+    "actionHtml": "<h3>サプライチェーン責任者・荷主</h3><ol><li>従来の積載量ではなく、規則に沿った積載量でトン当たりの費用を計算し直す。</li><li>契約期間中に下限運賃が定められた場合に備え、価格調整条項を入れる。</li><li>すべての運送会社に、寸法と積載量の順守を示す証拠を求める。</li></ol><h3>運送会社</h3><ol><li>交渉の根拠として、路線ごとの運行費用の内訳を用意する。</li><li>寸法違反は刑事手続きにつながりうるため、1月1日までに全車両の寸法を点検する。</li></ol><h3>物流テクノロジー事業者</h3><ol><li>順守の証拠として使える、運行ごとの積載量と費用の記録を提案する。</li></ol>",
+    "faqHtml": "<h3>貨物運賃の下限はいつ適用されるのか</h3><p>日程は決まっていない。運輸省が検討を続けている。</p><h3>ゼロODOLの制裁はいつ始まるのか</h3><p>ETLEによる取り締まりは2027年1月1日に始まり、合同取り締まりが1月6日から続く。</p><h3>過積載と過大寸法で制裁はどう違うのか</h3><p>過大寸法は刑事手続きで扱われ、過積載は違反行為として処理される。</p>",
+    "dataFigure": "51カ所",
+    "dataLabel": "2027年1月1日からODOL違反への制裁を始める電子取り締まり設備（ETLE）",
+    "dataSource": "運輸省、kumparan（2026年12月18日）",
+    "seoTitle": "インドネシア、貨物運賃の下限を検討",
+    "seoDescription": "インドネシア運輸省が貨物運賃の下限設定を検討している。過積載ゼロ政策の制裁は2027年1月1日に始まる。荷主と運送会社への影響を解説する。",
+    "audience": [
+      "サプライチェーン責任者",
+      "オペレーション責任者",
+      "CFO",
+      "運送会社"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/tarif-batas-bawah-angkutan-barang-kemenhub-zero-odol-2027-ja.jpg"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/tarif-batas-bawah-angkutan-barang-kemenhub-zero-odol-2027.jpg"
+}

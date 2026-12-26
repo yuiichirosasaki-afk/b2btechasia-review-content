@@ -1,0 +1,99 @@
+{
+  "slug": "google-wajibkan-izin-agen-ai-ad-manager-dv360-januari-2027",
+  "category": "Marketing Technology",
+  "articleType": "analisis",
+  "title": "Google Wajibkan Izin bagi Agen AI di Ad Manager dan DV360 Mulai Januari 2027, Google Ads Tidak Masuk Daftar",
+  "dek": "Mulai Januari 2027, agen AI dan peramban otonom tidak boleh membaca atau mengubah data di produk platform iklan Google tanpa izin tegas. Tanggal pasti dan cara mengajukan izin belum dijelaskan. Agensi dan tim media yang memakai agen peramban untuk menarik laporan perlu memeriksa alat mereka sekarang.",
+  "summaryHtml": "<ul><li>Tim Google Ad Manager memperbarui bagian aktivitas terlarang dalam kebijakan program platformnya. Pengguna akan memerlukan izin tegas untuk memakai peramban otonom, agen AI, atau alat serupa (The Decoder).</li><li>Larangan mencakup akses otomatis untuk membaca maupun mengubah akun, kampanye, dan data iklan (The Decoder).</li><li>Kebijakan itu berlaku bagi enam produk: Authorized Buyers, Campaign Manager 360, Google Ad Manager, Google Ad Manager 360, Search Ads 360, dan Display & Video 360. Google Ads tidak tercantum (Gereget).</li><li>Google menyarankan API resmi Google Marketing Platform dan Google Ad Manager atau integrasi lain yang sah (The Decoder).</li><li>Tanggal pasti, cara mengajukan izin, dan sanksinya belum diuraikan (Gereget). Teks baru belum muncul di halaman kebijakan publik saat dicek pada 24 Desember (Rama Digital).</li></ul>",
+  "analysisHtml": "<h3>Yang dibatasi adalah pintu masuk, bukan AI</h3><p>Kabar yang beredar mudah dibaca sebagai larangan AI di iklan Google. Sumber yang ada menunjukkan hal yang lebih sempit: Google membatasi alat yang mengendalikan antarmuka web seolah-olah pengguna manusia. Agen yang bekerja lewat API resmi tetap memiliki jalur. Perbedaannya ada pada jejak. Akses API memakai kredensial terdaftar yang dapat dicatat dan dicabut, sedangkan agen peramban masuk dengan sesi staf sehingga tindakannya sulit dibedakan dari tindakan orang.</p><h3>Membaca saja pun terkena</h3><p>Bagian yang mungkin mengejutkan banyak tim adalah cakupan akses baca. Agen yang hanya membuka dasbor setiap pagi dan menyalin angka ke lembar kerja tidak mengubah kampanye, tetapi tetap masuk aturan. Pekerjaan semacam ini sering dibuat staf sendiri tanpa sepengetahuan TI, sehingga inventaris resmi perusahaan kemungkinan tidak memuatnya.</p><h3>Siapa yang paling sibuk</h3><p>Beban terbesar jatuh pada agensi yang mengelola banyak akun klien dan membangun otomasi peramban karena API tidak menyediakan fungsi tertentu. Pengiklan kecil yang hanya memakai Google Ads tidak tercakup daftar ini, meski Google Ads mempunyai kebijakan sendiri. Penyedia alat yang sejak awal memakai API justru mendapat bahan jual baru.</p><h3>Kepastian masih kurang</h3><p>Isi larangan berasal dari pemberitahuan yang dikutip media, bukan pengumuman publik. Rumusan akhirnya dapat berubah. Tidak satu pun sumber menyebut dampak khusus bagi Indonesia; penerapannya di sini adalah kesimpulan kami dari sifat kebijakan yang mengikuti produk, bukan negara.</p>",
+  "actionHtml": "<h3>Untuk CMO dan Kepala Media</h3><ol><li>Minta daftar semua alat dan skrip yang membuka enam produk itu, termasuk buatan staf.</li><li>Tetapkan satu pemilik untuk setiap otomasi dan cadangan laporan manual untuk Januari.</li></ol><h3>Untuk Agensi Digital</h3><ol><li>Pisahkan alat yang memakai API dari alat yang mengklik antarmuka, lalu pindahkan yang kedua lebih dahulu.</li><li>Beri tahu klien alur mana yang mungkin berhenti dan sampai kapan.</li></ol><h3>Untuk Vendor Martech</h3><ol><li>Sediakan pernyataan tertulis tentang jalur akses, izin Google, dan pencatatan aktivitas agen.</li></ol>",
+  "faqHtml": "<h3>Apakah Google melarang AI di Google Ads?</h3><p>Aturan yang dilaporkan tidak mencantumkan Google Ads. Produk itu tunduk pada kebijakan tersendiri.</p><h3>Kapan aturan agen AI Google mulai berlaku?</h3><p>Januari 2027. Tanggal pastinya belum disebut dalam sumber yang tersedia.</p><h3>Apakah agen AI masih boleh dipakai lewat API?</h3><p>Google menyarankan API resmi atau integrasi yang sah untuk akses otomatis.</p>",
+  "dataFigure": "6 produk",
+  "dataLabel": "platform iklan Google yang tercakup kebijakan izin bagi agen AI mulai Januari 2027",
+  "dataSource": "Gereget, 19 Desember 2026",
+  "seoTitle": "Google Batasi Agen AI di Ad Manager dan DV360 pada 2027",
+  "seoDescription": "Mulai Januari 2027 agen AI perlu izin untuk mengakses 6 platform iklan Google. Google Ads tidak masuk daftar. Ini langkah bagi CMO dan agensi.",
+  "audience": [
+    "CMO",
+    "Kepala Media",
+    "Agensi Digital",
+    "Vendor Martech"
+  ],
+  "tags": [
+    "Google Ad Manager",
+    "DV360",
+    "Agen AI",
+    "Search Ads 360",
+    "Iklan digital",
+    "Otomasi pemasaran"
+  ],
+  "sources": [
+    {
+      "name": "The Decoder",
+      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "Gereget",
+      "title": "Google Wajibkan Izin untuk Agen AI dan Peramban Otonom di Platform Iklannya Mulai Januari 2027",
+      "url": "https://www.gereget.com/google-wajibkan-izin-agen-ai-peramban-otonom-platform-iklan-januari-2027/",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "Rama Digital",
+      "title": "Agen AI Perlu Izin Google di DV360 Mulai 2027",
+      "url": "https://ramadigital.id/blog/google-agen-ai-perlu-izin-dv360-search-ads-360-2027",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Google",
+      "title": "Platforms program policies",
+      "url": "https://support.google.com/platformspolicy/answer/3013851?hl=en",
+      "date": "2026-12-26"
+    }
+  ],
+  "publishAt": "2026-12-25T09:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Google to Require Permission for AI Agents in Ad Manager and DV360 From January 2027; Google Ads Is Not on the List",
+    "dek": "From January 2027, AI agents and autonomous browsers may not read or change data in Google’s ad platform products without explicit permission. The exact date and the way to request permission have not been explained. Agencies and media teams that use browser agents to pull reports should check their tools now.",
+    "summaryHtml": "<ul><li>The Google Ad Manager team is updating the prohibited-activities section of its platform program policies. Users will need explicit permission to use autonomous browsers, AI agents or similar tools (The Decoder).</li><li>The ban covers automated access used to read or modify accounts, campaigns and ad data (The Decoder).</li><li>The policy applies to six products: Authorized Buyers, Campaign Manager 360, Google Ad Manager, Google Ad Manager 360, Search Ads 360 and Display & Video 360. Google Ads is not listed (Gereget).</li><li>Google recommends the official APIs for Google Marketing Platform and Google Ad Manager, or other authorized integrations (The Decoder).</li><li>The exact date, the application process and the penalties have not been set out (Gereget). The new text was not yet on the public policy page when checked on December 24 (Rama Digital).</li></ul>",
+    "analysisHtml": "<h3>The restriction is on the entrance, not on AI</h3><p>The news is easy to read as a ban on AI in Google advertising. The sources show something narrower: Google is restricting tools that operate the web interface as if they were human users. Agents working through official APIs still have a route. The difference is the trail they leave. API access uses registered credentials that can be logged and revoked, while a browser agent enters with a staff member’s session, so its actions are hard to tell apart from a person’s.</p><h3>Read-only access is covered too</h3><p>What may surprise many teams is that reading counts. An agent that opens a dashboard every morning and copies figures into a spreadsheet changes no campaign but still falls under the rule. Staff often build this kind of automation themselves without telling IT, so the company’s official inventory probably does not include it.</p><h3>Who will be busiest</h3><p>The heaviest load falls on agencies that manage many client accounts and built browser automation because the API lacked certain functions. Small advertisers that use only Google Ads are outside this list, although Google Ads has its own policies. Tool providers that have used APIs from the start gain a new selling point.</p><h3>Certainty is still lacking</h3><p>The content of the ban comes from a notice quoted by media, not from a public announcement. The final wording may change. No source mentions a specific effect on Indonesia; its application there is our inference, because the policy follows the product rather than the country.</p>",
+    "actionHtml": "<h3>For CMOs and Heads of Media</h3><ol><li>Ask for a list of every tool and script that opens the six products, including those built by staff.</li><li>Name one owner for each automation and prepare manual reporting as a fallback for January.</li></ol><h3>For Digital Agencies</h3><ol><li>Separate tools that use APIs from tools that click through the interface, and migrate the latter first.</li><li>Tell clients which workflows may stop and for how long.</li></ol><h3>For Martech Vendors</h3><ol><li>Provide a written statement on access route, Google authorization and logging of agent activity.</li></ol>",
+    "faqHtml": "<h3>Is Google banning AI in Google Ads?</h3><p>The reported rule does not list Google Ads. That product has its own policies.</p><h3>When does Google’s AI agent rule take effect?</h3><p>January 2027. The available sources do not give an exact date.</p><h3>Can AI agents still be used through APIs?</h3><p>Google recommends official APIs or authorized integrations for automated access.</p>",
+    "dataFigure": "6 products",
+    "dataLabel": "Google ad platforms covered by the permission rule for AI agents from January 2027",
+    "dataSource": "Gereget, December 19, 2026",
+    "seoTitle": "Google to Restrict AI Agents in Ad Manager and DV360",
+    "seoDescription": "From January 2027 AI agents need permission to access six Google ad platforms. Google Ads is not listed. Steps for CMOs, agencies and vendors.",
+    "audience": [
+      "CMO",
+      "Head of Media",
+      "Digital Agency",
+      "Martech Vendor"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/google-wajibkan-izin-agen-ai-ad-manager-dv360-januari-2027-en.jpg"
+  },
+  "ja": {
+    "title": "Google、広告管理製品でのAIエージェント利用を許可制に　2027年1月から、「Google 広告」は対象外",
+    "dek": "2027年1月から、AIエージェントや自律型ブラウザーは、明示的な許可がなければGoogleの広告プラットフォーム製品のデータを閲覧も変更もできなくなる。正確な開始日と許可の申請方法は明らかになっていない。ブラウザー操作型のエージェントでレポートを取得している代理店や広告運用部門は、早急な点検が必要だ。",
+    "summaryHtml": "<ul><li>Google Ad Managerの担当部門は、プラットフォーム製品のプログラムポリシーの禁止行為の項目を改定する。自律型ブラウザーやAIエージェント、類似ツールの利用には明示的な許可が必要になる（The Decoder）。</li><li>禁止の対象は、アカウント、キャンペーン、広告データの閲覧と変更に用いる自動アクセスである（The Decoder）。</li><li>ポリシーはAuthorized Buyers、Campaign Manager 360、Google Ad Manager、Google Ad Manager 360、Search Ads 360、Display & Video 360の6製品に適用される。「Google 広告」は一覧にない（Gereget）。</li><li>Googleは、Google Marketing PlatformとGoogle Ad Managerの公式API、または認可済みの連携を使うよう勧めている（The Decoder）。</li><li>正確な開始日、許可の申請方法、違反時の措置は示されていない（Gereget）。12月24日の確認時点で、公開ポリシーのページに新しい文言は載っていなかった（Rama Digital）。</li></ul>",
+    "analysisHtml": "<h3>制限されるのはAIではなく入り口</h3><p>今回の話は、Googleの広告でAIが禁じられると読まれやすい。しかし出典が示す内容はもっと狭い。人間の利用者のようにウェブ画面を操作するツールを制限するもので、公式APIを通じて動くエージェントには道が残る。違いは記録にある。APIのアクセスは登録済みの認証情報を使うため、記録も取り消しもできる。ブラウザー型のエージェントは社員のログインで入るため、人の操作と見分けにくい。</p><h3>閲覧だけでも対象になる</h3><p>多くの部門にとって意外なのは、閲覧も対象に含まれる点だろう。毎朝管理画面を開いて数字を表計算に写すだけのエージェントは、キャンペーンを変更しないが、それでも規則の対象となる。この種の自動化は社員がIT部門に知らせずに作ることが多く、会社の正式な一覧に載っていない可能性が高い。</p><h3>最も忙しくなるのは誰か</h3><p>負担が最も大きいのは、多数の顧客アカウントを管理し、APIに無い機能を補うためにブラウザー自動化を組んできた代理店である。「Google 広告」だけを使う小規模な広告主はこの一覧の対象外だが、同製品には独自のポリシーがある。当初からAPIを使ってきたツール事業者には、新たな売り文句が生まれる。</p><h3>確実な情報はまだ少ない</h3><p>禁止の内容は報道が引用した通知に基づくもので、公開の発表ではない。最終的な文言は変わりうる。インドネシアへの具体的な影響に触れた出典は無い。同国にも及ぶとみるのは、ポリシーが国ではなく製品に付随することからの本稿の推論である。</p>",
+    "actionHtml": "<h3>CMO・広告運用責任者</h3><ol><li>社員が作ったものを含め、6製品を開くツールとスクリプトをすべて一覧にさせる。</li><li>自動化ごとに責任者を1人決め、1月に備えて手作業のレポートも用意する。</li></ol><h3>デジタル広告代理店</h3><ol><li>APIを使うツールと画面を操作するツールを分け、後者から先に移行する。</li><li>止まる可能性のある業務と想定期間を顧客に伝える。</li></ol><h3>マーケティング技術の事業者</h3><ol><li>アクセス経路、Googleの許可、エージェントの操作記録について書面で説明を用意する。</li></ol>",
+    "faqHtml": "<h3>Googleは「Google 広告」でAIを禁止するのか</h3><p>報じられた規則の対象一覧に「Google 広告」は無い。同製品には別のポリシーが適用される。</p><h3>AIエージェントの規則はいつ始まるのか</h3><p>2027年1月である。正確な日付は確認した出典に示されていない。</p><h3>API経由ならAIエージェントを使えるのか</h3><p>Googleは自動アクセスに公式APIか認可済みの連携を使うよう勧めている。</p>",
+    "dataFigure": "6製品",
+    "dataLabel": "2027年1月からAIエージェントの利用に許可が必要となるGoogleの広告基盤",
+    "dataSource": "Gereget（2026年12月19日）",
+    "seoTitle": "Google、広告管理でのAIエージェントを許可制に",
+    "seoDescription": "2027年1月からAIエージェントはGoogleの広告基盤6製品の利用に許可が必要となる。「Google 広告」は対象外。CMOと代理店の対応策を解説。",
+    "audience": [
+      "CMO",
+      "広告運用責任者",
+      "デジタル広告代理店",
+      "マーケティング技術の事業者"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/google-wajibkan-izin-agen-ai-ad-manager-dv360-januari-2027-ja.jpg"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/google-wajibkan-izin-agen-ai-ad-manager-dv360-januari-2027.jpg"
+}

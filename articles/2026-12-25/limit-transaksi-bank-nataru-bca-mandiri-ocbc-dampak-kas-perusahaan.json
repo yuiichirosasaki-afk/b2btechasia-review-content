@@ -1,0 +1,130 @@
+{
+  "slug": "limit-transaksi-bank-nataru-bca-mandiri-ocbc-dampak-kas-perusahaan",
+  "category": "FinTech & Financial Operations",
+  "articleType": "analisis",
+  "title": "Tujuh Bank Turunkan Limit Transaksi hingga 5 Januari, BI-FAST BCA Jadi Rp100 Juta: Dampak bagi Kas Perusahaan",
+  "dek": "Tujuh bank mengumumkan penurunan sementara limit transaksi digital selama libur Natal dan Tahun Baru untuk menekan risiko penipuan dan serangan siber. Sebagian besar menyasar nasabah individu, tetapi di OCBC perusahaan juga terkena. Bagian keuangan perlu memeriksa kanal mana yang berubah sebelum jadwal pembayaran akhir tahun.",
+  "summaryHtml": "<ul><li>Bank Mandiri, BCA, OCBC, Maybank Indonesia, CIMB Niaga, Allo Bank, dan Bank Saqu mengumumkan penyesuaian limit. Periodenya berbeda-beda, mulai 19 Desember 2026 hingga 5 Januari 2027 (Warta Ekonomi).</li><li>BCA menurunkan BI-FAST di lima kanal yang diumumkan dari Rp250 juta menjadi Rp100 juta per transaksi pada 25 Desember–5 Januari. Limit harian perusahaan tidak berubah (Kontan).</li><li>OCBC memangkas limit harian BI-FAST untuk PT nonperorangan dari tanpa batas menjadi Rp250 juta per hari, termasuk lewat OCBC API (Kontan).</li><li>Bank Mandiri menurunkan limit harian transfer online di Livin’ dari Rp250 juta menjadi Rp100 juta pada 24–27 Desember dan 1–3 Januari (Warta Ekonomi).</li><li>Bank Indonesia mengimbau penyelenggara sistem pembayaran membatasi limit dan waktu transaksi bila risiko meningkat atau tidak sesuai profil pengguna (Kontan).</li></ul>",
+  "analysisHtml": "<h3>Yang terkena bukan hanya nasabah ritel</h3><p>Judul berita menyoroti nasabah perorangan, tetapi baris terpenting bagi perusahaan ada pada OCBC. Limit yang tadinya tidak ada menjadi Rp250 juta per hari, dan ketentuan itu mencakup sambungan API. Perusahaan yang membayar pemasok atau mitra secara otomatis lewat API dapat mencapai batas itu hanya dengan beberapa faktur besar. Sebaliknya, BCA menyatakan limit harian perusahaan tetap. Dua bank besar mengambil pilihan berbeda, sehingga asumsi bahwa semua rekening perusahaan aman atau semuanya terkena sama-sama keliru.</p><h3>Libur panjang menutup jalan memutar</h3><p>Dalam kondisi normal, pembayaran yang melampaui batas BI-FAST dapat dialihkan ke kliring atau RTGS. Ekonom Universitas Airlangga Rahma Gafmi mengingatkan SKN dan RTGS tutup pada hari libur, sehingga transaksi besar harus dipecah atau ditunda. Artinya, masalahnya bukan pada nilai limit semata, melainkan pada gabungan limit rendah dan kanal cadangan yang tidak tersedia. Usaha kecil yang pemiliknya memakai rekening pribadi untuk belanja stok kemungkinan paling merasakan.</p><h3>Angka antarmedia belum seragam</h3><p>Kedua sumber kami tidak sepenuhnya cocok. Untuk Bank Saqu, Kontan menulis transfer RTOL turun dari Rp100 juta menjadi Rp25 juta per transaksi mulai 23 Desember, sedangkan Warta Ekonomi menulis dari Rp250 juta menjadi Rp100 juta mulai 19 Desember. Untuk nasabah individu OCBC, batas hariannya disebut Rp250 juta di satu sumber dan Rp100 juta di sumber lain. Perbedaan itu mungkin berasal dari pengumuman yang diperbarui atau kanal yang berbeda. Pengumuman resmi bank tetap menjadi acuan.</p><h3>Limit rendah adalah rem darurat</h3><p>Pembatasan seragam membatasi kerugian per kejadian, tetapi tidak mendeteksi penipuan. Rahma menilai langkah ini tepat untuk jangka pendek, namun belum cukup sebagai strategi utama, dan menyarankan limit dinamis berbasis risiko. Belum ada data dari bank tentang jumlah kasus yang ingin dicegah.</p>",
+  "actionHtml": "<h3>Untuk CFO dan Bendahara Perusahaan</h3><ol><li>Daftar semua pembayaran di atas Rp100 juta hingga 5 Januari, lalu cocokkan dengan bank, kanal, dan tanggal liburnya.</li><li>Pindahkan pembayaran besar ke hari kerja saat kliring dan RTGS beroperasi.</li><li>Minta konfirmasi tertulis dari bank tentang limit rekening perusahaan, termasuk lewat API.</li></ol><h3>Untuk Tim TI dan Integrasi Pembayaran</h3><ol><li>Pastikan sistem menangani penolakan karena limit dengan antrean ulang, bukan pengiriman ganda.</li><li>Pasang peringatan ketika total harian mendekati batas bank.</li></ol><h3>Untuk Penyedia Layanan Pembayaran</h3><ol><li>Umumkan batas per bank kepada merchant sebelum puncak transaksi Tahun Baru.</li></ol>",
+  "faqHtml": "<h3>Sampai kapan limit transaksi bank diturunkan?</h3><p>Sebagian besar berlaku hingga 5 Januari 2027. Bank Mandiri menerapkannya pada 24–27 Desember 2026 dan 1–3 Januari 2027.</p><h3>Apakah limit rekening perusahaan di BCA ikut turun?</h3><p>Menurut Kontan, limit harian perusahaan di BCA tidak berubah. Penurunan berlaku pada kanal individu dan BI-FAST di kanal yang diumumkan.</p><h3>Apakah penurunan limit mengurangi saldo nasabah?</h3><p>Tidak. Yang berubah hanya batas nilai transaksi lewat kanal tertentu.</p>",
+  "dataFigure": "Rp100 jt",
+  "dataLabel": "limit BI-FAST BCA per transaksi selama 25 Desember–5 Januari, turun dari Rp250 juta",
+  "dataSource": "Kontan, 25 Desember 2026",
+  "seoTitle": "Limit Transaksi 7 Bank Turun hingga 5 Januari 2027",
+  "seoDescription": "Tujuh bank menurunkan limit transaksi selama Nataru. Cek BI-FAST BCA, OCBC, dan Mandiri serta langkah untuk CFO dan bendahara perusahaan.",
+  "audience": [
+    "CFO",
+    "Bendahara Perusahaan",
+    "Kepala TI",
+    "Kepala Operasional"
+  ],
+  "chart": {
+    "bars": [
+      {
+        "label": "Normal",
+        "value": 250,
+        "display": "Rp250 jt"
+      },
+      {
+        "label": "Nataru",
+        "value": 100,
+        "display": "Rp100 jt"
+      }
+    ]
+  },
+  "tags": [
+    "Limit transaksi",
+    "BI-FAST",
+    "BCA",
+    "Bank Mandiri",
+    "OCBC",
+    "Bank Indonesia",
+    "Nataru"
+  ],
+  "sources": [
+    {
+      "name": "Kontan",
+      "title": "Sejumlah Bank Pangkas Limit Transaksi Selama Nataru Demi Jaga Keamanan Siber",
+      "url": "https://keuangan.kontan.co.id/news/sejumlah-bank-pangkas-limit-transaksi-selama-nataru-demi-jaga-keamanan-siber",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Warta Ekonomi",
+      "title": "Ancaman Siber Mengintai saat Nataru, 7 Bank Ini Turunkan Limit Transaksi",
+      "url": "https://wartaekonomi.co.id/read657115/ancaman-siber-mengintai-saat-nataru-7-bank-ini-turunkan-limit-transaksi",
+      "date": "2026-12-25"
+    }
+  ],
+  "publishAt": "2026-12-25T06:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Seven Indonesian Banks Cut Transaction Limits Until January 5, BCA BI-FAST Down to Rp100 Million: What It Means for Corporate Cash",
+    "dek": "Seven banks have announced temporary cuts to digital transaction limits over the Christmas and New Year holidays to contain fraud and cyber risk. Most target individuals, but at OCBC companies are affected too. Finance teams should check which channels changed before year-end payments.",
+    "summaryHtml": "<ul><li>Bank Mandiri, BCA, OCBC, Maybank Indonesia, CIMB Niaga, Allo Bank and Bank Saqu announced limit adjustments. Periods differ, running from December 19, 2026 to January 5, 2027 (Warta Ekonomi).</li><li>BCA lowered BI-FAST in five announced channels from Rp250 million to Rp100 million per transaction from December 25 to January 5. Daily limits for companies are unchanged (Kontan).</li><li>OCBC cut the daily BI-FAST limit for companies other than sole-owner firms from unlimited to Rp250 million, including through the OCBC API (Kontan).</li><li>Bank Mandiri lowered the daily online transfer limit in Livin’ from Rp250 million to Rp100 million on December 24–27 and January 1–3 (Warta Ekonomi).</li><li>Bank Indonesia urged payment providers to limit transaction size and hours when risk escalates or activity does not fit the user’s profile (Kontan).</li></ul>",
+    "analysisHtml": "<h3>Not only retail customers are affected</h3><p>Headlines focus on individuals, but the line that matters most to companies concerns OCBC. A limit that did not exist is now Rp250 million a day, and it covers API connections. A company that pays suppliers or partners automatically through the API could reach that ceiling with a few large invoices. BCA, by contrast, says daily limits for companies stay the same. Two large banks made different choices, so assuming that all corporate accounts are safe, or that all are affected, would be wrong either way.</p><h3>The long holiday closes the detour</h3><p>Normally a payment above the BI-FAST limit can move to clearing or RTGS. Airlangga University economist Rahma Gafmi points out that SKN and RTGS are closed on holidays, so large transactions must be split or postponed. The problem is therefore not the limit alone but the combination of a low limit and an unavailable fallback. Small businesses whose owners buy stock from personal accounts will probably feel it most.</p><h3>Figures differ between outlets</h3><p>Our two sources do not fully match. For Bank Saqu, Kontan reports RTOL transfers falling from Rp100 million to Rp25 million per transaction from December 23, while Warta Ekonomi reports a fall from Rp250 million to Rp100 million from December 19. For OCBC individuals, the daily cap is given as Rp250 million in one source and Rp100 million in the other. Updated notices or different channels may explain the gap. The banks’ own announcements remain the reference.</p><h3>A low limit is an emergency brake</h3><p>A uniform cap limits the loss per incident but does not detect fraud. Rahma considers it suitable for the short term but not sufficient as a main strategy, and recommends dynamic, risk-based limits. The banks have not published how many cases they aim to prevent.</p>",
+    "actionHtml": "<h3>For CFOs and Corporate Treasurers</h3><ol><li>List every payment above Rp100 million due by January 5 and match it to bank, channel and holiday dates.</li><li>Move large payments to working days when clearing and RTGS operate.</li><li>Ask banks for written confirmation of limits on corporate accounts, including through APIs.</li></ol><h3>For IT and Payment Integration Teams</h3><ol><li>Make sure systems handle limit rejections by re-queuing, not by sending twice.</li><li>Set alerts when daily totals approach a bank’s cap.</li></ol><h3>For Payment Service Providers</h3><ol><li>Tell merchants the cap at each bank before the New Year peak.</li></ol>",
+    "faqHtml": "<h3>Until when are bank transaction limits lowered?</h3><p>Most run until January 5, 2027. Bank Mandiri applies them on December 24–27, 2026 and January 1–3, 2027.</p><h3>Are BCA corporate limits also lower?</h3><p>According to Kontan, BCA’s daily limits for companies are unchanged. The cuts apply to individual channels and to BI-FAST in the announced channels.</p><h3>Do lower limits reduce customer balances?</h3><p>No. Only the transaction ceiling in certain channels changes.</p>",
+    "dataFigure": "Rp100M",
+    "dataLabel": "BCA BI-FAST limit per transaction, December 25–January 5, down from Rp250 million",
+    "dataSource": "Kontan, December 25, 2026",
+    "seoTitle": "Seven Indonesian Banks Cut Transfer Limits to January 5",
+    "seoDescription": "Seven banks lowered transaction limits over the holidays. See the changes at BCA, OCBC and Mandiri, and what CFOs and treasurers should do now.",
+    "audience": [
+      "CFO",
+      "Corporate Treasurer",
+      "Head of IT",
+      "Head of Operations"
+    ],
+    "chart": {
+      "bars": [
+        {
+          "label": "Normal",
+          "value": 250,
+          "display": "Rp250M"
+        },
+        {
+          "label": "Holidays",
+          "value": 100,
+          "display": "Rp100M"
+        }
+      ]
+    },
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/limit-transaksi-bank-nataru-bca-mandiri-ocbc-dampak-kas-perusahaan-en.jpg"
+  },
+  "ja": {
+    "title": "インドネシアの7銀行、1月5日まで取引上限を引き下げ　BCAのBI-FASTは1億ルピアに、企業の資金繰りにも影響",
+    "dek": "インドネシアの7銀行が、詐欺やサイバー攻撃のリスクを抑えるため、年末年始のデジタル取引の上限を一時的に引き下げた。多くは個人向けだが、OCBCでは企業も対象となる。財務部門は年末の支払いを前に、どのチャネルが変わったかを確認する必要がある。",
+    "summaryHtml": "<ul><li>マンディリ銀行、BCA、OCBC、メイバンク・インドネシア、CIMBニアガ、Allo Bank、Bank Saquが上限の変更を公表した。期間は銀行ごとに異なり、2026年12月19日から2027年1月5日にわたる（Warta Ekonomi）。</li><li>BCAは12月25日〜1月5日、公表した5チャネルのBI-FAST（即時送金）の上限を1件2億5000万ルピアから1億ルピアに下げた。企業の1日当たり上限は変わらない（Kontan）。</li><li>OCBCは、個人会社を除く株式会社のBI-FASTの1日当たり上限を、無制限から2億5000万ルピアに下げた。API経由の取引も含む（Kontan）。</li><li>マンディリ銀行は12月24〜27日と1月1〜3日、アプリ「Livin’」のオンライン送金の1日当たり上限を2億5000万ルピアから1億ルピアに下げる（Warta Ekonomi）。</li><li>インドネシア銀行（BI、中央銀行）は決済事業者に対し、リスクが高まった場合や利用者の属性に合わない場合に取引の金額や時間帯を制限するよう呼びかけた（Kontan）。</li></ul>",
+    "analysisHtml": "<h3>影響は個人客にとどまらない</h3><p>報道の見出しは個人客に注目するが、企業にとって最も重要なのはOCBCの変更だ。これまで無かった上限が1日2億5000万ルピアに設定され、API接続も対象となった。仕入れ先や提携先への支払いをAPIで自動化している企業は、大口の請求書数件で上限に達しかねない。一方、BCAは企業の1日当たり上限を据え置いた。大手2行の選択は分かれており、企業口座はすべて安全だという想定も、すべて影響を受けるという想定も誤りである。</p><h3>長期休暇で迂回路が閉じる</h3><p>平時であれば、BI-FASTの上限を超える支払いは手形交換（SKN）や即時グロス決済（RTGS）に回せる。アイルランガ大学の経済学者ラフマ・ガフミ氏は、休日はSKNとRTGSが止まるため、大口取引は分割か延期を迫られると指摘する。問題は上限額そのものよりも、低い上限と代替手段の不在が重なる点にある。経営者の個人口座で仕入れを行う小規模事業者が、最も影響を受ける可能性が高い。</p><h3>報道の数字は一致していない</h3><p>二つの出典には食い違いがある。Bank SaquのRTOL送金について、Kontanは12月23日から1件1億ルピアが2500万ルピアに下がると報じたが、Warta Ekonomiは12月19日から2億5000万ルピアが1億ルピアに下がるとしている。OCBCの個人客の1日当たり上限も、一方は2億5000万ルピア、他方は1億ルピアとする。告知の更新やチャネルの違いによる可能性があり、各行の公式発表を基準とすべきだ。</p><h3>低い上限は非常ブレーキにすぎない</h3><p>一律の上限は1件当たりの損失を抑えるが、詐欺を検知するわけではない。ラフマ氏は短期策としては適切だが主要な戦略としては不十分とし、リスクに応じた動的な上限を提案する。防ごうとしている被害の件数について、銀行側のデータは示されていない。</p>",
+    "actionHtml": "<h3>CFO・財務責任者</h3><ol><li>1月5日までに予定する1億ルピア超の支払いを洗い出し、銀行、チャネル、休日と照合する。</li><li>大口の支払いは、手形交換とRTGSが動く営業日に移す。</li><li>API経由を含む企業口座の上限について、銀行に書面での確認を求める。</li></ol><h3>IT・決済連携の担当者</h3><ol><li>上限超過で拒否された取引を、二重送金ではなく再処理の待ち行列に回せるか確かめる。</li><li>1日の合計額が銀行の上限に近づいたら警告を出す。</li></ol><h3>決済サービス事業者</h3><ol><li>新年の取引ピークを前に、銀行ごとの上限を加盟店に周知する。</li></ol>",
+    "faqHtml": "<h3>取引上限の引き下げはいつまで続くのか</h3><p>多くは2027年1月5日までだ。マンディリ銀行は2026年12月24〜27日と2027年1月1〜3日に適用する。</p><h3>BCAの企業口座の上限も下がるのか</h3><p>Kontanによると、BCAの企業の1日当たり上限は変わらない。引き下げは個人向けチャネルと、公表されたチャネルのBI-FASTが対象となる。</p><h3>上限の引き下げで残高は減るのか</h3><p>減らない。変わるのは特定チャネルの取引額の上限だけである。</p>",
+    "dataFigure": "1億ルピア",
+    "dataLabel": "BCAのBI-FASTの1件当たり上限（12月25日〜1月5日、通常は2億5000万ルピア）",
+    "dataSource": "Kontan（2026年12月25日）",
+    "seoTitle": "インドネシア7銀行、年末年始の取引上限を下げ",
+    "seoDescription": "7銀行が年末年始の取引上限を引き下げた。BCA、OCBC、マンディリ銀行の変更点と、CFO・財務責任者が取るべき対応を解説する。",
+    "audience": [
+      "CFO",
+      "財務責任者",
+      "IT責任者",
+      "オペレーション責任者"
+    ],
+    "chart": {
+      "bars": [
+        {
+          "label": "通常",
+          "value": 250,
+          "display": "2.5億"
+        },
+        {
+          "label": "年末年始",
+          "value": 100,
+          "display": "1億"
+        }
+      ]
+    },
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/limit-transaksi-bank-nataru-bca-mandiri-ocbc-dampak-kas-perusahaan-ja.jpg"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/limit-transaksi-bank-nataru-bca-mandiri-ocbc-dampak-kas-perusahaan.jpg"
+}
