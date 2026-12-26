@@ -1,0 +1,157 @@
+{
+  "slug": "upah-minimum-2027-berlaku-1-januari-payroll-ump-umk",
+  "category": "HR Tech & Workforce Management",
+  "articleType": "penjelasan",
+  "title": "Upah Minimum 2027 Berlaku 1 Januari: UMP Jakarta Rp6,14 Juta, UMK Kota Bekasi Rp6,48 Juta, Ini Cek Payroll-nya",
+  "dek": "Upah minimum 2027 mulai berlaku pada 1 Januari, sehingga gaji Januari harus sudah memakai angka baru. Besarannya berbeda menurut provinsi, kabupaten atau kota, dan sektor. Tim HR dengan karyawan di beberapa lokasi perlu memastikan sistem payroll memakai lokasi kerja dan sektor yang benar.",
+  "summaryHtml": "<ul><li>UMP, UMK, dan upah minimum sektoral 2027 yang ditetapkan gubernur mulai berlaku pada 1 Januari 2027 (Maklumat.id).</li><li>UMP DKI Jakarta 2027 sebesar Rp6.136.941, naik Rp407.065 atau 7,1% dari Rp5.729.876 (CNN Indonesia).</li><li>UMK Kota Bekasi ditetapkan Rp6.480.058 dan disebut tertinggi secara nasional. Apindo Kota Bekasi menyatakan keberatan (Pojoksatu).</li><li>Dewan Pengupahan Kabupaten Bekasi menyepakati Rp6.427.655, naik Rp488.770. Hitungannya memakai inflasi 3,16%, pertumbuhan ekonomi 5,07%, dan alfa 1 (iNews Bekasi).</li><li>Upah minimum sektoral harus lebih tinggi daripada upah minimum umum di wilayahnya. Usaha mikro dan kecil punya ketentuan sendiri: upah disepakati, paling rendah 50% dari upah minimum (Maklumat.id).</li></ul>",
+  "analysisHtml": "<h3>Cara membaca rumusnya</h3><p>Penyesuaian dihitung dari inflasi ditambah pertumbuhan ekonomi yang dikalikan alfa. Untuk Kabupaten Bekasi, 3,16% ditambah 5,07% dikali 1 menghasilkan 8,23%. Kenaikan Rp488.770 dari Rp5.938.885 memang setara dengan angka itu. Alfa berada pada rentang 0,5 sampai 1, sehingga daerah dengan pertumbuhan serupa dapat menghasilkan kenaikan berbeda. Bagi perencana anggaran, alfa adalah angka yang perlu dipantau setiap November.</p><h3>Lokasi kerja lebih penting daripada alamat kantor pusat</h3><p>Selisih UMP Jakarta dan UMK Kota Bekasi mencapai Rp343.117 per orang per bulan. Perusahaan berkantor pusat di Jakarta dengan gudang di Bekasi akan keliru bila memakai satu angka untuk semua. Sebaliknya, karyawan yang pindah lokasi pada akhir tahun mungkin masih tercatat di tempat lama. Kesalahan jenis ini tidak terlihat pada total gaji, tetapi muncul pada pemeriksaan per orang.</p><h3>Yang naik bukan hanya karyawan bergaji minimum</h3><p>Ketika batas bawah naik 7–8%, jarak gaji antara staf baru dan staf senior menyempit. Perusahaan tidak diwajibkan oleh ketentuan dalam sumber ini untuk menaikkan semua gaji dengan persentase yang sama. Namun, membiarkan jarak itu hilang kemungkinan menimbulkan keluhan dan pengunduran diri. Anggaran karena itu perlu menghitung penyesuaian struktur upah, bukan hanya selisih ke angka minimum.</p><h3>Keberatan belum mengubah kewajiban</h3><p>Apindo Kota Bekasi menyebut opsi kesepakatan bipartit untuk tidak membayar sesuai ketetapan dan gugatan ke PTUN. Ini posisi asosiasi, bukan pengecualian yang sudah berlaku. Sumber kami tidak memuat putusan yang menunda ketetapan. Perusahaan yang mempertimbangkan jalan itu perlu nasihat hukum lebih dahulu.</p>",
+  "actionHtml": "<h3>Untuk Kepala HR dan Payroll</h3><ol><li>Cocokkan lokasi kerja aktual setiap karyawan dengan surat keputusan gubernur yang berlaku.</li><li>Periksa apakah sektor usaha terkena upah minimum sektoral.</li><li>Jalankan simulasi gaji Januari dan tandai setiap orang di bawah angka baru sebelum pembayaran.</li></ol><h3>Untuk CFO</h3><ol><li>Hitung dampak langsung. Sebagai contoh, 100 karyawan pada UMP Jakarta menambah sekitar Rp40,7 juta per bulan sebelum komponen lain.</li><li>Sisihkan anggaran untuk menata ulang jarak antargolongan.</li></ol><h3>Untuk Vendor HR Tech</h3><ol><li>Perbarui tabel upah per wilayah dan sektor, serta tampilkan dasar hukumnya kepada pengguna.</li></ol>",
+  "faqHtml": "<h3>Kapan upah minimum 2027 mulai berlaku?</h3><p>Pada 1 Januari 2027, untuk UMP, UMK, dan upah minimum sektoral.</p><h3>Berapa UMP Jakarta 2027?</h3><p>Rp6.136.941 per bulan, naik 7,1% dari 2026.</p><h3>Apakah usaha kecil wajib membayar UMP?</h3><p>Usaha mikro dan kecil memiliki ketentuan tersendiri. Upah disepakati bersama, paling rendah 50% dari upah minimum yang berlaku.</p>",
+  "dataFigure": "Rp6,48 jt",
+  "dataLabel": "UMK Kota Bekasi 2027 per bulan, disebut tertinggi secara nasional",
+  "dataSource": "Pojoksatu Bekasi, 27 November 2026",
+  "seoTitle": "Upah Minimum 2027 Berlaku 1 Januari: Cek Payroll HR",
+  "seoDescription": "Upah minimum 2027 berlaku 1 Januari. UMP Jakarta Rp6,14 juta, UMK Kota Bekasi Rp6,48 juta. Ini rumus dan daftar cek payroll untuk HR dan CFO.",
+  "audience": [
+    "Kepala HR",
+    "Manajer Payroll",
+    "CFO",
+    "Vendor HR Tech"
+  ],
+  "chart": {
+    "bars": [
+      {
+        "label": "DKI Jakarta",
+        "value": 6136941,
+        "display": "Rp6,14 jt"
+      },
+      {
+        "label": "Kab. Bekasi",
+        "value": 6427655,
+        "display": "Rp6,43 jt"
+      },
+      {
+        "label": "Kota Bekasi",
+        "value": 6480058,
+        "display": "Rp6,48 jt"
+      }
+    ]
+  },
+  "tags": [
+    "Upah minimum 2027",
+    "UMP",
+    "UMK",
+    "Payroll",
+    "UU 27/2026",
+    "Kemnaker",
+    "Bekasi"
+  ],
+  "sources": [
+    {
+      "name": "Maklumat.id",
+      "title": "Menaker Terbitkan Pedoman Penghitungan Upah Minimum 2027",
+      "url": "https://maklumat.id/menaker-terbitkan-pedoman-penghitungan-upah-minimum-2027/",
+      "date": "2026-11-20"
+    },
+    {
+      "name": "CNN Indonesia",
+      "title": "UMP DKI Jakarta 2027 Naik 7,1 Persen Jadi Rp6,1 Juta",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261120125754-92-1429402/ump-dki-jakarta-2027-naik-71-persen-jadi-rp61-juta",
+      "date": "2026-11-20"
+    },
+    {
+      "name": "iNews Bekasi",
+      "title": "UMK Kabupaten Bekasi 2027 Disepakati Rp6,42 Juta, Naik Rp488 Ribu dari Tahun Ini",
+      "url": "https://bekasi.inews.id/read/731941/umk-kabupaten-bekasi-2027-disepakati-rp642-juta-naik-rp488-ribu-dari-tahun-ini",
+      "date": "2026-11-22"
+    },
+    {
+      "name": "Pojoksatu Bekasi",
+      "title": "Keberatan UMK Bekasi 2027 Tembus Rp6,48 Juta dan Tertinggi Nasional",
+      "url": "https://bekasi.pojoksatu.id/kota-bekasi/keberatan-umk-bekasi-2027-tembus-rp6-48-juta-dan-tertinggi-nasional-apindo-siapkan-opsi-bipartit-hingga-wacana-gugatan-ptun",
+      "date": "2026-11-27"
+    }
+  ],
+  "publishAt": "2026-12-26T12:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Indonesia’s 2027 Minimum Wages Start January 1: Jakarta Rp6.14 Million, Bekasi City Rp6.48 Million, and a Payroll Checklist",
+    "dek": "Indonesia’s 2027 minimum wages take effect on January 1, so January salaries must already use the new figures. Amounts differ by province, regency or city, and sector. HR teams with staff in several locations need to make sure payroll systems use the right work location and sector.",
+    "summaryHtml": "<ul><li>The 2027 provincial, regency/city and sectoral minimum wages set by governors take effect on January 1, 2027 (Maklumat.id).</li><li>Jakarta’s 2027 provincial minimum wage is Rp6,136,941, up Rp407,065 or 7.1% from Rp5,729,876 (CNN Indonesia).</li><li>Bekasi City’s minimum wage was set at Rp6,480,058 and is described as the highest nationally. The local employers’ association (Apindo) has objected (Pojoksatu).</li><li>The Bekasi Regency wage council agreed on Rp6,427,655, up Rp488,770. The calculation used inflation of 3.16%, economic growth of 5.07% and an alpha of 1 (iNews Bekasi).</li><li>Sectoral minimum wages must be higher than the general minimum in the same area. Micro and small businesses have their own rule: wages are agreed, at no less than 50% of the minimum wage (Maklumat.id).</li></ul>",
+    "analysisHtml": "<h3>How to read the formula</h3><p>The adjustment is inflation plus economic growth multiplied by alpha. For Bekasi Regency, 3.16% plus 5.07% times 1 gives 8.23%. The rise of Rp488,770 from Rp5,938,885 does match that figure. Alpha ranges from 0.5 to 1, so areas with similar growth can end up with different increases. For budget planners, alpha is the number to watch every November.</p><h3>Work location matters more than the head office address</h3><p>The gap between Jakarta’s minimum and Bekasi City’s is Rp343,117 per person per month. A company with its head office in Jakarta and a warehouse in Bekasi will be wrong if it uses one figure for all. Employees who changed location at the end of the year may also still be recorded at the old site. This kind of error does not show in total payroll but appears in person-by-person checks.</p><h3>Not only minimum-wage staff are affected</h3><p>When the floor rises 7–8%, the pay gap between new and senior staff narrows. Nothing in these sources obliges companies to raise all salaries by the same percentage. But letting the gap disappear is likely to cause complaints and resignations. Budgets should therefore include adjusting the wage structure, not only the difference up to the minimum.</p><h3>Objections have not changed the obligation</h3><p>Apindo in Bekasi City mentions bipartite agreements to pay less than the decree and a lawsuit in the administrative court. That is the association’s position, not an exemption in force. Our sources contain no ruling that suspends the decree. Companies considering that route need legal advice first.</p>",
+    "actionHtml": "<h3>For Heads of HR and Payroll</h3><ol><li>Match each employee’s actual work location to the applicable governor’s decree.</li><li>Check whether the business sector is subject to a sectoral minimum wage.</li><li>Run a January payroll simulation and flag everyone below the new figure before payment.</li></ol><h3>For CFOs</h3><ol><li>Calculate the direct impact. For example, 100 employees on Jakarta’s minimum add about Rp40.7 million a month before other components.</li><li>Set aside budget to restore gaps between grades.</li></ol><h3>For HR Tech Vendors</h3><ol><li>Update wage tables by area and sector, and show users the legal basis.</li></ol>",
+    "faqHtml": "<h3>When do Indonesia’s 2027 minimum wages take effect?</h3><p>On January 1, 2027, for provincial, regency/city and sectoral minimum wages.</p><h3>What is Jakarta’s 2027 minimum wage?</h3><p>Rp6,136,941 a month, up 7.1% from 2026.</p><h3>Must small businesses pay the provincial minimum?</h3><p>Micro and small businesses have a separate rule. Wages are agreed between the parties, at no less than 50% of the applicable minimum wage.</p>",
+    "dataFigure": "Rp6.48M",
+    "dataLabel": "Bekasi City monthly minimum wage for 2027, described as the highest nationally",
+    "dataSource": "Pojoksatu Bekasi, November 27, 2026",
+    "seoTitle": "Indonesia Minimum Wage 2027: Payroll Checklist",
+    "seoDescription": "Indonesia’s 2027 minimum wages start January 1: Jakarta Rp6.14 million, Bekasi City Rp6.48 million. The formula and a checklist for HR and CFOs.",
+    "audience": [
+      "Head of HR",
+      "Payroll Manager",
+      "CFO",
+      "HR Tech Vendor"
+    ],
+    "chart": {
+      "bars": [
+        {
+          "label": "Jakarta",
+          "value": 6136941,
+          "display": "Rp6.14M"
+        },
+        {
+          "label": "Bekasi Reg.",
+          "value": 6427655,
+          "display": "Rp6.43M"
+        },
+        {
+          "label": "Bekasi City",
+          "value": 6480058,
+          "display": "Rp6.48M"
+        }
+      ]
+    },
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/upah-minimum-2027-berlaku-1-januari-payroll-ump-umk-en.jpg"
+  },
+  "ja": {
+    "title": "インドネシアの2027年最低賃金、1月1日に発効　ジャカルタ614万ルピア、ブカシ市648万ルピア　給与計算の点検項目",
+    "dek": "インドネシアの2027年の最低賃金が1月1日に発効し、1月分の給与から新しい金額を適用する必要がある。金額は州、県・市、業種によって異なる。複数の拠点に従業員を置く企業の人事部門は、給与システムが正しい勤務地と業種を使っているかを確かめなければならない。",
+    "summaryHtml": "<ul><li>州知事が定めた2027年の州最低賃金（UMP）、県・市最低賃金（UMK）、業種別最低賃金は、2027年1月1日に発効する（Maklumat.id）。</li><li>ジャカルタ特別州の2027年のUMPは613万6941ルピアで、572万9876ルピアから40万7065ルピア、7.1%上がる（CNN Indonesia）。</li><li>ブカシ市のUMKは648万58ルピアで、全国最高とされる。地元の経営者協会（Apindo）は異議を唱えている（Pojoksatu）。</li><li>ブカシ県の賃金評議会は642万7655ルピアで合意した。48万8770ルピアの引き上げで、インフレ率3.16%、経済成長率5.07%、アルファ1で計算した（iNews Bekasi）。</li><li>業種別最低賃金は、同じ地域の一般の最低賃金を上回らなければならない。零細・小規模事業者には別の規定があり、賃金は合意で決めるが、最低賃金の50%を下回れない（Maklumat.id）。</li></ul>",
+    "analysisHtml": "<h3>計算式の読み方</h3><p>調整率は、インフレ率に、経済成長率とアルファの積を加えて求める。ブカシ県では3.16%に5.07%×1を足して8.23%となる。593万8885ルピアからの48万8770ルピアの引き上げは、この率と一致する。アルファは0.5〜1の範囲で決まるため、成長率が近い地域でも上げ幅は変わりうる。予算の担当者にとって、毎年11月に注視すべき数字である。</p><h3>本社の所在地より勤務地が重要</h3><p>ジャカルタのUMPとブカシ市のUMKの差は、1人当たり月34万3117ルピアに達する。ジャカルタに本社、ブカシに倉庫を置く企業が一つの金額を全員に当てはめれば誤りになる。年末に異動した従業員が、旧勤務地のまま登録されている可能性もある。この種の誤りは給与総額では見えず、個人ごとの点検で初めて表れる。</p><h3>影響は最低賃金の従業員にとどまらない</h3><p>下限が7〜8%上がると、新人とベテランの賃金差が縮まる。確認した出典の規定に、全員の給与を同率で引き上げる義務は見当たらない。しかし、差が消えるのを放置すれば、不満や離職を招く可能性が高い。予算には、最低額までの差額だけでなく、賃金体系の調整も織り込む必要がある。</p><h3>異議があっても義務は変わらない</h3><p>ブカシ市のApindoは、決定額を支払わないとする労使合意や、行政裁判所への提訴を選択肢に挙げる。これは協会の立場であり、すでに認められた例外ではない。確認した出典に、決定の効力を止める判断は載っていない。この道を検討する企業は、まず法律の専門家に相談すべきだ。</p>",
+    "actionHtml": "<h3>人事・給与責任者</h3><ol><li>従業員ごとに実際の勤務地と、適用される州知事決定を照合する。</li><li>自社の業種が業種別最低賃金の対象かを確認する。</li><li>1月分の給与を試算し、支払い前に新しい金額を下回る従業員を洗い出す。</li></ol><h3>CFO</h3><ol><li>直接の影響を計算する。例えば、ジャカルタのUMPで働く100人なら、ほかの項目を除いて月約4070万ルピアの増加となる。</li><li>等級間の賃金差を調整する予算を確保する。</li></ol><h3>HRテック事業者</h3><ol><li>地域別・業種別の賃金表を更新し、法的根拠を利用者に示す。</li></ol>",
+    "faqHtml": "<h3>2027年の最低賃金はいつ発効するのか</h3><p>2027年1月1日である。州、県・市、業種別の最低賃金に共通する。</p><h3>ジャカルタの2027年の最低賃金はいくらか</h3><p>月613万6941ルピアで、2026年から7.1%上がる。</p><h3>小規模事業者も州最低賃金を支払う義務があるのか</h3><p>零細・小規模事業者には別の規定がある。賃金は労使の合意で決めるが、適用される最低賃金の50%を下回ることはできない。</p>",
+    "dataFigure": "648万ルピア",
+    "dataLabel": "ブカシ市の2027年の月額最低賃金（全国最高とされる）",
+    "dataSource": "Pojoksatu Bekasi（2026年11月27日）",
+    "seoTitle": "インドネシア最低賃金2027、給与計算の要点",
+    "seoDescription": "インドネシアの2027年最低賃金が1月1日に発効。ジャカルタは614万ルピア、ブカシ市は648万ルピア。計算式と人事・CFOの点検項目を解説する。",
+    "audience": [
+      "人事責任者",
+      "給与計算責任者",
+      "CFO",
+      "HRテック事業者"
+    ],
+    "chart": {
+      "bars": [
+        {
+          "label": "ジャカルタ",
+          "value": 6136941,
+          "display": "614万"
+        },
+        {
+          "label": "ブカシ県",
+          "value": 6427655,
+          "display": "643万"
+        },
+        {
+          "label": "ブカシ市",
+          "value": 6480058,
+          "display": "648万"
+        }
+      ]
+    },
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/upah-minimum-2027-berlaku-1-januari-payroll-ump-umk-ja.jpg"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/upah-minimum-2027-berlaku-1-januari-payroll-ump-umk.jpg"
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "sap-akuisisi-pigment-platform-perencanaan-analytics-cloud-ibp",
+  "category": "Enterprise Software & ERP",
+  "articleType": "analisis",
+  "title": "SAP Berencana Akuisisi Pigment Senilai US$3 Miliar, Nasib Investasi SAP Analytics Cloud Perlu Dicermati",
+  "dek": "SAP memulai pembicaraan eksklusif untuk membeli Pigment, platform perencanaan bisnis berbasis AI asal Prancis. Pigment akan dijadikan platform perencanaan pilihan SAP, sementara SAP Analytics Cloud dan IBP tetap dipertahankan. Perusahaan pengguna SAP yang sedang memilih alat anggaran dan perencanaan perlu menimbang ulang jadwalnya.",
+  "summaryHtml": "<ul><li>SAP dan Pigment mengumumkan pembicaraan eksklusif pada 22 Desember 2026. Nilai transaksi tidak diungkap (SAP). CNBC, mengutip seorang sumber, menyebut US$3 miliar (SiliconANGLE).</li><li>Penutupan transaksi diperkirakan pada paruh pertama 2027, setelah konsultasi dengan dewan pekerja Pigment dan persetujuan regulator (SAP).</li><li>Setelah transaksi selesai, Pigment akan menjadi platform perencanaan pilihan SAP dan terhubung dengan SAP Business Data Cloud serta Joule. SAP Analytics Cloud dan SAP Integrated Business Planning tetap menjadi bagian inti (SAP).</li><li>Pigment meraih pendanaan Seri E US$250 juta pada valuasi US$2,3 miliar pada Oktober (SiliconANGLE).</li><li>Konektor SAP bawaan Pigment saat ini mengimpor data dari S/4HANA Cloud Public Edition, tetapi belum menulis perubahan kembali ke SAP (Forrester).</li></ul>",
+  "analysisHtml": "<h3>Tetap dipertahankan tidak sama dengan diprioritaskan</h3><p>SAP menyebut Analytics Cloud dan IBP tetap inti, dan Forrester menegaskan tidak ada bukti keduanya akan dihentikan. Namun, satu platform kini diberi gelar pilihan utama. Dalam perangkat lunak perusahaan, status itu biasanya menentukan ke mana fitur baru mengalir lebih dulu. Perusahaan yang hendak menandatangani proyek perencanaan besar di Analytics Cloud tidak perlu membatalkannya, tetapi wajar meminta peta jalan tertulis sebelum berkomitmen beberapa tahun.</p><h3>Janji sinkronisasi belum terbukti</h3><p>Gagasan yang dijual adalah menutup jarak antara rencana dan pelaksanaan: anggaran berubah, lalu pesanan dan produksi menyesuaikan. Temuan Forrester tentang konektor satu arah menunjukkan pekerjaan rumahnya masih besar. Pemakai S/4HANA versi privat atau ECC perlu bertanya secara khusus, karena konektor yang disebut hanya untuk Public Edition.</p><h3>Netralitas Pigment dipertaruhkan</h3><p>Nilai Pigment bagi banyak pelanggan justru karena ia bukan milik vendor ERP. SAP berjanji mempertahankan konektivitas dengan banyak vendor. Forrester menilai integrasi yang lebih dalam dapat memudahkan akses data, tetapi juga menambah ketergantungan, biaya lisensi, dan hambatan pindah. Pelanggan yang memakai SAP bersama Oracle atau Workday punya alasan paling kuat untuk mengawasi janji itu.</p><h3>Yang belum diketahui</h3><p>Harga US$3 miliar bukan angka resmi. Sumber juga tidak menyebut perubahan harga lisensi, jadwal integrasi, atau rencana dukungan di Indonesia. Selama transaksi belum ditutup, kedua perusahaan tetap beroperasi terpisah dan rencananya masih dapat berubah.</p>",
+  "actionHtml": "<h3>Untuk CIO</h3><ol><li>Minta peta jalan tertulis SAP Analytics Cloud dan IBP sebelum memperpanjang atau memperluas kontrak.</li><li>Utamakan kontrak pendek atau klausul perpindahan untuk proyek perencanaan yang diputuskan sebelum pertengahan 2027.</li></ol><h3>Untuk CFO dan Kepala Perencanaan</h3><ol><li>Rapikan definisi data anggaran, produk, dan pusat biaya lebih dulu, karena pekerjaan ini berguna di platform mana pun.</li><li>Uji alat perencanaan pada satu proses, misalnya proyeksi kas, sebelum memperluasnya.</li></ol><h3>Untuk Mitra Implementasi SAP</h3><ol><li>Siapkan jawaban tentang jalur dari Analytics Cloud ke Pigment dan batas konektor yang ada.</li></ol>",
+  "faqHtml": "<h3>Apakah SAP Analytics Cloud akan dihentikan?</h3><p>SAP menyatakan produk itu tetap menjadi bagian inti solusi perencanaannya. Belum ada pengumuman penghentian.</p><h3>Berapa nilai akuisisi Pigment oleh SAP?</h3><p>SAP tidak mengungkapkannya. Media melaporkan sekitar US$3 miliar berdasarkan sumber yang mengetahui transaksi.</p><h3>Kapan akuisisi Pigment selesai?</h3><p>Diperkirakan pada paruh pertama 2027, dengan syarat persetujuan regulator dan proses lainnya.</p>",
+  "dataFigure": "US$3 mlr",
+  "dataLabel": "nilai akuisisi Pigment oleh SAP yang dilaporkan media, belum dikonfirmasi SAP",
+  "dataSource": "CNBC via SiliconANGLE, 22 Desember 2026",
+  "seoTitle": "SAP Akuisisi Pigment: Dampak bagi Pengguna Analytics Cloud",
+  "seoDescription": "SAP berencana membeli Pigment yang dilaporkan bernilai US$3 miliar. Ini dampaknya bagi pengguna SAP Analytics Cloud dan IBP serta langkah CIO dan CFO.",
+  "audience": [
+    "CIO",
+    "CFO",
+    "Kepala Perencanaan",
+    "Mitra SAP"
+  ],
+  "tags": [
+    "Deals",
+    "SAP",
+    "Pigment",
+    "SAP Analytics Cloud",
+    "Perencanaan bisnis",
+    "ERP",
+    "Agen AI"
+  ],
+  "sources": [
+    {
+      "name": "SAP",
+      "title": "SAP to Acquire Pigment",
+      "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment/",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "Forrester",
+      "title": "SAP’s Pigment Acquisition Raises The Stakes For Enterprise Planning",
+      "url": "https://www.forrester.com/blogs/saps-pigment-acquisition-raises-the-stakes-for-enterprise-planning/",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "SiliconANGLE",
+      "title": "SAP to acquire autonomous business planning startup Pigment",
+      "url": "https://siliconangle.com/2026/12/22/sap-to-acquire-autonomous-business-planning-startup-pigment/",
+      "date": "2026-12-22"
+    }
+  ],
+  "publishAt": "2026-12-26T06:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "SAP Plans to Buy Pigment in a Reported US$3 Billion Deal, Raising Questions for SAP Analytics Cloud Investments",
+    "dek": "SAP has entered exclusive talks to buy Pigment, a French AI-based business planning platform. Pigment would become SAP’s planning platform of choice, while SAP Analytics Cloud and IBP are retained. Companies that run SAP and are choosing budgeting and planning tools should review their timing.",
+    "summaryHtml": "<ul><li>SAP and Pigment announced exclusive discussions on December 22, 2026. Terms were not disclosed (SAP). CNBC, citing a person briefed on the matter, put the price at US$3 billion (SiliconANGLE).</li><li>Closing is expected in the first half of 2027, after consultation with Pigment’s works council and regulatory approvals (SAP).</li><li>After completion, Pigment is to become SAP’s planning platform of choice, connected to SAP Business Data Cloud and Joule. SAP Analytics Cloud and SAP Integrated Business Planning remain core parts (SAP).</li><li>Pigment raised US$250 million in Series E funding at a US$2.3 billion valuation in October (SiliconANGLE).</li><li>Pigment’s current native SAP connector imports data from S/4HANA Cloud Public Edition but does not write changes back to SAP (Forrester).</li></ul>",
+    "analysisHtml": "<h3>Retained is not the same as prioritized</h3><p>SAP says Analytics Cloud and IBP stay core, and Forrester stresses that nothing shows they will be discontinued. But one platform now carries the title of preferred choice. In enterprise software, that status usually decides where new features go first. A company about to sign a large planning project on Analytics Cloud need not cancel it, but it is reasonable to ask for a written road map before committing for several years.</p><h3>The promise of synchronization is unproven</h3><p>The idea being sold is to close the gap between plan and execution: the budget changes, then orders and production adjust. Forrester’s finding about a one-way connector shows that much work remains. Users of private S/4HANA or ECC should ask specifically, because the connector mentioned covers only the Public Edition.</p><h3>Pigment’s neutrality is at stake</h3><p>For many customers, Pigment’s value was precisely that it did not belong to an ERP vendor. SAP promises to keep multi-vendor connectivity. Forrester says deeper integration could ease access to data but also add dependence, license costs and switching barriers. Customers that run SAP alongside Oracle or Workday have the strongest reason to watch that promise.</p><h3>What is not known</h3><p>The US$3 billion price is not official. The sources also mention no change in license prices, integration schedule or support plans in Indonesia. Until the deal closes, the two companies remain separate and plans can still change.</p>",
+    "actionHtml": "<h3>For CIOs</h3><ol><li>Ask for a written road map for SAP Analytics Cloud and IBP before renewing or expanding contracts.</li><li>Prefer short contracts or migration clauses for planning projects decided before mid-2027.</li></ol><h3>For CFOs and Heads of Planning</h3><ol><li>Clean up definitions of budget data, products and cost centers first, because that work is useful on any platform.</li><li>Test planning tools on one process, such as cash forecasting, before expanding.</li></ol><h3>For SAP Implementation Partners</h3><ol><li>Prepare answers on the path from Analytics Cloud to Pigment and on the limits of the existing connector.</li></ol>",
+    "faqHtml": "<h3>Will SAP Analytics Cloud be discontinued?</h3><p>SAP says the product remains a core part of its planning solutions. No discontinuation has been announced.</p><h3>How much is SAP paying for Pigment?</h3><p>SAP has not disclosed it. Media report around US$3 billion, citing a person briefed on the deal.</p><h3>When will the Pigment acquisition close?</h3><p>It is expected in the first half of 2027, subject to regulatory approval and other conditions.</p>",
+    "dataFigure": "US$3B",
+    "dataLabel": "Reported price of SAP’s planned acquisition of Pigment, not confirmed by SAP",
+    "dataSource": "CNBC via SiliconANGLE, December 22, 2026",
+    "seoTitle": "SAP to Buy Pigment: What Analytics Cloud Users Face",
+    "seoDescription": "SAP plans to buy Pigment for a reported US$3 billion. What it means for SAP Analytics Cloud and IBP users, with steps for CIOs and CFOs.",
+    "audience": [
+      "CIO",
+      "CFO",
+      "Head of Planning",
+      "SAP Partner"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/sap-akuisisi-pigment-platform-perencanaan-analytics-cloud-ibp-en.jpg"
+  },
+  "ja": {
+    "title": "SAP、AI経営計画の仏Pigmentを買収へ　報道では30億ドル、既存のAnalytics Cloud利用企業は見極めが必要",
+    "dek": "SAPが、AIを使った経営計画基盤を手掛けるフランスのPigmentの買収に向け、独占交渉に入った。Pigmentを計画業務の推奨基盤と位置付ける一方、SAP Analytics CloudとIBPは残す。予算・計画ツールを選定中のSAP利用企業は、時期の再検討が必要になる。",
+    "summaryHtml": "<ul><li>SAPとPigmentは2026年12月22日、独占交渉に入ったと発表した。金額は非公表である（SAP）。CNBCは事情を知る人物の話として30億ドルと報じた（SiliconANGLE）。</li><li>Pigmentの労使協議会との協議と規制当局の承認を経て、2027年前半の完了を見込む（SAP）。</li><li>完了後、PigmentはSAPの計画業務の推奨基盤となり、SAP Business Data CloudとJouleに接続する。SAP Analytics CloudとSAP Integrated Business Planning（IBP）は引き続き中核に位置付ける（SAP）。</li><li>Pigmentは10月、企業価値23億ドルでシリーズEの2億5000万ドルを調達した（SiliconANGLE）。</li><li>Pigmentの現行のSAP用標準コネクターは、S/4HANA Cloud Public Editionからデータを取り込むが、変更をSAPに書き戻さない（Forrester）。</li></ul>",
+    "analysisHtml": "<h3>「残す」と「優先する」は違う</h3><p>SAPはAnalytics CloudとIBPを中核に残すとし、Forresterも廃止を示す根拠は無いと強調する。ただし、推奨の座を得たのは一つの基盤である。企業向けソフトでは、その地位が新機能の投入先を左右することが多い。Analytics Cloudで大型の計画案件を契約しようとしている企業は、中止するには及ばないが、数年単位で約束する前に書面の開発計画を求めるのが妥当だろう。</p><h3>計画と実行の連動はまだ実証されていない</h3><p>売り文句は、計画と実行の隔たりを埋めることにある。予算が変われば、発注や生産もそれに合わせて動くという姿だ。コネクターが一方向だというForresterの指摘は、課題の大きさを示す。言及されたコネクターはPublic Edition向けに限られるため、プライベート版のS/4HANAやECCの利用者は個別に確認する必要がある。</p><h3>問われるPigmentの中立性</h3><p>多くの顧客にとってPigmentの価値は、ERPベンダーの傘下にないことにあった。SAPは他社製品との接続を維持すると約束する。Forresterは、統合の深化でデータは使いやすくなる一方、依存、ライセンス費用、乗り換えの障壁が増す可能性があるとみる。SAPをOracleやWorkdayと併用する企業ほど、この約束を注視する理由がある。</p><h3>分かっていないこと</h3><p>30億ドルは公式の数字ではない。ライセンス価格の変更、統合の日程、インドネシアでの支援体制についても出典に記載は無い。取引が完了するまで両社は別会社であり、計画は変わりうる。</p>",
+    "actionHtml": "<h3>CIO</h3><ol><li>契約の更新や拡大の前に、SAP Analytics CloudとIBPの開発計画を書面で求める。</li><li>2027年半ばまでに決める計画系の案件は、短期契約か移行条項付きの契約を優先する。</li></ol><h3>CFO・経営企画責任者</h3><ol><li>予算データ、製品、原価センターの定義を先に整える。どの基盤でも役立つ作業である。</li><li>資金繰り予測など一つの業務で試してから、対象を広げる。</li></ol><h3>SAP導入パートナー</h3><ol><li>Analytics CloudからPigmentへの移行経路と、現行コネクターの限界について説明を用意する。</li></ol>",
+    "faqHtml": "<h3>SAP Analytics Cloudは廃止されるのか</h3><p>SAPは、計画ソリューションの中核に残すとしている。廃止の発表は無い。</p><h3>SAPによるPigmentの買収額はいくらか</h3><p>SAPは公表していない。報道は事情を知る人物の話として約30億ドルと伝えている。</p><h3>買収はいつ完了するのか</h3><p>規制当局の承認などを条件に、2027年前半と見込まれている。</p>",
+    "dataFigure": "30億ドル",
+    "dataLabel": "報道によるSAPのPigment買収額（SAPは未確認）",
+    "dataSource": "CNBC、SiliconANGLE（2026年12月22日）",
+    "seoTitle": "SAPのPigment買収、既存利用者への影響",
+    "seoDescription": "SAPが経営計画基盤のPigmentを買収する。報道では30億ドル。SAP Analytics CloudとIBPの利用企業への影響と、CIO・CFOの対応策を解説する。",
+    "audience": [
+      "CIO",
+      "CFO",
+      "経営企画責任者",
+      "SAP導入パートナー"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/sap-akuisisi-pigment-platform-perencanaan-analytics-cloud-ibp-ja.jpg"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/sap-akuisisi-pigment-platform-perencanaan-analytics-cloud-ibp.jpg"
+}

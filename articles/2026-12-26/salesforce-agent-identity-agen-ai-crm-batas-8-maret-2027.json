@@ -1,0 +1,93 @@
+{
+  "slug": "salesforce-agent-identity-agen-ai-crm-batas-8-maret-2027",
+  "category": "Sales & CRM",
+  "articleType": "analisis",
+  "title": "Salesforce Beri Agen AI Identitas Sendiri di CRM, Agen Lama Harus Didaftarkan Sebelum 8 Maret 2027",
+  "dek": "Salesforce memisahkan identitas agen AI dari karyawan yang memakainya, sehingga perubahan data pelanggan oleh mesin dapat dibedakan dari perubahan oleh orang. Fitur ini dijadwalkan tersedia umum pada 8 Desember 2026. Tim penjualan yang sudah menghubungkan asisten AI ke CRM perlu mendata sambungannya sebelum tenggat pendaftaran.",
+  "summaryHtml": "<ul><li>Agent Identity memberi setiap agen identitas sendiri, sedangkan Scoped Access mengatur data dan tindakan yang boleh diaksesnya. Ketersediaan umum dijadwalkan pada 8 Desember 2026 (Data Phoenix).</li><li>Agen yang bekerja untuk karyawan tidak dapat melampaui izin karyawan itu, dan tindakannya dicatat terpisah (SalesforceDevops.net).</li><li>Pendaftaran, identitas, akses terbatas, dan pemantauan dasar disebut tanpa biaya tambahan. Fitur tata kelola lanjutan diperkirakan hadir 21 Januari 2027 (SalesforceDevops.net).</li><li>Setiap pengguna mendapat jatah tindakan agen per bulan, misalnya 500 untuk edisi Enterprise atau Unlimited. Setelah penagihan dimulai, tindakan tambahan dihargai US$0,01 untuk standar dan US$0,10 untuk lanjutan (Data Phoenix).</li><li>Tenggat pendaftaran agen yang sudah berjalan atas nama karyawan adalah 8 Maret 2027 (Data Phoenix).</li></ul>",
+  "analysisHtml": "<h3>Masalah lama yang baru terlihat</h3><p>Banyak agen AI saat ini masuk ke CRM dengan kredensial orang yang memasangnya. Akibatnya, riwayat perubahan mencatat nama staf penjualan meski yang mengubah data adalah mesin. Bagi manajer penjualan, ini bukan soal teknis. Laporan aktivitas, komisi, dan evaluasi kinerja dibangun dari catatan tersebut. Bila agen memperbarui ratusan peluang dalam semalam, angka produktivitas seseorang bisa naik tanpa ia bekerja.</p><h3>Izin karyawan sering terlalu luas</h3><p>Batas atas yang ditetapkan Salesforce adalah izin karyawan. DataForge mengingatkan izin manajer penjualan dan administrator sering jauh lebih luas daripada kebutuhan satu agen. Tanpa Scoped Access yang disetel ketat, identitas baru hanya memberi nama pada masalah yang sama. Pekerjaan utamanya tetap menentukan data mana yang tidak perlu disentuh agen, misalnya ekspor daftar pelanggan.</p><h3>Identitas juga berarti meteran</h3><p>Identitas yang membuat agen dapat diawasi juga membuatnya dapat dihitung dan ditagih, menurut analisis SalesforceDevops.net. Jatah dihitung dari jumlah pengguna berlisensi, sehingga perusahaan kecil dengan agen yang sangat aktif akan lebih cepat mencapainya. Salesforce berjanji memberi pemberitahuan tertulis sedikitnya 30 hari sebelum penagihan dimulai.</p><h3>Batas jangkauannya</h3><p>Kendali ini hanya berlaku di dalam Salesforce. Agen yang juga membuka email atau ERP memerlukan pengaturan terpisah di sana. Dukungan bagi agen yang bertindak atas nama organisasi baru ditargetkan awal 2027. Sumber kami tidak membahas harga atau ketersediaan khusus di Indonesia, dan Data Phoenix mencatat ketersediaan bergantung pada wilayah serta kontrak.</p>",
+  "actionHtml": "<h3>Untuk Kepala Penjualan</h3><ol><li>Tanyakan kepada tim asisten AI apa yang sudah terhubung ke CRM dan memakai akun siapa.</li><li>Pisahkan aktivitas agen dari aktivitas staf dalam laporan kinerja dan komisi.</li></ol><h3>Untuk Administrator CRM dan CIO</h3><ol><li>Daftarkan agen yang sudah berjalan sebelum 8 Maret 2027.</li><li>Mulai dengan akses baca dan batasi ekspor data pelanggan secara tegas.</li><li>Pantau jumlah tindakan per bulan sebelum penagihan dimulai.</li></ol><h3>Untuk Vendor CRM Lain dan Integrator</h3><ol><li>Siapkan jawaban yang setara: apakah tindakan agen tercatat terpisah dari pengguna?</li></ol>",
+  "faqHtml": "<h3>Apa itu Salesforce Agent Identity?</h3><p>Fitur yang memberi setiap agen AI identitas terpisah dari karyawan, sehingga akses dan tindakannya dapat dibatasi dan dicatat sendiri.</p><h3>Apakah Agent Identity berbayar?</h3><p>Fungsi dasarnya disebut tanpa biaya tambahan. Tindakan agen di atas jatah akan ditagih setelah penagihan dimulai.</p><h3>Apa yang harus dilakukan sebelum 8 Maret 2027?</h3><p>Daftarkan agen yang sudah berjalan atas nama karyawan, menurut laporan Data Phoenix.</p>",
+  "dataFigure": "8 Maret",
+  "dataLabel": "tenggat 2027 untuk mendaftarkan agen AI yang sudah berjalan atas nama karyawan di Salesforce",
+  "dataSource": "Data Phoenix, 4 Desember 2026",
+  "seoTitle": "Salesforce Agent Identity: Agen AI di CRM Wajib Terdaftar",
+  "seoDescription": "Salesforce memberi agen AI identitas sendiri di CRM. Agen lama harus didaftarkan hingga 8 Maret 2027. Ini langkah untuk tim penjualan dan CIO.",
+  "audience": [
+    "Kepala Penjualan",
+    "Administrator CRM",
+    "CIO",
+    "Integrator Sistem"
+  ],
+  "tags": [
+    "Salesforce",
+    "Agent Identity",
+    "CRM",
+    "Agen AI",
+    "Scoped Access",
+    "Headless Toolkit"
+  ],
+  "sources": [
+    {
+      "name": "SalesforceDevops.net",
+      "title": "Salesforce Agent Identity, Agent Memory and Agent Pricing",
+      "url": "https://salesforcedevops.net/index.php/2026/12/03/salesforce-agent-identity-memory-pricing/",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "Data Phoenix",
+      "title": "Salesforce introduces Agent Identity and Agent Memory",
+      "url": "https://dataphoenix.info/news/salesforce-agent-identity-memory-announcement-report",
+      "date": "2026-12-04"
+    },
+    {
+      "name": "DataForge",
+      "title": "Salesforce gives AI agents their own logins from 8 December",
+      "url": "https://www.dataforge.co.nz/insights/salesforce-gives-ai-agents-their-own-logins-from-8-december/",
+      "date": "2026-12-04"
+    }
+  ],
+  "publishAt": "2026-12-26T10:30:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Salesforce Gives AI Agents Their Own Identity in CRM; Agents Using Employee Access Must Be Registered by March 8, 2027",
+    "dek": "Salesforce is separating the identity of AI agents from the employees who use them, so that customer data changed by a machine can be told apart from changes made by a person. General availability was scheduled for December 8, 2026. Sales teams that have connected AI assistants to CRM should list those connections before the registration deadline.",
+    "summaryHtml": "<ul><li>Agent Identity gives each agent its own identity, while Scoped Access defines which data it can reach and which actions it can take. General availability was scheduled for December 8, 2026 (Data Phoenix).</li><li>An agent working for an employee cannot exceed that employee’s permissions, and its actions are logged separately (SalesforceDevops.net).</li><li>Registration, identity, scoped access and basic observability are said to carry no additional cost. Advanced governance features are expected on January 21, 2027 (SalesforceDevops.net).</li><li>Each user brings a monthly allowance of agent actions, for example 500 on Enterprise or Unlimited. Once metering starts, extra actions cost US$0.01 for standard and US$0.10 for advanced (Data Phoenix).</li><li>The deadline to register agents already running on behalf of employees is March 8, 2027 (Data Phoenix).</li></ul>",
+    "analysisHtml": "<h3>An old problem that has just become visible</h3><p>Many AI agents today enter CRM with the credentials of the person who set them up. The change history therefore records a salesperson’s name even though a machine changed the data. For sales managers this is not a technical detail. Activity reports, commissions and performance reviews are built on those records. If an agent updates hundreds of opportunities overnight, someone’s productivity figures can rise without that person working.</p><h3>Employee permissions are often too broad</h3><p>The ceiling Salesforce sets is the employee’s own permissions. DataForge warns that those of sales managers and administrators are often far broader than one agent needs. Without tightly set Scoped Access, a new identity only gives a name to the same problem. The main work is still to decide which data an agent need not touch, such as exports of customer lists.</p><h3>Identity also means a meter</h3><p>The identity that lets an agent be supervised also lets it be counted and billed, according to SalesforceDevops.net’s analysis. The allowance depends on the number of licensed users, so a small company with a very active agent will reach it sooner. Salesforce promises at least 30 days’ written notice before charging begins.</p><h3>Where its reach ends</h3><p>These controls apply only inside Salesforce. An agent that also opens email or ERP needs separate settings there. Support for agents acting for a whole organization is targeted for early 2027. Our sources do not discuss prices or availability specific to Indonesia, and Data Phoenix notes that availability depends on region and contract.</p>",
+    "actionHtml": "<h3>For Heads of Sales</h3><ol><li>Ask teams which AI assistants are already connected to CRM and whose accounts they use.</li><li>Separate agent activity from staff activity in performance and commission reports.</li></ol><h3>For CRM Administrators and CIOs</h3><ol><li>Register agents already running before March 8, 2027.</li><li>Start with read access and explicitly restrict exports of customer data.</li><li>Track actions per month before metering starts.</li></ol><h3>For Other CRM Vendors and Integrators</h3><ol><li>Prepare an equivalent answer: are agent actions logged separately from users?</li></ol>",
+    "faqHtml": "<h3>What is Salesforce Agent Identity?</h3><p>A feature that gives each AI agent an identity separate from employees, so its access and actions can be limited and logged on their own.</p><h3>Is Agent Identity a paid feature?</h3><p>The basic functions are said to carry no additional cost. Agent actions above the allowance will be charged once metering starts.</p><h3>What must be done before March 8, 2027?</h3><p>Register agents already running on behalf of employees, according to Data Phoenix.</p>",
+    "dataFigure": "March 8",
+    "dataLabel": "2027 deadline to register AI agents already running on behalf of employees in Salesforce",
+    "dataSource": "Data Phoenix, December 4, 2026",
+    "seoTitle": "Salesforce Agent Identity: Register AI Agents in CRM",
+    "seoDescription": "Salesforce gives AI agents their own identity in CRM. Existing agents must be registered by March 8, 2027. Steps for sales teams and CIOs.",
+    "audience": [
+      "Head of Sales",
+      "CRM Administrator",
+      "CIO",
+      "System Integrator"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/salesforce-agent-identity-agen-ai-crm-batas-8-maret-2027-en.jpg"
+  },
+  "ja": {
+    "title": "Salesforce、CRMのAIエージェントに独自IDを付与　社員権限で動く既存エージェントは2027年3月8日までに登録",
+    "dek": "Salesforceが、AIエージェントのIDを利用する社員から切り離す。顧客データの変更が機械によるものか、人によるものかを見分けられるようになる。一般提供は2026年12月8日の予定とされた。AIアシスタントをCRMに接続している営業部門は、登録期限までに接続状況を洗い出す必要がある。",
+    "summaryHtml": "<ul><li>Agent Identityはエージェントごとに固有のIDを与え、Scoped Accessは利用できるデータと操作を定める。一般提供は2026年12月8日の予定とされた（Data Phoenix）。</li><li>社員のために働くエージェントはその社員の権限を超えられず、操作は別に記録される（SalesforceDevops.net）。</li><li>登録、ID、アクセス範囲の設定、基本的な監視は追加費用無しとされる。高度な管理機能は2027年1月21日に提供される見通しだ（SalesforceDevops.net）。</li><li>利用者ごとに月間のエージェント操作枠があり、EnterpriseやUnlimitedでは500件となる。課金開始後の追加操作は標準が0.01ドル、高度な操作が0.10ドルである（Data Phoenix）。</li><li>社員の代理としてすでに動いているエージェントの登録期限は2027年3月8日である（Data Phoenix）。</li></ul>",
+    "analysisHtml": "<h3>ようやく見えるようになった古い問題</h3><p>現在、多くのAIエージェントは設定した本人の認証情報でCRMに入っている。そのため、機械がデータを変えても、履歴には営業担当者の名前が残る。営業管理者にとって、これは技術的な細部では済まない。活動報告、歩合、人事評価はその記録に基づくからだ。エージェントが一晩で数百件の商談を更新すれば、本人が働かなくても生産性の数字が上がりかねない。</p><h3>社員の権限は広すぎることが多い</h3><p>Salesforceが定める上限は社員自身の権限である。DataForgeは、営業管理者やシステム管理者の権限は、一つのエージェントに必要な範囲よりはるかに広い場合が多いと指摘する。Scoped Accessを厳しく設定しなければ、新しいIDは同じ問題に名前を付けるだけになる。顧客名簿の書き出しなど、エージェントに触れさせる必要の無いデータを決めることが、依然として中心の作業だ。</p><h3>IDは課金のメーターにもなる</h3><p>SalesforceDevops.netの分析によると、エージェントを監督できるようにするIDは、操作を数えて課金するためのIDにもなる。操作枠はライセンス利用者の数で決まるため、エージェントを盛んに使う小規模な企業ほど早く上限に達する。Salesforceは、課金開始の少なくとも30日前に書面で通知すると約束している。</p><h3>及ぶ範囲には限りがある</h3><p>この管理はSalesforceの内部にしか及ばない。メールやERPも開くエージェントには、それぞれのシステムで別の設定が要る。組織全体を代表するエージェントへの対応は2027年初めを目指す。出典はインドネシアでの価格や提供状況に触れておらず、Data Phoenixは、提供は地域と契約によって異なるとしている。</p>",
+    "actionHtml": "<h3>営業責任者</h3><ol><li>どのAIアシスタントが、誰のアカウントでCRMに接続しているかを部門に確認する。</li><li>業績評価や歩合の報告で、エージェントの活動と社員の活動を分ける。</li></ol><h3>CRM管理者・CIO</h3><ol><li>すでに動いているエージェントを2027年3月8日までに登録する。</li><li>まず閲覧権限から始め、顧客データの書き出しを明確に制限する。</li><li>課金が始まる前に、月間の操作件数を把握する。</li></ol><h3>ほかのCRMベンダー・システム統合事業者</h3><ol><li>エージェントの操作は利用者と分けて記録されるか、という問いへの答えを用意する。</li></ol>",
+    "faqHtml": "<h3>Salesforce Agent Identityとは何か</h3><p>AIエージェントに社員とは別のIDを与え、アクセスと操作を個別に制限し、記録できるようにする機能である。</p><h3>Agent Identityは有料か</h3><p>基本機能は追加費用無しとされる。操作枠を超えた分は、課金開始後に請求される。</p><h3>2027年3月8日までに何をすべきか</h3><p>Data Phoenixによると、社員の代理としてすでに動いているエージェントを登録する必要がある。</p>",
+    "dataFigure": "3月8日",
+    "dataLabel": "Salesforceで社員の代理として動く既存AIエージェントの登録期限（2027年）",
+    "dataSource": "Data Phoenix（2026年12月4日）",
+    "seoTitle": "Salesforce、AIエージェントに独自ID",
+    "seoDescription": "SalesforceがCRMのAIエージェントに独自のIDを付与する。既存エージェントの登録期限は2027年3月8日。営業部門とCIOの対応策を解説する。",
+    "audience": [
+      "営業責任者",
+      "CRM管理者",
+      "CIO",
+      "システム統合事業者"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/salesforce-agent-identity-agen-ai-crm-batas-8-maret-2027-ja.jpg"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/salesforce-agent-identity-agen-ai-crm-batas-8-maret-2027.jpg"
+}

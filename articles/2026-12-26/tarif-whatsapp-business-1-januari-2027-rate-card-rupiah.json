@@ -1,0 +1,93 @@
+{
+  "slug": "tarif-whatsapp-business-1-januari-2027-rate-card-rupiah",
+  "category": "Customer Engagement & CX",
+  "articleType": "analisis",
+  "title": "Tarif WhatsApp Business Berubah 1 Januari 2027: Pesan ke Indonesia Tetap dalam Rupiah, ke Luar Negeri Naik",
+  "dek": "Meta memperbarui daftar tarif WhatsApp Business mulai 1 Januari 2027 untuk menyesuaikan nilai tukar. Bagi akun yang ditagih dalam rupiah, tarif pesan ke Indonesia tidak berubah, tetapi pesan ke sebagian besar negara lain menjadi lebih mahal. Perusahaan yang melayani pelanggan asing perlu menghitung ulang anggarannya.",
+  "summaryHtml": "<ul><li>Pada daftar tarif rupiah, tarif pesan ke Indonesia tidak berubah. Pesan ke pasar lain naik, kecuali tarif pemasaran ke India yang turun (Meta).</li><li>Pada daftar tarif dolar AS, pesan ke Indonesia dan India menjadi lebih murah (Meta).</li><li>Perubahan berlaku pada 1 Januari 2027 tengah malam menurut zona waktu akun, untuk pesan pemasaran, utilitas, autentikasi, dan layanan (SendSeven).</li><li>Pesan layanan berbayar sejak 1 Oktober 2026. Setiap nomor bisnis mendapat 1.000 pesan layanan gratis per bulan yang tidak dapat diakumulasikan (SendSeven, Meta).</li><li>Balasan Meta Business Agent dikenai US$2 per satu juta token, atau sekitar 4–5 sen dolar AS per pesan menurut perkiraan Meta.</li></ul>",
+  "analysisHtml": "<h3>Mata uang tagihan kini menentukan biaya</h3><p>Dua perusahaan yang mengirim pesan yang sama kepada pelanggan Indonesia dapat mengalami perubahan berbeda: yang ditagih dalam dolar membayar lebih murah daripada sebelumnya, yang ditagih dalam rupiah tetap. Meta menyebut tujuannya menyamakan nilai tukar antardaftar tarif. Artinya, selisih yang selama ini membuat satu mata uang lebih menguntungkan kemungkinan menyempit. Kami tidak menemukan angka selisihnya dalam teks halaman yang kami baca, sehingga tabel tarif tetap harus diperiksa langsung.</p><h3>Siapa yang terkena kenaikan</h3><p>Bisnis yang hanya melayani pelanggan domestik nyaris tidak merasakan perubahan. Yang perlu waspada adalah hotel, agen perjalanan, eksportir, dan penyedia layanan bagi pekerja asing yang mengirim konfirmasi ke nomor luar negeri. Tarif mengikuti kode negara penerima, bukan lokasi pelanggan saat itu. Wisatawan asing yang sedang berada di Bali dengan nomor negara asalnya tetap dihitung sebagai pasar luar negeri.</p><h3>Biaya terbesar mungkin bukan tarifnya</h3><p>Sejak Oktober, balasan petugas pun dapat ditagih setelah 1.000 pesan per nomor. Meta menagih setiap pesan, bukan setiap percakapan. Petugas yang membalas dalam lima potongan pendek menghabiskan lima jatah. Mengubah cara menulis balasan dapat menghemat lebih banyak daripada menunggu tarif turun.</p><h3>Risiko layanan terhenti</h3><p>Bila akun tidak memiliki metode pembayaran, Meta tidak mengirim pesan layanan setelah jatah gratis habis. Bagi pelanggan, ini tampak seperti perusahaan yang tidak menjawab. Pemeriksaan metode pembayaran karena itu lebih mendesak daripada negosiasi harga.</p>",
+  "actionHtml": "<h3>Untuk Kepala Layanan Pelanggan</h3><ol><li>Hitung pesan layanan per nomor per bulan dan tandai nomor yang melewati 1.000.</li><li>Latih petugas menggabungkan jawaban dalam satu pesan yang lengkap.</li></ol><h3>Untuk CFO</h3><ol><li>Periksa mata uang tagihan setiap akun dan unduh tabel tarif baru sebelum 1 Januari.</li><li>Pisahkan anggaran pesan domestik dan luar negeri.</li></ol><h3>Untuk CIO dan Mitra WhatsApp</h3><ol><li>Pastikan metode pembayaran aktif di setiap akun dan pasang peringatan saat jatah gratis hampir habis.</li></ol>",
+  "faqHtml": "<h3>Apakah tarif WhatsApp Business di Indonesia naik pada 2027?</h3><p>Untuk akun yang ditagih dalam rupiah, tarif pesan ke Indonesia tidak berubah. Pesan ke sebagian besar negara lain naik.</p><h3>Berapa pesan layanan WhatsApp yang gratis?</h3><p>Sebanyak 1.000 pesan per nomor bisnis per bulan. Sisanya tidak dapat dibawa ke bulan berikutnya.</p><h3>Apa yang terjadi bila tidak ada metode pembayaran?</h3><p>Pesan layanan setelah 1.000 pesan pertama tidak akan terkirim.</p>",
+  "dataFigure": "1.000",
+  "dataLabel": "pesan layanan WhatsApp gratis per nomor bisnis per bulan sebelum tarif berlaku",
+  "dataSource": "Meta for Developers, dibuka 26 Desember 2026",
+  "seoTitle": "Tarif WhatsApp Business 2027: Yang Berubah 1 Januari",
+  "seoDescription": "Tarif WhatsApp Business berubah 1 Januari 2027. Pesan ke Indonesia tetap dalam rupiah, ke luar negeri naik. Ini langkah untuk CX, CFO, dan CIO.",
+  "audience": [
+    "Kepala Layanan Pelanggan",
+    "CFO",
+    "CIO",
+    "CMO"
+  ],
+  "tags": [
+    "WhatsApp Business",
+    "Meta",
+    "Tarif pesan",
+    "Rate card IDR",
+    "Layanan pelanggan",
+    "Meta Business Agent"
+  ],
+  "sources": [
+    {
+      "name": "Meta for Developers",
+      "title": "Pricing on the WhatsApp Business Platform",
+      "url": "https://developers.facebook.com/docs/whatsapp/pricing",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "SendSeven",
+      "title": "WhatsApp Business News: Every Meta Update (December 2026)",
+      "url": "https://sendseven.com/en/blog/whatsapp-business-news-meta-updates",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "Kommo",
+      "title": "Pembaruan harga WhatsApp Business",
+      "url": "https://support.kommo.com/docs/id/aturan-harga-terbaru-untuk-whatsapp-business",
+      "date": "2026-12-26"
+    }
+  ],
+  "publishAt": "2026-12-26T09:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "WhatsApp Business Rates Change on January 1, 2027: Messages to Indonesia Unchanged in Rupiah, Abroad More Expensive",
+    "dek": "Meta is updating WhatsApp Business rate cards from January 1, 2027 to reflect exchange rates. For accounts billed in rupiah, rates for messages to Indonesia do not change, but messages to most other countries cost more. Companies serving foreign customers should recalculate their budgets.",
+    "summaryHtml": "<ul><li>On the rupiah rate card, rates for messages to Indonesia are unchanged. Messages to other markets rise, except marketing rates to India, which fall (Meta).</li><li>On the US dollar rate card, messages to Indonesia and India become cheaper (Meta).</li><li>The change applies at midnight on January 1, 2027 in each account’s time zone and covers marketing, utility, authentication and service messages (SendSeven).</li><li>Service messages have been charged since October 1, 2026. Each business number gets 1,000 free service messages a month, which cannot be carried over (SendSeven, Meta).</li><li>Replies from Meta Business Agent cost US$2 per million tokens, or about 4–5 US cents a message by Meta’s estimate.</li></ul>",
+    "analysisHtml": "<h3>Billing currency now decides the cost</h3><p>Two companies sending the same message to Indonesian customers can see different changes: the one billed in dollars pays less than before, the one billed in rupiah pays the same. Meta says the aim is to align exchange rates across rate cards. The gap that made one currency more favorable is therefore likely to narrow. We did not find the size of that gap in the page text we read, so the rate tables must still be checked directly.</p><h3>Who faces the increase</h3><p>Businesses that serve only domestic customers will barely notice. Those to watch out are hotels, travel agents, exporters and service providers for foreign workers that send confirmations to numbers abroad. Rates follow the recipient’s country code, not where the customer is at that moment. A foreign tourist in Bali using a home number still counts as a foreign market.</p><h3>The biggest cost may not be the rate</h3><p>Since October, even replies from staff can be billed after 1,000 messages per number. Meta charges for each message, not each conversation. An agent who answers in five short pieces uses five of the allowance. Changing how replies are written can save more than waiting for rates to fall.</p><h3>The risk of silence</h3><p>If an account has no payment method, Meta does not deliver service messages once the free allowance is used up. To the customer it looks as if the company is not answering. Checking the payment method is therefore more urgent than negotiating prices.</p>",
+    "actionHtml": "<h3>For Heads of Customer Service</h3><ol><li>Count service messages per number per month and flag numbers that pass 1,000.</li><li>Train agents to combine answers into one complete message.</li></ol><h3>For CFOs</h3><ol><li>Check the billing currency of each account and download the new rate tables before January 1.</li><li>Separate budgets for domestic and overseas messages.</li></ol><h3>For CIOs and WhatsApp Partners</h3><ol><li>Make sure a payment method is active on every account and set alerts when the free allowance is nearly used.</li></ol>",
+    "faqHtml": "<h3>Will WhatsApp Business rates in Indonesia rise in 2027?</h3><p>For accounts billed in rupiah, rates for messages to Indonesia do not change. Messages to most other countries rise.</p><h3>How many WhatsApp service messages are free?</h3><p>One thousand per business number per month. Unused messages cannot be carried over.</p><h3>What happens without a payment method?</h3><p>Service messages after the first 1,000 will not be delivered.</p>",
+    "dataFigure": "1,000",
+    "dataLabel": "Free WhatsApp service messages per business number per month before charges apply",
+    "dataSource": "Meta for Developers, accessed December 26, 2026",
+    "seoTitle": "WhatsApp Business Rates 2027: What Changes January 1",
+    "seoDescription": "WhatsApp Business rates change January 1, 2027. Rupiah rates to Indonesia stay, messages abroad cost more. Steps for CX heads, CFOs and CIOs.",
+    "audience": [
+      "Head of Customer Service",
+      "CFO",
+      "CIO",
+      "CMO"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/tarif-whatsapp-business-1-januari-2027-rate-card-rupiah-en.jpg"
+  },
+  "ja": {
+    "title": "WhatsApp Business、2027年1月1日に料金改定　ルピア建てはインドネシア宛て据え置き、国外宛ては値上げ",
+    "dek": "Metaは為替変動を反映するため、2027年1月1日からWhatsApp Businessの料金表を改定する。ルピア建てで請求を受けるアカウントでは、インドネシア宛ての料金は変わらないが、ほかの多くの国宛ては高くなる。外国人顧客を抱える企業は予算の見直しが必要だ。",
+    "summaryHtml": "<ul><li>ルピア建て料金表では、インドネシア宛ての料金は据え置かれる。ほかの市場宛ては値上がりするが、インド宛てのマーケティング料金は下がる（Meta）。</li><li>米ドル建て料金表では、インドネシア宛てとインド宛てが安くなる（Meta）。</li><li>改定は2027年1月1日午前0時（各アカウントの時間帯）に適用され、マーケティング、ユーティリティ、認証、サービスの各メッセージが対象となる（SendSeven）。</li><li>サービスメッセージは2026年10月1日から有料になった。電話番号ごとに月1000件の無料枠があり、翌月への繰り越しはできない（SendSeven、Meta）。</li><li>Meta Business Agentの返信は100万トークン当たり2ドルで、Metaの試算では1件約4〜5セントになる。</li></ul>",
+    "analysisHtml": "<h3>請求通貨が費用を左右する</h3><p>同じメッセージをインドネシアの顧客に送っても、企業によって変化は異なる。ドル建てなら従来より安くなり、ルピア建てなら変わらない。Metaは、料金表の間で為替レートをそろえるのが目的だとしている。特定の通貨を有利にしてきた差は縮まる公算が大きい。差の大きさは確認したページの本文に見当たらず、料金表を直接確かめる必要がある。</p><h3>値上げの影響を受けるのは誰か</h3><p>国内の顧客だけを相手にする企業への影響はほとんど無い。注意が必要なのは、国外の番号に確認連絡を送るホテル、旅行会社、輸出企業、外国人駐在員向けのサービス事業者である。料金は顧客の現在地ではなく、受信者の国番号で決まる。母国の番号を使ってバリ島に滞在する外国人観光客も、国外市場として扱われる。</p><h3>最大の費用は料金そのものではない可能性</h3><p>10月以降は、担当者の返信も番号ごとに1000件を超えると課金される。Metaは会話ごとではなく、メッセージごとに課金する。5回に分けて短く返信すれば、無料枠を5件分使う。料金の値下がりを待つより、返信の書き方を変える方が節約になる場合がある。</p><h3>返信が届かなくなるリスク</h3><p>支払い方法を登録していないアカウントでは、無料枠を使い切るとサービスメッセージが配信されない。顧客からは、企業が返事をしないように見える。価格交渉よりも、支払い方法の確認を急ぐべきだ。</p>",
+    "actionHtml": "<h3>顧客サービス責任者</h3><ol><li>番号ごとの月間サービスメッセージ数を数え、1000件を超える番号を把握する。</li><li>回答を一つの完結したメッセージにまとめるよう担当者を訓練する。</li></ol><h3>CFO</h3><ol><li>各アカウントの請求通貨を確認し、1月1日までに新しい料金表を入手する。</li><li>国内宛てと国外宛ての予算を分ける。</li></ol><h3>CIO・WhatsAppの導入パートナー</h3><ol><li>すべてのアカウントで支払い方法が有効かを確かめ、無料枠の残りが少なくなったら警告を出す。</li></ol>",
+    "faqHtml": "<h3>2027年にインドネシアのWhatsApp Business料金は上がるのか</h3><p>ルピア建てのアカウントでは、インドネシア宛ての料金は変わらない。ほかの多くの国宛ては値上がりする。</p><h3>無料のサービスメッセージは何件か</h3><p>電話番号ごとに月1000件である。余った分は翌月に繰り越せない。</p><h3>支払い方法が未登録だとどうなるのか</h3><p>最初の1000件を超えたサービスメッセージは配信されない。</p>",
+    "dataFigure": "1000件",
+    "dataLabel": "WhatsAppのサービスメッセージの無料枠（電話番号ごと、月間）",
+    "dataSource": "Meta for Developers（2026年12月26日閲覧）",
+    "seoTitle": "WhatsApp Business、2027年1月の料金改定",
+    "seoDescription": "WhatsApp Businessの料金が2027年1月1日に変わる。ルピア建てのインドネシア宛ては据え置き、国外宛ては値上げ。企業の対応策を解説する。",
+    "audience": [
+      "顧客サービス責任者",
+      "CFO",
+      "CIO",
+      "CMO"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/tarif-whatsapp-business-1-januari-2027-rate-card-rupiah-ja.jpg"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/tarif-whatsapp-business-1-januari-2027-rate-card-rupiah.jpg"
+}

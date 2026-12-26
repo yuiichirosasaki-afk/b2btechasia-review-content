@@ -1,0 +1,94 @@
+{
+  "slug": "aturan-data-center-komdigi-naskah-akademik-3-mw-2027",
+  "category": "Cloud & IT Infrastructure",
+  "articleType": "analisis",
+  "title": "Aturan Data Center Masih Naskah Akademik, Syarat Kawasan Industri bagi Fasilitas di Atas 3 MW Belum Final",
+  "dek": "Komdigi menegaskan aturan tata kelola data center belum berbentuk draf dan masih terbuka untuk masukan. Usulan yang beredar mewajibkan fasilitas di atas 3 MW berada di kawasan industri atau kawasan ekonomi khusus. Pemilik ruang server dan penyewa colocation masih punya waktu untuk menghitung dampaknya.",
+  "summaryHtml": "<ul><li>Direktur Strategi dan Kebijakan Infrastruktur Digital Denny Setiawan mengatakan pada 22 Desember 2026 bahwa pembahasan masih berupa kajian akademik, belum draf peraturan (Warta Ekonomi).</li><li>Usulan membagi data center dalam tiga kelas. Kelas A di atas 3 MW wajib di KEK atau kawasan industri. Kelas B 50 kW hingga 3 MW dapat di gedung di luar permukiman. Kelas C di bawah 50 kW boleh di permukiman (Warta Ekonomi).</li><li>Peta jalan data center ditargetkan terbit pada paruh pertama 2027 menurut Katadata. Warta Ekonomi menulis Denny belum memberi waktu pasti.</li><li>Pembahasan sudah berjalan sekitar lima hingga enam bulan dengan 20 kementerian. Bentuknya bisa Peraturan Presiden atau ketentuan teknis tiap kementerian (Katadata, Warta Ekonomi).</li><li>Kapasitas nasional baru sekitar 580 MW, sedangkan empat pemain global mengumumkan rencana sekitar 2.170 MW (CNBC Indonesia).</li></ul>",
+  "analysisHtml": "<h3>Aturan mengejar investasi yang sudah berjalan</h3><p>Rencana yang diumumkan empat pemain global hampir empat kali kapasitas terpasang. Bila sebagian besar dibangun sebelum aturan lokasi terbit, peta jalan akan lebih banyak mengatur fasilitas yang sudah berdiri daripada mengarahkan yang baru. Karena itu, ketentuan peralihan sama pentingnya dengan batas 3 MW, dan sumber yang kami baca belum menyebutnya.</p><h3>Batas 50 kW menyentuh perusahaan biasa</h3><p>Perhatian publik tertuju pada fasilitas raksasa, padahal kelas B dimulai dari 50 kW. Angka itu dapat mencakup ruang server milik bank, rumah sakit, atau pabrik, bukan hanya operator komersial. Apakah ruang server internal ikut dihitung belum jelas. Bila ya, perusahaan dengan server di gedung dekat permukiman perlu menilai apakah lebih murah menyesuaikan lokasi, pindah ke colocation, atau memakai cloud.</p><h3>Pemerataan berhadapan dengan ekonomi lokasi</h3><p>Komdigi ingin pusat data tidak hanya ada di Jakarta dan Batam agar tidak ada satu titik kegagalan, dan menyebut Manado sebagai salah satu calon. Alasan ketahanannya kuat. Namun, operator memilih lokasi berdasarkan listrik, kabel, dan jarak ke pelanggan. Tanpa insentif atau jaringan yang memadai, penetapan wilayah saja kemungkinan tidak cukup menggeser investasi.</p><h3>Banyak kementerian, banyak kemungkinan</h3><p>Pilihan antara satu Peraturan Presiden dan aturan teknis per kementerian akan menentukan beban kepatuhan. Pilihan pertama memberi satu rujukan. Pilihan kedua berisiko membuat operator memenuhi syarat listrik, air, dan lingkungan secara terpisah.</p>",
+  "actionHtml": "<h3>Untuk CIO dan Kepala Infrastruktur</h3><ol><li>Hitung daya setiap ruang server, lalu cocokkan dengan ambang 50 kW dan 3 MW.</li><li>Tunda komitmen lokasi jangka panjang untuk fasilitas baru sampai ketentuan peralihan jelas.</li></ol><h3>Untuk Operator dan Investor Data Center</h3><ol><li>Kirim masukan tertulis sekarang, terutama tentang fasilitas yang sudah berdiri dan ekspansi bertahap.</li><li>Siapkan data pemakaian listrik dan air karena keduanya disebut sebagai perhatian utama.</li></ol><h3>Untuk Penyewa Colocation</h3><ol><li>Minta penyedia menjelaskan kelas fasilitasnya dan rencana bila lokasi harus menyesuaikan.</li></ol>",
+  "faqHtml": "<h3>Apakah data center di atas 3 MW sudah wajib di kawasan industri?</h3><p>Belum. Ketentuan itu masih bagian dari kajian akademik dan dapat berubah.</p><h3>Kapan aturan data center Indonesia terbit?</h3><p>Katadata melaporkan target paruh pertama 2027, tetapi Komdigi belum memberikan tanggal pasti.</p><h3>Apakah ruang server perusahaan ikut diatur?</h3><p>Belum jelas. Usulan kelas mulai dari di bawah 50 kW, tetapi sumber tidak menjelaskan perlakuan bagi ruang server internal.</p>",
+  "dataFigure": "3 MW",
+  "dataLabel": "batas daya yang diusulkan agar data center wajib berada di KEK atau kawasan industri, belum final",
+  "dataSource": "Komdigi via Warta Ekonomi, 22 Desember 2026",
+  "seoTitle": "Aturan Data Center Komdigi: Batas 3 MW Belum Final",
+  "seoDescription": "Komdigi menyebut aturan data center masih naskah akademik. Usulan batas 3 MW dan 50 kW belum final. Ini dampaknya bagi CIO, operator, dan penyewa.",
+  "audience": [
+    "CIO",
+    "Kepala Infrastruktur TI",
+    "Operator Data Center",
+    "Investor"
+  ],
+  "tags": [
+    "Data center",
+    "Komdigi",
+    "Peta jalan",
+    "Denny Setiawan",
+    "Kabel laut",
+    "Manado",
+    "Kawasan industri"
+  ],
+  "sources": [
+    {
+      "name": "Warta Ekonomi",
+      "title": "Komdigi Masih Kaji Aturan Tata Kelola Data Center",
+      "url": "https://wartaekonomi.co.id/read656540/komdigi-masih-kaji-aturan-tata-kelola-data-center",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "Katadata",
+      "title": "Komdigi Target Aturan Peta Jalan Data Center Terbit 2027",
+      "url": "https://katadata.co.id/digital/teknologi/6b2a6172a73be/komdigi-target-aturan-peta-jalan-data-center-terbit-2027",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "title": "Bos NexAI Blak-blakan Soal Peluang RI Jadi Pusat AI Data Center ASEAN",
+      "url": "https://www.cnbcindonesia.com/tech/20261222185449-37-796494/bos-nexai-blak-blakan-soal-peluang-ri-jadi-pusat-ai-data-center-asean",
+      "date": "2026-12-22"
+    }
+  ],
+  "publishAt": "2026-12-26T07:30:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Indonesia’s Data Center Rules Still an Academic Draft; Industrial-Zone Requirement Above 3 MW Not Final, Ministry Says",
+    "dek": "Indonesia’s communications ministry (Komdigi) says its data center governance rules are not yet in draft form and remain open to input. A circulated proposal would require facilities above 3 MW to sit in industrial or special economic zones. Owners of server rooms and colocation tenants still have time to work out the impact.",
+    "summaryHtml": "<ul><li>Denny Setiawan, the ministry’s director of digital infrastructure strategy and policy, said on December 22, 2026 that the discussion is still an academic study, not a draft regulation (Warta Ekonomi).</li><li>The proposal divides data centers into three classes. Class A, above 3 MW, must be in special economic or industrial zones. Class B, 50 kW to 3 MW, may be in buildings outside residential areas. Class C, below 50 kW, is allowed in residential areas (Warta Ekonomi).</li><li>The road map is targeted for the first half of 2027, according to Katadata. Warta Ekonomi writes that Denny gave no firm date.</li><li>Talks have run for about five to six months with 20 ministries. The form could be a presidential regulation or technical rules in each ministry (Katadata, Warta Ekonomi).</li><li>National capacity is only around 580 MW, while four global players have announced plans for about 2,170 MW (CNBC Indonesia).</li></ul>",
+    "analysisHtml": "<h3>Rules are chasing investment already under way</h3><p>The plans announced by four global players are almost four times installed capacity. If most are built before the location rules appear, the road map will govern existing facilities more than it steers new ones. Transitional provisions therefore matter as much as the 3 MW line, and the sources we read do not mention them.</p><h3>The 50 kW line touches ordinary companies</h3><p>Public attention is on giant facilities, yet class B begins at 50 kW. That figure could include server rooms owned by banks, hospitals or factories, not only commercial operators. Whether internal server rooms count is unclear. If they do, companies with servers in buildings near housing will have to judge whether it is cheaper to relocate, move to colocation or use the cloud.</p><h3>Spreading out meets the economics of location</h3><p>Komdigi wants data centers beyond Jakarta and Batam so there is no single point of failure, and names Manado as one candidate. The resilience argument is strong. But operators choose sites by power, cables and distance to customers. Without incentives or adequate networks, naming regions will probably not be enough to shift investment.</p><h3>Many ministries, many outcomes</h3><p>The choice between one presidential regulation and separate technical rules will decide the compliance burden. The first gives a single reference. The second risks making operators meet power, water and environmental conditions separately.</p>",
+    "actionHtml": "<h3>For CIOs and Heads of Infrastructure</h3><ol><li>Calculate the power of each server room and compare it with the 50 kW and 3 MW thresholds.</li><li>Hold off on long-term site commitments for new facilities until transitional provisions are clear.</li></ol><h3>For Data Center Operators and Investors</h3><ol><li>Submit written input now, especially on existing facilities and phased expansion.</li><li>Prepare data on power and water use, since both are named as main concerns.</li></ol><h3>For Colocation Tenants</h3><ol><li>Ask providers to state the class of their facility and their plan if the location must change.</li></ol>",
+    "faqHtml": "<h3>Must data centers above 3 MW already be in industrial zones?</h3><p>No. The provision is still part of an academic study and may change.</p><h3>When will Indonesia’s data center rules be issued?</h3><p>Katadata reports a target of the first half of 2027, but Komdigi has not given a firm date.</p><h3>Will company server rooms be regulated?</h3><p>It is unclear. The proposed classes start below 50 kW, but the sources do not explain how internal server rooms would be treated.</p>",
+    "dataFigure": "3 MW",
+    "dataLabel": "Proposed power threshold above which data centers must be in special economic or industrial zones, not final",
+    "dataSource": "Komdigi via Warta Ekonomi, December 22, 2026",
+    "seoTitle": "Indonesia Data Center Rules: 3 MW Threshold Not Final",
+    "seoDescription": "Komdigi says data center rules are still an academic study. The 3 MW and 50 kW lines are not final. What CIOs, operators and tenants should do.",
+    "audience": [
+      "CIO",
+      "Head of IT Infrastructure",
+      "Data Center Operator",
+      "Investor"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/aturan-data-center-komdigi-naskah-akademik-3-mw-2027-en.jpg"
+  },
+  "ja": {
+    "title": "インドネシアのデータセンター規制、まだ「学術草案」段階　3MW超の工業団地立地義務も未確定と通信デジタル省",
+    "dek": "インドネシア通信デジタル省（Komdigi）は、データセンターの管理規則はまだ規則案の形になっておらず、意見を受け付けていると説明した。伝えられている案では、3MWを超える施設は工業団地か経済特区への立地が義務となる。サーバー室を持つ企業やコロケーションの利用企業には、影響を試算する時間が残されている。",
+    "summaryHtml": "<ul><li>同省デジタルインフラ戦略・政策局長のデニー・スティアワン氏は2026年12月22日、議論は学術的な検討の段階で、規則案にはなっていないと述べた（Warta Ekonomi）。</li><li>案はデータセンターを3区分に分ける。3MW超のAは経済特区か工業団地への立地が義務、50kW〜3MWのBは住宅地以外の建物でも可、50kW未満のCは住宅地でも認める（Warta Ekonomi）。</li><li>Katadataによると、ロードマップは2027年前半の公表を目指す。一方、Warta Ekonomiは、デニー氏が確定した時期を示さなかったと伝えた。</li><li>協議は20省庁を交えて5〜6カ月ほど続いている。大統領令とするか、各省庁の技術規則とするかも決まっていない（Katadata、Warta Ekonomi）。</li><li>国内の容量は約580MWにとどまるが、世界大手4社は合計で約2170MWの計画を発表している（CNBC Indonesia）。</li></ul>",
+    "analysisHtml": "<h3>規則が先行する投資を追いかける</h3><p>世界大手4社の計画は、既存容量の4倍近い。立地の規則が出る前に大半が建設されれば、ロードマップは新規施設を導くよりも、既存施設を管理するものになる。経過措置は3MWの線引きと同じくらい重要だが、確認した出典に言及は無い。</p><h3>50kWの線は一般企業にも及びうる</h3><p>世間の関心は巨大施設に向くが、Bの区分は50kWから始まる。商業事業者だけでなく、銀行や病院、工場のサーバー室も含まれる可能性がある。社内のサーバー室が対象になるかは明らかでない。対象になるなら、住宅地に近い建物にサーバーを置く企業は、移設、コロケーションへの移行、クラウドの利用のどれが安いかを判断しなければならない。</p><h3>地方分散と立地の経済性</h3><p>Komdigiは単一障害点を避けるため、ジャカルタとバタム以外にも拠点を広げたい考えで、候補の一つにマナドを挙げた。強靱さの面では説得力がある。しかし、事業者は電力、海底ケーブル、顧客との距離で立地を選ぶ。優遇策や十分な通信網が無ければ、地域を指定するだけで投資の流れを変えるのは難しいだろう。</p><h3>省庁が多いほど結末も分かれる</h3><p>一本の大統領令か、省庁ごとの技術規則かで、順守の負担は大きく変わる。前者なら参照先は一つで済む。後者では、事業者が電力、水、環境の条件を別々に満たすことになりかねない。</p>",
+    "actionHtml": "<h3>CIO・インフラ責任者</h3><ol><li>各サーバー室の電力を算出し、50kWと3MWの基準に照らす。</li><li>経過措置が明らかになるまで、新施設の長期の立地契約は見合わせる。</li></ol><h3>データセンター事業者・投資家</h3><ol><li>既存施設と段階的な拡張の扱いを中心に、今のうちに書面で意見を出す。</li><li>主な懸念として挙がる電力と水の使用データを用意する。</li></ol><h3>コロケーション利用企業</h3><ol><li>施設の区分と、立地の見直しが必要になった場合の計画を事業者に確認する。</li></ol>",
+    "faqHtml": "<h3>3MW超のデータセンターはすでに工業団地への立地が義務なのか</h3><p>義務ではない。学術的な検討の一部で、変わる可能性がある。</p><h3>インドネシアのデータセンター規則はいつ出るのか</h3><p>Katadataは2027年前半の目標と報じたが、Komdigiは確定した日付を示していない。</p><h3>企業のサーバー室も規制されるのか</h3><p>明らかでない。案の区分は50kW未満から始まるが、社内サーバー室の扱いは出典に説明が無い。</p>",
+    "dataFigure": "3MW",
+    "dataLabel": "経済特区か工業団地への立地を義務付ける電力の基準案（未確定）",
+    "dataSource": "Komdigi、Warta Ekonomi（2026年12月22日）",
+    "seoTitle": "インドネシアのデータセンター規制、3MW案は未確定",
+    "seoDescription": "データセンター規制はまだ学術草案の段階だと通信デジタル省が説明した。3MWと50kWの線引きも未確定。CIOと事業者、利用企業の備えを解説する。",
+    "audience": [
+      "CIO",
+      "ITインフラ責任者",
+      "データセンター事業者",
+      "投資家"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/aturan-data-center-komdigi-naskah-akademik-3-mw-2027-ja.jpg"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/aturan-data-center-komdigi-naskah-akademik-3-mw-2027.jpg"
+}
