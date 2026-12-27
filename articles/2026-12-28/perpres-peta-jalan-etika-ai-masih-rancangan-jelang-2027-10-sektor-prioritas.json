@@ -1,0 +1,88 @@
+{
+  "slug": "perpres-peta-jalan-etika-ai-masih-rancangan-jelang-2027-10-sektor-prioritas",
+  "category": "AI & Automation",
+  "articleType": "penjelasan",
+  "title": "Perpres Peta Jalan dan Etika AI Masih Rancangan Jelang 2027: 10 Sektor Prioritas dan 10 Prinsip Etika",
+  "dek": "Dua rancangan peraturan presiden tentang kecerdasan artifisial, yakni Peta Jalan AI Nasional 2026–2029 dan Etika AI, belum dilaporkan terbit menjelang akhir 2026. Komdigi menyebut drafnya sudah rampung dan tinggal menunggu tanda tangan Presiden. Perusahaan yang memakai AI sudah dapat menyiapkan tata kelola dari prinsip yang diumumkan.",
+  "summaryHtml": "<ul><li>Wakil Menteri Komunikasi dan Digital Nezar Patria menyatakan pada akhir November bahwa Peta Jalan AI Nasional dan Pedoman Etika AI sudah berada di Sekretariat Negara dan masuk daftar tunggu tanda tangan Presiden Prabowo Subianto (Bisnis.com).</li><li>Peta jalan memiliki empat fokus dan sepuluh sektor prioritas, antara lain ketahanan pangan, kesehatan, pendidikan, ekonomi dan keuangan, serta transportasi, logistik, dan infrastruktur (Bisnis.com).</li><li>Pedoman etika memuat prinsip transparansi, akuntabilitas, keamanan data, inklusivitas, kemanusiaan, keselamatan, aksesibilitas, pelindungan data pribadi, keberlanjutan, dan hak kekayaan intelektual (Bisnis.com).</li><li>Komdigi juga berencana menyusun undang-undang AI setelah perpres terbit. Menurut Nezar, tata kelola AI harus terhubung dengan Satu Data Indonesia, UU ITE, UU PDP, serta aturan keamanan dan ketahanan siber (Bisnis.com).</li><li>Dalam pernyataan 18 Desember 2026, Menkomdigi Meutya Hafid kembali menyebut pemerintah sedang menyiapkan kedua rancangan perpres tersebut (Kaltim Post).</li></ul>",
+  "analysisHtml": "<h3>Status: draf rampung, keputusan di tangan Presiden</h3><p>Pembahasan antarkementerian sudah selesai, menurut Komdigi. \"Kami menunggu prosesnya di meja presiden,\" kata Nezar kepada Bisnis.com. Pernyataan Komdigi pada 18 Desember masih menyebut keduanya sebagai rancangan yang sedang disiapkan. Kami tidak menemukan laporan penandatanganan hingga artikel ini disusun. Artinya, perusahaan akan memasuki 2027 tanpa aturan khusus AI di tingkat perpres, sementara pemakaian AI di layanan pelanggan, kredit, dan rekrutmen terus berjalan.</p><h3>Ketiadaan perpres bukan berarti tanpa aturan</h3><p>Nezar sendiri menekankan keterkaitan dengan UU PDP, UU ITE, dan aturan keamanan siber. Bagi perusahaan, ini berarti risiko hukum pemakaian AI saat ini sudah datang dari aturan yang ada, terutama soal pemrosesan data pribadi. Sepuluh prinsip etika yang diumumkan memberi gambaran arah pengawasan: transparansi dan akuntabilitas kemungkinan menjadi tuntutan pertama, misalnya kewajiban menjelaskan kapan pelanggan berbicara dengan mesin.</p><h3>Sektor prioritas memberi sinyal pasar</h3><p>Daftar sepuluh sektor menunjukkan ke mana program pemerintah dan anggaran kemungkinan diarahkan. Sektor ekonomi dan keuangan serta transportasi dan logistik relevan langsung bagi vendor B2B. Pernyataan Meutya bahwa negara berkembang \"tidak boleh selamanya menjadi konsumen teknologi\" juga mengisyaratkan dorongan pada kapasitas lokal, termasuk model bahasa Sahabat-AI dan rencana AI Factory di Batang, Jawa Tengah, yang disebut dalam pernyataan tersebut.</p><h3>Yang perlu dicermati</h3><p>Perpres ini diposisikan sebagai langkah awal sebelum undang-undang. Sumber kami belum menyebut sanksi, kewajiban pelaporan, atau klasifikasi risiko yang mengikat perusahaan swasta. Isi final juga bisa berbeda dari yang diumumkan. Karena itu, persiapan sebaiknya fleksibel dan berbasis prinsip, bukan daftar periksa yang kaku.</p>",
+  "actionHtml": "<h3>Untuk CTO dan Kepala Data</h3><ol><li>Buat inventaris semua pemakaian AI di perusahaan, termasuk alat yang dipakai karyawan tanpa izin resmi.</li><li>Petakan setiap pemakaian terhadap sepuluh prinsip etika, dimulai dari transparansi dan pelindungan data pribadi.</li><li>Pastikan ada pemilik dan catatan keputusan untuk sistem AI yang memengaruhi pelanggan.</li></ol><h3>Untuk Kepala Hukum dan Kepatuhan</h3><ol><li>Kaji pemakaian AI saat ini terhadap UU PDP, karena aturan inilah yang sudah berlaku.</li><li>Pantau penerbitan perpres dan siapkan pembaruan kebijakan internal dalam 30 hari setelahnya.</li></ol><h3>Untuk Vendor AI</h3><ol><li>Siapkan dokumentasi transparansi dan keamanan data produk untuk menjawab pertanyaan pembeli.</li></ol>",
+  "faqHtml": "<h3>Apakah Perpres AI sudah terbit?</h3><p>Belum dilaporkan terbit. Komdigi menyebut draf Peta Jalan AI Nasional dan Etika AI sudah rampung dan menunggu tanda tangan Presiden.</p><h3>Apa saja sektor prioritas Peta Jalan AI Nasional?</h3><p>Sepuluh sektor, antara lain ketahanan pangan, kesehatan, pendidikan, ekonomi dan keuangan, reformasi birokrasi, energi, perumahan, serta transportasi, logistik, dan infrastruktur.</p><h3>Apa yang harus dilakukan perusahaan sebelum Perpres AI terbit?</h3><p>Inventarisasi pemakaian AI, terapkan prinsip transparansi dan pelindungan data pribadi, dan pastikan kepatuhan pada UU PDP yang sudah berlaku.</p>",
+  "dataFigure": "10 sektor",
+  "dataLabel": "prioritas dalam rancangan Peta Jalan AI Nasional 2026–2029",
+  "dataSource": "Komdigi, via Bisnis.com, 26 November 2026",
+  "seoTitle": "Perpres AI Belum Terbit: 10 Sektor dan 10 Prinsip Etika",
+  "seoDescription": "Perpres Peta Jalan dan Etika AI masih rancangan menjelang 2027. Ini 10 sektor prioritas, 10 prinsip etika, dan langkah tata kelola AI bagi perusahaan.",
+  "audience": [
+    "CTO",
+    "Kepala Data",
+    "Kepala Hukum dan Kepatuhan",
+    "Vendor AI"
+  ],
+  "tags": [
+    "Perpres AI",
+    "Peta Jalan AI Nasional",
+    "Etika AI",
+    "Komdigi",
+    "Tata kelola AI",
+    "UU PDP",
+    "Nezar Patria"
+  ],
+  "sources": [
+    {
+      "name": "Bisnis.com",
+      "title": "Jelang Akhir 2026, Perpres AI Masih Menunggu Tanda Tangan Presiden",
+      "url": "https://teknologi.bisnis.com/read/20261126/84/2024646/jelang-akhir-2026-perpres-ai-masih-menunggu-tanda-tangan-presiden",
+      "date": "2026-11-26"
+    },
+    {
+      "name": "Kaltim Post",
+      "title": "Pemerintah Siapkan Dua Perpres untuk Atur AI di Indonesia",
+      "url": "https://kaltimpost.jawapos.com/info-teknologi/2612220149/pemerintah-siapkan-dua-perpres-untuk-atur-ai-di-indonesia",
+      "date": "2026-12-22"
+    }
+  ],
+  "publishAt": "2026-12-28T10:30:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "AI Roadmap and Ethics Regulations Still in Draft Ahead of 2027: 10 Priority Sectors and 10 Principles for Companies",
+    "dek": "Two draft presidential regulations on artificial intelligence, the National AI Roadmap 2026–2029 and AI Ethics, have not been reported as issued as 2026 draws to a close. Komdigi says the drafts are complete and await the President's signature. Companies using AI can already prepare governance based on the principles announced.",
+    "summaryHtml": "<ul><li>Deputy Minister of Communication and Digital Affairs Nezar Patria said in late November that the National AI Roadmap and AI Ethics Guidelines were at the State Secretariat, on the waiting list for President Prabowo Subianto's signature (Bisnis.com).</li><li>The roadmap has four focus areas and ten priority sectors, including food security, health, education, economy and finance, and transport, logistics and infrastructure (Bisnis.com).</li><li>The ethics guidelines set out the principles of transparency, accountability, data security, inclusivity, humanity, safety, accessibility, personal data protection, sustainability and intellectual property rights (Bisnis.com).</li><li>Komdigi also plans an AI law after the regulations are issued. According to Nezar, AI governance must connect with Satu Data Indonesia, the ITE Law, the PDP Law and cybersecurity and resilience rules (Bisnis.com).</li><li>In a statement on December 18, 2026, Minister Meutya Hafid again said the government is preparing the two draft regulations (Kaltim Post).</li></ul>",
+    "analysisHtml": "<h3>Status: drafts complete, decision with the President</h3><p>Inter-ministry discussion is finished, according to Komdigi. Nezar told Bisnis.com the ministry was waiting for the process on the President's desk. Komdigi's statement of December 18 still described both as drafts in preparation. We found no report of signing as this article was prepared. Companies will therefore enter 2027 without AI-specific rules at the presidential-regulation level, while AI use in customer service, lending and recruitment continues.</p><h3>No regulation does not mean no rules</h3><p>Nezar himself stressed the links to the PDP Law, the ITE Law and cybersecurity rules. For companies, this means the legal risk of using AI today already comes from existing law, above all on processing personal data. The ten ethics principles announced indicate the direction of oversight: transparency and accountability are likely to be the first demands, such as an obligation to tell customers when they are talking to a machine.</p><h3>Priority sectors send a market signal</h3><p>The list of ten sectors shows where government programmes and budgets are likely to go. Economy and finance, and transport and logistics, are directly relevant to B2B vendors. Meutya's remark that developing countries should not remain technology consumers forever also signals a push for local capacity, including the Sahabat-AI language model and the planned AI Factory in Batang, Central Java, both mentioned in the statement.</p><h3>What to watch</h3><p>The regulations are positioned as a first step before a law. Our sources do not mention sanctions, reporting obligations or a binding risk classification for private companies. The final text may also differ from what has been announced. Preparation should therefore be flexible and principle-based, not a rigid checklist.</p>",
+    "actionHtml": "<h3>For CTOs and Heads of Data</h3><ol><li>Inventory all AI use in the company, including tools employees use without formal approval.</li><li>Map each use against the ten ethics principles, starting with transparency and personal data protection.</li><li>Ensure every AI system that affects customers has an owner and a decision log.</li></ol><h3>For Heads of Legal and Compliance</h3><ol><li>Review current AI use against the PDP Law, since that law already applies.</li><li>Track the regulations' issuance and plan internal policy updates within 30 days of it.</li></ol><h3>For AI Vendors</h3><ol><li>Prepare transparency and data-security documentation to answer buyers' questions.</li></ol>",
+    "faqHtml": "<h3>Has Indonesia's AI presidential regulation been issued?</h3><p>It has not been reported as issued. Komdigi says the drafts of the National AI Roadmap and AI Ethics are complete and await the President's signature.</p><h3>What are the priority sectors of the National AI Roadmap?</h3><p>Ten sectors, including food security, health, education, economy and finance, bureaucratic reform, energy, housing, and transport, logistics and infrastructure.</p><h3>What should companies do before the AI regulation is issued?</h3><p>Inventory AI use, apply transparency and personal-data-protection principles, and ensure compliance with the PDP Law, which already applies.</p>",
+    "dataFigure": "10 sectors",
+    "dataLabel": "prioritised in the draft National AI Roadmap 2026–2029",
+    "dataSource": "Komdigi, via Bisnis.com, November 26, 2026",
+    "seoTitle": "Indonesia AI Regulation Still Draft: 10 Sectors, 10 Rules",
+    "seoDescription": "Indonesia's AI roadmap and ethics regulations are still drafts ahead of 2027. The 10 priority sectors, 10 ethics principles and governance steps for firms.",
+    "audience": [
+      "CTO",
+      "Head of Data",
+      "Head of Legal and Compliance",
+      "AI Vendor"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/perpres-peta-jalan-etika-ai-masih-rancangan-jelang-2027-10-sektor-prioritas-en.png"
+  },
+  "ja": {
+    "title": "AI国家ロードマップと倫理の大統領令、2027年を前になお草案　10の重点分野と10原則",
+    "dek": "人工知能に関する2本の大統領令案、「国家AIロードマップ2026〜2029」と「AI倫理」は、2026年末が近づいても公布が報じられていない。通信デジタル省（Komdigi）は草案は完成し、大統領の署名を待つだけだとする。AIを使う企業は、公表済みの原則に沿ってガバナンスの準備を始められる。",
+    "summaryHtml": "<ul><li>ネザル・パトリア通信デジタル副大臣は11月下旬、国家AIロードマップとAI倫理指針が国家官房にあり、プラボウォ・スビアント大統領の署名待ちのリストに入っていると述べた（Bisnis.com）。</li><li>ロードマップは四つの重点と10の優先分野を持つ。食料安全保障、保健、教育、経済・金融、運輸・物流・インフラなどである（Bisnis.com）。</li><li>倫理指針は、透明性、説明責任、データセキュリティ、包摂性、人間性、安全性、アクセシビリティ、個人データ保護、持続可能性、知的財産権の原則を掲げる（Bisnis.com）。</li><li>Komdigiは大統領令の後にAI法の制定も計画する。ネザル氏によると、AIガバナンスはSatu Data Indonesia、電子情報取引法（UU ITE）、個人データ保護法（UU PDP）、サイバーセキュリティ・レジリエンス規則と連動させる必要がある（Bisnis.com）。</li><li>ムティア・ハフィド通信デジタル相は2026年12月18日の声明で、政府が2本の大統領令案を準備中だと改めて述べた（Kaltim Post）。</li></ul>",
+    "analysisHtml": "<h3>草案は完成、判断は大統領に</h3><p>Komdigiによると、省庁間の協議は終わった。ネザル氏はBisnis.comに対し、大統領の机の上での手続きを待っていると述べた。12月18日のKomdigiの声明も、両案を準備中の草案と位置付けている。本稿作成時点で署名の報道は確認できなかった。企業は、顧客対応、与信、採用でAIの利用が進む一方、大統領令レベルのAI固有の規則がないまま2027年を迎えることになる。</p><h3>大統領令がなくても規制がないわけではない</h3><p>ネザル氏自身、UU PDP、UU ITE、サイバーセキュリティ規則との連動を強調した。企業にとって、現在のAI利用の法的リスクは既存の法令、とりわけ個人データの処理から生じるということだ。公表された10の倫理原則は監督の方向を示す。最初に求められるのはおそらく透明性と説明責任で、例えば顧客が機械と話しているときにそれを伝える義務などが考えられる。</p><h3>重点分野は市場へのシグナル</h3><p>10の重点分野の一覧は、政府の施策と予算が向かう先を示す。経済・金融、運輸・物流はB2Bベンダーに直結する分野だ。途上国がいつまでも技術の消費者であってはならないとのムティア氏の発言も、国内能力の強化を促す姿勢を示す。声明では言語モデル「Sahabat-AI」や中部ジャワ州バタンでのAIファクトリー計画にも触れた。</p><h3>注視すべき点</h3><p>今回の大統領令は法律制定前の第一歩と位置付けられる。報道は、民間企業を拘束する罰則、報告義務、リスク分類には触れていない。最終的な内容が公表済みの内容と異なる可能性もある。準備は硬直的なチェックリストではなく、原則に基づく柔軟なものが望ましい。</p>",
+    "actionHtml": "<h3>CTO・データ責任者</h3><ol><li>社員が正式な承認なしに使うツールも含め、社内のAI利用を棚卸しする。</li><li>透明性と個人データ保護から始め、各利用を10の倫理原則に照らして整理する。</li><li>顧客に影響するAIシステムには、責任者と判断記録を必ず置く。</li></ol><h3>法務・コンプライアンス責任者</h3><ol><li>すでに施行されているUU PDPに照らして、現在のAI利用を点検する。</li><li>大統領令の公布を注視し、公布後30日以内に社内規程を改める計画を立てる。</li></ol><h3>AIベンダー</h3><ol><li>買い手の質問に答えられるよう、製品の透明性とデータセキュリティの資料を用意する。</li></ol>",
+    "faqHtml": "<h3>インドネシアのAI大統領令は公布されたか</h3><p>公布は報じられていない。Komdigiは国家AIロードマップとAI倫理の草案は完成し、大統領の署名待ちだとしている。</p><h3>国家AIロードマップの重点分野は何か</h3><p>食料安全保障、保健、教育、経済・金融、官僚改革、エネルギー、住宅、運輸・物流・インフラなど10分野である。</p><h3>大統領令の公布前に企業は何をすべきか</h3><p>AI利用を棚卸しし、透明性と個人データ保護の原則を適用し、すでに施行されているUU PDPの順守を確保することだ。</p>",
+    "dataFigure": "10分野",
+    "dataLabel": "国家AIロードマップ2026〜2029案の重点分野",
+    "dataSource": "Komdigi（Bisnis.com、2026年11月26日）",
+    "seoTitle": "インドネシアAI大統領令なお草案　10分野と10原則",
+    "seoDescription": "インドネシアのAIロードマップと倫理の大統領令は2027年を前になお草案。10の重点分野と10の倫理原則、企業のAIガバナンス対応を解説。",
+    "audience": [
+      "CTO",
+      "データ責任者",
+      "法務・コンプライアンス責任者",
+      "AIベンダー"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/perpres-peta-jalan-etika-ai-masih-rancangan-jelang-2027-10-sektor-prioritas-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/perpres-peta-jalan-etika-ai-masih-rancangan-jelang-2027-10-sektor-prioritas.png"
+}

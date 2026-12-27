@@ -1,0 +1,88 @@
+{
+  "slug": "pph-final-umkm-0-5-persen-2027-pp-20-2026-cv-pt-masa-transisi",
+  "category": "FinTech & Financial Operations",
+  "articleType": "penjelasan",
+  "title": "PPh Final 0,5% Mulai 2027 Hanya untuk Tiga Subjek Pajak: CV dan PT Biasa Tinggal Pakai Sisa Masa PP 55/2022",
+  "dek": "Memasuki tahun pajak 2027, PP 20/2026 mempersempit pengguna PPh final UMKM 0,5% menjadi orang pribadi, PT perorangan, dan koperasi dengan omzet hingga Rp4,8 miliar. CV, firma, PT biasa, dan BUMDes hanya dapat memakai sisa jangka waktu dari aturan lama. Bagi bagian keuangan, peralihan ke tarif umum berarti perubahan cara menghitung pajak dan menyusun pembukuan.",
+  "summaryHtml": "<ul><li>PP 20/2026 diundangkan pada 22 April 2026 dan mempertahankan tarif PPh final UMKM 0,5% dengan batas omzet Rp4,8 miliar per tahun (DDTCNews, Radar Bojonegoro).</li><li>Menurut DJP, hanya tiga subjek pajak yang dapat memanfaatkannya: orang pribadi, PT perorangan, dan koperasi. Orang pribadi dan PT perorangan tidak dibatasi waktu selama syarat terpenuhi, sedangkan koperasi maksimal empat tahun pajak (DDTCNews, Radar Bojonegoro).</li><li>PT dan CV yang terdaftar sebelum PP 20/2026 masih dapat memakai sisa jangka waktu menurut PP 55/2022, yaitu tiga tahun untuk PT dan empat tahun untuk CV. DJP mencontohkan PT terdaftar 2024 dapat memakainya sampai 2027 dan CV sampai 2028. PT dan CV yang terdaftar setelah PP 20/2026 tidak dapat memakainya (DDTCNews).</li><li>Wajib pajak orang pribadi dengan omzet hingga Rp500 juta per tahun tetap tidak dikenai PPh (Radar Bojonegoro).</li><li>Badan usaha yang keluar dari skema final beralih ke tarif umum; menurut Radar Bojonegoro, badan dengan omzet di bawah Rp4,8 miliar mendapat pengurangan 50% dari tarif normal 22%, atau efektif 11% dari laba (Radar Bojonegoro).</li></ul>",
+  "analysisHtml": "<h3>Dari pajak atas omzet ke pajak atas laba</h3><p>Perubahan terbesar bagi CV, firma, dan PT biasa bukan besarnya tarif, melainkan dasar pengenaannya. Dengan PPh final, pajak dihitung dari omzet tanpa melihat untung atau rugi. Dengan tarif umum, pajak dihitung dari laba, sehingga perusahaan perlu catatan biaya yang rapi dan dapat dipertanggungjawabkan. Bagi usaha bermargin tipis, misalnya distributor atau perdagangan, beralih ke tarif atas laba bisa justru lebih ringan. Bagi usaha bermargin tinggi, beban pajaknya kemungkinan naik.</p><h3>Masa transisi berbeda untuk tiap badan</h3><p>Tidak ada satu tanggal berakhir untuk semua. Sisa masa bergantung pada jenis badan dan tahun terdaftar. \"Diatur di PP 20/2026 sekarang, itu yang bisa manfaatkan hanya 3 subjek pajak,\" kata penyuluh DJP Reza Irfandhani kepada DDTCNews. Karena itu, setiap badan perlu memastikan sendiri kapan masanya habis, bukan mengikuti kabar umum bahwa CV dan PT keluar mulai 2027.</p><h3>PT perorangan menjadi pilihan yang menarik</h3><p>Karena PT perorangan termasuk subjek yang tidak dibatasi waktu, pemilik usaha kecil yang selama ini memakai CV kemungkinan akan menimbang perubahan bentuk badan. Keputusan ini sebaiknya tidak diambil hanya demi tarif. PT perorangan memiliki syarat sendiri, dan batas omzet Rp4,8 miliar tetap berlaku. Usaha yang tumbuh melewati batas itu tetap akan masuk tarif umum.</p><h3>Dampak bagi penyedia perangkat lunak akuntansi</h3><p>Peralihan ribuan badan usaha kecil dari pajak omzet ke pajak laba kemungkinan meningkatkan kebutuhan pembukuan digital, rekonsiliasi bank, dan pelaporan pajak terintegrasi. Sumber kami tidak menyebut jumlah badan usaha yang terdampak, sehingga besarnya peluang ini belum dapat diukur.</p>",
+  "actionHtml": "<h3>Untuk CFO dan Kepala Keuangan</h3><ol><li>Periksa jenis badan dan tahun terdaftar untuk memastikan kapan sisa masa PPh final perusahaan berakhir.</li><li>Hitung perbandingan beban pajak final 0,5% dari omzet dan tarif umum dari laba untuk tahun pajak berikutnya.</li><li>Siapkan pembukuan lengkap paling lambat sejak awal tahun pajak saat skema final berakhir.</li></ol><h3>Untuk Pemilik Usaha dan Konsultan Pajak</h3><ol><li>Kaji apakah perubahan bentuk badan menjadi PT perorangan sesuai, dengan memperhitungkan syarat dan rencana pertumbuhan omzet.</li></ol><h3>Untuk Vendor Software Akuntansi</h3><ol><li>Siapkan paket migrasi dari pencatatan omzet ke pembukuan laba-rugi untuk UMKM berbadan usaha.</li></ol>",
+  "faqHtml": "<h3>Siapa yang masih boleh memakai PPh final 0,5% pada 2027?</h3><p>Orang pribadi, PT perorangan, dan koperasi dengan omzet hingga Rp4,8 miliar per tahun, serta PT dan CV lama yang masih memiliki sisa jangka waktu menurut PP 55/2022.</p><h3>Apakah CV baru bisa memakai PPh final 0,5%?</h3><p>Tidak. Menurut DJP, PT dan CV yang terdaftar setelah PP 20/2026 tidak dapat memanfaatkan skema ini.</p><h3>Berapa tarif pajak setelah keluar dari PPh final?</h3><p>Badan beralih ke tarif umum 22% atas laba. Menurut Radar Bojonegoro, badan dengan omzet di bawah Rp4,8 miliar mendapat pengurangan 50%, sehingga efektif 11% dari laba.</p>",
+  "dataFigure": "Rp4,8 M",
+  "dataLabel": "batas omzet per tahun untuk PPh final UMKM 0,5% menurut PP 20/2026",
+  "dataSource": "DDTCNews, 17 Juni 2026; Radar Bojonegoro, 22 Desember 2026",
+  "seoTitle": "PPh Final 0,5% 2027: Siapa yang Masih Boleh Pakai?",
+  "seoDescription": "PP 20/2026 batasi PPh final UMKM 0,5% untuk orang pribadi, PT perorangan, dan koperasi. CV dan PT biasa tinggal pakai sisa masa PP 55/2022.",
+  "audience": [
+    "CFO",
+    "Kepala Keuangan",
+    "Konsultan Pajak",
+    "Pemilik Usaha"
+  ],
+  "tags": [
+    "PPh final UMKM",
+    "PP 20/2026",
+    "PP 55/2022",
+    "DJP",
+    "CV",
+    "PT perorangan",
+    "Pembukuan"
+  ],
+  "sources": [
+    {
+      "name": "DDTCNews",
+      "title": "DJP Sebut PT dan CV Masih Bisa Pakai PPh Final UMKM, Asal...",
+      "url": "https://news.ddtc.co.id/berita/nasional/1820142/djp-sebut-pt-dan-cv-masih-bisa-pakai-pph-final-umkm-asal",
+      "date": "2026-06-17"
+    },
+    {
+      "name": "Radar Bojonegoro",
+      "title": "Masa Transisi Pajak 0,5 Persen Berakhir, CV dan BUMDes Siap-Siap 2027",
+      "url": "https://radarbojonegoro.jawapos.com/ekonomi/2612220020/masa-transisi-pajak-05-persen-berakhir-cv-dan-bumdes-siap-siap-2027",
+      "date": "2026-12-22"
+    }
+  ],
+  "publishAt": "2026-12-28T12:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "0.5% Final SME Tax from 2027 Limited to Three Taxpayer Types; CVs and Ordinary PTs Keep Only Remaining PP 55/2022 Period",
+    "dek": "As tax year 2027 begins, PP 20/2026 narrows the 0.5% final SME income tax to individuals, sole-shareholder PTs (PT perorangan) and cooperatives with turnover up to Rp4.8 billion. CVs, firms, ordinary PTs and village-owned enterprises (BUMDes) can only use the remaining period under the old rules. For finance teams, moving to the general rate changes how tax is calculated and how books are kept.",
+    "summaryHtml": "<ul><li>PP 20/2026 was promulgated on April 22, 2026 and keeps the 0.5% final SME income tax rate, with a turnover cap of Rp4.8 billion a year (DDTCNews, Radar Bojonegoro).</li><li>According to the tax directorate (DJP), only three taxpayer types can use it: individuals, PT perorangan and cooperatives. Individuals and PT perorangan have no time limit while conditions are met, while cooperatives are capped at four tax years (DDTCNews, Radar Bojonegoro).</li><li>PTs and CVs registered before PP 20/2026 can still use the remaining period under PP 55/2022: three years for PTs and four for CVs. DJP gave the example that a PT registered in 2024 can use it until 2027 and a CV until 2028. PTs and CVs registered after PP 20/2026 cannot use it (DDTCNews).</li><li>Individual taxpayers with turnover up to Rp500 million a year remain exempt from income tax (Radar Bojonegoro).</li><li>Entities leaving the final scheme move to the general rate; according to Radar Bojonegoro, entities with turnover below Rp4.8 billion get a 50% reduction on the normal 22% rate, an effective 11% of profit (Radar Bojonegoro).</li></ul>",
+    "analysisHtml": "<h3>From a tax on turnover to a tax on profit</h3><p>The biggest change for CVs, firms and ordinary PTs is not the rate but the tax base. Under the final tax, tax is calculated on turnover regardless of profit or loss. Under the general rate, tax is calculated on profit, so companies need orderly, defensible cost records. For thin-margin businesses such as distributors or traders, moving to a tax on profit may even be lighter. For high-margin businesses, the tax burden is likely to rise.</p><h3>Transition periods differ by entity</h3><p>There is no single end date for everyone. The remaining period depends on the type of entity and the year of registration. DJP tax educator Reza Irfandhani told DDTCNews that under PP 20/2026 only three taxpayer types can use the scheme. Each entity therefore needs to confirm when its own period ends, rather than relying on the general report that CVs and PTs drop out from 2027.</p><h3>PT perorangan becomes an attractive option</h3><p>Because PT perorangan is among the types with no time limit, small-business owners who have used a CV will likely weigh changing their legal form. That decision should not be taken for the rate alone. PT perorangan has its own requirements, and the Rp4.8 billion cap still applies. A business that grows beyond it will move to the general rate anyway.</p><h3>Impact on accounting software providers</h3><p>The shift of many small entities from a turnover tax to a profit tax is likely to raise demand for digital bookkeeping, bank reconciliation and integrated tax reporting. Our sources do not state how many entities are affected, so the size of this opportunity cannot yet be measured.</p>",
+    "actionHtml": "<h3>For CFOs and Heads of Finance</h3><ol><li>Check the entity type and year of registration to confirm when the company's final-tax period ends.</li><li>Compare the tax burden of 0.5% on turnover with the general rate on profit for the next tax year.</li><li>Have full bookkeeping in place no later than the start of the tax year in which the final scheme ends.</li></ol><h3>For Business Owners and Tax Consultants</h3><ol><li>Assess whether converting to a PT perorangan fits, taking into account its requirements and turnover growth plans.</li></ol><h3>For Accounting Software Vendors</h3><ol><li>Prepare migration packages from turnover records to profit-and-loss bookkeeping for incorporated SMEs.</li></ol>",
+    "faqHtml": "<h3>Who can still use the 0.5% final tax in 2027?</h3><p>Individuals, PT perorangan and cooperatives with turnover up to Rp4.8 billion a year, plus existing PTs and CVs with time remaining under PP 55/2022.</p><h3>Can a new CV use the 0.5% final tax?</h3><p>No. According to DJP, PTs and CVs registered after PP 20/2026 cannot use the scheme.</p><h3>What is the tax rate after leaving the final scheme?</h3><p>Entities move to the general 22% rate on profit. According to Radar Bojonegoro, entities with turnover below Rp4.8 billion get a 50% reduction, an effective 11% of profit.</p>",
+    "dataFigure": "Rp4.8B",
+    "dataLabel": "annual turnover cap for the 0.5% final SME tax under PP 20/2026",
+    "dataSource": "DDTCNews, June 17, 2026; Radar Bojonegoro, December 22, 2026",
+    "seoTitle": "Indonesia 0.5% Final SME Tax in 2027: Who Still Qualifies?",
+    "seoDescription": "PP 20/2026 limits the 0.5% final SME tax to individuals, PT perorangan and cooperatives. CVs and ordinary PTs keep only the remaining PP 55/2022 period.",
+    "audience": [
+      "CFO",
+      "Head of Finance",
+      "Tax Consultant",
+      "Business Owner"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pph-final-umkm-0-5-persen-2027-pp-20-2026-cv-pt-masa-transisi-en.png"
+  },
+  "ja": {
+    "title": "2027年からの0.5%最終課税、対象は3種類の納税者に　CVと通常のPTは旧規則の残存期間のみ",
+    "dek": "2027課税年度に入り、政令2026年第20号（PP 20/2026）は中小企業向けの0.5%最終所得税の対象を、売上高48億ルピアまでの個人、一人会社（PT perorangan）、協同組合に絞る。合資会社（CV）、合名会社、通常の株式会社（PT）、村営企業（BUMDes）は旧規則の残存期間しか使えない。経理部門にとって、一般税率への移行は税額の計算方法と帳簿の作り方の変更を意味する。",
+    "summaryHtml": "<ul><li>PP 20/2026は2026年4月22日に公布され、中小企業向け最終所得税の税率0.5%を維持し、売上高の上限を年48億ルピアとした（DDTCNews、Radar Bojonegoro）。</li><li>国税総局（DJP）によると、利用できるのは個人、一人会社、協同組合の3種類だけだ。個人と一人会社は条件を満たす限り期限がなく、協同組合は最長4課税年度である（DDTCNews、Radar Bojonegoro）。</li><li>PP 20/2026以前に登録したPTとCVは、政令2022年第55号（PP 55/2022）に基づく残存期間（PTは3年、CVは4年）を使える。DJPは、2024年登録のPTは2027年まで、CVは2028年まで使えると例示した。PP 20/2026以降に登録したPTとCVは利用できない（DDTCNews）。</li><li>年間売上高5億ルピアまでの個人納税者は引き続き所得税が課されない（Radar Bojonegoro）。</li><li>最終課税から外れた事業体は一般税率に移る。Radar Bojonegoroによると、売上高48億ルピア未満の法人は通常税率22%の50%軽減を受け、実効税率は利益の11%となる（Radar Bojonegoro）。</li></ul>",
+    "analysisHtml": "<h3>売上への課税から利益への課税へ</h3><p>CV、合名会社、通常のPTにとって最大の変化は税率ではなく課税ベースだ。最終課税では、損益に関係なく売上高から税額を計算する。一般税率では利益から計算するため、整った説明可能な費用記録が要る。卸売や商社など利幅の薄い事業では、利益課税への移行でかえって負担が軽くなる場合がある。利幅の厚い事業では、税負担が増える可能性が高い。</p><h3>移行期間は事業体ごとに異なる</h3><p>全員に共通の終了日はない。残存期間は事業体の種類と登録年で決まる。DJPの税務普及官レザ・イルファンダニ氏はDDTCNewsに対し、PP 20/2026の下で利用できるのは3種類の納税者だけだと述べた。各事業体は、CVとPTは2027年から対象外になるという一般的な報道に頼らず、自社の期限を自ら確認する必要がある。</p><h3>一人会社が魅力的な選択肢に</h3><p>一人会社は期限のない対象に含まれるため、これまでCVを使ってきた小規模事業者は法人形態の変更を検討する可能性がある。ただし税率だけで判断すべきではない。一人会社には独自の要件があり、48億ルピアの上限も変わらない。上限を超えて成長すれば、いずれ一般税率に移ることになる。</p><h3>会計ソフト事業者への影響</h3><p>多くの小規模事業体が売上課税から利益課税に移れば、デジタル記帳、銀行照合、統合された税務申告の需要が高まりそうだ。ただ報道は影響を受ける事業体の数を示しておらず、商機の大きさはまだ測れない。</p>",
+    "actionHtml": "<h3>CFO・経理責任者</h3><ol><li>事業体の種類と登録年を確認し、自社の最終課税の期限を特定する。</li><li>次の課税年度について、売上高の0.5%と利益に対する一般税率の税負担を比較する。</li><li>最終課税が終わる課税年度の初めまでに、完全な帳簿を整える。</li></ol><h3>事業オーナー・税理士</h3><ol><li>要件と売上高の成長計画を踏まえ、一人会社への転換が適切かを検討する。</li></ol><h3>会計ソフトベンダー</h3><ol><li>法人格を持つ中小企業向けに、売上記録から損益帳簿への移行パッケージを用意する。</li></ol>",
+    "faqHtml": "<h3>2027年に0.5%最終課税を使えるのは誰か</h3><p>年間売上高48億ルピアまでの個人、一人会社、協同組合と、PP 55/2022に基づく残存期間がある既存のPTとCVである。</p><h3>新設のCVは0.5%最終課税を使えるか</h3><p>使えない。DJPによると、PP 20/2026以降に登録したPTとCVは対象外だ。</p><h3>最終課税から外れた後の税率は</h3><p>一般税率である利益の22%に移る。Radar Bojonegoroによると、売上高48億ルピア未満の法人は50%軽減を受け、実効税率は利益の11%となる。</p>",
+    "dataFigure": "48億Rp",
+    "dataLabel": "PP 20/2026による0.5%最終課税の年間売上高上限",
+    "dataSource": "DDTCNews（2026年6月17日）、Radar Bojonegoro（2026年12月22日）",
+    "seoTitle": "インドネシア0.5%最終課税、2027年の対象は",
+    "seoDescription": "PP 20/2026は中小企業向け0.5%最終課税を個人・一人会社・協同組合に限定。CVと通常のPTは旧規則の残存期間のみ。経理部門の対応を解説。",
+    "audience": [
+      "CFO",
+      "経理責任者",
+      "税理士",
+      "事業オーナー"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pph-final-umkm-0-5-persen-2027-pp-20-2026-cv-pt-masa-transisi-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pph-final-umkm-0-5-persen-2027-pp-20-2026-cv-pt-masa-transisi.png"
+}

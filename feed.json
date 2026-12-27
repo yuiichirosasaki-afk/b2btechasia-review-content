@@ -1,7 +1,508 @@
 {
-  "generatedAt": "2026-12-26T15:05:04+07:00",
+  "generatedAt": "2026-12-28T03:01:13+07:00",
   "site": "B2B Tech Asia Review",
   "articles": [
+    {
+      "slug": "pph-final-umkm-0-5-persen-2027-pp-20-2026-cv-pt-masa-transisi",
+      "category": "FinTech & Financial Operations",
+      "articleType": "penjelasan",
+      "title": "PPh Final 0,5% Mulai 2027 Hanya untuk Tiga Subjek Pajak: CV dan PT Biasa Tinggal Pakai Sisa Masa PP 55/2022",
+      "dek": "Memasuki tahun pajak 2027, PP 20/2026 mempersempit pengguna PPh final UMKM 0,5% menjadi orang pribadi, PT perorangan, dan koperasi dengan omzet hingga Rp4,8 miliar. CV, firma, PT biasa, dan BUMDes hanya dapat memakai sisa jangka waktu dari aturan lama. Bagi bagian keuangan, peralihan ke tarif umum berarti perubahan cara menghitung pajak dan menyusun pembukuan.",
+      "summaryHtml": "<ul><li>PP 20/2026 diundangkan pada 22 April 2026 dan mempertahankan tarif PPh final UMKM 0,5% dengan batas omzet Rp4,8 miliar per tahun (DDTCNews, Radar Bojonegoro).</li><li>Menurut DJP, hanya tiga subjek pajak yang dapat memanfaatkannya: orang pribadi, PT perorangan, dan koperasi. Orang pribadi dan PT perorangan tidak dibatasi waktu selama syarat terpenuhi, sedangkan koperasi maksimal empat tahun pajak (DDTCNews, Radar Bojonegoro).</li><li>PT dan CV yang terdaftar sebelum PP 20/2026 masih dapat memakai sisa jangka waktu menurut PP 55/2022, yaitu tiga tahun untuk PT dan empat tahun untuk CV. DJP mencontohkan PT terdaftar 2024 dapat memakainya sampai 2027 dan CV sampai 2028. PT dan CV yang terdaftar setelah PP 20/2026 tidak dapat memakainya (DDTCNews).</li><li>Wajib pajak orang pribadi dengan omzet hingga Rp500 juta per tahun tetap tidak dikenai PPh (Radar Bojonegoro).</li><li>Badan usaha yang keluar dari skema final beralih ke tarif umum; menurut Radar Bojonegoro, badan dengan omzet di bawah Rp4,8 miliar mendapat pengurangan 50% dari tarif normal 22%, atau efektif 11% dari laba (Radar Bojonegoro).</li></ul>",
+      "analysisHtml": "<h3>Dari pajak atas omzet ke pajak atas laba</h3><p>Perubahan terbesar bagi CV, firma, dan PT biasa bukan besarnya tarif, melainkan dasar pengenaannya. Dengan PPh final, pajak dihitung dari omzet tanpa melihat untung atau rugi. Dengan tarif umum, pajak dihitung dari laba, sehingga perusahaan perlu catatan biaya yang rapi dan dapat dipertanggungjawabkan. Bagi usaha bermargin tipis, misalnya distributor atau perdagangan, beralih ke tarif atas laba bisa justru lebih ringan. Bagi usaha bermargin tinggi, beban pajaknya kemungkinan naik.</p><h3>Masa transisi berbeda untuk tiap badan</h3><p>Tidak ada satu tanggal berakhir untuk semua. Sisa masa bergantung pada jenis badan dan tahun terdaftar. \"Diatur di PP 20/2026 sekarang, itu yang bisa manfaatkan hanya 3 subjek pajak,\" kata penyuluh DJP Reza Irfandhani kepada DDTCNews. Karena itu, setiap badan perlu memastikan sendiri kapan masanya habis, bukan mengikuti kabar umum bahwa CV dan PT keluar mulai 2027.</p><h3>PT perorangan menjadi pilihan yang menarik</h3><p>Karena PT perorangan termasuk subjek yang tidak dibatasi waktu, pemilik usaha kecil yang selama ini memakai CV kemungkinan akan menimbang perubahan bentuk badan. Keputusan ini sebaiknya tidak diambil hanya demi tarif. PT perorangan memiliki syarat sendiri, dan batas omzet Rp4,8 miliar tetap berlaku. Usaha yang tumbuh melewati batas itu tetap akan masuk tarif umum.</p><h3>Dampak bagi penyedia perangkat lunak akuntansi</h3><p>Peralihan ribuan badan usaha kecil dari pajak omzet ke pajak laba kemungkinan meningkatkan kebutuhan pembukuan digital, rekonsiliasi bank, dan pelaporan pajak terintegrasi. Sumber kami tidak menyebut jumlah badan usaha yang terdampak, sehingga besarnya peluang ini belum dapat diukur.</p>",
+      "actionHtml": "<h3>Untuk CFO dan Kepala Keuangan</h3><ol><li>Periksa jenis badan dan tahun terdaftar untuk memastikan kapan sisa masa PPh final perusahaan berakhir.</li><li>Hitung perbandingan beban pajak final 0,5% dari omzet dan tarif umum dari laba untuk tahun pajak berikutnya.</li><li>Siapkan pembukuan lengkap paling lambat sejak awal tahun pajak saat skema final berakhir.</li></ol><h3>Untuk Pemilik Usaha dan Konsultan Pajak</h3><ol><li>Kaji apakah perubahan bentuk badan menjadi PT perorangan sesuai, dengan memperhitungkan syarat dan rencana pertumbuhan omzet.</li></ol><h3>Untuk Vendor Software Akuntansi</h3><ol><li>Siapkan paket migrasi dari pencatatan omzet ke pembukuan laba-rugi untuk UMKM berbadan usaha.</li></ol>",
+      "faqHtml": "<h3>Siapa yang masih boleh memakai PPh final 0,5% pada 2027?</h3><p>Orang pribadi, PT perorangan, dan koperasi dengan omzet hingga Rp4,8 miliar per tahun, serta PT dan CV lama yang masih memiliki sisa jangka waktu menurut PP 55/2022.</p><h3>Apakah CV baru bisa memakai PPh final 0,5%?</h3><p>Tidak. Menurut DJP, PT dan CV yang terdaftar setelah PP 20/2026 tidak dapat memanfaatkan skema ini.</p><h3>Berapa tarif pajak setelah keluar dari PPh final?</h3><p>Badan beralih ke tarif umum 22% atas laba. Menurut Radar Bojonegoro, badan dengan omzet di bawah Rp4,8 miliar mendapat pengurangan 50%, sehingga efektif 11% dari laba.</p>",
+      "dataFigure": "Rp4,8 M",
+      "dataLabel": "batas omzet per tahun untuk PPh final UMKM 0,5% menurut PP 20/2026",
+      "dataSource": "DDTCNews, 17 Juni 2026; Radar Bojonegoro, 22 Desember 2026",
+      "seoTitle": "PPh Final 0,5% 2027: Siapa yang Masih Boleh Pakai?",
+      "seoDescription": "PP 20/2026 batasi PPh final UMKM 0,5% untuk orang pribadi, PT perorangan, dan koperasi. CV dan PT biasa tinggal pakai sisa masa PP 55/2022.",
+      "audience": [
+        "CFO",
+        "Kepala Keuangan",
+        "Konsultan Pajak",
+        "Pemilik Usaha"
+      ],
+      "tags": [
+        "PPh final UMKM",
+        "PP 20/2026",
+        "PP 55/2022",
+        "DJP",
+        "CV",
+        "PT perorangan",
+        "Pembukuan"
+      ],
+      "sources": [
+        {
+          "name": "DDTCNews",
+          "title": "DJP Sebut PT dan CV Masih Bisa Pakai PPh Final UMKM, Asal...",
+          "url": "https://news.ddtc.co.id/berita/nasional/1820142/djp-sebut-pt-dan-cv-masih-bisa-pakai-pph-final-umkm-asal",
+          "date": "2026-06-17"
+        },
+        {
+          "name": "Radar Bojonegoro",
+          "title": "Masa Transisi Pajak 0,5 Persen Berakhir, CV dan BUMDes Siap-Siap 2027",
+          "url": "https://radarbojonegoro.jawapos.com/ekonomi/2612220020/masa-transisi-pajak-05-persen-berakhir-cv-dan-bumdes-siap-siap-2027",
+          "date": "2026-12-22"
+        }
+      ],
+      "publishAt": "2026-12-28T12:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "0.5% Final SME Tax from 2027 Limited to Three Taxpayer Types; CVs and Ordinary PTs Keep Only Remaining PP 55/2022 Period",
+        "dek": "As tax year 2027 begins, PP 20/2026 narrows the 0.5% final SME income tax to individuals, sole-shareholder PTs (PT perorangan) and cooperatives with turnover up to Rp4.8 billion. CVs, firms, ordinary PTs and village-owned enterprises (BUMDes) can only use the remaining period under the old rules. For finance teams, moving to the general rate changes how tax is calculated and how books are kept.",
+        "summaryHtml": "<ul><li>PP 20/2026 was promulgated on April 22, 2026 and keeps the 0.5% final SME income tax rate, with a turnover cap of Rp4.8 billion a year (DDTCNews, Radar Bojonegoro).</li><li>According to the tax directorate (DJP), only three taxpayer types can use it: individuals, PT perorangan and cooperatives. Individuals and PT perorangan have no time limit while conditions are met, while cooperatives are capped at four tax years (DDTCNews, Radar Bojonegoro).</li><li>PTs and CVs registered before PP 20/2026 can still use the remaining period under PP 55/2022: three years for PTs and four for CVs. DJP gave the example that a PT registered in 2024 can use it until 2027 and a CV until 2028. PTs and CVs registered after PP 20/2026 cannot use it (DDTCNews).</li><li>Individual taxpayers with turnover up to Rp500 million a year remain exempt from income tax (Radar Bojonegoro).</li><li>Entities leaving the final scheme move to the general rate; according to Radar Bojonegoro, entities with turnover below Rp4.8 billion get a 50% reduction on the normal 22% rate, an effective 11% of profit (Radar Bojonegoro).</li></ul>",
+        "analysisHtml": "<h3>From a tax on turnover to a tax on profit</h3><p>The biggest change for CVs, firms and ordinary PTs is not the rate but the tax base. Under the final tax, tax is calculated on turnover regardless of profit or loss. Under the general rate, tax is calculated on profit, so companies need orderly, defensible cost records. For thin-margin businesses such as distributors or traders, moving to a tax on profit may even be lighter. For high-margin businesses, the tax burden is likely to rise.</p><h3>Transition periods differ by entity</h3><p>There is no single end date for everyone. The remaining period depends on the type of entity and the year of registration. DJP tax educator Reza Irfandhani told DDTCNews that under PP 20/2026 only three taxpayer types can use the scheme. Each entity therefore needs to confirm when its own period ends, rather than relying on the general report that CVs and PTs drop out from 2027.</p><h3>PT perorangan becomes an attractive option</h3><p>Because PT perorangan is among the types with no time limit, small-business owners who have used a CV will likely weigh changing their legal form. That decision should not be taken for the rate alone. PT perorangan has its own requirements, and the Rp4.8 billion cap still applies. A business that grows beyond it will move to the general rate anyway.</p><h3>Impact on accounting software providers</h3><p>The shift of many small entities from a turnover tax to a profit tax is likely to raise demand for digital bookkeeping, bank reconciliation and integrated tax reporting. Our sources do not state how many entities are affected, so the size of this opportunity cannot yet be measured.</p>",
+        "actionHtml": "<h3>For CFOs and Heads of Finance</h3><ol><li>Check the entity type and year of registration to confirm when the company's final-tax period ends.</li><li>Compare the tax burden of 0.5% on turnover with the general rate on profit for the next tax year.</li><li>Have full bookkeeping in place no later than the start of the tax year in which the final scheme ends.</li></ol><h3>For Business Owners and Tax Consultants</h3><ol><li>Assess whether converting to a PT perorangan fits, taking into account its requirements and turnover growth plans.</li></ol><h3>For Accounting Software Vendors</h3><ol><li>Prepare migration packages from turnover records to profit-and-loss bookkeeping for incorporated SMEs.</li></ol>",
+        "faqHtml": "<h3>Who can still use the 0.5% final tax in 2027?</h3><p>Individuals, PT perorangan and cooperatives with turnover up to Rp4.8 billion a year, plus existing PTs and CVs with time remaining under PP 55/2022.</p><h3>Can a new CV use the 0.5% final tax?</h3><p>No. According to DJP, PTs and CVs registered after PP 20/2026 cannot use the scheme.</p><h3>What is the tax rate after leaving the final scheme?</h3><p>Entities move to the general 22% rate on profit. According to Radar Bojonegoro, entities with turnover below Rp4.8 billion get a 50% reduction, an effective 11% of profit.</p>",
+        "dataFigure": "Rp4.8B",
+        "dataLabel": "annual turnover cap for the 0.5% final SME tax under PP 20/2026",
+        "dataSource": "DDTCNews, June 17, 2026; Radar Bojonegoro, December 22, 2026",
+        "seoTitle": "Indonesia 0.5% Final SME Tax in 2027: Who Still Qualifies?",
+        "seoDescription": "PP 20/2026 limits the 0.5% final SME tax to individuals, PT perorangan and cooperatives. CVs and ordinary PTs keep only the remaining PP 55/2022 period.",
+        "audience": [
+          "CFO",
+          "Head of Finance",
+          "Tax Consultant",
+          "Business Owner"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pph-final-umkm-0-5-persen-2027-pp-20-2026-cv-pt-masa-transisi-en.png"
+      },
+      "ja": {
+        "title": "2027年からの0.5%最終課税、対象は3種類の納税者に　CVと通常のPTは旧規則の残存期間のみ",
+        "dek": "2027課税年度に入り、政令2026年第20号（PP 20/2026）は中小企業向けの0.5%最終所得税の対象を、売上高48億ルピアまでの個人、一人会社（PT perorangan）、協同組合に絞る。合資会社（CV）、合名会社、通常の株式会社（PT）、村営企業（BUMDes）は旧規則の残存期間しか使えない。経理部門にとって、一般税率への移行は税額の計算方法と帳簿の作り方の変更を意味する。",
+        "summaryHtml": "<ul><li>PP 20/2026は2026年4月22日に公布され、中小企業向け最終所得税の税率0.5%を維持し、売上高の上限を年48億ルピアとした（DDTCNews、Radar Bojonegoro）。</li><li>国税総局（DJP）によると、利用できるのは個人、一人会社、協同組合の3種類だけだ。個人と一人会社は条件を満たす限り期限がなく、協同組合は最長4課税年度である（DDTCNews、Radar Bojonegoro）。</li><li>PP 20/2026以前に登録したPTとCVは、政令2022年第55号（PP 55/2022）に基づく残存期間（PTは3年、CVは4年）を使える。DJPは、2024年登録のPTは2027年まで、CVは2028年まで使えると例示した。PP 20/2026以降に登録したPTとCVは利用できない（DDTCNews）。</li><li>年間売上高5億ルピアまでの個人納税者は引き続き所得税が課されない（Radar Bojonegoro）。</li><li>最終課税から外れた事業体は一般税率に移る。Radar Bojonegoroによると、売上高48億ルピア未満の法人は通常税率22%の50%軽減を受け、実効税率は利益の11%となる（Radar Bojonegoro）。</li></ul>",
+        "analysisHtml": "<h3>売上への課税から利益への課税へ</h3><p>CV、合名会社、通常のPTにとって最大の変化は税率ではなく課税ベースだ。最終課税では、損益に関係なく売上高から税額を計算する。一般税率では利益から計算するため、整った説明可能な費用記録が要る。卸売や商社など利幅の薄い事業では、利益課税への移行でかえって負担が軽くなる場合がある。利幅の厚い事業では、税負担が増える可能性が高い。</p><h3>移行期間は事業体ごとに異なる</h3><p>全員に共通の終了日はない。残存期間は事業体の種類と登録年で決まる。DJPの税務普及官レザ・イルファンダニ氏はDDTCNewsに対し、PP 20/2026の下で利用できるのは3種類の納税者だけだと述べた。各事業体は、CVとPTは2027年から対象外になるという一般的な報道に頼らず、自社の期限を自ら確認する必要がある。</p><h3>一人会社が魅力的な選択肢に</h3><p>一人会社は期限のない対象に含まれるため、これまでCVを使ってきた小規模事業者は法人形態の変更を検討する可能性がある。ただし税率だけで判断すべきではない。一人会社には独自の要件があり、48億ルピアの上限も変わらない。上限を超えて成長すれば、いずれ一般税率に移ることになる。</p><h3>会計ソフト事業者への影響</h3><p>多くの小規模事業体が売上課税から利益課税に移れば、デジタル記帳、銀行照合、統合された税務申告の需要が高まりそうだ。ただ報道は影響を受ける事業体の数を示しておらず、商機の大きさはまだ測れない。</p>",
+        "actionHtml": "<h3>CFO・経理責任者</h3><ol><li>事業体の種類と登録年を確認し、自社の最終課税の期限を特定する。</li><li>次の課税年度について、売上高の0.5%と利益に対する一般税率の税負担を比較する。</li><li>最終課税が終わる課税年度の初めまでに、完全な帳簿を整える。</li></ol><h3>事業オーナー・税理士</h3><ol><li>要件と売上高の成長計画を踏まえ、一人会社への転換が適切かを検討する。</li></ol><h3>会計ソフトベンダー</h3><ol><li>法人格を持つ中小企業向けに、売上記録から損益帳簿への移行パッケージを用意する。</li></ol>",
+        "faqHtml": "<h3>2027年に0.5%最終課税を使えるのは誰か</h3><p>年間売上高48億ルピアまでの個人、一人会社、協同組合と、PP 55/2022に基づく残存期間がある既存のPTとCVである。</p><h3>新設のCVは0.5%最終課税を使えるか</h3><p>使えない。DJPによると、PP 20/2026以降に登録したPTとCVは対象外だ。</p><h3>最終課税から外れた後の税率は</h3><p>一般税率である利益の22%に移る。Radar Bojonegoroによると、売上高48億ルピア未満の法人は50%軽減を受け、実効税率は利益の11%となる。</p>",
+        "dataFigure": "48億Rp",
+        "dataLabel": "PP 20/2026による0.5%最終課税の年間売上高上限",
+        "dataSource": "DDTCNews（2026年6月17日）、Radar Bojonegoro（2026年12月22日）",
+        "seoTitle": "インドネシア0.5%最終課税、2027年の対象は",
+        "seoDescription": "PP 20/2026は中小企業向け0.5%最終課税を個人・一人会社・協同組合に限定。CVと通常のPTは旧規則の残存期間のみ。経理部門の対応を解説。",
+        "audience": [
+          "CFO",
+          "経理責任者",
+          "税理士",
+          "事業オーナー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pph-final-umkm-0-5-persen-2027-pp-20-2026-cv-pt-masa-transisi-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pph-final-umkm-0-5-persen-2027-pp-20-2026-cv-pt-masa-transisi.png"
+    },
+    {
+      "slug": "perpres-peta-jalan-etika-ai-masih-rancangan-jelang-2027-10-sektor-prioritas",
+      "category": "AI & Automation",
+      "articleType": "penjelasan",
+      "title": "Perpres Peta Jalan dan Etika AI Masih Rancangan Jelang 2027: 10 Sektor Prioritas dan 10 Prinsip Etika",
+      "dek": "Dua rancangan peraturan presiden tentang kecerdasan artifisial, yakni Peta Jalan AI Nasional 2026–2029 dan Etika AI, belum dilaporkan terbit menjelang akhir 2026. Komdigi menyebut drafnya sudah rampung dan tinggal menunggu tanda tangan Presiden. Perusahaan yang memakai AI sudah dapat menyiapkan tata kelola dari prinsip yang diumumkan.",
+      "summaryHtml": "<ul><li>Wakil Menteri Komunikasi dan Digital Nezar Patria menyatakan pada akhir November bahwa Peta Jalan AI Nasional dan Pedoman Etika AI sudah berada di Sekretariat Negara dan masuk daftar tunggu tanda tangan Presiden Prabowo Subianto (Bisnis.com).</li><li>Peta jalan memiliki empat fokus dan sepuluh sektor prioritas, antara lain ketahanan pangan, kesehatan, pendidikan, ekonomi dan keuangan, serta transportasi, logistik, dan infrastruktur (Bisnis.com).</li><li>Pedoman etika memuat prinsip transparansi, akuntabilitas, keamanan data, inklusivitas, kemanusiaan, keselamatan, aksesibilitas, pelindungan data pribadi, keberlanjutan, dan hak kekayaan intelektual (Bisnis.com).</li><li>Komdigi juga berencana menyusun undang-undang AI setelah perpres terbit. Menurut Nezar, tata kelola AI harus terhubung dengan Satu Data Indonesia, UU ITE, UU PDP, serta aturan keamanan dan ketahanan siber (Bisnis.com).</li><li>Dalam pernyataan 18 Desember 2026, Menkomdigi Meutya Hafid kembali menyebut pemerintah sedang menyiapkan kedua rancangan perpres tersebut (Kaltim Post).</li></ul>",
+      "analysisHtml": "<h3>Status: draf rampung, keputusan di tangan Presiden</h3><p>Pembahasan antarkementerian sudah selesai, menurut Komdigi. \"Kami menunggu prosesnya di meja presiden,\" kata Nezar kepada Bisnis.com. Pernyataan Komdigi pada 18 Desember masih menyebut keduanya sebagai rancangan yang sedang disiapkan. Kami tidak menemukan laporan penandatanganan hingga artikel ini disusun. Artinya, perusahaan akan memasuki 2027 tanpa aturan khusus AI di tingkat perpres, sementara pemakaian AI di layanan pelanggan, kredit, dan rekrutmen terus berjalan.</p><h3>Ketiadaan perpres bukan berarti tanpa aturan</h3><p>Nezar sendiri menekankan keterkaitan dengan UU PDP, UU ITE, dan aturan keamanan siber. Bagi perusahaan, ini berarti risiko hukum pemakaian AI saat ini sudah datang dari aturan yang ada, terutama soal pemrosesan data pribadi. Sepuluh prinsip etika yang diumumkan memberi gambaran arah pengawasan: transparansi dan akuntabilitas kemungkinan menjadi tuntutan pertama, misalnya kewajiban menjelaskan kapan pelanggan berbicara dengan mesin.</p><h3>Sektor prioritas memberi sinyal pasar</h3><p>Daftar sepuluh sektor menunjukkan ke mana program pemerintah dan anggaran kemungkinan diarahkan. Sektor ekonomi dan keuangan serta transportasi dan logistik relevan langsung bagi vendor B2B. Pernyataan Meutya bahwa negara berkembang \"tidak boleh selamanya menjadi konsumen teknologi\" juga mengisyaratkan dorongan pada kapasitas lokal, termasuk model bahasa Sahabat-AI dan rencana AI Factory di Batang, Jawa Tengah, yang disebut dalam pernyataan tersebut.</p><h3>Yang perlu dicermati</h3><p>Perpres ini diposisikan sebagai langkah awal sebelum undang-undang. Sumber kami belum menyebut sanksi, kewajiban pelaporan, atau klasifikasi risiko yang mengikat perusahaan swasta. Isi final juga bisa berbeda dari yang diumumkan. Karena itu, persiapan sebaiknya fleksibel dan berbasis prinsip, bukan daftar periksa yang kaku.</p>",
+      "actionHtml": "<h3>Untuk CTO dan Kepala Data</h3><ol><li>Buat inventaris semua pemakaian AI di perusahaan, termasuk alat yang dipakai karyawan tanpa izin resmi.</li><li>Petakan setiap pemakaian terhadap sepuluh prinsip etika, dimulai dari transparansi dan pelindungan data pribadi.</li><li>Pastikan ada pemilik dan catatan keputusan untuk sistem AI yang memengaruhi pelanggan.</li></ol><h3>Untuk Kepala Hukum dan Kepatuhan</h3><ol><li>Kaji pemakaian AI saat ini terhadap UU PDP, karena aturan inilah yang sudah berlaku.</li><li>Pantau penerbitan perpres dan siapkan pembaruan kebijakan internal dalam 30 hari setelahnya.</li></ol><h3>Untuk Vendor AI</h3><ol><li>Siapkan dokumentasi transparansi dan keamanan data produk untuk menjawab pertanyaan pembeli.</li></ol>",
+      "faqHtml": "<h3>Apakah Perpres AI sudah terbit?</h3><p>Belum dilaporkan terbit. Komdigi menyebut draf Peta Jalan AI Nasional dan Etika AI sudah rampung dan menunggu tanda tangan Presiden.</p><h3>Apa saja sektor prioritas Peta Jalan AI Nasional?</h3><p>Sepuluh sektor, antara lain ketahanan pangan, kesehatan, pendidikan, ekonomi dan keuangan, reformasi birokrasi, energi, perumahan, serta transportasi, logistik, dan infrastruktur.</p><h3>Apa yang harus dilakukan perusahaan sebelum Perpres AI terbit?</h3><p>Inventarisasi pemakaian AI, terapkan prinsip transparansi dan pelindungan data pribadi, dan pastikan kepatuhan pada UU PDP yang sudah berlaku.</p>",
+      "dataFigure": "10 sektor",
+      "dataLabel": "prioritas dalam rancangan Peta Jalan AI Nasional 2026–2029",
+      "dataSource": "Komdigi, via Bisnis.com, 26 November 2026",
+      "seoTitle": "Perpres AI Belum Terbit: 10 Sektor dan 10 Prinsip Etika",
+      "seoDescription": "Perpres Peta Jalan dan Etika AI masih rancangan menjelang 2027. Ini 10 sektor prioritas, 10 prinsip etika, dan langkah tata kelola AI bagi perusahaan.",
+      "audience": [
+        "CTO",
+        "Kepala Data",
+        "Kepala Hukum dan Kepatuhan",
+        "Vendor AI"
+      ],
+      "tags": [
+        "Perpres AI",
+        "Peta Jalan AI Nasional",
+        "Etika AI",
+        "Komdigi",
+        "Tata kelola AI",
+        "UU PDP",
+        "Nezar Patria"
+      ],
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "Jelang Akhir 2026, Perpres AI Masih Menunggu Tanda Tangan Presiden",
+          "url": "https://teknologi.bisnis.com/read/20261126/84/2024646/jelang-akhir-2026-perpres-ai-masih-menunggu-tanda-tangan-presiden",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Kaltim Post",
+          "title": "Pemerintah Siapkan Dua Perpres untuk Atur AI di Indonesia",
+          "url": "https://kaltimpost.jawapos.com/info-teknologi/2612220149/pemerintah-siapkan-dua-perpres-untuk-atur-ai-di-indonesia",
+          "date": "2026-12-22"
+        }
+      ],
+      "publishAt": "2026-12-28T10:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "AI Roadmap and Ethics Regulations Still in Draft Ahead of 2027: 10 Priority Sectors and 10 Principles for Companies",
+        "dek": "Two draft presidential regulations on artificial intelligence, the National AI Roadmap 2026–2029 and AI Ethics, have not been reported as issued as 2026 draws to a close. Komdigi says the drafts are complete and await the President's signature. Companies using AI can already prepare governance based on the principles announced.",
+        "summaryHtml": "<ul><li>Deputy Minister of Communication and Digital Affairs Nezar Patria said in late November that the National AI Roadmap and AI Ethics Guidelines were at the State Secretariat, on the waiting list for President Prabowo Subianto's signature (Bisnis.com).</li><li>The roadmap has four focus areas and ten priority sectors, including food security, health, education, economy and finance, and transport, logistics and infrastructure (Bisnis.com).</li><li>The ethics guidelines set out the principles of transparency, accountability, data security, inclusivity, humanity, safety, accessibility, personal data protection, sustainability and intellectual property rights (Bisnis.com).</li><li>Komdigi also plans an AI law after the regulations are issued. According to Nezar, AI governance must connect with Satu Data Indonesia, the ITE Law, the PDP Law and cybersecurity and resilience rules (Bisnis.com).</li><li>In a statement on December 18, 2026, Minister Meutya Hafid again said the government is preparing the two draft regulations (Kaltim Post).</li></ul>",
+        "analysisHtml": "<h3>Status: drafts complete, decision with the President</h3><p>Inter-ministry discussion is finished, according to Komdigi. Nezar told Bisnis.com the ministry was waiting for the process on the President's desk. Komdigi's statement of December 18 still described both as drafts in preparation. We found no report of signing as this article was prepared. Companies will therefore enter 2027 without AI-specific rules at the presidential-regulation level, while AI use in customer service, lending and recruitment continues.</p><h3>No regulation does not mean no rules</h3><p>Nezar himself stressed the links to the PDP Law, the ITE Law and cybersecurity rules. For companies, this means the legal risk of using AI today already comes from existing law, above all on processing personal data. The ten ethics principles announced indicate the direction of oversight: transparency and accountability are likely to be the first demands, such as an obligation to tell customers when they are talking to a machine.</p><h3>Priority sectors send a market signal</h3><p>The list of ten sectors shows where government programmes and budgets are likely to go. Economy and finance, and transport and logistics, are directly relevant to B2B vendors. Meutya's remark that developing countries should not remain technology consumers forever also signals a push for local capacity, including the Sahabat-AI language model and the planned AI Factory in Batang, Central Java, both mentioned in the statement.</p><h3>What to watch</h3><p>The regulations are positioned as a first step before a law. Our sources do not mention sanctions, reporting obligations or a binding risk classification for private companies. The final text may also differ from what has been announced. Preparation should therefore be flexible and principle-based, not a rigid checklist.</p>",
+        "actionHtml": "<h3>For CTOs and Heads of Data</h3><ol><li>Inventory all AI use in the company, including tools employees use without formal approval.</li><li>Map each use against the ten ethics principles, starting with transparency and personal data protection.</li><li>Ensure every AI system that affects customers has an owner and a decision log.</li></ol><h3>For Heads of Legal and Compliance</h3><ol><li>Review current AI use against the PDP Law, since that law already applies.</li><li>Track the regulations' issuance and plan internal policy updates within 30 days of it.</li></ol><h3>For AI Vendors</h3><ol><li>Prepare transparency and data-security documentation to answer buyers' questions.</li></ol>",
+        "faqHtml": "<h3>Has Indonesia's AI presidential regulation been issued?</h3><p>It has not been reported as issued. Komdigi says the drafts of the National AI Roadmap and AI Ethics are complete and await the President's signature.</p><h3>What are the priority sectors of the National AI Roadmap?</h3><p>Ten sectors, including food security, health, education, economy and finance, bureaucratic reform, energy, housing, and transport, logistics and infrastructure.</p><h3>What should companies do before the AI regulation is issued?</h3><p>Inventory AI use, apply transparency and personal-data-protection principles, and ensure compliance with the PDP Law, which already applies.</p>",
+        "dataFigure": "10 sectors",
+        "dataLabel": "prioritised in the draft National AI Roadmap 2026–2029",
+        "dataSource": "Komdigi, via Bisnis.com, November 26, 2026",
+        "seoTitle": "Indonesia AI Regulation Still Draft: 10 Sectors, 10 Rules",
+        "seoDescription": "Indonesia's AI roadmap and ethics regulations are still drafts ahead of 2027. The 10 priority sectors, 10 ethics principles and governance steps for firms.",
+        "audience": [
+          "CTO",
+          "Head of Data",
+          "Head of Legal and Compliance",
+          "AI Vendor"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/perpres-peta-jalan-etika-ai-masih-rancangan-jelang-2027-10-sektor-prioritas-en.png"
+      },
+      "ja": {
+        "title": "AI国家ロードマップと倫理の大統領令、2027年を前になお草案　10の重点分野と10原則",
+        "dek": "人工知能に関する2本の大統領令案、「国家AIロードマップ2026〜2029」と「AI倫理」は、2026年末が近づいても公布が報じられていない。通信デジタル省（Komdigi）は草案は完成し、大統領の署名を待つだけだとする。AIを使う企業は、公表済みの原則に沿ってガバナンスの準備を始められる。",
+        "summaryHtml": "<ul><li>ネザル・パトリア通信デジタル副大臣は11月下旬、国家AIロードマップとAI倫理指針が国家官房にあり、プラボウォ・スビアント大統領の署名待ちのリストに入っていると述べた（Bisnis.com）。</li><li>ロードマップは四つの重点と10の優先分野を持つ。食料安全保障、保健、教育、経済・金融、運輸・物流・インフラなどである（Bisnis.com）。</li><li>倫理指針は、透明性、説明責任、データセキュリティ、包摂性、人間性、安全性、アクセシビリティ、個人データ保護、持続可能性、知的財産権の原則を掲げる（Bisnis.com）。</li><li>Komdigiは大統領令の後にAI法の制定も計画する。ネザル氏によると、AIガバナンスはSatu Data Indonesia、電子情報取引法（UU ITE）、個人データ保護法（UU PDP）、サイバーセキュリティ・レジリエンス規則と連動させる必要がある（Bisnis.com）。</li><li>ムティア・ハフィド通信デジタル相は2026年12月18日の声明で、政府が2本の大統領令案を準備中だと改めて述べた（Kaltim Post）。</li></ul>",
+        "analysisHtml": "<h3>草案は完成、判断は大統領に</h3><p>Komdigiによると、省庁間の協議は終わった。ネザル氏はBisnis.comに対し、大統領の机の上での手続きを待っていると述べた。12月18日のKomdigiの声明も、両案を準備中の草案と位置付けている。本稿作成時点で署名の報道は確認できなかった。企業は、顧客対応、与信、採用でAIの利用が進む一方、大統領令レベルのAI固有の規則がないまま2027年を迎えることになる。</p><h3>大統領令がなくても規制がないわけではない</h3><p>ネザル氏自身、UU PDP、UU ITE、サイバーセキュリティ規則との連動を強調した。企業にとって、現在のAI利用の法的リスクは既存の法令、とりわけ個人データの処理から生じるということだ。公表された10の倫理原則は監督の方向を示す。最初に求められるのはおそらく透明性と説明責任で、例えば顧客が機械と話しているときにそれを伝える義務などが考えられる。</p><h3>重点分野は市場へのシグナル</h3><p>10の重点分野の一覧は、政府の施策と予算が向かう先を示す。経済・金融、運輸・物流はB2Bベンダーに直結する分野だ。途上国がいつまでも技術の消費者であってはならないとのムティア氏の発言も、国内能力の強化を促す姿勢を示す。声明では言語モデル「Sahabat-AI」や中部ジャワ州バタンでのAIファクトリー計画にも触れた。</p><h3>注視すべき点</h3><p>今回の大統領令は法律制定前の第一歩と位置付けられる。報道は、民間企業を拘束する罰則、報告義務、リスク分類には触れていない。最終的な内容が公表済みの内容と異なる可能性もある。準備は硬直的なチェックリストではなく、原則に基づく柔軟なものが望ましい。</p>",
+        "actionHtml": "<h3>CTO・データ責任者</h3><ol><li>社員が正式な承認なしに使うツールも含め、社内のAI利用を棚卸しする。</li><li>透明性と個人データ保護から始め、各利用を10の倫理原則に照らして整理する。</li><li>顧客に影響するAIシステムには、責任者と判断記録を必ず置く。</li></ol><h3>法務・コンプライアンス責任者</h3><ol><li>すでに施行されているUU PDPに照らして、現在のAI利用を点検する。</li><li>大統領令の公布を注視し、公布後30日以内に社内規程を改める計画を立てる。</li></ol><h3>AIベンダー</h3><ol><li>買い手の質問に答えられるよう、製品の透明性とデータセキュリティの資料を用意する。</li></ol>",
+        "faqHtml": "<h3>インドネシアのAI大統領令は公布されたか</h3><p>公布は報じられていない。Komdigiは国家AIロードマップとAI倫理の草案は完成し、大統領の署名待ちだとしている。</p><h3>国家AIロードマップの重点分野は何か</h3><p>食料安全保障、保健、教育、経済・金融、官僚改革、エネルギー、住宅、運輸・物流・インフラなど10分野である。</p><h3>大統領令の公布前に企業は何をすべきか</h3><p>AI利用を棚卸しし、透明性と個人データ保護の原則を適用し、すでに施行されているUU PDPの順守を確保することだ。</p>",
+        "dataFigure": "10分野",
+        "dataLabel": "国家AIロードマップ2026〜2029案の重点分野",
+        "dataSource": "Komdigi（Bisnis.com、2026年11月26日）",
+        "seoTitle": "インドネシアAI大統領令なお草案　10分野と10原則",
+        "seoDescription": "インドネシアのAIロードマップと倫理の大統領令は2027年を前になお草案。10の重点分野と10の倫理原則、企業のAIガバナンス対応を解説。",
+        "audience": [
+          "CTO",
+          "データ責任者",
+          "法務・コンプライアンス責任者",
+          "AIベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/perpres-peta-jalan-etika-ai-masih-rancangan-jelang-2027-10-sektor-prioritas-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/perpres-peta-jalan-etika-ai-masih-rancangan-jelang-2027-10-sektor-prioritas.png"
+    },
+    {
+      "slug": "ieu-cepa-1-januari-2027-90-persen-pos-tarif-nol-e-ska-eksportir",
+      "category": "Legal, Compliance & Governance Tech",
+      "articleType": "penjelasan",
+      "title": "IEU-CEPA Ditargetkan Berlaku 1 Januari 2027: 90,4% Pos Tarif ke Uni Eropa Jadi 0%, Eksportir Perlu e-SKA",
+      "dek": "Perjanjian dagang Indonesia–Uni Eropa ditargetkan mulai diterapkan sementara pada 1 Januari 2027, sehari setelah fasilitas GSP Uni Eropa bagi Indonesia berakhir. Manfaat bea masuk 0% tidak otomatis: eksportir perlu memenuhi aturan asal barang dan terdaftar di sistem e-SKA. Tanggal efektifnya masih bergantung pada pertukaran notifikasi kedua pihak.",
+      "summaryHtml": "<ul><li>Parlemen Eropa menyetujui IEU-CEPA dalam sidang pleno di Strasbourg pada 16 Desember 2026, dengan 471 suara setuju, 91 menolak, dan 80 abstain, menurut Kemenko Perekonomian (Medcom).</li><li>Sebanyak 90,4% pos tarif Uni Eropa menjadi 0% sejak awal berlaku, mencakup 96,31% nilai ekspor Indonesia ke Uni Eropa. Sebanyak 7,92% pos tarif dihapus bertahap dalam 3–15 tahun, dan 44 pos tarif memakai kuota tarif (Medcom).</li><li>Indonesia meratifikasi lewat Perpres Nomor 122 Tahun 2026 untuk IEU-CEPA dan Perpres Nomor 123 Tahun 2026 untuk perjanjian perlindungan investasi. Penerapan sementara ditargetkan 1 Januari 2027 setelah pertukaran notifikasi (Medcom).</li><li>GSP Uni Eropa bagi Indonesia berakhir 31 Desember 2026. Eksportir wajib terdaftar di e-SKA Kementerian Perdagangan, dan aturan kepabeanan kedua pihak masih difinalkan per 18 Desember (Industry.co.id).</li><li>Menko Perekonomian Airlangga Hartarto memproyeksikan perdagangan dengan Uni Eropa sekitar US$25,39 miliar pada 2027, dibanding sekitar US$19,6 miliar tanpa perjanjian (Suara.com).</li></ul>",
+      "analysisHtml": "<h3>Status tanggal: target, bukan kepastian</h3><p>Sumber berbeda soal status 1 Januari. Suara.com menulis perjanjian resmi berlaku efektif pada tanggal itu, sedangkan Industry.co.id dan Medcom menyebutnya target yang masih menunggu pertukaran notifikasi. Perbedaan ini penting bagi tim ekspor: jika notifikasi terlambat, pengiriman awal Januari bisa jatuh di celah antara berakhirnya GSP dan mulainya IEU-CEPA. Airlangga menyatakan \"tidak ada gap untuk produk ekspor Indonesia\", tetapi perusahaan sebaiknya tetap menyiapkan skenario bea masuk normal untuk pengiriman pertama.</p><h3>Tarif nol adalah hak yang harus dibuktikan</h3><p>Fasilitas bea masuk 0% hanya berlaku bila barang memenuhi aturan asal barang dan dokumennya diterima bea cukai Uni Eropa. Inilah sisi kepatuhan yang sering diremehkan. Perusahaan perlu bisa menelusuri asal bahan baku, terutama untuk produk yang memakai komponen impor. Bagi produsen alas kaki dan tekstil, dengan rata-rata tarif Uni Eropa untuk alas kaki sekitar 17% menurut Industry.co.id, kesalahan dokumen bisa langsung menghapus margin.</p><h3>Data rantai pasok menjadi aset kepatuhan</h3><p>Pendaftaran di e-SKA adalah langkah administratif, tetapi pembuktian asal barang menuntut data dari sistem pembelian, produksi, dan persediaan. Perusahaan yang datanya masih tersebar di lembar kerja akan lebih lambat memanfaatkan perjanjian ini. Ini kemungkinan mendorong permintaan modul ERP dan perangkat lunak kepatuhan perdagangan yang dapat menghitung kandungan lokal per produk.</p><h3>Yang belum jelas</h3><p>Sumber kami belum merinci aturan asal barang per produk, prosedur deklarasi asal yang akan dipakai, dan kapan aturan kepabeanan final diumumkan. Pos tarif dengan kuota juga memerlukan pemantauan, karena manfaatnya terbatas pada volume tertentu. Perlu dicermati pengumuman resmi Kemendag dan Kemenko Perekonomian pada pekan pertama Januari.</p>",
+      "actionHtml": "<h3>Untuk Direktur Ekspor dan Kepala Kepatuhan</h3><ol><li>Pastikan perusahaan sudah terdaftar di e-SKA Kementerian Perdagangan sebelum pengiriman Januari.</li><li>Periksa apakah produk Anda termasuk pos tarif 0% langsung, bertahap, atau berkuota.</li><li>Siapkan skenario bea masuk normal untuk pengiriman awal Januari sampai tanggal efektif dikonfirmasi.</li></ol><h3>Untuk CFO dan CIO</h3><ol><li>Petakan data asal bahan baku dari sistem pembelian dan produksi agar bukti asal barang dapat disusun cepat.</li><li>Hitung ulang harga jual ke Uni Eropa dengan dan tanpa fasilitas tarif.</li></ol><h3>Untuk Vendor ERP dan Konsultan Perdagangan</h3><ol><li>Siapkan fitur penghitungan kandungan lokal dan dokumen asal barang untuk pasar Uni Eropa.</li></ol>",
+      "faqHtml": "<h3>Kapan IEU-CEPA mulai berlaku?</h3><p>Penerapan sementara ditargetkan 1 Januari 2027, setelah pertukaran notifikasi antara Indonesia dan Uni Eropa. Sebagian media menyebutnya sudah pasti, sebagian lain masih sebagai target.</p><h3>Berapa produk Indonesia yang bebas bea masuk ke Uni Eropa?</h3><p>Sebanyak 90,4% pos tarif Uni Eropa menjadi 0% sejak awal, mencakup 96,31% nilai ekspor Indonesia ke Uni Eropa.</p><h3>Apa syarat eksportir untuk memakai IEU-CEPA?</h3><p>Eksportir perlu terdaftar di e-SKA Kementerian Perdagangan dan memenuhi aturan asal barang yang ditetapkan dalam perjanjian.</p>",
+      "dataFigure": "90,4%",
+      "dataLabel": "pos tarif Uni Eropa yang menjadi 0% sejak IEU-CEPA berlaku",
+      "dataSource": "Industry.co.id dan Suara.com, 19 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "2027 tanpa",
+            "value": 19.6,
+            "display": "US$19,6 M"
+          },
+          {
+            "label": "2027 dengan",
+            "value": 25.39,
+            "display": "US$25,4 M"
+          }
+        ]
+      },
+      "seoTitle": "IEU-CEPA 1 Januari 2027: 90,4% Pos Tarif Jadi 0%",
+      "seoDescription": "IEU-CEPA ditargetkan berlaku 1 Januari 2027 saat GSP berakhir. 90,4% pos tarif ke Uni Eropa jadi 0%. Syarat e-SKA dan aturan asal barang bagi eksportir.",
+      "audience": [
+        "Direktur Ekspor",
+        "Kepala Kepatuhan",
+        "CFO",
+        "CIO"
+      ],
+      "tags": [
+        "IEU-CEPA",
+        "Uni Eropa",
+        "GSP",
+        "e-SKA",
+        "Aturan asal barang",
+        "Kemendag",
+        "Ekspor"
+      ],
+      "sources": [
+        {
+          "name": "Industry.co.id",
+          "title": "IEU-CEPA Ditarget Mulai 1 Januari 2027, Ini Persiapan Eksportir",
+          "url": "https://www.industry.co.id/read/160949/ieu-cepa-ditarget-mulai-1-januari-2027-ini-persiapan-eksportir",
+          "date": "2026-12-19"
+        },
+        {
+          "name": "Suara.com",
+          "title": "90 Persen Produk Indonesia Dijamin Langsung Lolos ke Eropa Tanpa Bea Masuk",
+          "url": "https://www.suara.com/bisnis/2026/12/19/060000/90-persen-produk-indonesia-dijamin-langsung-lolos-ke-eropa-tanpa-bea-masuk",
+          "date": "2026-12-19"
+        },
+        {
+          "name": "Medcom.id",
+          "title": "Parlemen Eropa Sahkan IEU-CEPA, Peluang bagi Eksportir Indonesia",
+          "url": "https://www.medcom.id/ekonomi/bisnis/MkM522jk-parlemen-eropa-sahkan-ieu-cepa-peluang-bagi-eksportir-indonesia",
+          "date": "2026-12-22"
+        }
+      ],
+      "publishAt": "2026-12-28T09:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "IEU-CEPA Targeted for January 1, 2027: 90.4% of EU Tariff Lines Go to 0%, Exporters Must Be Registered in e-SKA",
+        "dek": "The Indonesia–EU trade agreement is targeted for provisional application on January 1, 2027, one day after the EU's GSP for Indonesia ends. The 0% duty is not automatic: exporters must meet rules of origin and be registered in the e-SKA system. The effective date still depends on both sides exchanging notifications.",
+        "summaryHtml": "<ul><li>The European Parliament approved IEU-CEPA in a plenary session in Strasbourg on December 16, 2026, with 471 votes in favour, 91 against and 80 abstentions, according to the Coordinating Ministry for Economic Affairs (Medcom).</li><li>90.4% of EU tariff lines go to 0% from entry into force, covering 96.31% of Indonesia's export value to the EU. A further 7.92% of lines are phased out over 3–15 years, and 44 lines fall under tariff-rate quotas (Medcom).</li><li>Indonesia ratified through Presidential Regulation No. 122 of 2026 for IEU-CEPA and No. 123 of 2026 for the investment protection agreement. Provisional application is targeted for January 1, 2027, after the exchange of notifications (Medcom).</li><li>The EU's GSP for Indonesia ends on December 31, 2026. Exporters must be registered in the Trade Ministry's e-SKA, and customs rules on both sides were still being finalized as of December 18 (Industry.co.id).</li><li>Coordinating Minister for Economic Affairs Airlangga Hartarto projects trade with the EU at about US$25.39 billion in 2027, against about US$19.6 billion without the agreement (Suara.com).</li></ul>",
+        "analysisHtml": "<h3>The date: a target, not a certainty</h3><p>Sources differ on the status of January 1. Suara.com writes that the agreement officially takes effect that day, while Industry.co.id and Medcom call it a target that still awaits the exchange of notifications. The difference matters to export teams: if notification is late, early-January shipments could fall into a gap between the end of GSP and the start of IEU-CEPA. Airlangga said there would be no gap for Indonesian exports, but companies should still prepare a normal-duty scenario for the first shipments.</p><h3>A zero tariff is a right that must be proven</h3><p>The 0% duty applies only if goods meet the rules of origin and their documents are accepted by EU customs. This is the compliance side that is often underestimated. Companies need to trace the origin of inputs, especially for products using imported components. For footwear and textile makers, with the average EU tariff on footwear at about 17% according to Industry.co.id, a documentation error can wipe out the margin.</p><h3>Supply-chain data becomes a compliance asset</h3><p>Registering in e-SKA is administrative, but proving origin requires data from purchasing, production and inventory systems. Companies whose data still sits in spreadsheets will be slower to use the agreement. This is likely to raise demand for ERP modules and trade-compliance software that can calculate local content per product.</p><h3>What is still unclear</h3><p>Our sources do not yet detail product-specific rules of origin, the origin-declaration procedure to be used or when final customs rules will be published. Tariff lines under quotas also need monitoring, since their benefit is limited to set volumes. Official announcements from the Trade Ministry and the Coordinating Ministry in the first week of January deserve close attention.</p>",
+        "actionHtml": "<h3>For Export Directors and Heads of Compliance</h3><ol><li>Make sure the company is registered in the Trade Ministry's e-SKA before January shipments.</li><li>Check whether your products fall under immediate 0%, phased or quota tariff lines.</li><li>Prepare a normal-duty scenario for early-January shipments until the effective date is confirmed.</li></ol><h3>For CFOs and CIOs</h3><ol><li>Map input-origin data from purchasing and production systems so proof of origin can be assembled quickly.</li><li>Recalculate EU selling prices with and without the tariff preference.</li></ol><h3>For ERP Vendors and Trade Consultants</h3><ol><li>Prepare local-content calculation and origin-document features for the EU market.</li></ol>",
+        "faqHtml": "<h3>When does IEU-CEPA take effect?</h3><p>Provisional application is targeted for January 1, 2027, after Indonesia and the EU exchange notifications. Some outlets describe it as certain, others as a target.</p><h3>How many Indonesian products enter the EU duty-free?</h3><p>90.4% of EU tariff lines go to 0% from the start, covering 96.31% of Indonesia's export value to the EU.</p><h3>What must exporters do to use IEU-CEPA?</h3><p>Exporters must be registered in the Trade Ministry's e-SKA and meet the agreement's rules of origin.</p>",
+        "dataFigure": "90.4%",
+        "dataLabel": "of EU tariff lines go to 0% when IEU-CEPA takes effect",
+        "dataSource": "Industry.co.id and Suara.com, December 19, 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "2027 no CEPA",
+              "value": 19.6,
+              "display": "US$19.6B"
+            },
+            {
+              "label": "2027 CEPA",
+              "value": 25.39,
+              "display": "US$25.4B"
+            }
+          ]
+        },
+        "seoTitle": "IEU-CEPA from Jan 1, 2027: 90.4% of Tariff Lines at 0%",
+        "seoDescription": "IEU-CEPA is targeted for January 1, 2027 as GSP ends. 90.4% of EU tariff lines go to 0%. What e-SKA and rules of origin mean for exporters.",
+        "audience": [
+          "Export Director",
+          "Head of Compliance",
+          "CFO",
+          "CIO"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ieu-cepa-1-januari-2027-90-persen-pos-tarif-nol-e-ska-eksportir-en.png"
+      },
+      "ja": {
+        "title": "IEU-CEPA、2027年1月1日の暫定適用目指す　EU関税品目の90.4%がゼロに、輸出業者はe-SKA登録必須",
+        "dek": "インドネシア・EU経済連携協定（IEU-CEPA）は、EUの一般特恵関税（GSP）がインドネシアに対して終了した翌日の2027年1月1日に暫定適用を始める目標だ。関税ゼロは自動的には適用されず、原産地規則を満たし、e-SKAシステムに登録する必要がある。発効日は双方の通告交換次第である。",
+        "summaryHtml": "<ul><li>欧州議会は2026年12月16日、ストラスブールの本会議でIEU-CEPAを承認した。経済担当調整省によると賛成471、反対91、棄権80だった（Medcom）。</li><li>EUの関税品目の90.4%が発効時点でゼロとなり、インドネシアの対EU輸出額の96.31%をカバーする。7.92%は3〜15年で段階的に撤廃され、44品目は関税割当の対象となる（Medcom）。</li><li>インドネシアはIEU-CEPAを大統領令2026年第122号、投資保護協定を同第123号で批准した。暫定適用は通告交換を経て2027年1月1日を目指す（Medcom）。</li><li>EUのGSPは2026年12月31日にインドネシアへの適用を終える。輸出業者は商業省のe-SKAへの登録が必要で、双方の税関規則は12月18日時点でなお最終調整中だった（Industry.co.id）。</li><li>アイルランガ・ハルタルト経済担当調整相は、2027年の対EU貿易額を協定なしの約196億ドルに対し約253億9000万ドルと見込む（Suara.com）。</li></ul>",
+        "analysisHtml": "<h3>日付は「確定」ではなく「目標」</h3><p>1月1日の位置付けは報道によって異なる。Suara.comは同日に正式発効すると書くが、Industry.co.idとMedcomは通告交換を待つ目標だとする。輸出部門にとってこの違いは重い。通告が遅れれば、1月初めの出荷はGSP終了とIEU-CEPA開始の狭間に落ちかねない。アイルランガ氏はインドネシアの輸出品に空白は生じないと述べたが、企業は最初の出荷について通常関税のシナリオも用意すべきだ。</p><h3>関税ゼロは証明すべき権利</h3><p>関税ゼロは、原産地規則を満たし、書類がEU税関に受理された場合にのみ適用される。軽視されがちなコンプライアンスの側面だ。企業は、特に輸入部品を使う製品について原材料の原産地を追跡できなければならない。Industry.co.idによるとEUの履物の平均関税は約17%で、履物や繊維のメーカーにとって書類の不備は利益を一気に失わせかねない。</p><h3>サプライチェーンのデータがコンプライアンス資産に</h3><p>e-SKAへの登録は事務手続きだが、原産地の証明には調達、生産、在庫の各システムのデータが要る。データがまだ表計算ソフトに散在する企業は、協定の活用が遅れるだろう。製品ごとの現地調達比率を計算できるERPモジュールや貿易コンプライアンスソフトの需要が高まる可能性がある。</p><h3>まだ不明な点</h3><p>今回の報道は、品目別の原産地規則、採用される原産地申告の手続き、最終的な税関規則の公表時期を示していない。関税割当の対象品目は数量に上限があるため、継続的な確認も必要だ。1月第1週の商業省と経済担当調整省の正式発表を注視したい。</p>",
+        "actionHtml": "<h3>輸出責任者・コンプライアンス責任者</h3><ol><li>1月の出荷前に、商業省のe-SKAへの登録を済ませる。</li><li>自社製品が即時ゼロ、段階的撤廃、関税割当のどれに該当するかを確認する。</li><li>発効日が確定するまで、1月初めの出荷について通常関税のシナリオを用意する。</li></ol><h3>CFO・CIO</h3><ol><li>原産地証明を迅速に作れるよう、調達・生産システムから原材料の原産地データを整理する。</li><li>関税優遇の有無で対EU販売価格を再計算する。</li></ol><h3>ERPベンダー・貿易コンサルタント</h3><ol><li>EU市場向けに、現地調達比率の計算と原産地書類の作成機能を準備する。</li></ol>",
+        "faqHtml": "<h3>IEU-CEPAはいつ発効するのか</h3><p>インドネシアとEUの通告交換を経て、2027年1月1日の暫定適用を目指す。確定とする報道と、目標とする報道がある。</p><h3>インドネシア製品のどれだけがEUに無関税で入るのか</h3><p>EUの関税品目の90.4%が当初からゼロとなり、インドネシアの対EU輸出額の96.31%をカバーする。</p><h3>IEU-CEPAを利用するための条件は何か</h3><p>商業省のe-SKAに登録し、協定の原産地規則を満たす必要がある。</p>",
+        "dataFigure": "90.4%",
+        "dataLabel": "IEU-CEPA発効時に関税ゼロとなるEUの関税品目の割合",
+        "dataSource": "Industry.co.id、Suara.com（2026年12月19日）",
+        "chart": {
+          "bars": [
+            {
+              "label": "2027年協定なし",
+              "value": 19.6,
+              "display": "196億ドル"
+            },
+            {
+              "label": "2027年協定あり",
+              "value": 25.39,
+              "display": "254億ドル"
+            }
+          ]
+        },
+        "seoTitle": "IEU-CEPA、2027年1月1日適用へ　関税90.4%ゼロ",
+        "seoDescription": "IEU-CEPAはGSP終了に合わせ2027年1月1日の暫定適用を目指す。EU関税品目の90.4%がゼロに。e-SKA登録と原産地規則を解説。",
+        "audience": [
+          "輸出責任者",
+          "コンプライアンス責任者",
+          "CFO",
+          "CIO"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ieu-cepa-1-januari-2027-90-persen-pos-tarif-nol-e-ska-eksportir-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ieu-cepa-1-januari-2027-90-persen-pos-tarif-nol-e-ska-eksportir.png"
+    },
+    {
+      "slug": "indonesia-open-network-ion-uji-coba-100-ribu-transaksi-bri-indosat-map",
+      "category": "E-Commerce & Retail Tech",
+      "articleType": "analisis",
+      "title": "Indonesia Open Network Mulai Uji Coba dengan BRI, Indosat, dan MAP, Target 100.000 Transaksi di Tahun Pertama",
+      "dek": "PT Indonesia Open Network (ION) meluncurkan uji coba tahap pertama jaringan perdagangan digital terbuka pada 22 Desember 2026, dengan ekspansi komersial dijadwalkan Januari 2027. Penjual dan pembeli dapat bertransaksi lintas aplikasi tanpa harus berada di satu marketplace. Bagi peritel, bank, dan penyedia logistik, ini membuka saluran penjualan baru, tetapi skala dan biayanya belum teruji.",
+      "summaryHtml": "<ul><li>ION meluncurkan uji coba Fase 1 di Jakarta pada 22 Desember 2026 setelah enam bulan persiapan, dengan target lebih dari 100.000 transaksi dalam 12 bulan pertama (Investor Trust, VietnamPlus).</li><li>Mitra awal adalah BRI, bank bjb, Indosat Ooredoo Hutchison, PT Mitra Adiperkasa Tbk (MAP), Apindo, dan SMESCO. ApindoMart menyelesaikan transaksi e-commerce langsung pertama di jaringan ini (Investor Trust).</li><li>Kemitraan dengan Asosiasi Teknologi Ritel Indonesia (ATRI) membuka jalur ke lebih dari 600.000 peritel. BRI, bank bjb, dan Indosat dijadwalkan tersambung mulai Januari 2027; bank dapat menawarkan modal kerja dengan penilaian kredit masing-masing (Investor Trust).</li><li>Jaringan dibangun di atas protokol Beckn 2.0, dengan asisten VIONA yang dikembangkan bersama Google Cloud dan hibah US$1,5 juta dari Google.org. Penyedia logistik yang disebut siap antara lain SiCepat, PosIndo, Anteraja, Paxel, dan SAPX (Investor Trust).</li><li>Biaya transaksi ditentukan lewat kesepakatan antarpeserta, dan ION tidak memegang dana transaksi (Investor Trust).</li></ul>",
+      "analysisHtml": "<h3>Infrastruktur dipisahkan dari aplikasi</h3><p>Model marketplace yang dominan saat ini menyatukan katalog, pembayaran, logistik, dan pembeli dalam satu platform. ION mencoba memisahkannya: toko dapat tampil di aplikasi bank atau operator seluler, sementara pengiriman dan pembayaran dipilih dari penyedia yang tersambung ke jaringan. Gagasan ini meniru ONDC di India. Namun angka ONDC yang dikutip direksi ION, misalnya komisi yang turun dari 30–35% menjadi sekitar 10%, adalah capaian India, bukan janji untuk Indonesia.</p><h3>Jangkauan besar masih berupa potensi</h3><p>Mitra awal membawa angka besar: lebih dari 100 juta nasabah BRI, hampir 100 juta pelanggan Indosat, dan sekitar 13.000 perusahaan anggota Apindo. ION sendiri menyebut angka ini sebagai potensi, bukan pengguna aktif. Target 100.000 transaksi setahun relatif kecil dibanding volume e-commerce nasional. Jadi tahun pertama lebih tepat dibaca sebagai uji teknis: apakah pertukaran data antaraplikasi, pendaftaran penjual, dan penyelesaian sengketa berjalan lancar.</p><h3>Siapa yang diuntungkan</h3><p>Yang paling diuntungkan kemungkinan bank dan telko, yang mendapat alasan baru bagi nasabah untuk membuka aplikasinya, serta penyedia sistem kasir seperti Olsera, Majoo, dan Labamu yang dapat menghubungkan peritel ke jaringan. Bank juga mendapat data transaksi untuk menilai kredit modal kerja. Marketplace besar tidak disebut sebagai peserta dalam sumber kami, sehingga belum jelas apakah ION akan menjadi pelengkap atau pesaing.</p><h3>Pertanyaan yang belum terjawab</h3><p>Sumber tidak menyebut besaran biaya jaringan, aturan perlindungan konsumen lintas aplikasi, atau siapa yang menanggung risiko jika pesanan gagal. Karena biaya diserahkan pada kesepakatan antarpeserta, keuntungan biaya bagi penjual bergantung pada negosiasi masing-masing. Perlu dicermati juga bagaimana ION menyesuaikan diri dengan aturan e-commerce yang berlaku.</p>",
+      "actionHtml": "<h3>Untuk Direktur Ritel dan Kepala E-Commerce</h3><ol><li>Evaluasi apakah sistem kasir dan katalog Anda sudah memakai penyedia yang tersambung ke ION.</li><li>Uji coba dengan sebagian kecil produk dan bandingkan biaya per pesanan dengan marketplace yang dipakai saat ini.</li><li>Minta kejelasan tertulis soal biaya, penyelesaian sengketa, dan pengembalian dana sebelum masuk.</li></ol><h3>Untuk CIO Bank dan Telko</h3><ol><li>Siapkan integrasi API dan pemantauan keamanan untuk transaksi pihak ketiga di aplikasi Anda.</li></ol><h3>Untuk Vendor Logistik, POS, dan Pembayaran</h3><ol><li>Pelajari spesifikasi Beckn 2.0 dan syarat sertifikasi peserta jaringan.</li></ol>",
+      "faqHtml": "<h3>Apa itu Indonesia Open Network (ION)?</h3><p>Jaringan perdagangan digital terbuka yang memungkinkan penjual, pembeli, logistik, dan pembayaran dari aplikasi berbeda saling terhubung tanpa satu platform pusat.</p><h3>Kapan ION mulai digunakan secara komersial?</h3><p>Uji coba Fase 1 dimulai 22 Desember 2026, dan ekspansi komersial dijadwalkan Januari 2027.</p><h3>Berapa biaya berjualan lewat ION?</h3><p>Belum ada angka resmi. Biaya ditentukan lewat kesepakatan antarpeserta, dan ION tidak memegang dana transaksi.</p>",
+      "dataFigure": "100 ribu",
+      "dataLabel": "target transaksi dalam 12 bulan pertama uji coba Indonesia Open Network",
+      "dataSource": "Investor Trust, 22 Desember 2026",
+      "seoTitle": "Indonesia Open Network Uji Coba, Target 100.000 Transaksi",
+      "seoDescription": "ION mulai uji coba jaringan e-commerce terbuka dengan BRI, Indosat, dan MAP. Target 100.000 transaksi, ekspansi Januari 2027. Ini artinya bagi peritel.",
+      "audience": [
+        "Direktur Ritel",
+        "Kepala E-Commerce",
+        "CIO",
+        "Vendor Logistik"
+      ],
+      "tags": [
+        "Deals",
+        "Enterprise Adoption",
+        "Indonesia Open Network",
+        "ION",
+        "BRI",
+        "Indosat Ooredoo Hutchison",
+        "Apindo",
+        "Beckn"
+      ],
+      "sources": [
+        {
+          "name": "Investor Trust",
+          "title": "ION Launches Pilot Targeting Over 100,000 First-Year Transactions as MSMEs Gain Access to Bank and Telecom Apps",
+          "url": "https://investortrust.id/market/126395/ion-launches-pilot-targeting-over-100-000-first-year-transactions-as-msmes-gain-access-to-bank-and-telecom-apps",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Investor Trust",
+          "title": "Indonesia Open Network Eyes Over 600,000 Retailers Through Apindo and ATRI Partnerships",
+          "url": "https://investortrust.id/market/126457/indonesia-open-network-eyes-over-600-000-retailers-through-apindo-and-atri-partnerships",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Indonesia rolls out open digital commerce network",
+          "url": "https://en.vietnamplus.vn/indonesia-rolls-out-open-digital-commerce-network-post357690.vnp",
+          "date": "2026-12-22"
+        }
+      ],
+      "publishAt": "2026-12-28T07:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Indonesia Open Network Starts Pilot with BRI, Indosat and MAP, Targeting 100,000 Transactions in Its First Year",
+        "dek": "PT Indonesia Open Network (ION) launched the first-phase pilot of an open digital commerce network on December 22, 2026, with commercial expansion scheduled for January 2027. Sellers and buyers can transact across apps without being on a single marketplace. For retailers, banks and logistics providers this opens a new sales channel, but its scale and costs are untested.",
+        "summaryHtml": "<ul><li>ION launched its Phase 1 pilot in Jakarta on December 22, 2026, after six months of preparation, targeting more than 100,000 transactions in its first 12 months (Investor Trust, VietnamPlus).</li><li>Initial partners are BRI, bank bjb, Indosat Ooredoo Hutchison, PT Mitra Adiperkasa Tbk (MAP), Apindo and SMESCO. ApindoMart completed the network's first live e-commerce transaction (Investor Trust).</li><li>A partnership with the Indonesian Retail Technology Association (ATRI) opens a pathway to more than 600,000 retailers. BRI, bank bjb and Indosat are scheduled to be connected from January 2027; banks may offer working capital subject to their own credit assessment (Investor Trust).</li><li>The network runs on the Beckn 2.0 protocol, with the VIONA assistant developed with Google Cloud and a US$1.5 million grant from Google.org. Logistics providers named as ready include SiCepat, PosIndo, Anteraja, Paxel and SAPX (Investor Trust).</li><li>Transaction fees are set by agreement among participants, and ION does not hold transaction funds (Investor Trust).</li></ul>",
+        "analysisHtml": "<h3>Infrastructure separated from apps</h3><p>The dominant marketplace model bundles catalogue, payment, logistics and buyers on one platform. ION tries to separate them: a shop can appear inside a bank's or mobile operator's app, while delivery and payment are chosen from providers connected to the network. The idea copies India's ONDC. But the ONDC figures cited by ION's management, such as commissions falling from 30–35% to about 10%, are India's results, not a promise for Indonesia.</p><h3>Large reach is still only potential</h3><p>The initial partners bring big numbers: more than 100 million BRI customers, nearly 100 million Indosat subscribers and about 13,000 Apindo member companies. ION itself calls these potential reach, not active users. A target of 100,000 transactions a year is small next to national e-commerce volumes. The first year is better read as a technical test: whether cross-app data exchange, seller onboarding and dispute handling work smoothly.</p><h3>Who benefits</h3><p>The likeliest winners are banks and telcos, which gain a new reason for customers to open their apps, and point-of-sale providers such as Olsera, Majoo and Labamu, which can connect retailers to the network. Banks also gain transaction data to assess working-capital loans. Large marketplaces are not named as participants in our sources, so it is not yet clear whether ION will complement or compete with them.</p><h3>Open questions</h3><p>The sources do not state network fees, cross-app consumer-protection rules or who bears the risk when an order fails. Because fees are left to agreements among participants, any cost advantage for sellers depends on each negotiation. How ION fits the e-commerce rules in force also deserves attention.</p>",
+        "actionHtml": "<h3>For Retail Directors and Heads of E-Commerce</h3><ol><li>Check whether your POS and catalogue already use a provider connected to ION.</li><li>Pilot with a small share of products and compare cost per order with your current marketplaces.</li><li>Get written clarity on fees, dispute handling and refunds before joining.</li></ol><h3>For Bank and Telco CIOs</h3><ol><li>Prepare API integration and security monitoring for third-party transactions inside your apps.</li></ol><h3>For Logistics, POS and Payment Vendors</h3><ol><li>Study the Beckn 2.0 specification and the network's participant certification requirements.</li></ol>",
+        "faqHtml": "<h3>What is the Indonesia Open Network (ION)?</h3><p>An open digital commerce network that lets sellers, buyers, logistics and payments from different apps connect without a single central platform.</p><h3>When will ION be used commercially?</h3><p>The Phase 1 pilot started on December 22, 2026, and commercial expansion is scheduled for January 2027.</p><h3>How much does it cost to sell through ION?</h3><p>There is no official figure. Fees are set by agreement among participants, and ION does not hold transaction funds.</p>",
+        "dataFigure": "100,000",
+        "dataLabel": "target transactions in the first 12 months of the Indonesia Open Network pilot",
+        "dataSource": "Investor Trust, December 22, 2026",
+        "seoTitle": "Indonesia Open Network Pilot Targets 100,000 Transactions",
+        "seoDescription": "ION starts an open e-commerce network pilot with BRI, Indosat and MAP, targeting 100,000 transactions expanding in January 2027. What it means for retail.",
+        "audience": [
+          "Retail Director",
+          "Head of E-Commerce",
+          "CIO",
+          "Logistics Vendor"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/indonesia-open-network-ion-uji-coba-100-ribu-transaksi-bri-indosat-map-en.png"
+      },
+      "ja": {
+        "title": "インドネシア・オープン・ネットワークが試験運用開始　BRI、Indosat、MAPが参加、初年度10万件目標",
+        "dek": "PT Indonesia Open Network（ION）は2026年12月22日、オープン型デジタル商取引ネットワークの第1段階の試験運用を始めた。商業展開は2027年1月の予定だ。売り手と買い手は特定のマーケットプレイスに依存せず、アプリをまたいで取引できる。小売、銀行、物流事業者にとって新たな販路となるが、規模とコストはまだ検証されていない。",
+        "summaryHtml": "<ul><li>IONは6カ月の準備を経て、2026年12月22日にジャカルタで第1段階の試験運用を開始した。最初の12カ月で10万件超の取引を目標とする（Investor Trust、VietnamPlus）。</li><li>当初の参加企業・団体はBRI、bank bjb、Indosat Ooredoo Hutchison、PT Mitra Adiperkasa Tbk（MAP）、インドネシア経営者協会（Apindo）、SMESCO。ApindoMartがネットワーク上で初の実取引を完了した（Investor Trust）。</li><li>インドネシア小売技術協会（ATRI）との提携で60万超の小売店への経路が開ける。BRI、bank bjb、Indosatは2027年1月から接続予定で、銀行は自らの与信審査に基づき運転資金を提供できる（Investor Trust）。</li><li>ネットワークはBeckn 2.0プロトコル上に構築され、Google Cloudと開発したアシスタント「VIONA」とGoogle.orgからの150万ドルの助成を受ける。物流ではSiCepat、PosIndo、Anteraja、Paxel、SAPXなどが参加準備を表明した（Investor Trust）。</li><li>取引手数料は参加者間の合意で決まり、IONは取引資金を保有しない（Investor Trust）。</li></ul>",
+        "analysisHtml": "<h3>インフラとアプリを切り離す</h3><p>現在主流のマーケットプレイスは、商品カタログ、決済、物流、買い手を一つのプラットフォームに抱え込む。IONはこれを分離しようとする。店舗は銀行や通信会社のアプリ上に表示され、配送と決済はネットワークにつながる事業者から選ばれる。発想はインドのONDCに倣ったものだ。ただし、ION経営陣が引用した手数料が30〜35%から約10%に下がったといった数字はインドの実績であり、インドネシアでの約束ではない。</p><h3>大きな到達範囲はまだ潜在値</h3><p>当初の参加者は、BRIの1億人超の顧客、Indosatの約1億人の加入者、Apindoの約1万3000社という大きな数字を持つ。だがION自身、これらは潜在的な到達範囲で、実際の利用者ではないとしている。年間10万件という目標は国内の電子商取引全体から見れば小さい。初年度は、アプリ間のデータ交換、売り手の登録、紛争処理が円滑に機能するかを確かめる技術的な試験と読むのが妥当だ。</p><h3>誰が得をするのか</h3><p>最も恩恵を受けそうなのは、顧客がアプリを開く新たな理由を得る銀行と通信会社、そして小売店をネットワークにつなげるOlsera、Majoo、LabamuなどのPOS事業者だ。銀行は運転資金融資の審査に使える取引データも得る。大手マーケットプレイスは参加者として名前が挙がっておらず、IONが補完役になるのか競合になるのかはまだ分からない。</p><h3>残る疑問</h3><p>報道はネットワーク手数料の水準、アプリをまたぐ消費者保護の規則、注文が失敗した際のリスク負担者を示していない。手数料は参加者間の合意に委ねられるため、売り手のコスト面の利点は個別交渉次第となる。現行の電子商取引規制にIONがどう適合するかも注視が必要だ。</p>",
+        "actionHtml": "<h3>小売・EC責任者</h3><ol><li>自社のPOSや商品カタログが、IONに接続済みの事業者を使っているかを確認する。</li><li>一部の商品で試験的に参加し、現在のマーケットプレイスと注文当たりコストを比較する。</li><li>参加前に、手数料、紛争処理、返金について書面で確認する。</li></ol><h3>銀行・通信会社のCIO</h3><ol><li>自社アプリ内での第三者取引に向けたAPI連携とセキュリティ監視を準備する。</li></ol><h3>物流・POS・決済ベンダー</h3><ol><li>Beckn 2.0の仕様とネットワーク参加者の認証要件を確認する。</li></ol>",
+        "faqHtml": "<h3>インドネシア・オープン・ネットワーク（ION）とは何か</h3><p>異なるアプリの売り手、買い手、物流、決済を、中央の単一プラットフォームなしで相互につなぐオープン型のデジタル商取引ネットワークである。</p><h3>IONの商業利用はいつ始まるか</h3><p>第1段階の試験運用は2026年12月22日に始まり、商業展開は2027年1月の予定だ。</p><h3>IONでの販売コストはいくらか</h3><p>公式の数字はない。手数料は参加者間の合意で決まり、IONは取引資金を保有しない。</p>",
+        "dataFigure": "10万件",
+        "dataLabel": "インドネシア・オープン・ネットワーク試験運用の最初の12カ月の取引目標",
+        "dataSource": "Investor Trust（2026年12月22日）",
+        "seoTitle": "インドネシアのオープン型EC網IONが試験運用",
+        "seoDescription": "IONがBRI、Indosat、MAPと組みオープン型EC網の試験運用を開始。初年度10万件目標、2027年1月に商業展開。小売への影響を解説。",
+        "audience": [
+          "小売責任者",
+          "EC責任者",
+          "CIO",
+          "物流ベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/indonesia-open-network-ion-uji-coba-100-ribu-transaksi-bri-indosat-map-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/indonesia-open-network-ion-uji-coba-100-ribu-transaksi-bri-indosat-map.png"
+    },
+    {
+      "slug": "cyble-indonesia-lima-besar-target-data-curian-2026-eksploitasi-celah",
+      "category": "Cybersecurity & Data Protection",
+      "articleType": "analisis",
+      "title": "Cyble: Indonesia Masuk 5 Besar Sasaran Jual-Beli Data Curian 2026, Celah yang Dieksploitasi Naik 7 Kali",
+      "dek": "Laporan tahunan Cyble menempatkan Indonesia di antara lima negara dengan penawaran data curian dan akses jaringan ilegal terbanyak di forum kejahatan siber sepanjang 2026. Jumlah celah keamanan yang benar-benar dieksploitasi naik sekitar tujuh kali lipat, dan sebagian besar tidak berlabel kritis. Bagi tim keamanan, urutan prioritas penambalan perlu ditinjau ulang.",
+      "summaryHtml": "<ul><li>Cyble Research and Intelligence Labs (CRIL) dalam Annual Threat Landscape Report 2026 mencatat Indonesia masuk lima besar negara dengan penawaran data curian dan akses jaringan ilegal, bersama Amerika Serikat, Prancis, India, dan Meksiko (Bisnis.com).</li><li>Secara global tercatat 15.250 insiden: 12.613 berupa data hasil peretasan yang dibocorkan atau dijual dan 1.733 berupa penjualan akses jaringan ilegal. Asia menyumbang 3.267 insiden, kedua setelah Eropa dan Inggris (Bisnis.com).</li><li>Di sektor pemerintahan dan penegakan hukum, Indonesia mencatat 12 korban ransomware, setara Kanada, di bawah Prancis (18) dan Brasil (16). Korban ransomware sektor manufaktur di Asia dan Oseania naik dari 48 menjadi 186 organisasi (Koran Jakarta).</li><li>Celah yang dieksploitasi pada 2026 mencapai 1.679, sekitar tujuh kali lipat 2025; 59% di antaranya tidak berperingkat kritis dan 62% dapat dieksploitasi dari jarak jauh tanpa tindakan pengguna (Bisnis.com, Indotelko).</li><li>Cyble juga menyebut malware Hirudo, yang mengganti aplikasi perbankan resmi di ponsel korban dengan versi modifikasi yang mematikan pemeriksaan tanda tangan digital dan memungkinkan perekaman layar (Bisnis.com).</li></ul>",
+      "analysisHtml": "<h3>Data curian adalah hasil, bukan awal serangan</h3><p>Angka 12.613 kasus data yang dijual atau dibocorkan sering dibaca sebagai statistik kebocoran. Padahal, yang lebih penting bagi perusahaan adalah 1.733 penawaran akses jaringan ilegal. Akses semacam ini biasanya dijual sebelum serangan besar terjadi, termasuk ransomware. Artinya, keberadaan Indonesia di lima besar bukan hanya soal data yang sudah hilang, tetapi juga soal pintu masuk yang mungkin masih terbuka di jaringan perusahaan dan belum disadari pemiliknya.</p><h3>Skor kritis tidak lagi cukup sebagai penentu prioritas</h3><p>Temuan paling praktis dari laporan ini adalah 59% celah yang dieksploitasi tidak berlabel kritis. Banyak tim TI di Indonesia menambal berdasarkan skor CVSS: yang kritis dikerjakan dulu, sisanya menunggu jadwal pemeliharaan. Data Cyble menunjukkan pola itu meninggalkan celah yang justru dipakai penyerang. Rasio eksploitasi juga naik, dari 5,6 menjadi 15,7 per 1.000 celah baru, menurut Indotelko. Dengan kata lain, peluang sebuah celah baru benar-benar dipakai menyerang hampir tiga kali lebih besar dibanding setahun sebelumnya.</p><h3>Manufaktur dan perangkat AI masuk radar</h3><p>Lonjakan korban manufaktur di Asia dan Oseania dari 48 menjadi 186 organisasi perlu dicermati oleh industri pengolahan di Indonesia, yang banyak terhubung dengan rantai pasok regional. Laporan ini juga mencatat 105 celah pada produk AI yang dieksploitasi, termasuk perangkat lunak LiteLLM yang dikaitkan dengan lebih dari 2.000 organisasi. Bagi perusahaan yang sedang bereksperimen dengan AI generatif, komponen seperti gateway model kini perlu diperlakukan sebagai sistem produksi, bukan alat uji coba.</p><h3>Yang tidak dijawab laporan</h3><p>Ringkasan yang kami baca tidak merinci jumlah insiden khusus Indonesia per sektor swasta, juga tidak menyebut nama korban di Indonesia. Angka dari forum kejahatan siber juga berasal dari klaim penjual yang belum tentu terverifikasi. Karena itu, angka ini sebaiknya dipakai sebagai petunjuk arah risiko, bukan ukuran pasti kerugian.</p>",
+      "actionHtml": "<h3>Untuk CISO dan Kepala Keamanan TI</h3><ol><li>Ubah urutan penambalan: dahulukan celah yang sudah aktif dieksploitasi dan sistem yang terbuka ke internet, bukan hanya yang berskor kritis.</li><li>Pantau penawaran akses jaringan dan kredensial perusahaan di forum gelap melalui layanan threat intelligence.</li><li>Masukkan komponen AI seperti gateway model ke inventaris aset dan jadwal penambalan.</li></ol><h3>Untuk CIO di Perbankan dan Manufaktur</h3><ol><li>Bank: uji ketahanan aplikasi mobile terhadap aplikasi tiruan dan perekaman layar.</li><li>Manufaktur: petakan akses jarak jauh pemasok dan vendor ke jaringan produksi.</li></ol><h3>Untuk Vendor Keamanan</h3><ol><li>Siapkan laporan prioritas berbasis eksploitasi aktif yang mudah dibaca manajemen.</li></ol>",
+      "faqHtml": "<h3>Apa isi laporan Cyble Annual Threat Landscape 2026 tentang Indonesia?</h3><p>Indonesia masuk lima besar negara dengan penawaran data curian dan akses jaringan ilegal di forum kejahatan siber, serta mencatat 12 korban ransomware di sektor pemerintahan dan penegakan hukum.</p><h3>Mengapa celah yang tidak kritis tetap berbahaya?</h3><p>Menurut Cyble, 59% celah yang dieksploitasi pada 2026 tidak berlabel kritis, sehingga penambalan yang hanya berdasarkan skor keparahan bisa melewatkan celah yang dipakai penyerang.</p><h3>Apa itu malware Hirudo?</h3><p>Malware yang mengganti aplikasi perbankan resmi dengan versi modifikasi, mematikan pemeriksaan tanda tangan digital, dan memungkinkan perekaman layar.</p>",
+      "dataFigure": "1.679",
+      "dataLabel": "celah keamanan yang dieksploitasi sepanjang 2026, sekitar tujuh kali lipat 2025",
+      "dataSource": "Cyble Annual Threat Landscape Report 2026, via Bisnis.com, 23 Desember 2026",
+      "seoTitle": "Cyble 2026: Indonesia 5 Besar Target Data Curian",
+      "seoDescription": "Laporan Cyble 2026: Indonesia lima besar target jual-beli data curian, 1.679 celah dieksploitasi, 59% tidak kritis. Ini langkah bagi CISO.",
+      "audience": [
+        "CISO",
+        "CIO",
+        "Kepala Keamanan TI",
+        "Vendor Keamanan"
+      ],
+      "tags": [
+        "Cyble",
+        "Threat Landscape 2026",
+        "Data curian",
+        "Ransomware",
+        "Manajemen celah",
+        "Hirudo",
+        "LiteLLM"
+      ],
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "Indonesia Masuk 5 Besar Negara yang Paling Diincar Data Penduduknya",
+          "url": "https://teknologi.bisnis.com/read/20261223/84/2031816/indonesia-masuk-5-besar-negara-yang-paling-diincar-data-penduduknya",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Koran Jakarta",
+          "title": "Indonesia Masuk Lima Besar Negara dengan Penawaran Data Curian Terbanyak pada 2026",
+          "url": "https://koran-jakarta.com/2026-12-22/indonesia-masuk-lima-besar-negara-dengan-penawaran-data-curian-terbanyak-pada-2026",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Indotelko",
+          "title": "Indonesia masuk lima negara target data curian selama 2026",
+          "url": "https://www.indotelko.com/read/1797984547/indonesia-masuk-lima-negara-target-data-curian-selama-2026",
+          "date": "2026-12-27"
+        }
+      ],
+      "publishAt": "2026-12-28T06:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Cyble: Indonesia Among Top 5 Targets for Stolen-Data Trading in 2026 as Exploited Vulnerabilities Rise Sevenfold",
+        "dek": "Cyble's annual report places Indonesia among the five countries with the most offers of stolen data and illegal network access on cybercrime forums in 2026. The number of vulnerabilities actually exploited rose about sevenfold, and most were not rated critical. Security teams should revisit how they set patching priorities.",
+        "summaryHtml": "<ul><li>Cyble Research and Intelligence Labs (CRIL), in its Annual Threat Landscape Report 2026, lists Indonesia among the top five countries for offers of stolen data and illegal network access, alongside the United States, France, India and Mexico (Bisnis.com).</li><li>Globally there were 15,250 incidents: 12,613 involved hacked data leaked or sold and 1,733 involved sales of illegal network access. Asia accounted for 3,267, second after Europe and the UK (Bisnis.com).</li><li>In government and law enforcement, Indonesia had 12 ransomware victims, equal to Canada and below France (18) and Brazil (16). Manufacturing ransomware victims in Asia and Oceania rose from 48 to 186 organizations (Koran Jakarta).</li><li>Exploited vulnerabilities reached 1,679 in 2026, about seven times 2025; 59% were not rated critical and 62% could be exploited remotely without user action (Bisnis.com, Indotelko).</li><li>Cyble also names the Hirudo malware, which replaces official banking apps on victims' phones with modified versions that disable digital-signature checks and allow screen recording (Bisnis.com).</li></ul>",
+        "analysisHtml": "<h3>Stolen data is the outcome, not the start of an attack</h3><p>The 12,613 cases of data sold or leaked are often read as a breach statistic. For companies, the 1,733 offers of illegal network access matter more. Such access is usually sold before a major attack, including ransomware. Indonesia's place in the top five is therefore not only about data already lost, but also about entry points that may still be open in corporate networks without their owners knowing.</p><h3>A critical score is no longer enough to set priorities</h3><p>The most practical finding is that 59% of exploited vulnerabilities were not rated critical. Many IT teams in Indonesia patch by CVSS score: critical items first, the rest at the next maintenance window. Cyble's data shows that this pattern leaves gaps that attackers actually use. The exploitation rate also rose, from 5.6 to 15.7 per 1,000 new vulnerabilities, according to Indotelko. In other words, a new vulnerability is almost three times as likely to be used in an attack as a year earlier.</p><h3>Manufacturing and AI tools are on the radar</h3><p>The jump in manufacturing victims in Asia and Oceania from 48 to 186 organizations deserves attention from Indonesian manufacturers, many of which are tied into regional supply chains. The report also records 105 exploited vulnerabilities in AI products, including LiteLLM software linked to more than 2,000 organizations. For companies experimenting with generative AI, components such as model gateways now need to be treated as production systems, not trial tools.</p><h3>What the report does not answer</h3><p>The coverage we read does not break down Indonesian incidents by private-sector industry, nor does it name victims in Indonesia. Figures from cybercrime forums also come from sellers' claims that are not necessarily verified. The numbers are best used as a signal of where risk is heading, not as an exact measure of losses.</p>",
+        "actionHtml": "<h3>For CISOs and Heads of IT Security</h3><ol><li>Change the patching order: put actively exploited vulnerabilities and internet-facing systems first, not only those with a critical score.</li><li>Monitor dark-web offers of company network access and credentials through a threat-intelligence service.</li><li>Add AI components such as model gateways to the asset inventory and patching schedule.</li></ol><h3>For CIOs in Banking and Manufacturing</h3><ol><li>Banks: test mobile apps against counterfeit apps and screen recording.</li><li>Manufacturers: map suppliers' and vendors' remote access to production networks.</li></ol><h3>For Security Vendors</h3><ol><li>Provide priority reports based on active exploitation that management can read easily.</li></ol>",
+        "faqHtml": "<h3>What does Cyble's Annual Threat Landscape 2026 say about Indonesia?</h3><p>Indonesia is among the top five countries for offers of stolen data and illegal network access on cybercrime forums, and recorded 12 ransomware victims in government and law enforcement.</p><h3>Why are non-critical vulnerabilities still dangerous?</h3><p>According to Cyble, 59% of vulnerabilities exploited in 2026 were not rated critical, so patching only by severity score can miss the ones attackers use.</p><h3>What is the Hirudo malware?</h3><p>Malware that replaces official banking apps with modified versions, disables digital-signature checks and allows screen recording.</p>",
+        "dataFigure": "1,679",
+        "dataLabel": "vulnerabilities exploited in 2026, about seven times 2025",
+        "dataSource": "Cyble Annual Threat Landscape Report 2026, via Bisnis.com, December 23, 2026",
+        "seoTitle": "Cyble 2026: Indonesia a Top-5 Stolen-Data Target",
+        "seoDescription": "Cyble 2026: Indonesia is a top-five target for stolen-data trading; 1,679 vulnerabilities exploited, 59% not critical. What CISOs should do.",
+        "audience": [
+          "CISO",
+          "CIO",
+          "Head of IT Security",
+          "Security Vendor"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cyble-indonesia-lima-besar-target-data-curian-2026-eksploitasi-celah-en.png"
+      },
+      "ja": {
+        "title": "Cyble年次報告、盗難データ取引の標的上位5カ国にインドネシア　悪用された脆弱性は7倍に",
+        "dek": "Cybleの年次報告は、2026年にサイバー犯罪フォーラムで盗難データや不正なネットワークアクセスの売り出しが多かった5カ国にインドネシアを挙げた。実際に悪用された脆弱性は約7倍に増え、その多くは「緊急」と評価されていなかった。セキュリティ部門はパッチ適用の優先順位を見直す必要がある。",
+        "summaryHtml": "<ul><li>Cyble Research and Intelligence Labs（CRIL）は「Annual Threat Landscape Report 2026」で、盗難データと不正ネットワークアクセスの売り出しが多い上位5カ国に、米国、フランス、インド、メキシコと並んでインドネシアを挙げた（Bisnis.com）。</li><li>世界の件数は1万5250件で、うち1万2613件がハッキングされたデータの流出・販売、1733件が不正ネットワークアクセスの販売だった。アジアは3267件で、欧州・英国に次ぐ2位である（Bisnis.com）。</li><li>政府・法執行機関分野のランサムウェア被害はインドネシアが12件でカナダと並び、フランス（18件）、ブラジル（16件）に次ぐ。アジア・オセアニアの製造業の被害は48組織から186組織に増えた（Koran Jakarta）。</li><li>2026年に悪用された脆弱性は1679件と2025年の約7倍で、59%は「緊急」評価ではなく、62%は利用者の操作なしに遠隔から悪用可能だった（Bisnis.com、Indotelko）。</li><li>Cybleはマルウェア「Hirudo」にも言及した。被害者のスマートフォンで正規の銀行アプリを改造版に置き換え、電子署名の検証を無効にし、画面録画を可能にする（Bisnis.com）。</li></ul>",
+        "analysisHtml": "<h3>盗難データは攻撃の結果であり、始まりではない</h3><p>販売・流出データ1万2613件は漏えい統計として読まれがちだ。だが企業にとってより重要なのは、不正ネットワークアクセスの売り出し1733件である。こうしたアクセスは、ランサムウェアを含む大規模攻撃の前に売買されることが多い。インドネシアが上位5カ国に入ったことは、すでに失われたデータだけでなく、所有者が気付かないまま企業ネットワークに開いている侵入口の問題でもある。</p><h3>「緊急」評価だけでは優先順位を決められない</h3><p>最も実務的な発見は、悪用された脆弱性の59%が「緊急」評価ではなかった点だ。インドネシアの多くのIT部門はCVSSスコアに沿ってパッチを当て、緊急案件を先に処理し、残りは定期保守に回す。Cybleのデータは、この方式が攻撃者に実際に使われる穴を残すことを示している。Indotelkoによると、新規脆弱性1000件当たりの悪用件数も5.6件から15.7件に増えた。新しい脆弱性が攻撃に使われる確率は、1年前の約3倍になったことになる。</p><h3>製造業とAIツールも標的に</h3><p>アジア・オセアニアの製造業の被害が48組織から186組織に急増したことは、地域のサプライチェーンに組み込まれたインドネシアの製造業にとって注視すべき点だ。報告書はAI製品の脆弱性105件が悪用されたとも記録しており、2000以上の組織と関わるとされるLiteLLMも含まれる。生成AIを試行中の企業は、モデルゲートウェイなどの部品を試験用ツールではなく本番システムとして扱う必要がある。</p><h3>報告が答えていないこと</h3><p>今回確認した報道は、インドネシアの民間部門の業種別件数や国内の被害企業名を示していない。また、サイバー犯罪フォーラムの数字は売り手の主張に基づき、検証済みとは限らない。数値は損失の正確な尺度ではなく、リスクの方向を示す目安として使うべきだ。</p>",
+        "actionHtml": "<h3>CISO・ITセキュリティ責任者</h3><ol><li>パッチの順序を改め、「緊急」評価に限らず、実際に悪用されている脆弱性とインターネットに公開されたシステムを優先する。</li><li>脅威インテリジェンスサービスを通じ、闇フォーラムでの自社のネットワークアクセスや認証情報の売り出しを監視する。</li><li>モデルゲートウェイなどAI関連部品を資産台帳とパッチ計画に加える。</li></ol><h3>銀行・製造業のCIO</h3><ol><li>銀行は、偽アプリや画面録画に対するモバイルアプリの耐性を検証する。</li><li>製造業は、取引先やベンダーによる生産ネットワークへの遠隔アクセスを洗い出す。</li></ol><h3>セキュリティベンダー</h3><ol><li>実際の悪用状況に基づく、経営層にも読みやすい優先度レポートを用意する。</li></ol>",
+        "faqHtml": "<h3>Cybleの2026年版年次報告はインドネシアについて何を示したか</h3><p>サイバー犯罪フォーラムでの盗難データ・不正アクセスの売り出しが多い上位5カ国に入り、政府・法執行機関分野でランサムウェア被害12件を記録した。</p><h3>「緊急」でない脆弱性がなぜ危険なのか</h3><p>Cybleによると2026年に悪用された脆弱性の59%は「緊急」評価ではなく、深刻度スコアだけでパッチを当てると攻撃に使われる穴を見落としかねない。</p><h3>マルウェア「Hirudo」とは何か</h3><p>正規の銀行アプリを改造版に置き換え、電子署名の検証を無効にし、画面録画を可能にするマルウェアである。</p>",
+        "dataFigure": "1679件",
+        "dataLabel": "2026年に悪用された脆弱性（2025年の約7倍）",
+        "dataSource": "Cyble「Annual Threat Landscape Report 2026」（Bisnis.com、2026年12月23日）",
+        "seoTitle": "Cyble年次報告　インドネシア盗難データ標的上位5カ国",
+        "seoDescription": "Cybleの2026年報告でインドネシアは盗難データ取引の標的上位5カ国に。悪用脆弱性は1679件、59%は緊急評価外。CISOの対応策を解説。",
+        "audience": [
+          "CISO",
+          "CIO",
+          "ITセキュリティ責任者",
+          "セキュリティベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cyble-indonesia-lima-besar-target-data-curian-2026-eksploitasi-celah-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cyble-indonesia-lima-besar-target-data-curian-2026-eksploitasi-celah.png"
+    },
     {
       "slug": "upah-minimum-2027-berlaku-1-januari-payroll-ump-umk",
       "category": "HR Tech & Workforce Management",
@@ -8772,549 +9273,6 @@
         "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bi-proyeksi-qris-rp4009-triliun-2027-pembayaran-digital-ptbi-2026-ja.jpg"
       },
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bi-proyeksi-qris-rp4009-triliun-2027-pembayaran-digital-ptbi-2026.jpg"
-    },
-    {
-      "slug": "alfi-outlook-logistik-2027-dokumen-digital-fbl-51-persen-antarmoda",
-      "title": "ALFI Petakan 8 Isu Logistik 2027: Adopsi FBL Digital Naik ke 51%, 90% Angkutan Masih Bertumpu pada Jalan",
-      "category": "Logistics & Supply Chain Tech",
-      "articleType": "analisis",
-      "dek": "Asosiasi Logistik dan Forwarder Indonesia (ALFI) memaparkan delapan isu strategis logistik 2027, dari geopolitik hingga digitalisasi. Data yang dikutip menunjukkan dokumen pengapalan digital FIATA kian dipakai, sementara angkutan nasional masih hampir seluruhnya lewat jalan, sehingga efisiensi bergantung pada integrasi data dan antarmoda, bukan sekadar tarif.",
-      "summaryHtml": "<ul><li>Ketua Dewan Pembina DPP ALFI sekaligus Senior Vice President FIATA Yukki Nugrahawan Hanafi memaparkan delapan isu strategis outlook 2027: pertumbuhan ekonomi, risiko geopolitik, masalah struktural domestik, digitalisasi, perubahan kebutuhan pelanggan, transformasi model bisnis, konsolidasi global, dan diversifikasi rantai pasok (Antara).</li><li>Sekitar 90% pergerakan logistik nasional bertumpu pada angkutan jalan, laut 9%, kereta 1%, dan udara kurang dari 1%. Yukki menegaskan “Biaya logistik tidak akan turun hanya dengan menekan tarif” dan menyebut kuncinya produktivitas end-to-end lewat integrasi antarmoda (Antara; Kontan).</li><li>Menurut Kontan, adopsi FBL digital FIATA naik dari 33% pada 2022 menjadi 51% pada 2026. Yukki juga menyebut FIATA eFBL, UN Negotiable Cargo Documents, National Logistics Ecosystem (NLE), dan eFTI Uni Eropa yang berlaku mulai 2027.</li><li>Kontan mencatat pasar freight forwarding global sebesar US$633,9 miliar dengan CAGR 4,85% hingga 2032, serta pasar freight forwarding dan logistik Indonesia US$148 miliar dengan CAGR 6%. Analisis Kearney (Januari 2026) menyebut sepuluh pemain teratas menguasai sekitar 44% pasar ocean freight forwarding.</li><li>Kebijakan yang disebut berisiko menambah biaya antara lain Zero ODOL, elektrifikasi armada, dan implementasi Perpres 41/2026. Perpres tersebut menargetkan biaya logistik turun dari 14,29% PDB pada 2022 menjadi 12,5% pada 2029 dan 8% pada 2045 (Antara).</li></ul>",
-      "analysisHtml": "<h3>Digitalisasi dokumen sudah melewati titik tengah</h3><p>Angka yang paling relevan bagi pemimpin teknologi adalah adopsi FBL digital yang naik dari 33% menjadi 51% dalam empat tahun. Artinya, mayoritas dokumen pengapalan forwarder dalam ekosistem FIATA kini tidak lagi berbasis kertas. Ditambah eFTI Uni Eropa yang berlaku mulai 2027, eksportir dan forwarder Indonesia yang melayani pasar Eropa kemungkinan akan menghadapi permintaan pertukaran data elektronik yang makin standar. Perusahaan yang masih mengandalkan dokumen fisik berisiko tertinggal dalam kecepatan dan biaya administrasi.</p><h3>Tarif murah tidak menyelesaikan struktur biaya</h3><p>Data komposisi biaya yang dikutip Antara dari pemerintah menunjukkan angkutan jalan menyumbang 49,6% biaya logistik, laut 25,5%, pergudangan 10,6%, dan administrasi 8,5%. Dengan 90% pergerakan bertumpu pada jalan, penurunan tarif angkutan hanya menyentuh sebagian masalah. Biaya tersembunyi ada pada truk kosong saat kembali, waktu tunggu di pelabuhan, dan perpindahan antarmoda yang tidak terjadwal. Di sinilah visibilitas data lintas pihak, termasuk lewat NLE, memberi dampak lebih besar dibanding negosiasi harga.</p><h3>Regulasi menambah tekanan jangka pendek</h3><p>Zero ODOL dan elektrifikasi armada kemungkinan menaikkan biaya per pengiriman dalam jangka pendek karena muatan per truk dibatasi dan investasi armada bertambah. Bagi pemilik barang, ini berarti kenaikan biaya angkutan darat yang perlu diimbangi efisiensi lain, misalnya optimasi rute, konsolidasi muatan, atau peralihan sebagian volume ke laut dan kereta jika jadwalnya andal.</p><h3>Konsolidasi global dan posisi pemain lokal</h3><p>Dengan sepuluh pemain teratas menguasai sekitar 44% pasar ocean freight forwarding, forwarder lokal menghadapi pesaing berskala besar dengan sistem digital yang matang. Perlu dicermati apakah forwarder nasional memilih berkonsolidasi, bermitra, atau berinvestasi pada platform bersama agar tidak kalah dalam kecepatan layanan.</p>",
-      "actionHtml": "<h3>Untuk Supply Chain Director dan Operations Head</h3><ol><li>Hitung porsi biaya logistik per komponen (angkutan, tunggu, gudang, administrasi) sebelum menegosiasikan tarif, untuk menemukan pemborosan di luar harga angkut.</li><li>Uji jalur antarmoda laut atau kereta untuk rute bervolume stabil, dengan memperhitungkan dampak Zero ODOL pada biaya jalan.</li><li>Minta forwarder mendukung dokumen elektronik seperti eFBL, terutama untuk pengiriman ke Eropa menjelang eFTI 2027.</li></ol><h3>Untuk CIO</h3><ol><li>Siapkan integrasi sistem TMS dan ERP dengan NLE serta format dokumen elektronik standar.</li></ol><h3>Untuk vendor teknologi logistik</h3><ol><li>Bidik forwarder menengah yang perlu menyusul adopsi dokumen digital dan visibilitas pengiriman agar bisa bersaing dengan pemain global.</li></ol>",
-      "faqHtml": "<h3>Apa saja isu logistik Indonesia 2027 menurut ALFI?</h3><p>Pertumbuhan ekonomi, risiko geopolitik, masalah struktural domestik, digitalisasi, perubahan kebutuhan pelanggan, transformasi model bisnis, konsolidasi global, dan diversifikasi rantai pasok.</p><h3>Berapa porsi angkutan jalan dalam logistik Indonesia?</h3><p>Sekitar 90% pergerakan logistik nasional bertumpu pada angkutan jalan, laut 9%, kereta 1%, dan udara kurang dari 1%, menurut ALFI.</p><h3>Apa itu eFBL?</h3><p>Versi elektronik dari FIATA Bill of Lading, dokumen pengapalan forwarder. Adopsi FBL digital naik dari 33% pada 2022 menjadi 51% pada 2026.</p>",
-      "dataFigure": "51%",
-      "dataLabel": "adopsi FBL digital FIATA pada 2026, naik dari 33% pada 2022",
-      "dataSource": "ALFI/FIATA via Kontan, 26 November 2026",
-      "chart": {
-        "bars": [
-          {
-            "label": "2022",
-            "value": 33,
-            "display": "33%"
-          },
-          {
-            "label": "2026",
-            "value": 51,
-            "display": "51%"
-          }
-        ]
-      },
-      "audience": [
-        "Supply Chain Director",
-        "Operations Head",
-        "CIO",
-        "Vendor teknologi logistik"
-      ],
-      "tags": [
-        "ALFI",
-        "FIATA",
-        "eFBL",
-        "Logistik antarmoda",
-        "Perpres 41/2026",
-        "NLE",
-        "Zero ODOL"
-      ],
-      "sources": [
-        {
-          "name": "Antara",
-          "title": "ALFI: Integrasi antarmoda perkuat RI sebagai simpul logistik ASEAN",
-          "url": "https://www.antaranews.com/berita/5880675/alfi-integrasi-antarmoda-perkuat-ri-sebagai-simpul-logistik-asean",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "Kontan",
-          "title": "Rantai Pasok Global Kian Dinamis, Indonesia Bidik Peluang Logistik ASEAN",
-          "url": "https://industri.kontan.co.id/news/rantai-pasok-global-kian-dinamis-indonesia-bidik-peluang-logistik-asean",
-          "date": "2026-11-26"
-        }
-      ],
-      "seoTitle": "Outlook Logistik 2027 ALFI: FBL Digital 51%, Antarmoda",
-      "seoDescription": "ALFI paparkan 8 isu logistik 2027. Adopsi FBL digital naik ke 51%, 90% angkutan lewat jalan. Dampak Zero ODOL dan Perpres 41/2026 bagi rantai pasok.",
-      "publishAt": "2026-11-27T12:00:00+07:00",
-      "language": "id",
-      "en": {
-        "title": "ALFI Maps 8 Logistics Issues for 2027: Digital FBL Adoption Rises to 51%, 90% of Freight Still Moves by Road",
-        "dek": "The Indonesian Logistics and Forwarders Association (ALFI) set out eight strategic logistics issues for 2027, from geopolitics to digitalisation. The figures cited show FIATA digital shipping documents are increasingly used, while national freight still moves almost entirely by road, so efficiency depends on data and intermodal integration, not just tariffs.",
-        "summaryHtml": "<ul><li>Yukki Nugrahawan Hanafi, Chair of ALFI's Advisory Board and Senior Vice President of FIATA, set out eight strategic issues for the 2027 outlook: economic growth, geopolitical risk, domestic structural problems, digitalisation, changing customer needs, business model transformation, global consolidation and supply chain diversification (Antara).</li><li>About 90% of national logistics movement relies on road transport, sea 9%, rail 1% and air less than 1%. Yukki said logistics costs will not fall just by squeezing tariffs, and that the key is end-to-end productivity through intermodal integration (Antara; Kontan).</li><li>According to Kontan, adoption of FIATA's digital FBL rose from 33% in 2022 to 51% in 2026. Yukki also cited FIATA eFBL, UN Negotiable Cargo Documents, the National Logistics Ecosystem (NLE) and the EU's eFTI, which applies from 2027.</li><li>Kontan put the global freight forwarding market at US$633.9 billion with a CAGR of 4.85% to 2032, and Indonesia's freight forwarding and logistics market at US$148 billion with a CAGR of 6%. A Kearney analysis (January 2026) says the top ten players hold about 44% of the ocean freight forwarding market.</li><li>Policies cited as cost risks include Zero ODOL (over-dimension, over-loading), fleet electrification and implementation of Presidential Regulation 41/2026. The regulation targets logistics costs falling from 14.29% of GDP in 2022 to 12.5% in 2029 and 8% in 2045 (Antara).</li></ul>",
-        "analysisHtml": "<h3>Document digitalisation has passed the halfway mark</h3><p>The most relevant figure for technology leaders is digital FBL adoption rising from 33% to 51% in four years. This means most forwarder shipping documents in the FIATA ecosystem are no longer paper-based. With the EU's eFTI applying from 2027, Indonesian exporters and forwarders serving Europe will likely face increasingly standardised requests for electronic data exchange. Companies still relying on physical documents risk falling behind on speed and administrative cost.</p><h3>Cheap tariffs do not fix the cost structure</h3><p>Government cost composition data cited by Antara shows road transport accounts for 49.6% of logistics costs, sea 25.5%, warehousing 10.6% and administration 8.5%. With 90% of movement relying on roads, lower freight rates address only part of the problem. Hidden costs lie in empty return trips, port waiting times and unscheduled modal transfers. This is where data visibility across parties, including through the NLE, has a bigger impact than price negotiations.</p><h3>Regulation adds short-term pressure</h3><p>Zero ODOL and fleet electrification are likely to raise per-shipment costs in the short term, as payload per truck is limited and fleet investment increases. For cargo owners, this means higher land transport costs that need to be offset by other efficiencies, such as route optimisation, load consolidation or shifting some volume to sea and rail if schedules are reliable.</p><h3>Global consolidation and local players</h3><p>With the top ten players holding about 44% of the ocean freight forwarding market, local forwarders face large competitors with mature digital systems. It is worth watching whether national forwarders choose to consolidate, partner or invest in shared platforms so as not to fall behind on service speed.</p>",
-        "actionHtml": "<h3>For Supply Chain Directors and Operations Heads</h3><ol><li>Break down logistics costs by component (transport, waiting, warehousing, administration) before negotiating rates, to find waste beyond the freight price.</li><li>Test sea or rail intermodal routes for stable-volume lanes, factoring in the impact of Zero ODOL on road costs.</li><li>Ask forwarders to support electronic documents such as eFBL, especially for shipments to Europe ahead of eFTI in 2027.</li></ol><h3>For CIOs</h3><ol><li>Prepare TMS and ERP integration with the NLE and standard electronic document formats.</li></ol><h3>For logistics technology vendors</h3><ol><li>Target mid-sized forwarders that need to catch up on digital documents and shipment visibility to compete with global players.</li></ol>",
-        "faqHtml": "<h3>What are Indonesia's 2027 logistics issues according to ALFI?</h3><p>Economic growth, geopolitical risk, domestic structural problems, digitalisation, changing customer needs, business model transformation, global consolidation and supply chain diversification.</p><h3>What share of Indonesian logistics moves by road?</h3><p>About 90% of national logistics movement relies on road transport, sea 9%, rail 1% and air less than 1%, according to ALFI.</p><h3>What is eFBL?</h3><p>The electronic version of the FIATA Bill of Lading, a forwarder shipping document. Digital FBL adoption rose from 33% in 2022 to 51% in 2026.</p>",
-        "dataFigure": "51%",
-        "dataLabel": "FIATA digital FBL adoption in 2026, up from 33% in 2022",
-        "dataSource": "ALFI/FIATA via Kontan, 26 November 2026",
-        "chart": {
-          "bars": [
-            {
-              "label": "2022",
-              "value": 33,
-              "display": "33%"
-            },
-            {
-              "label": "2026",
-              "value": 51,
-              "display": "51%"
-            }
-          ]
-        },
-        "seoTitle": "ALFI 2027 Logistics Outlook: Digital FBL at 51%",
-        "seoDescription": "ALFI sets out 8 logistics issues for 2027. Digital FBL adoption hits 51%, 90% of freight moves by road. Impact of Zero ODOL and Perpres 41/2026.",
-        "audience": [
-          "Supply Chain Director",
-          "Operations Head",
-          "CIO",
-          "Logistics tech vendors"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/alfi-outlook-logistik-2027-dokumen-digital-fbl-51-persen-antarmoda-en.jpg"
-      },
-      "ja": {
-        "title": "ALFIが2027年の物流8課題を提示　デジタルFBL採用51%に、輸送の9割は依然道路",
-        "dek": "インドネシア物流・フォワーダー協会（ALFI）は、地政学からデジタル化まで2027年の物流の戦略課題8項目を示した。引用されたデータでは国際フォワーダー協会連合会（FIATA）の電子船荷書類の利用が広がる一方、国内輸送はほぼ道路に依存しており、効率化は運賃ではなくデータとモード間連携にかかっている。",
-        "summaryHtml": "<ul><li>ALFI中央理事会の諮問委員長でFIATA上級副会長のYukki Nugrahawan Hanafi氏は、2027年見通しの戦略課題として、経済成長、地政学リスク、国内の構造問題、デジタル化、顧客ニーズの変化、ビジネスモデルの転換、世界的な業界再編、サプライチェーンの多様化の8項目を挙げた（Antara）。</li><li>国内物流の約90%は道路輸送に依存し、海上9%、鉄道1%、航空1%未満である。Yukki氏は運賃を下げるだけでは物流コストは下がらないと述べ、モード間連携によるエンドツーエンドの生産性が鍵だとした（Antara、Kontan）。</li><li>Kontanによると、FIATAのデジタルFBL（フォワーダー船荷証券）の採用率は2022年の33%から2026年に51%へ上昇した。同氏はFIATA eFBL、国連の流通可能貨物書類（NCD）、国家物流エコシステム（NLE）、2027年から適用される欧州連合（EU）のeFTIにも言及した。</li><li>Kontanは世界のフォワーディング市場を6339億ドル（2032年までの年平均成長率4.85%）、インドネシアのフォワーディング・物流市場を1480億ドル（同6%）としている。Kearneyの分析（2026年1月）では、上位10社が海上フォワーディング市場の約44%を占める。</li><li>コスト増のリスクとなる政策として、過積載・規格外車両の一掃（Zero ODOL）、車両の電動化、大統領令41/2026の実施が挙げられた。同大統領令は物流コストを2022年の対GDP比14.29%から2029年に12.5%、2045年に8%へ引き下げる目標を掲げる（Antara）。</li></ul>",
-        "analysisHtml": "<h3>書類のデジタル化は過半を超えた</h3><p>テクノロジー責任者にとって最も重要なのは、デジタルFBLの採用率が4年で33%から51%に上がった点である。FIATAのエコシステムでは、フォワーダーの船荷書類の過半がもはや紙ではない。2027年からEUのeFTIも適用されるため、欧州向けに事業を行うインドネシアの輸出企業やフォワーダーは、標準化された電子データ交換を求められる場面が増える可能性が高い。紙の書類に頼り続ける企業は、スピードと事務コストで後れを取る恐れがある。</p><h3>安い運賃ではコスト構造は変わらない</h3><p>Antaraが引用した政府のコスト構成データでは、物流コストの49.6%が道路輸送、25.5%が海上輸送、10.6%が倉庫、8.5%が事務である。輸送の9割が道路に依存する中、運賃の引き下げは問題の一部にしか触れない。隠れたコストは帰り便の空車、港湾での待ち時間、計画性のないモード間の積み替えにある。NLEを含む関係者間のデータの可視化は、価格交渉よりも大きな効果を持ち得る。</p><h3>規制は短期的な負担を増す</h3><p>Zero ODOLと車両電動化は、トラック1台当たりの積載量の制限と車両投資の増加により、短期的には1回当たりの輸送コストを押し上げる可能性が高い。荷主にとっては陸送コストの上昇を意味し、ルート最適化、積載の集約、ダイヤが安定していれば海上・鉄道への一部シフトなど、別の効率化で相殺する必要がある。</p><h3>世界的な再編と地場企業の立ち位置</h3><p>上位10社が海上フォワーディング市場の約44%を握る中、地場フォワーダーは成熟したデジタルシステムを持つ大手と競うことになる。国内フォワーダーが統合、提携、共同プラットフォームへの投資のいずれを選び、サービスの速さで遅れを取らないようにするかが注目される。</p>",
-        "actionHtml": "<h3>サプライチェーン責任者・オペレーション責任者へ</h3><ol><li>運賃交渉の前に、物流コストを輸送、待機、倉庫、事務の要素別に分解し、運賃以外の無駄を見つける。</li><li>物量が安定した区間で海上・鉄道のモード間輸送を試し、Zero ODOLによる道路コストへの影響を織り込む。</li><li>特に2027年のeFTI適用を控えた欧州向け出荷について、フォワーダーにeFBLなど電子書類への対応を求める。</li></ol><h3>CIOへ</h3><ol><li>輸配送管理システム（TMS）やERPとNLE、標準的な電子書類形式との連携を準備する。</li></ol><h3>物流テクノロジーベンダーへ</h3><ol><li>グローバル企業と競うためにデジタル書類と出荷の可視化で追いつく必要がある中堅フォワーダーを狙う。</li></ol>",
-        "faqHtml": "<h3>ALFIが挙げる2027年のインドネシア物流の課題は</h3><p>経済成長、地政学リスク、国内の構造問題、デジタル化、顧客ニーズの変化、ビジネスモデルの転換、世界的な業界再編、サプライチェーンの多様化の8項目である。</p><h3>インドネシアの物流に占める道路輸送の割合は</h3><p>ALFIによると、国内物流の約90%が道路、海上9%、鉄道1%、航空1%未満である。</p><h3>eFBLとは何か</h3><p>フォワーダーの船荷書類であるFIATA船荷証券の電子版である。デジタルFBLの採用率は2022年の33%から2026年に51%へ上昇した。</p>",
-        "dataFigure": "51%",
-        "dataLabel": "2026年のFIATAデジタルFBL採用率（2022年は33%）",
-        "dataSource": "ALFI・FIATA（Kontan経由）、2026年11月26日",
-        "chart": {
-          "bars": [
-            {
-              "label": "2022年",
-              "value": 33,
-              "display": "33%"
-            },
-            {
-              "label": "2026年",
-              "value": 51,
-              "display": "51%"
-            }
-          ]
-        },
-        "seoTitle": "ALFI物流見通し2027　デジタルFBL採用51%",
-        "seoDescription": "ALFIが2027年の物流8課題を提示。デジタルFBL採用率は51%に上昇、輸送の9割は道路依存。Zero ODOLと大統領令41/2026の影響。",
-        "audience": [
-          "サプライチェーン責任者",
-          "オペレーション責任者",
-          "CIO",
-          "物流テックベンダー"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/alfi-outlook-logistik-2027-dokumen-digital-fbl-51-persen-antarmoda-ja.jpg"
-      },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/alfi-outlook-logistik-2027-dokumen-digital-fbl-51-persen-antarmoda.jpg"
-    },
-    {
-      "slug": "trakindo-customer-app-accenture-6-aspek-pengalaman-pelanggan-b2b",
-      "title": "Trakindo Kembangkan Trakindo Customer App, Accenture Petakan 6 Aspek Pengalaman Pelanggan B2B Industri Alat Berat",
-      "category": "Customer Engagement & CX",
-      "articleType": "analisis",
-      "dek": "PT Trakindo Utama mengembangkan Trakindo Customer App yang menyatukan pemantauan alat, pembelian suku cadang, dan permintaan servis dalam satu aplikasi. Riset Accenture yang dipaparkan di forum yang sama menyebut enam aspek penentu pengalaman pelanggan B2B industri, dan proaktif menjadi yang paling sulit dipenuhi tanpa data.",
-      "summaryHtml": "<ul><li>PT Trakindo Utama mengembangkan Trakindo Customer App (TCA), aplikasi yang pertama diluncurkan pada 2020, untuk mengintegrasikan layanan pelanggan alat berat: pemantauan produktivitas alat, pembelian suku cadang, dan permintaan servis (Kontan).</li><li>Pelanggan memantau aktivitas dan produktivitas mesin lewat VisionLink, aplikasi terhubung dengan Parts.Cat.Com untuk informasi dan pembelian suku cadang secara daring, dan permintaan servis dapat diajukan serta dilacak secara real time (Kontan).</li><li>Dalam forum Bincang PERSpektIF 2026 di Jakarta pada 26 November 2026, Mining Director Accenture Indonesia M. Darliansa Hilmy memaparkan riset Accenture tentang pembeli B2B industri yang menyebut enam aspek penentu pengalaman pelanggan: kualitas, keandalan, kemudahan, transparansi, responsivitas, dan proaktivitas (Investortrust; Kontan).</li><li>Menurut Investortrust, pelanggan kini makin mengharapkan akses mudah ke informasi yang akurat, proses yang lebih sederhana, visibilitas operasional yang lebih baik, dan respons cepat.</li><li>Chief Innovation Officer Trakindo Daniel Setyadi menyatakan “digitalisasi bukan semata-mata tentang mengadopsi teknologi”, melainkan menjawab kebutuhan pelanggan (Kontan). Managing Director PT Yamika Faiz Muslim Alkindy menilai teknologi bernilai jika “manfaatnya benar-benar dapat dirasakan dalam pekerjaan sehari-hari” (Investortrust).</li></ul>",
-      "analysisHtml": "<h3>CX B2B bukan soal aplikasi, tetapi soal waktu henti</h3><p>Di industri alat berat, pengalaman pelanggan diukur dari satu hal: berapa lama mesin tidak bekerja. Setiap jam alat berhenti di tambang atau proyek konstruksi berarti produksi yang hilang. Karena itu, integrasi pemantauan alat, suku cadang, dan servis dalam satu aplikasi bukan sekadar kenyamanan, melainkan cara memangkas rantai komunikasi antara operator di lapangan, bagian pengadaan, dan dealer. Model ini relevan bagi produsen dan distributor B2B lain, dari mesin pabrik hingga peralatan medis.</p><h3>Proaktivitas adalah aspek tersulit</h3><p>Dari enam aspek dalam riset Accenture, kualitas, keandalan, dan responsivitas sudah lama menjadi standar layanan purna jual. Yang membedakan adalah proaktivitas: mengetahui kebutuhan pelanggan sebelum pelanggan menelepon. Ini hanya mungkin jika data mesin, seperti jam operasi dan kondisi komponen, mengalir ke penyedia layanan dan diolah menjadi rekomendasi servis atau penggantian suku cadang. Data telematika seperti VisionLink menjadi bahan bakunya, tetapi nilai bisnisnya baru muncul ketika data itu terhubung ke proses penjualan suku cadang dan penjadwalan teknisi.</p><h3>Transparansi menuntut perubahan budaya</h3><p>Aspek transparansi juga tidak sederhana. Pelacakan servis secara real time membuat keterlambatan terlihat oleh pelanggan. Penyedia yang membuka data seperti ini harus siap dengan proses internal yang konsisten; jika tidak, aplikasi justru memperlihatkan kelemahan. Komentar pelanggan dalam forum tersebut menegaskan bahwa ukuran keberhasilan ada di pekerjaan sehari-hari, bukan pada jumlah fitur.</p><h3>Yang tidak diungkap</h3><p>Sumber tidak menyebut jumlah pengguna TCA, tingkat adopsi di antara pelanggan, atau dampak terukur seperti penurunan waktu henti. Tanpa angka ini, sulit menilai seberapa jauh digitalisasi sudah mengubah hasil operasional. Perlu dicermati apakah penyedia layanan B2B mulai melaporkan metrik semacam itu kepada pelanggan.</p>",
-      "actionHtml": "<h3>Untuk Head of Customer Service dan Direktur Purna Jual</h3><ol><li>Ukur pengalaman pelanggan dengan metrik operasional pelanggan, seperti waktu henti dan waktu respons servis, bukan hanya skor kepuasan.</li><li>Petakan titik kontak pelanggan dari laporan kerusakan sampai alat kembali bekerja, lalu identifikasi langkah yang bisa digabung dalam satu kanal digital.</li><li>Mulai program servis proaktif dari satu lini produk dengan data pemakaian yang sudah tersedia.</li></ol><h3>Untuk CIO</h3><ol><li>Pastikan data telematika, katalog suku cadang, dan sistem tiket servis terintegrasi, karena portal pelanggan hanya sebaik data di belakangnya.</li></ol><h3>Untuk pembeli alat dan Operations Head</h3><ol><li>Masukkan akses data mesin dan pelacakan servis sebagai kriteria dalam pemilihan pemasok alat dan kontrak layanan.</li></ol>",
-      "faqHtml": "<h3>Apa itu Trakindo Customer App?</h3><p>Aplikasi Trakindo yang pertama diluncurkan pada 2020 untuk memantau produktivitas alat lewat VisionLink, membeli suku cadang melalui Parts.Cat.Com, serta mengajukan dan melacak permintaan servis secara real time.</p><h3>Apa saja enam aspek pengalaman pelanggan B2B menurut Accenture?</h3><p>Kualitas, keandalan, kemudahan, transparansi, responsivitas, dan proaktivitas, berdasarkan riset Accenture tentang pembeli B2B industri.</p>",
-      "dataFigure": "6 aspek",
-      "dataLabel": "penentu pengalaman pelanggan B2B industri menurut riset Accenture",
-      "dataSource": "Accenture, Bincang PERSpektIF 2026, via Kontan dan Investortrust, 26 November 2026",
-      "audience": [
-        "Head of Customer Service",
-        "Direktur Purna Jual",
-        "CIO",
-        "Operations Head"
-      ],
-      "tags": [
-        "Enterprise Adoption",
-        "Trakindo",
-        "Accenture",
-        "Customer experience B2B",
-        "Alat berat",
-        "VisionLink"
-      ],
-      "sources": [
-        {
-          "name": "Kontan",
-          "title": "Trakindo Kembangkan Aplikasi Terintegrasi untuk Layanan Pelanggan Alat Berat",
-          "url": "https://industri.kontan.co.id/news/trakindo-kembangkan-aplikasi-terintegrasi-untuk-layanan-pelanggan-alat-berat",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "Investortrust",
-          "title": "Digitalisasi Ubah Ekspektasi Pelanggan Industri Alat Berat",
-          "url": "https://investortrust.id/business/123779/digitalisasi-ubah-ekspektasi-pelanggan-industri-alat-berat",
-          "date": "2026-11-26"
-        }
-      ],
-      "seoTitle": "Trakindo Customer App dan 6 Aspek CX B2B Versi Accenture",
-      "seoDescription": "Trakindo satukan pemantauan alat, suku cadang, dan servis dalam satu aplikasi. Riset Accenture: 6 aspek pengalaman pelanggan B2B industri dan artinya.",
-      "publishAt": "2026-11-27T10:30:00+07:00",
-      "language": "id",
-      "en": {
-        "title": "Trakindo Develops Its Customer App as Accenture Maps 6 Aspects of B2B Customer Experience in Heavy Equipment",
-        "dek": "PT Trakindo Utama is developing the Trakindo Customer App, which brings equipment monitoring, spare parts purchasing and service requests into one application. Accenture research presented at the same forum names six aspects that shape industrial B2B customer experience, and proactiveness is the hardest to deliver without data.",
-        "summaryHtml": "<ul><li>PT Trakindo Utama is developing the Trakindo Customer App (TCA), first launched in 2020, to integrate heavy equipment customer services: equipment productivity monitoring, spare parts purchasing and service requests (Kontan).</li><li>Customers monitor machine activity and productivity through VisionLink, the app connects to Parts.Cat.Com for online parts information and purchases, and service requests can be submitted and tracked in real time (Kontan).</li><li>At the Bincang PERSpektIF 2026 forum in Jakarta on 26 November 2026, Accenture Indonesia Mining Director M. Darliansa Hilmy presented Accenture research on industrial B2B buyers naming six aspects that shape customer experience: quality, reliability, ease, transparency, responsiveness and proactiveness (Investortrust; Kontan).</li><li>According to Investortrust, customers increasingly expect easy access to accurate information, simpler processes, better operational visibility and fast responses.</li><li>Trakindo Chief Innovation Officer Daniel Setyadi said digitalisation is not merely about adopting technology but about meeting customer needs (Kontan). PT Yamika Managing Director Faiz Muslim Alkindy said technology adds value when its benefits are felt in daily work (Investortrust).</li></ul>",
-        "analysisHtml": "<h3>B2B CX is not about the app, it is about downtime</h3><p>In heavy equipment, customer experience is measured by one thing: how long a machine is not working. Every hour a unit stands idle at a mine or construction site means lost production. Integrating equipment monitoring, parts and service in one app is therefore not just a convenience but a way to cut the communication chain between field operators, procurement and the dealer. The model is relevant to other B2B manufacturers and distributors, from factory machinery to medical equipment.</p><h3>Proactiveness is the hardest aspect</h3><p>Of the six aspects in Accenture's research, quality, reliability and responsiveness have long been standard in after-sales service. The differentiator is proactiveness: knowing what customers need before they call. This is only possible if machine data, such as operating hours and component condition, flows to the service provider and is turned into service or parts replacement recommendations. Telematics data such as VisionLink is the raw material, but its business value appears only when that data is connected to parts sales and technician scheduling.</p><h3>Transparency requires a cultural shift</h3><p>Transparency is not simple either. Real-time service tracking makes delays visible to customers. Providers that open up such data must have consistent internal processes; otherwise the app exposes weaknesses instead. The customer's comment at the forum underlines that success is measured in daily work, not in the number of features.</p><h3>What was not disclosed</h3><p>The sources do not state the number of TCA users, the adoption rate among customers or measurable impact such as reduced downtime. Without these figures, it is hard to judge how far digitalisation has changed operational outcomes. It is worth watching whether B2B service providers start reporting such metrics to customers.</p>",
-        "actionHtml": "<h3>For Heads of Customer Service and After-Sales Directors</h3><ol><li>Measure customer experience with customers' operational metrics, such as downtime and service response time, not only satisfaction scores.</li><li>Map customer touchpoints from the breakdown report until the equipment is working again, then identify steps that can be combined in one digital channel.</li><li>Start a proactive service programme with one product line using usage data already available.</li></ol><h3>For CIOs</h3><ol><li>Make sure telematics data, the parts catalogue and the service ticketing system are integrated, because a customer portal is only as good as the data behind it.</li></ol><h3>For equipment buyers and Operations Heads</h3><ol><li>Include access to machine data and service tracking as criteria when selecting equipment suppliers and service contracts.</li></ol>",
-        "faqHtml": "<h3>What is the Trakindo Customer App?</h3><p>A Trakindo app first launched in 2020 for monitoring equipment productivity via VisionLink, buying parts through Parts.Cat.Com, and submitting and tracking service requests in real time.</p><h3>What are Accenture's six aspects of B2B customer experience?</h3><p>Quality, reliability, ease, transparency, responsiveness and proactiveness, based on Accenture research on industrial B2B buyers.</p>",
-        "dataFigure": "6 aspects",
-        "dataLabel": "drivers of industrial B2B customer experience according to Accenture research",
-        "dataSource": "Accenture, Bincang PERSpektIF 2026, via Kontan and Investortrust, 26 November 2026",
-        "seoTitle": "Trakindo Customer App and Accenture's 6 B2B CX Aspects",
-        "seoDescription": "Trakindo unifies equipment monitoring, parts and service in one app. Accenture research names 6 aspects of industrial B2B customer experience.",
-        "audience": [
-          "Head of Customer Service",
-          "After-Sales Director",
-          "CIO",
-          "Operations Head"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/trakindo-customer-app-accenture-6-aspek-pengalaman-pelanggan-b2b-en.jpg"
-      },
-      "ja": {
-        "title": "Trakindoが顧客アプリを開発、Accentureは重機業界のB2B顧客体験を左右する6要素を提示",
-        "dek": "PT Trakindo Utamaは、機械の稼働監視、部品購入、サービス依頼を一つにまとめたTrakindo Customer Appの開発を進めている。同じフォーラムで発表されたAccentureの調査は産業向けB2B顧客体験を左右する6要素を挙げており、データなしでは最も実現が難しいのが「先回り」の対応である。",
-        "summaryHtml": "<ul><li>PT Trakindo Utamaは、2020年に初めて投入したTrakindo Customer App（TCA）の開発を進め、重機の顧客サービス、すなわち機械の生産性監視、部品購入、サービス依頼を統合している（Kontan）。</li><li>顧客はVisionLinkで機械の稼働と生産性を監視でき、アプリはParts.Cat.Comと連携して部品情報の確認とオンライン購入ができる。サービス依頼もリアルタイムで申請・追跡できる（Kontan）。</li><li>2026年11月26日にジャカルタで開かれたフォーラム「Bincang PERSpektIF 2026」で、Accentureインドネシアの鉱業担当ディレクター、M. Darliansa Hilmy氏は産業向けB2B購買者に関する同社の調査を紹介し、顧客体験を左右する要素として品質、信頼性、容易さ、透明性、応答性、先回りの対応（プロアクティブ性）の6つを挙げた（Investortrust、Kontan）。</li><li>Investortrustによると、顧客は正確な情報への容易なアクセス、より簡素な手続き、運用状況の可視化、迅速な対応を一段と求めている。</li><li>TrakindoのDaniel Setyadi最高イノベーション責任者は、デジタル化は単なる技術導入ではなく顧客ニーズに応えることだと述べた（Kontan）。顧客であるPT YamikaのFaiz Muslim Alkindy社長は、日々の業務で効果を実感できてこそ技術に価値があると語った（Investortrust）。</li></ul>",
-        "analysisHtml": "<h3>B2Bの顧客体験はアプリではなくダウンタイムの問題</h3><p>重機業界では、顧客体験は機械が止まっている時間で測られる。鉱山や建設現場で1時間止まるごとに生産が失われる。稼働監視、部品、サービスを一つのアプリに統合することは単なる利便性ではなく、現場のオペレーター、調達部門、ディーラーの間の連絡を短縮する手段である。このモデルは工場設備から医療機器まで、他のB2Bメーカーや販売会社にも当てはまる。</p><h3>最も難しいのは先回りの対応</h3><p>Accentureの6要素のうち、品質、信頼性、応答性は以前からアフターサービスの標準である。差がつくのはプロアクティブ性、つまり顧客が電話する前にニーズを把握することだ。それには稼働時間や部品の状態といった機械データがサービス提供者に流れ、整備や部品交換の提案に変換される必要がある。VisionLinkのようなテレマティクスデータはその原材料だが、事業価値が生まれるのは部品販売や技術者の配置計画とつながったときである。</p><h3>透明性には文化の転換が要る</h3><p>透明性も簡単ではない。サービスのリアルタイム追跡は遅れを顧客に見せることになる。こうしたデータを開示する提供者は社内プロセスを一貫させる必要があり、さもなければアプリは弱点をさらけ出すことになる。フォーラムでの顧客の発言は、成功の尺度は機能の数ではなく日々の業務にあることを示している。</p><h3>明らかにされていないこと</h3><p>情報源はTCAの利用者数、顧客の利用率、ダウンタイム削減などの定量的効果に触れていない。こうした数字がなければ、デジタル化がどこまで運用成果を変えたかは判断しにくい。B2Bサービス提供者がこうした指標を顧客に報告し始めるかが注目点である。</p>",
-        "actionHtml": "<h3>カスタマーサービス責任者・アフターサービス担当役員へ</h3><ol><li>満足度スコアだけでなく、ダウンタイムやサービス応答時間など顧客側の運用指標で顧客体験を測る。</li><li>故障報告から機械の稼働再開までの顧客接点を洗い出し、一つのデジタルチャネルに統合できる手順を特定する。</li><li>既に入手できる稼働データを使い、一つの製品ラインから先回り型サービスを始める。</li></ol><h3>CIOへ</h3><ol><li>テレマティクスデータ、部品カタログ、サービスのチケット管理システムを確実に連携させる。顧客ポータルの質は背後のデータで決まる。</li></ol><h3>機械の購買担当・オペレーション責任者へ</h3><ol><li>機械データへのアクセスとサービス追跡を、機器サプライヤーやサービス契約の選定基準に加える。</li></ol>",
-        "faqHtml": "<h3>Trakindo Customer Appとは何か</h3><p>2020年に初めて投入されたTrakindoのアプリで、VisionLinkによる機械の生産性監視、Parts.Cat.Comでの部品購入、サービス依頼のリアルタイム申請・追跡ができる。</p><h3>AccentureによるB2B顧客体験の6要素とは</h3><p>産業向けB2B購買者に関するAccentureの調査に基づく、品質、信頼性、容易さ、透明性、応答性、プロアクティブ性の6つである。</p>",
-        "dataFigure": "6要素",
-        "dataLabel": "Accentureの調査による産業向けB2B顧客体験の決定要因",
-        "dataSource": "Accenture、Bincang PERSpektIF 2026（Kontan、Investortrust経由）、2026年11月26日",
-        "seoTitle": "Trakindo顧客アプリとB2B顧客体験の6要素",
-        "seoDescription": "Trakindoは稼働監視、部品、サービスを一つのアプリに統合。Accenture調査が示す産業向けB2B顧客体験の6要素と企業への示唆。",
-        "audience": [
-          "カスタマーサービス責任者",
-          "アフターサービス担当役員",
-          "CIO",
-          "オペレーション責任者"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/trakindo-customer-app-accenture-6-aspek-pengalaman-pelanggan-b2b-ja.jpg"
-      },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/trakindo-customer-app-accenture-6-aspek-pengalaman-pelanggan-b2b.jpg"
-    },
-    {
-      "slug": "porsi-pembiayaan-produktif-pindar-3314-persen-target-ojk-40-persen",
-      "title": "Porsi Pembiayaan Produktif Pindar Turun ke 33,14%, Masih Jauh dari Target OJK 40–50% untuk 2025–2026",
-      "category": "FinTech & Financial Operations",
-      "articleType": "analisis",
-      "dek": "Data OJK menunjukkan pembiayaan produktif fintech lending per September 2026 sebesar Rp35,29 triliun atau 33,14% dari total, turun dari 33,41% pada Juni. Target peta jalan OJK 40–50% hampir pasti terlewat tahun ini, dan cara industri mengejarnya akan menentukan akses UMKM ke pendanaan digital.",
-      "summaryHtml": "<ul><li>Menurut statistik OJK yang dikutip Kontan, porsi pembiayaan sektor produktif fintech lending per September 2026 sebesar 33,14% atau Rp35,29 triliun, turun dari 33,41% (Rp35,12 triliun) pada Juni 2026.</li><li>Peta jalan pengembangan dan penguatan LPBBTI menargetkan porsi pembiayaan produktif 40–50% pada 2025–2026. Outstanding pembiayaan fintech lending per September 2026 mencapai Rp106,48 triliun, tumbuh 17,02% secara tahunan, sementara TWP90 naik dari 4,73% pada Agustus menjadi 5,36% pada September (Kontan).</li><li>Kepala Eksekutif Pengawas Lembaga Pembiayaan, Perusahaan Modal Ventura, Lembaga Keuangan Mikro dan Lembaga Jasa Keuangan Lainnya OJK Agusman menyatakan target peta jalan belum diubah. Menurutnya, “Capaian dalam roadmap akan terus dievaluasi” dengan mempertimbangkan dinamika ekonomi dan kebutuhan pendanaan UMKM (Warta Ekonomi).</li><li>Direktur Ekonomi Digital Celios Nailul Huda menilai “Risiko tinggi menurut saya faktor fundamental” penyebab turunnya porsi pinjaman produktif. Ia menyebut perlunya penilaian kredit yang lebih baik dan integrasi Fintech Data Center (FDC) dengan SLIK (Kontan).</li><li>Ketua Umum AFPI Kuseryansyah menyarankan penyelenggara mendiversifikasi sumber pendanaan, memperluas kemitraan dengan lender institusi, serta memperkuat manajemen risiko dan credit scoring (Kontan).</li></ul>",
-      "analysisHtml": "<h3>Nominal naik, porsi turun</h3><p>Angka utama mudah disalahbaca. Nilai pembiayaan produktif sebenarnya naik tipis dari Rp35,12 triliun menjadi Rp35,29 triliun antara Juni dan September 2026. Yang turun adalah porsinya, karena pembiayaan konsumtif tumbuh lebih cepat. Artinya, pemain fintech lending tidak sedang menarik diri dari UMKM, tetapi pertumbuhan industri masih digerakkan pinjaman konsumtif. Untuk mencapai batas bawah target 40% dengan outstanding sekitar Rp106 triliun, pembiayaan produktif perlu bertambah sekitar Rp12 triliun tanpa pertumbuhan konsumtif, angka yang sulit dicapai dalam satu kuartal tersisa.</p><h3>Kualitas kredit menahan ekspansi</h3><p>Kenaikan TWP90 menjadi 5,36%, di atas batas 5% yang dipakai OJK, membuat penyelenggara cenderung berhati-hati, dan pinjaman produktif untuk usaha kecil dianggap lebih berisiko. Penjelasan Celios dan AFPI sejalan: masalahnya bukan kurangnya permintaan, melainkan kemampuan menilai risiko peminjam usaha. Kami sudah mencatat bahwa bank kini mendanai sebagian besar outstanding pindar (lihat <a href=\"https://www.b2btechasia.com/id/review/bank-danai-pindar-rp7158-triliun-twp90-536-persen-september-2026\">analisis sebelumnya</a>). Lender institusi seperti bank menuntut kualitas portofolio, sehingga dorongan AFPI untuk memperluas kemitraan institusi akan bergantung pada perbaikan penilaian kredit.</p><h3>Data menjadi kunci</h3><p>Usulan integrasi FDC dengan SLIK menunjukkan arah yang paling mungkin: pembiayaan produktif akan tumbuh jika penyelenggara bisa melihat riwayat kredit yang sama dengan bank dan data arus kas usaha. Ini membuka peluang bagi penyedia data alternatif, seperti data transaksi pembayaran, faktur, dan penjualan di marketplace, serta bagi perusahaan rantai pasok yang bisa menjadi mitra pembiayaan invoice atau pembiayaan pemasok.</p><h3>Yang belum jelas</h3><p>OJK menyatakan target dievaluasi, bukan diturunkan. Perlu dicermati apakah evaluasi itu berujung pada target baru, insentif bagi pembiayaan produktif, atau aturan yang lebih tegas. Sampai ada keputusan, penyelenggara menghadapi tarik-menarik antara memenuhi target dan menjaga kualitas kredit.</p>",
-      "actionHtml": "<h3>Untuk direksi platform fintech lending</h3><ol><li>Pisahkan laporan kinerja produktif dan konsumtif per kanal agar arah portofolio terlihat jelas oleh dewan dan lender.</li><li>Investasikan pada data alternatif usaha, seperti mutasi rekening, faktur, dan data penjualan, untuk penilaian kredit UMKM.</li><li>Siapkan skema dengan mitra rantai pasok atau marketplace yang memberi visibilitas arus kas peminjam.</li></ol><h3>Untuk bank dan lender institusi</h3><ol><li>Minta pelaporan kualitas aset yang dipisahkan antara segmen produktif dan konsumtif sebelum menambah channeling atau executing.</li></ol><h3>Untuk CFO perusahaan dengan jaringan pemasok UMKM</h3><ol><li>Pertimbangkan kerja sama pembiayaan invoice dengan penyelenggara berizin untuk menjaga likuiditas pemasok, dengan uji tuntas atas status izin di OJK.</li></ol>",
-      "faqHtml": "<h3>Berapa porsi pembiayaan produktif pinjaman daring saat ini?</h3><p>Per September 2026, porsi pembiayaan produktif fintech lending sebesar 33,14% atau Rp35,29 triliun, menurut statistik OJK.</p><h3>Berapa target OJK untuk pembiayaan produktif pindar?</h3><p>Peta jalan LPBBTI menargetkan 40–50% pada 2025–2026. OJK menyatakan capaian akan terus dievaluasi.</p><h3>Mengapa porsi pembiayaan produktif turun?</h3><p>Celios menilai risiko tinggi pada pinjaman produktif sebagai faktor utama, ditambah daya beli. AFPI menekankan perlunya diversifikasi pendanaan dan penguatan credit scoring.</p>",
-      "dataFigure": "33,14%",
-      "dataLabel": "porsi pembiayaan produktif fintech lending per September 2026 (target 40–50%)",
-      "dataSource": "Statistik OJK via Kontan, 26 November 2026",
-      "chart": {
-        "bars": [
-          {
-            "label": "Target min",
-            "value": 40,
-            "display": "40%"
-          },
-          {
-            "label": "Jun 2026",
-            "value": 33.41,
-            "display": "33,41%"
-          },
-          {
-            "label": "Sep 2026",
-            "value": 33.14,
-            "display": "33,14%"
-          }
-        ]
-      },
-      "audience": [
-        "Direksi fintech lending",
-        "Bank",
-        "CFO",
-        "Risk Manager"
-      ],
-      "tags": [
-        "Pindar",
-        "Fintech lending",
-        "Pembiayaan produktif",
-        "OJK",
-        "AFPI",
-        "UMKM",
-        "Credit scoring"
-      ],
-      "sources": [
-        {
-          "name": "Kontan",
-          "title": "Ini Penyebab Turunnya Porsi Pembiayaan Produktif Fintech Lending",
-          "url": "https://keuangan.kontan.co.id/news/ini-penyebab-turunnya-porsi-pembiayaan-produktif-fintech-lending",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "Kontan",
-          "title": "Porsi Pembiayaan Fintech Lending Sektor Produktif Menurun, Ini Kata AFPI",
-          "url": "https://keuangan.kontan.co.id/news/porsi-pembiayaan-fintech-lending-sektor-produktif-menurun-ini-kata-afpi",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "Warta Ekonomi",
-          "title": "Pinjol Diminta Lebih Rajin Danai UMKM, OJK Ungkap Porsi Produktif Masih Mini",
-          "url": "https://wartaekonomi.co.id/read649331/pinjol-diminta-lebih-rajin-danai-umkm-ojk-ungkap-porsi-produktif-masih-mini",
-          "date": "2026-11-20"
-        }
-      ],
-      "seoTitle": "Pembiayaan Produktif Pindar 33,14%, di Bawah Target OJK",
-      "seoDescription": "Porsi pembiayaan produktif fintech lending turun ke 33,14% per September 2026, di bawah target OJK 40–50%. Penyebab dan langkah bagi platform dan lender.",
-      "publishAt": "2026-11-27T09:00:00+07:00",
-      "language": "id",
-      "en": {
-        "title": "Productive Share of P2P Lending Falls to 33.14%, Still Far Below OJK's 40–50% Target for 2025–2026",
-        "dek": "OJK data show productive fintech lending as of September 2026 stood at Rp35.29 trillion, or 33.14% of the total, down from 33.41% in June. OJK's 40–50% roadmap target is almost certain to be missed this year, and how the industry closes the gap will shape SMEs' access to digital financing.",
-        "summaryHtml": "<ul><li>According to OJK statistics cited by Kontan, the productive-sector share of fintech lending as of September 2026 was 33.14%, or Rp35.29 trillion, down from 33.41% (Rp35.12 trillion) in June 2026.</li><li>The roadmap for developing and strengthening LPBBTI (P2P lending) targets a productive share of 40–50% in 2025–2026. Outstanding fintech lending as of September 2026 reached Rp106.48 trillion, up 17.02% year on year, while TWP90 rose from 4.73% in August to 5.36% in September (Kontan).</li><li>Agusman, OJK Chief Executive for Supervision of Financing Institutions, Venture Capital Companies, Microfinance Institutions and Other Financial Services Institutions, said the roadmap target has not been changed and that achievements will continue to be evaluated, taking into account economic dynamics and the funding needs of SMEs (Warta Ekonomi).</li><li>Nailul Huda, Director of Digital Economy at Celios, said high risk is the fundamental factor behind the falling productive share. He called for better credit scoring and integration of the Fintech Data Center (FDC) with SLIK, the credit bureau system (Kontan).</li><li>AFPI Chair Kuseryansyah recommended that platforms diversify funding sources, expand partnerships with institutional lenders, and strengthen risk management and credit scoring (Kontan).</li></ul>",
-        "analysisHtml": "<h3>Value up, share down</h3><p>The headline figure is easy to misread. The value of productive financing actually rose slightly from Rp35.12 trillion to Rp35.29 trillion between June and September 2026. What fell was its share, because consumer lending grew faster. In other words, fintech lenders are not pulling back from SMEs, but industry growth is still driven by consumer loans. To reach the 40% lower bound with outstanding loans of about Rp106 trillion, productive financing would need to grow by about Rp12 trillion with no consumer growth, a figure that is hard to achieve in the one remaining quarter.</p><h3>Credit quality holds back expansion</h3><p>The rise in TWP90 to 5.36%, above the 5% threshold OJK uses, makes platforms cautious, and productive loans to small businesses are seen as riskier. The explanations from Celios and AFPI are consistent: the problem is not a lack of demand but the ability to assess the risk of business borrowers. We have already noted that banks now fund most of the outstanding P2P loans (see <a href=\"https://www.b2btechasia.com/review/bank-danai-pindar-rp7158-triliun-twp90-536-persen-september-2026\">our earlier analysis</a>). Institutional lenders such as banks demand portfolio quality, so AFPI's push for more institutional partnerships will depend on better credit assessment.</p><h3>Data is the key</h3><p>The proposal to integrate FDC with SLIK points to the most likely direction: productive financing will grow if platforms can see the same credit history as banks plus business cash-flow data. This opens opportunities for alternative data providers, such as payment transaction, invoice and marketplace sales data, and for supply chain companies that could become partners for invoice or supplier financing.</p><h3>What is still unclear</h3><p>OJK says the target is being evaluated, not lowered. It is worth watching whether the evaluation leads to a new target, incentives for productive financing or stricter rules. Until a decision is made, platforms face a tug of war between meeting the target and maintaining credit quality.</p>",
-        "actionHtml": "<h3>For P2P lending platform boards</h3><ol><li>Separate productive and consumer performance reporting by channel so the portfolio direction is clear to the board and lenders.</li><li>Invest in alternative business data, such as bank statements, invoices and sales data, for SME credit scoring.</li><li>Set up schemes with supply chain or marketplace partners that give visibility into borrowers' cash flows.</li></ol><h3>For banks and institutional lenders</h3><ol><li>Ask for asset quality reporting split between productive and consumer segments before adding channeling or executing facilities.</li></ol><h3>For CFOs of companies with SME supplier networks</h3><ol><li>Consider invoice financing partnerships with licensed platforms to support supplier liquidity, with due diligence on their OJK licence status.</li></ol>",
-        "faqHtml": "<h3>What is the current productive share of online lending?</h3><p>As of September 2026, the productive share of fintech lending was 33.14%, or Rp35.29 trillion, according to OJK statistics.</p><h3>What is OJK's productive financing target for P2P lending?</h3><p>The LPBBTI roadmap targets 40–50% in 2025–2026. OJK says achievements will continue to be evaluated.</p><h3>Why did the productive share fall?</h3><p>Celios sees high risk in productive loans as the main factor, along with purchasing power. AFPI stresses the need to diversify funding and strengthen credit scoring.</p>",
-        "dataFigure": "33.14%",
-        "dataLabel": "productive share of fintech lending as of September 2026 (target 40–50%)",
-        "dataSource": "OJK statistics via Kontan, 26 November 2026",
-        "chart": {
-          "bars": [
-            {
-              "label": "Min target",
-              "value": 40,
-              "display": "40%"
-            },
-            {
-              "label": "Jun 2026",
-              "value": 33.41,
-              "display": "33.41%"
-            },
-            {
-              "label": "Sep 2026",
-              "value": 33.14,
-              "display": "33.14%"
-            }
-          ]
-        },
-        "seoTitle": "P2P Lending Productive Share 33.14%, Below OJK Target",
-        "seoDescription": "Indonesia's productive fintech lending share fell to 33.14% in September 2026, below OJK's 40–50% target. Causes and steps for platforms and lenders.",
-        "audience": [
-          "P2P lending boards",
-          "Banks",
-          "CFO",
-          "Risk managers"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/porsi-pembiayaan-produktif-pindar-3314-persen-target-ojk-40-persen-en.jpg"
-      },
-      "ja": {
-        "title": "オンライン融資の生産的資金比率33.14%に低下、OJK目標40〜50%に届かず",
-        "dek": "インドネシア金融庁（OJK）のデータによると、2026年9月末のフィンテック融資の生産的（事業性）資金は3兆5290億ルピアで全体の33.14%となり、6月の33.41%から低下した。ロードマップの目標40〜50%の年内達成はほぼ絶望的で、業界がどう差を埋めるかが中小企業（UMKM）のデジタル資金調達を左右する。",
-        "summaryHtml": "<ul><li>Kontanが引用したOJK統計によると、フィンテック融資に占める生産的部門向け資金の比率は2026年9月末で33.14%（35兆2900億ルピア）と、6月末の33.41%（35兆1200億ルピア）から低下した。</li><li>オンライン融資（LPBBTI）の発展・強化ロードマップは、2025〜2026年の生産的資金比率を40〜50%と定めている。9月末の融資残高は106兆4800億ルピアで前年比17.02%増、90日超延滞率（TWP90）は8月の4.73%から9月に5.36%へ上昇した（Kontan）。</li><li>OJKのノンバンク金融機関監督担当チーフエグゼクティブのAgusman氏は、ロードマップの目標は変更しておらず、経済動向や中小企業の資金需要を考慮しながら達成状況を引き続き評価すると述べた（Warta Ekonomi）。</li><li>Celiosのデジタル経済ディレクター、Nailul Huda氏は、生産的融資の比率低下の根本要因は高いリスクだと指摘し、信用評価の改善とフィンテック・データセンター（FDC）と信用情報システムSLIKの統合が必要だと述べた（Kontan）。</li><li>インドネシア・フィンテック融資協会（AFPI）のKuseryansyah会長は、資金源の多様化、機関投資家との提携拡大、リスク管理と信用スコアリングの強化を提言した（Kontan）。</li></ul>",
-        "analysisHtml": "<h3>金額は増加、比率は低下</h3><p>見出しの数字は誤読しやすい。生産的資金の金額は6月から9月にかけて35兆1200億ルピアから35兆2900億ルピアへ小幅に増えている。低下したのは比率で、消費者向け融資の伸びが上回ったためだ。つまり事業者は中小企業から撤退しているわけではなく、業界の成長が依然として消費者向けに牽引されているということである。残高約106兆ルピアで下限40%に達するには、消費者向けが横ばいでも生産的資金を約12兆ルピア積み増す必要があり、残り1四半期での達成は難しい。</p><h3>信用の質が拡大を抑える</h3><p>TWP90がOJKの基準とする5%を超えて5.36%に上昇したことで事業者は慎重になり、小規模事業者向けの生産的融資はリスクが高いとみなされている。CeliosとAFPIの説明は一致しており、問題は需要不足ではなく事業者向け借り手のリスクを評価する能力にある。銀行がオンライン融資残高の大半を資金供給している点は既に報じた（<a href=\"https://www.b2btechasia.com/jp/review/bank-danai-pindar-rp7158-triliun-twp90-536-persen-september-2026\">前回の分析</a>参照）。銀行など機関投資家はポートフォリオの質を求めるため、AFPIが掲げる機関提携の拡大は信用評価の改善にかかっている。</p><h3>鍵を握るのはデータ</h3><p>FDCとSLIKの統合案は、最も可能性の高い方向性を示している。事業者が銀行と同じ信用履歴や事業のキャッシュフローデータを把握できれば、生産的融資は伸びる。決済取引、請求書、マーケットプレイスの販売データといった代替データの提供者や、請求書融資やサプライヤー融資の提携先となり得るサプライチェーン企業にとって機会となる。</p><h3>まだ不透明な点</h3><p>OJKは目標を引き下げるのではなく評価するとしている。評価が新目標、生産的融資へのインセンティブ、あるいはより厳しい規制のいずれにつながるかを注視する必要がある。決定までは、事業者は目標達成と信用の質の維持の板挟みに置かれる。</p>",
-        "actionHtml": "<h3>オンライン融資事業者の経営陣へ</h3><ol><li>生産的融資と消費者向け融資の実績をチャネル別に分けて報告し、取締役会と資金提供者にポートフォリオの方向性を明確に示す。</li><li>中小企業の信用評価のため、口座取引明細、請求書、販売データなど事業の代替データに投資する。</li><li>借り手のキャッシュフローが見えるサプライチェーンやマーケットプレイスとの提携スキームを整える。</li></ol><h3>銀行・機関投資家へ</h3><ol><li>チャネリングやエグゼキューティングの枠を増やす前に、生産的部門と消費者部門を分けた資産の質の報告を求める。</li></ol><h3>中小企業のサプライヤー網を持つ企業のCFOへ</h3><ol><li>サプライヤーの資金繰り支援のため、OJKの認可状況を確認したうえで、認可事業者との請求書融資の提携を検討する。</li></ol>",
-        "faqHtml": "<h3>オンライン融資の生産的資金比率は現在どれくらいか</h3><p>OJK統計によると、2026年9月末の比率は33.14%（35兆2900億ルピア）である。</p><h3>OJKの生産的資金比率の目標は</h3><p>LPBBTIロードマップは2025〜2026年に40〜50%を目標とする。OJKは達成状況を引き続き評価するとしている。</p><h3>なぜ比率が低下したのか</h3><p>Celiosは生産的融資の高いリスクと購買力を主因に挙げる。AFPIは資金源の多様化と信用スコアリングの強化が必要だとしている。</p>",
-        "dataFigure": "33.14%",
-        "dataLabel": "2026年9月末のフィンテック融資に占める生産的資金の比率（目標40〜50%）",
-        "dataSource": "OJK統計（Kontan経由）、2026年11月26日",
-        "chart": {
-          "bars": [
-            {
-              "label": "目標下限",
-              "value": 40,
-              "display": "40%"
-            },
-            {
-              "label": "2026年6月",
-              "value": 33.41,
-              "display": "33.41%"
-            },
-            {
-              "label": "2026年9月",
-              "value": 33.14,
-              "display": "33.14%"
-            }
-          ]
-        },
-        "seoTitle": "オンライン融資の生産的資金比率33.14%、目標未達",
-        "seoDescription": "インドネシアのフィンテック融資の生産的資金比率は2026年9月に33.14%へ低下、OJK目標40〜50%を下回る。要因と対応策を解説。",
-        "audience": [
-          "フィンテック融資事業者の経営陣",
-          "銀行",
-          "CFO",
-          "リスク管理責任者"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/porsi-pembiayaan-produktif-pindar-3314-persen-target-ojk-40-persen-ja.jpg"
-      },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/porsi-pembiayaan-produktif-pindar-3314-persen-target-ojk-40-persen.jpg"
-    },
-    {
-      "slug": "nvidia-hentikan-pengiriman-server-ai-indonesia-4-negara-asean",
-      "title": "Nvidia Dilaporkan Hentikan Pengiriman Server AI ke Indonesia dan 3 Negara ASEAN Usai Aturan Izin Ekspor AS",
-      "category": "Cloud & IT Infrastructure",
-      "articleType": "analisis",
-      "dek": "Menurut laporan Financial Times yang dikutip Katadata dan The National, Nvidia meminta mitra manufakturnya menahan pengiriman server berbasis chip AI ke Indonesia, Malaysia, Singapura, dan Thailand. Langkah ini datang sepuluh hari setelah AS mewajibkan izin ekspor chip AI canggih ke kawasan, dan membuat rencana kapasitas GPU pusat data di Indonesia makin tidak pasti.",
-      "summaryHtml": "<ul><li>Financial Times melaporkan pada Kamis, 26 November 2026, bahwa Nvidia meminta mitranya menghentikan pengiriman server chip AI ke Indonesia, Singapura, Malaysia, dan Thailand. Dell dan Supermicro disebut memberi tahu pembeli di empat negara itu bahwa Nvidia tidak mengizinkan pesanan mereka dikirim (Katadata; The National).</li><li>Belum jelas apakah penghentian bersifat sementara. Menurut sumber yang dikutip, Nvidia dan mitranya sedang mencari cara memenuhi pembatasan ekspor terbaru AS. Nvidia, Dell, dan Supermicro belum memberi komentar (Katadata).</li><li>Latar belakangnya adalah aturan Departemen Perdagangan AS pada 16 November 2026 yang mewajibkan izin khusus untuk pembelian chip AI canggih oleh pusat data di empat negara tersebut. Pusat data yang melayani pelanggan besar asal Tiongkok diberi waktu 90 hari untuk mengajukan izin (Katadata).</li><li>AS juga memasukkan tujuh perusahaan dari Singapura, Malaysia, dan Thailand ke Entity List, sehingga setiap ekspor, reekspor, atau transfer barang, termasuk perangkat lunak dan teknologi, kepada mereka memerlukan izin khusus (Katadata).</li><li>Menurut The National yang mengutip Financial Times, pendapatan Nvidia yang dicatat lewat anak usahanya di Singapura mencapai US$104 miliar pada 2025, naik 72%. Seorang eksekutif penyedia cloud menyebut ada aturan baru tetapi belum ada panduan pelaksanaannya.</li></ul>",
-      "analysisHtml": "<h3>Dari kewajiban izin ke pengiriman yang benar-benar berhenti</h3><p>Saat aturan izin ekspor AS terbit pada 16 November, dampaknya masih berupa kewajiban administratif: pusat data harus mengajukan izin dan memverifikasi penyewa (lihat <a href=\"https://www.b2btechasia.com/id/review/aturan-as-izin-chip-ai-indonesia-pusat-data-verifikasi-penyewa\">analisis kami sebelumnya</a>). Laporan terbaru menunjukkan dampak yang lebih langsung: barang tidak dikirim. Bagi operator pusat data dan perusahaan yang sudah memesan server GPU, persoalannya bergeser dari kepatuhan ke jadwal proyek. Perlu dicatat, informasi ini bersumber dari laporan media yang mengutip sumber anonim, dan Nvidia belum memberi pernyataan resmi.</p><h3>Masalah utama: aturan ada, panduan belum</h3><p>Keluhan eksekutif cloud yang dikutip The National menggambarkan inti persoalan. Pemasok tampaknya memilih menahan pengiriman daripada mengambil risiko melanggar aturan yang cara penerapannya belum jelas. Kemungkinan besar, pengiriman baru berjalan normal setelah ada panduan dari otoritas AS atau setelah izin pertama dikabulkan. Selama itu, pembeli di Indonesia berada dalam antrean yang tidak mereka kendalikan, sementara tenggat 90 hari bagi pusat data yang melayani pelanggan besar asal Tiongkok terus berjalan.</p><h3>Siapa yang paling terdampak</h3><p>Yang paling rentan adalah proyek pusat data AI dan layanan GPU-as-a-service yang menjanjikan kapasitas kepada pelanggan pada 2027. Perusahaan pengguna, seperti bank atau perusahaan yang melatih model AI sendiri, juga bisa menghadapi penundaan jika bergantung pada perangkat keras yang dipasang di dalam negeri. Pelanggan hyperscaler global yang menyewa kapasitas di luar kawasan mungkin lebih sedikit terdampak, tetapi pilihan itu dapat berbenturan dengan kebutuhan lokasi data. Tidak ada perusahaan Indonesia dalam daftar tujuh entitas yang dirilis, tetapi Indonesia termasuk empat negara yang pengirimannya ditahan.</p><h3>Yang perlu dicermati</h3><p>Tiga hal akan menentukan arah berikutnya: apakah Nvidia mengonfirmasi atau mencabut penahanan, apakah AS menerbitkan panduan prosedur izin, dan bagaimana pemerintah Indonesia merespons. Sampai sumber terbit, belum ada pernyataan dari pemerintah atau regulator Indonesia.</p>",
-      "actionHtml": "<h3>Untuk CIO dan CTO</h3><ol><li>Petakan proyek AI yang bergantung pada server GPU baru yang dikirim ke Indonesia, lalu siapkan jadwal alternatif jika pengiriman tertunda beberapa bulan.</li><li>Tanyakan langsung kepada pemasok dan penyedia pusat data status pesanan dan rencana mereka mengajukan izin.</li><li>Pertimbangkan opsi sementara seperti kapasitas cloud yang sudah tersedia, model yang lebih kecil, atau optimasi inferensi, dengan memperhatikan aturan lokasi data.</li></ol><h3>Untuk operator pusat data dan penyedia GPU cloud</h3><ol><li>Lengkapi dokumentasi kenali-pelanggan dan struktur kepemilikan penyewa sekarang, karena data ini kemungkinan diminta dalam proses izin.</li><li>Komunikasikan risiko keterlambatan kapasitas kepada pelanggan lebih awal dan tinjau klausul keadaan kahar dalam kontrak.</li></ol><h3>Untuk CFO</h3><ol><li>Masukkan skenario keterlambatan dan kenaikan harga perangkat keras AI dalam anggaran belanja modal 2027.</li></ol>",
-      "faqHtml": "<h3>Apakah Nvidia berhenti menjual chip AI ke Indonesia?</h3><p>Menurut laporan Financial Times, Nvidia meminta mitranya menahan pengiriman server chip AI ke Indonesia, Malaysia, Singapura, dan Thailand. Belum jelas apakah bersifat sementara, dan Nvidia belum memberi komentar.</p><h3>Mengapa pengiriman server AI ke Asia Tenggara ditahan?</h3><p>Sumber yang dikutip menyebut Nvidia dan mitranya sedang menyesuaikan diri dengan aturan izin ekspor AS yang terbit 16 November 2026 untuk chip AI canggih ke empat negara tersebut.</p><h3>Apakah ada perusahaan Indonesia di Entity List terbaru?</h3><p>Tidak. Tujuh perusahaan yang dimasukkan berasal dari Singapura, Malaysia, dan Thailand.</p>",
-      "dataFigure": "4 negara",
-      "dataLabel": "negara ASEAN yang pengiriman server AI Nvidia dilaporkan ditahan",
-      "dataSource": "Financial Times via Katadata dan The National, 26 November 2026",
-      "audience": [
-        "CIO",
-        "CTO",
-        "Operator pusat data",
-        "CFO"
-      ],
-      "tags": [
-        "Nvidia",
-        "Kontrol ekspor AS",
-        "Server AI",
-        "GPU",
-        "Pusat data",
-        "Dell",
-        "Supermicro"
-      ],
-      "sources": [
-        {
-          "name": "Katadata",
-          "title": "Nvidia Setop Pengiriman Server Chip AI ke Indonesia, Singapura hingga Malaysia",
-          "url": "https://katadata.co.id/digital/teknologi/6b080ceec2246/nvidia-setop-pengiriman-server-chip-ai-ke-indonesia-singapura-hingga-malaysia",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "The National",
-          "title": "Nvidia halts chip shipments to South-East Asia amid US crackdown",
-          "url": "https://www.thenationalnews.com/future/technology/2026/11/26/nvidia-halts-chip-shipments-to-south-east-asia-amid-us-crackdown/",
-          "date": "2026-11-26"
-        }
-      ],
-      "seoTitle": "Nvidia Tahan Pengiriman Server AI ke Indonesia: Dampaknya",
-      "seoDescription": "Nvidia dilaporkan menahan pengiriman server AI ke Indonesia, Malaysia, Singapura, dan Thailand usai aturan izin ekspor AS. Dampak bagi pusat data dan CIO.",
-      "publishAt": "2026-11-27T07:30:00+07:00",
-      "language": "id",
-      "en": {
-        "title": "Nvidia Reportedly Halts AI Server Shipments to Indonesia and 3 Other ASEAN Countries After US Export Licence Rule",
-        "dek": "According to a Financial Times report cited by Katadata and The National, Nvidia asked its manufacturing partners to hold shipments of AI-chip servers to Indonesia, Malaysia, Singapore and Thailand. The move comes ten days after the US required export licences for advanced AI chips to the region, adding uncertainty to GPU capacity plans at Indonesian data centres.",
-        "summaryHtml": "<ul><li>The Financial Times reported on Thursday, 26 November 2026, that Nvidia asked its partners to stop shipping AI-chip servers to Indonesia, Singapore, Malaysia and Thailand. Dell and Supermicro reportedly told buyers in those four countries that Nvidia had not authorised their orders to ship (Katadata; The National).</li><li>It is unclear whether the halt is temporary. According to the sources cited, Nvidia and its partners are working out how to comply with the latest US export restrictions. Nvidia, Dell and Supermicro had not commented (Katadata).</li><li>The background is a US Department of Commerce rule of 16 November 2026 requiring a special licence for purchases of advanced AI chips by data centres in the four countries. Data centres serving large Chinese customers were given 90 days to apply (Katadata).</li><li>The US also added seven companies from Singapore, Malaysia and Thailand to the Entity List, so any export, re-export or transfer of goods, including software and technology, to them requires a special licence (Katadata).</li><li>According to The National, citing the Financial Times, Nvidia recorded US$104 billion in revenue through its Singapore subsidiary in 2025, up 72%. A cloud provider executive said: “There's this new rule but no guidance on execution.”</li></ul>",
-        "analysisHtml": "<h3>From a licence requirement to shipments actually stopping</h3><p>When the US export licence rule was issued on 16 November, its impact was still an administrative obligation: data centres had to apply for licences and verify tenants (see <a href=\"https://www.b2btechasia.com/review/aturan-as-izin-chip-ai-indonesia-pusat-data-verifikasi-penyewa\">our earlier analysis</a>). The latest report points to a more direct impact: goods are not being shipped. For data centre operators and companies that have already ordered GPU servers, the issue shifts from compliance to project schedules. Note that this information comes from media reports citing anonymous sources, and Nvidia has not made an official statement.</p><h3>The core problem: a rule exists, guidance does not</h3><p>The cloud executive's complaint quoted by The National captures the heart of the matter. Suppliers appear to prefer holding shipments over risking a breach of a rule whose application is still unclear. Shipments will most likely resume normally only after guidance from US authorities or after the first licences are granted. Until then, buyers in Indonesia are in a queue they do not control, while the 90-day deadline for data centres serving large Chinese customers keeps running.</p><h3>Who is most affected</h3><p>Most vulnerable are AI data centre projects and GPU-as-a-service offerings that have promised capacity to customers in 2027. User companies, such as banks or firms training their own AI models, could also face delays if they rely on hardware installed in the country. Customers of global hyperscalers renting capacity outside the region may be less affected, but that option may conflict with data location requirements. No Indonesian company is on the list of seven entities released, but Indonesia is one of the four countries where shipments are being held.</p><h3>What to watch</h3><p>Three things will determine what happens next: whether Nvidia confirms or lifts the hold, whether the US issues guidance on the licensing procedure, and how the Indonesian government responds. As of the source reports, there had been no statement from the Indonesian government or regulators.</p>",
-        "actionHtml": "<h3>For CIOs and CTOs</h3><ol><li>Map AI projects that depend on new GPU servers shipped to Indonesia, and prepare an alternative timeline in case shipments are delayed by several months.</li><li>Ask suppliers and data centre providers directly about order status and their plans to apply for licences.</li><li>Consider interim options such as cloud capacity that is already available, smaller models or inference optimisation, taking data location rules into account.</li></ol><h3>For data centre operators and GPU cloud providers</h3><ol><li>Complete know-your-customer documentation and tenant ownership structures now, as this data will likely be requested in the licensing process.</li><li>Communicate capacity delay risks to customers early and review force majeure clauses in contracts.</li></ol><h3>For CFOs</h3><ol><li>Include scenarios of delays and higher prices for AI hardware in the 2027 capital expenditure budget.</li></ol>",
-        "faqHtml": "<h3>Has Nvidia stopped selling AI chips to Indonesia?</h3><p>According to the Financial Times, Nvidia asked its partners to hold shipments of AI-chip servers to Indonesia, Malaysia, Singapore and Thailand. It is unclear whether this is temporary, and Nvidia has not commented.</p><h3>Why are AI server shipments to Southeast Asia being held?</h3><p>Sources cited say Nvidia and its partners are adjusting to the US export licence rule issued on 16 November 2026 for advanced AI chips to the four countries.</p><h3>Are any Indonesian companies on the latest Entity List?</h3><p>No. The seven companies added are from Singapore, Malaysia and Thailand.</p>",
-        "dataFigure": "4 countries",
-        "dataLabel": "ASEAN countries where Nvidia AI server shipments are reportedly on hold",
-        "dataSource": "Financial Times via Katadata and The National, 26 November 2026",
-        "seoTitle": "Nvidia Holds AI Server Shipments to Indonesia: The Impact",
-        "seoDescription": "Nvidia reportedly holds AI server shipments to Indonesia, Malaysia, Singapore and Thailand after a US export licence rule. Impact on data centres and CIOs.",
-        "audience": [
-          "CIO",
-          "CTO",
-          "Data centre operators",
-          "CFO"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/nvidia-hentikan-pengiriman-server-ai-indonesia-4-negara-asean-en.jpg"
-      },
-      "ja": {
-        "title": "Nvidia、インドネシアなどASEAN4カ国へのAIサーバー出荷を停止と報道　米輸出許可規則受け",
-        "dek": "KatadataとThe Nationalが引用した英フィナンシャル・タイムズ（FT）の報道によると、Nvidiaは製造パートナーに対し、インドネシア、マレーシア、シンガポール、タイ向けのAIチップ搭載サーバーの出荷を止めるよう求めた。米国が同地域向け先端AIチップに輸出許可を義務付けてから10日後の動きで、インドネシアのデータセンターのGPU調達計画は一段と不透明になった。",
-        "summaryHtml": "<ul><li>FTは2026年11月26日（木）、NvidiaがパートナーにインドネシアやシンガポールなどASEAN4カ国向けAIチップ搭載サーバーの出荷停止を求めたと報じた。DellとSupermicroは4カ国の購入者に対し、Nvidiaが注文の出荷を承認していないと伝えたという（Katadata、The National）。</li><li>停止が一時的かどうかは不明である。引用された関係者によると、Nvidiaとパートナーは米国の最新の輸出規制への対応方法を探っている。Nvidia、Dell、Supermicroはコメントしていない（Katadata）。</li><li>背景には、2026年11月16日の米商務省の規則がある。4カ国のデータセンターが先端AIチップを購入する際に特別な許可を義務付けるもので、中国の大口顧客にサービスを提供するデータセンターには申請まで90日の猶予が与えられた（Katadata）。</li><li>米国はシンガポール、マレーシア、タイの7社をエンティティー・リストに追加し、ソフトウエアや技術を含む輸出、再輸出、移転に特別な許可を必要とした（Katadata）。</li><li>FTを引用したThe Nationalによると、Nvidiaがシンガポール子会社経由で計上した2025年の売上高は1040億ドルで、前年比72%増だった。あるクラウド事業者の幹部は、新規則はあるが運用の指針がないと述べた。</li></ul>",
-        "analysisHtml": "<h3>許可義務から実際の出荷停止へ</h3><p>11月16日に米輸出許可規則が出た時点では、影響はデータセンターによる許可申請やテナント確認という事務的な義務にとどまっていた（<a href=\"https://www.b2btechasia.com/jp/review/aturan-as-izin-chip-ai-indonesia-pusat-data-verifikasi-penyewa\">前回の分析</a>参照）。今回の報道は、より直接的な影響、つまりモノが届かない事態を示している。GPUサーバーを発注済みのデータセンター事業者や企業にとって、問題はコンプライアンスから事業スケジュールへと移った。ただし、情報は匿名の関係者を引用した報道に基づき、Nvidiaは公式声明を出していない点に留意が必要だ。</p><h3>核心は「規則はあるが指針がない」</h3><p>The Nationalが伝えたクラウド幹部の不満は問題の核心を突いている。供給側は、適用方法が不明確な規則に違反するリスクを取るより、出荷を止める方を選んでいるようだ。正常化は、米当局の指針が示されるか最初の許可が下りた後になる可能性が高い。それまでインドネシアの購入者は自らコントロールできない順番待ちに置かれ、中国の大口顧客を持つデータセンターの90日の期限は刻々と迫る。</p><h3>最も影響を受けるのは誰か</h3><p>最も脆弱なのは、2027年の容量提供を顧客に約束したAIデータセンター計画やGPUクラウドサービスである。国内設置のハードウエアに頼る銀行や自社でAIモデルを学習させる企業も遅延に直面し得る。域外の容量を借りるグローバルなハイパースケーラーの顧客は影響が小さいかもしれないが、データ所在地の要件と衝突する可能性がある。公表された7社にインドネシア企業は含まれないが、インドネシアは出荷が止められた4カ国の一つである。</p><h3>注視すべき点</h3><p>今後を左右するのは、Nvidiaが出荷停止を認めるか解除するか、米国が許可手続きの指針を出すか、インドネシア政府がどう対応するかの3点である。情報源の記事の時点で、インドネシア政府や規制当局の声明は出ていない。</p>",
-        "actionHtml": "<h3>CIO・CTOへ</h3><ol><li>インドネシアに出荷される新規GPUサーバーに依存するAIプロジェクトを洗い出し、出荷が数カ月遅れる場合の代替スケジュールを用意する。</li><li>サプライヤーやデータセンター事業者に、発注状況と許可申請の計画を直接確認する。</li><li>既存のクラウド容量、小型モデル、推論の最適化などの暫定策を、データ所在地規制に留意しつつ検討する。</li></ol><h3>データセンター事業者・GPUクラウド事業者へ</h3><ol><li>許可手続きで求められる可能性が高い顧客確認（KYC）資料とテナントの所有構造を今のうちに整える。</li><li>容量提供の遅延リスクを早めに顧客へ伝え、契約の不可抗力条項を見直す。</li></ol><h3>CFOへ</h3><ol><li>2027年の設備投資予算に、AIハードウエアの納期遅延と価格上昇のシナリオを織り込む。</li></ol>",
-        "faqHtml": "<h3>NvidiaはインドネシアへのAIチップ販売をやめたのか</h3><p>FTによると、Nvidiaはインドネシア、マレーシア、シンガポール、タイ向けAIサーバーの出荷保留をパートナーに求めた。一時的かどうかは不明で、Nvidiaはコメントしていない。</p><h3>なぜ東南アジア向けAIサーバーの出荷が止まったのか</h3><p>関係者によると、Nvidiaとパートナーは、4カ国向け先端AIチップに関する2026年11月16日の米輸出許可規則への対応を進めている。</p><h3>最新のエンティティー・リストにインドネシア企業は含まれるか</h3><p>含まれない。追加された7社はシンガポール、マレーシア、タイの企業である。</p>",
-        "dataFigure": "4カ国",
-        "dataLabel": "NvidiaのAIサーバー出荷が保留されたと報じられたASEAN諸国",
-        "dataSource": "FT（Katadata、The National経由）、2026年11月26日",
-        "seoTitle": "Nvidia、インドネシア向けAIサーバー出荷を停止か",
-        "seoDescription": "Nvidiaが米輸出許可規則を受け、インドネシアなどASEAN4カ国向けAIサーバー出荷を保留と報道。データセンターとCIOへの影響を解説。",
-        "audience": [
-          "CIO",
-          "CTO",
-          "データセンター事業者",
-          "CFO"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/nvidia-hentikan-pengiriman-server-ai-indonesia-4-negara-asean-ja.jpg"
-      },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/nvidia-hentikan-pengiriman-server-ai-indonesia-4-negara-asean.jpg"
-    },
-    {
-      "slug": "mekari-serangan-siber-5-layanan-dibatasi-talenta-pembayaran-gaji",
-      "title": "Mekari Konfirmasi Serangan Siber, Akses 5 Layanan Dibatasi Saat Hari Gajian: Pelajaran Risiko SaaS HR dan ERP",
-      "category": "Enterprise Software & ERP",
-      "articleType": "analisis",
-      "dek": "Mekari menyatakan aktivitas tidak biasa yang terdeteksi sejak 25 November 2026 adalah serangan siber dari pihak eksternal dan membatasi sementara akses ke Talenta, Jurnal, Qontak, Sign, dan Flex. Gangguan jatuh pada tanggal gajian sebagian perusahaan, sehingga menjadi ujian nyata bagi rencana kelangsungan bisnis pengguna SaaS payroll dan akuntansi.",
-      "summaryHtml": "<ul><li>Menurut Katadata, PT Mid Solusi Nusantara (Mekari) mengonfirmasi sistemnya diserang pihak eksternal. Lewat Instagram pada Rabu, 25 November 2026, Mekari menyebut aktivitas tidak biasa itu sebagai “serangan siber dari pihak eksternal terhadap sistem Mekari” dan membatasi sementara akses ke Mekari Qontak, Mekari Sign, Mekari Talenta, Mekari Jurnal, dan Mekari Flex.</li><li>Pada hari yang sama, Mekari lewat akun Threads meminta maaf atas gangguan akses Mekari Talenta dan saat itu menyebut penyebabnya pemeliharaan mendesak untuk optimalisasi sistem (CNBC Indonesia). Gangguan terjadi pada tanggal gajian sebagian karyawan dan memicu keluhan di media sosial.</li><li>CEO Mekari Suwandi Soh dalam surat terbuka menyatakan tim mendeteksi aktivitas tidak biasa sejak Rabu pagi, termasuk pada sistem pihak ketiga yang terhubung dengan Mekari. Ia menegaskan Mekari tidak pernah meminta kata sandi, OTP, atau pembayaran melalui email, WhatsApp, atau telepon (Katadata).</li><li>AVP of Commercial Mekari Talenta Fedri Setiawan menyatakan pencairan gaji yang dijadwalkan 25 November akan diterima sebelum 26 November, dan pencairan yang terdampak gangguan diproses ulang secara otomatis (Katadata).</li><li>Mekari belum menyampaikan apakah ada data pelanggan yang bocor. Aplikasi investasi emas digital Treasury menyatakan saldo emas dan data nasabahnya tidak terdampak (Katadata).</li></ul>",
-      "analysisHtml": "<h3>Dari pemeliharaan ke serangan siber dalam satu hari</h3><p>Pesan pertama kepada pengguna menyebut pemeliharaan mendesak, lalu pada hari yang sama Mekari menyatakan ada serangan siber dari pihak eksternal. Pergeseran ini wajar pada jam-jam awal insiden, ketika tim teknis belum tahu penyebab pastinya, tetapi juga menunjukkan betapa pentingnya pesan pertama. Pelanggan korporat yang menerima informasi soal pemeliharaan kemungkinan menunggu, bukan segera menjalankan rencana cadangan. Mekari juga menjadwalkan pembaruan pada 26 November pukul 09.00 WIB, praktik yang membantu pelanggan merencanakan langkah berikutnya.</p><h3>Satu vendor, lima fungsi bisnis</h3><p>Yang membuat insiden ini menonjol bukan hanya serangannya, tetapi luas dampaknya. Talenta menangani HR dan payroll, Jurnal menangani akuntansi, Qontak menangani komunikasi pelanggan, Sign menangani tanda tangan elektronik, dan Flex menangani kebutuhan karyawan. Perusahaan yang memakai beberapa produk dari satu penyedia sekaligus mendapat kemudahan integrasi, tetapi juga menanggung risiko terpusat: ketika akses dibatasi, penggajian, pembukuan, dan layanan pelanggan bisa terganggu bersamaan. Waktu kejadian, yaitu tanggal gajian, memperbesar dampak karena keterlambatan gaji langsung dirasakan karyawan.</p><h3>Yang belum diketahui</h3><p>Sampai artikel sumber terbit, Mekari belum menyampaikan apakah data pelanggan ikut bocor, apa jenis serangannya, dan kapan seluruh layanan pulih penuh. Surat CEO menyebut aktivitas tidak biasa juga terdeteksi pada sistem pihak ketiga yang terhubung, sehingga perlu dicermati apakah sumber masalah berada di rantai pasok perangkat lunak. Peringatan bahwa Mekari tidak pernah meminta kata sandi atau OTP menandakan perusahaan mengantisipasi penipuan yang menumpang insiden, pola yang umum setelah gangguan besar. Pengguna sebaiknya menunggu pernyataan resmi berikutnya dan tidak mengandalkan spekulasi di media sosial.</p><h3>Pertanyaan untuk setiap pengguna SaaS</h3><p>Insiden ini relevan bagi siapa pun yang menyerahkan proses inti ke layanan cloud, bukan hanya pelanggan Mekari. Pertanyaannya sederhana: jika aplikasi payroll atau akuntansi tidak bisa diakses selama dua hari, apakah perusahaan masih bisa membayar gaji, menerbitkan faktur, dan melayani pelanggan? Bagi banyak perusahaan menengah, jawabannya kemungkinan belum.</p>",
-      "actionHtml": "<h3>Untuk pelanggan Mekari</h3><ol><li>Ikuti hanya kanal resmi Mekari untuk pembaruan, dan ingatkan tim keuangan serta HR bahwa Mekari menyatakan tidak pernah meminta kata sandi, OTP, atau pembayaran lewat email, WhatsApp, atau telepon.</li><li>Setelah akses pulih, cocokkan data gaji, mutasi bank, dan jurnal akuntansi periode 25–26 November untuk memastikan tidak ada transaksi ganda atau terlewat.</li><li>Ganti kata sandi akun admin dan tinjau integrasi API serta token yang menghubungkan Mekari dengan sistem lain.</li></ol><h3>Untuk CIO, CFO, dan HR Director</h3><ol><li>Simpan ekspor rutin data payroll terakhir (daftar karyawan, rekening, nominal) di luar aplikasi SaaS sehingga gaji tetap bisa dibayar manual lewat bank saat aplikasi tidak tersedia.</li><li>Masukkan klausul pemberitahuan insiden, target pemulihan, dan hak audit dalam kontrak SaaS, termasuk kewajiban vendor melaporkan insiden pada sistem pihak ketiganya.</li><li>Hindari jadwal pemrosesan gaji pada hari terakhir; beri jeda satu sampai dua hari kerja.</li></ol><h3>Untuk vendor SaaS</h3><ol><li>Siapkan templat komunikasi insiden yang jujur sejak menit pertama dan jadwal pembaruan yang pasti.</li></ol>",
-      "faqHtml": "<h3>Apa yang terjadi pada Mekari Talenta?</h3><p>Pada 25 November 2026 akses Mekari Talenta terganggu. Mekari kemudian menyatakan ada serangan siber dari pihak eksternal dan membatasi sementara akses ke Talenta, Jurnal, Qontak, Sign, dan Flex.</p><h3>Apakah gaji karyawan pengguna Mekari Talenta tetap cair?</h3><p>Menurut Mekari Talenta, pencairan gaji yang dijadwalkan 25 November akan diterima sebelum 26 November, dan pencairan yang terdampak diproses ulang otomatis.</p><h3>Apakah data pelanggan Mekari bocor?</h3><p>Belum ada informasi. Mekari belum menyampaikan apakah ada data pelanggan yang bocor.</p>",
-      "dataFigure": "5 layanan",
-      "dataLabel": "layanan Mekari yang aksesnya dibatasi sementara setelah serangan siber",
-      "dataSource": "Mekari via Katadata, 26 November 2026",
-      "audience": [
-        "CIO",
-        "CFO",
-        "HR Director",
-        "Vendor SaaS"
-      ],
-      "tags": [
-        "Mekari",
-        "Mekari Talenta",
-        "Serangan siber",
-        "SaaS",
-        "Payroll",
-        "Kelangsungan bisnis"
-      ],
-      "sources": [
-        {
-          "name": "Katadata",
-          "title": "Mekari Diretas, Layanan Lumpuh hingga Pembayaran Gaji Karyawan Terganggu",
-          "url": "https://katadata.co.id/digital/teknologi/6b07764120150/mekari-diretas-layanan-lumpuh-hingga-pembayaran-gaji-karyawan-terganggu",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "CNBC Indonesia",
-          "title": "Mekari Down Ketika Tanggal Gajian, Netizen Ngomel di Medsos",
-          "url": "https://www.cnbcindonesia.com/tech/20261125153311-37-788401/mekari-down-ketika-tanggal-gajian-netizen-ngomel-di-medsos",
-          "date": "2026-11-25"
-        }
-      ],
-      "seoTitle": "Mekari Diserang Siber: 5 Layanan Dibatasi, Gaji Terganggu",
-      "seoDescription": "Mekari konfirmasi serangan siber pada 25 November 2026, akses Talenta, Jurnal, Qontak, Sign, dan Flex dibatasi. Langkah bagi CIO, CFO, dan HR.",
-      "publishAt": "2026-11-27T06:00:00+07:00",
-      "language": "id",
-      "en": {
-        "title": "Mekari Confirms Cyberattack, Access to 5 Services Restricted on Payday: Lessons on HR and ERP SaaS Risk",
-        "dek": "Mekari said the unusual activity detected from 25 November 2026 was a cyberattack by an external party and temporarily restricted access to Talenta, Jurnal, Qontak, Sign and Flex. The disruption fell on payday for some companies, making it a real-world test of business continuity plans for users of payroll and accounting SaaS.",
-        "summaryHtml": "<ul><li>According to Katadata, PT Mid Solusi Nusantara (Mekari) confirmed its systems were attacked by an external party. In an Instagram post on Wednesday, 25 November 2026, Mekari described the unusual activity as a cyberattack by an external party on its systems and temporarily restricted access to Mekari Qontak, Mekari Sign, Mekari Talenta, Mekari Jurnal and Mekari Flex.</li><li>On the same day, Mekari apologised on Threads for the Mekari Talenta access disruption and at that point attributed it to urgent maintenance to optimise the system (CNBC Indonesia). The disruption fell on payday for some employees and drew complaints on social media.</li><li>Mekari CEO Suwandi Soh said in an open letter that the team detected unusual activity from Wednesday morning, including in third-party systems connected to Mekari. He stressed that Mekari never asks for passwords, OTPs or payments by email, WhatsApp or phone (Katadata).</li><li>Fedri Setiawan, AVP of Commercial at Mekari Talenta, said payroll disbursements scheduled for 25 November would arrive before 26 November, and disbursements affected by the disruption would be reprocessed automatically (Katadata).</li><li>Mekari has not said whether any customer data was leaked. Digital gold investment app Treasury said its gold balances and customer data were not affected (Katadata).</li></ul>",
-        "analysisHtml": "<h3>From “maintenance” to cyberattack within a day</h3><p>The first message to users cited urgent maintenance; later the same day Mekari said there had been a cyberattack by an external party. Such a shift is normal in the first hours of an incident, when technical teams do not yet know the exact cause, but it also shows how much the first message matters. Corporate customers told it was maintenance were likely to wait rather than switch to a backup plan immediately. Mekari also scheduled an update for 26 November at 09:00 WIB, a practice that helps customers plan their next steps.</p><h3>One vendor, five business functions</h3><p>What makes this incident stand out is not only the attack but the breadth of its impact. Talenta handles HR and payroll, Jurnal handles accounting, Qontak handles customer communication, Sign handles e-signatures and Flex handles employee needs. Companies that use several products from one provider gain easy integration, but also carry concentrated risk: when access is restricted, payroll, bookkeeping and customer service can be disrupted at the same time. The timing, on payday, magnified the impact because delayed salaries are felt directly by employees.</p><h3>What is not yet known</h3><p>As of the source reports, Mekari had not said whether customer data was leaked, what type of attack occurred or when all services would be fully restored. The CEO's letter said unusual activity was also detected in connected third-party systems, so it is worth watching whether the problem originated in the software supply chain. The warning that Mekari never asks for passwords or OTPs suggests the company anticipates scams riding on the incident, a common pattern after major outages. Users should wait for the next official statement and not rely on social media speculation.</p><h3>A question for every SaaS user</h3><p>This incident matters to anyone who has moved core processes to cloud services, not only Mekari customers. The question is simple: if the payroll or accounting application were unavailable for two days, could the company still pay salaries, issue invoices and serve customers? For many mid-sized companies, the answer is likely not yet.</p>",
-        "actionHtml": "<h3>For Mekari customers</h3><ol><li>Follow only Mekari's official channels for updates, and remind finance and HR teams that Mekari says it never asks for passwords, OTPs or payments by email, WhatsApp or phone.</li><li>Once access is restored, reconcile payroll data, bank statements and accounting journals for 25–26 November to make sure no transactions were duplicated or missed.</li><li>Change admin account passwords and review API integrations and tokens connecting Mekari to other systems.</li></ol><h3>For CIOs, CFOs and HR Directors</h3><ol><li>Keep a regular export of the latest payroll data (employee list, accounts, amounts) outside the SaaS application so salaries can be paid manually through the bank if the application is unavailable.</li><li>Include incident notification, recovery targets and audit rights in SaaS contracts, including an obligation for vendors to report incidents in their third-party systems.</li><li>Avoid scheduling payroll processing on the last day; allow a buffer of one to two working days.</li></ol><h3>For SaaS vendors</h3><ol><li>Prepare an honest incident communication template from the first minute and a firm update schedule.</li></ol>",
-        "faqHtml": "<h3>What happened to Mekari Talenta?</h3><p>On 25 November 2026 access to Mekari Talenta was disrupted. Mekari then said there had been a cyberattack by an external party and temporarily restricted access to Talenta, Jurnal, Qontak, Sign and Flex.</p><h3>Were salaries of Mekari Talenta users still paid?</h3><p>According to Mekari Talenta, disbursements scheduled for 25 November would arrive before 26 November, and affected disbursements would be reprocessed automatically.</p><h3>Was Mekari customer data leaked?</h3><p>There is no information yet. Mekari has not said whether any customer data was leaked.</p>",
-        "dataFigure": "5 services",
-        "dataLabel": "Mekari services with access temporarily restricted after the cyberattack",
-        "dataSource": "Mekari via Katadata, 26 November 2026",
-        "seoTitle": "Mekari Cyberattack: 5 Services Restricted, Payroll Disrupted",
-        "seoDescription": "Mekari confirmed a cyberattack on 25 November 2026, restricting Talenta, Jurnal, Qontak, Sign and Flex. What CIOs, CFOs and HR should do now.",
-        "audience": [
-          "CIO",
-          "CFO",
-          "HR Director",
-          "SaaS vendors"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/mekari-serangan-siber-5-layanan-dibatasi-talenta-pembayaran-gaji-en.jpg"
-      },
-      "ja": {
-        "title": "Mekariがサイバー攻撃を確認、給料日に5サービスのアクセス制限　HR・ERPのSaaS依存リスク",
-        "dek": "Mekariは2026年11月25日から検知した異常な活動を外部からのサイバー攻撃だと説明し、Talenta、Jurnal、Qontak、Sign、Flexへのアクセスを一時的に制限した。一部企業の給料日と重なり、給与計算・会計SaaS利用企業の事業継続計画が実地で試される形となった。",
-        "summaryHtml": "<ul><li>Katadataによると、PT Mid Solusi Nusantara（Mekari）は自社システムが外部から攻撃されたことを認めた。Mekariは11月25日（水）のInstagram投稿で、異常な活動を外部からのサイバー攻撃と説明し、Mekari Qontak、Mekari Sign、Mekari Talenta、Mekari Jurnal、Mekari Flexへのアクセスを一時制限した。</li><li>同日、MekariはThreadsでMekari Talentaのアクセス障害を謝罪し、その時点では原因をシステム最適化のための緊急メンテナンスと説明していた（CNBC Indonesia）。障害は一部従業員の給料日と重なり、SNSで苦情が相次いだ。</li><li>Suwandi Soh最高経営責任者（CEO）は公開書簡で、水曜朝から異常な活動を検知し、Mekariと接続する第三者のシステムでも確認されたと述べた。また、Mekariがメール、WhatsApp、電話でパスワード、OTP、支払いを求めることはないと強調した（Katadata）。</li><li>Mekari TalentaのFedri Setiawan商業担当AVPは、11月25日予定の給与振込は26日より前に着金し、障害の影響を受けた振込は自動的に再処理されると説明した（Katadata）。</li><li>Mekariは顧客データの流出の有無を明らかにしていない。デジタル金投資アプリのTreasuryは、金の残高と顧客データに影響はないとした（Katadata）。</li></ul>",
-        "analysisHtml": "<h3>「メンテナンス」から1日でサイバー攻撃へ</h3><p>利用者への最初の説明は緊急メンテナンスだったが、同日中にMekariは外部からのサイバー攻撃があったと発表した。原因が特定できない初動段階では珍しくない変化だが、最初のメッセージの重要性を示している。「メンテナンス」と知らされた法人顧客は、すぐに代替手段に切り替えず待機した可能性が高い。一方、Mekariは11月26日午前9時（西部インドネシア時間）に続報を出すと予告しており、顧客が次の手を計画するうえで有益な対応といえる。</p><h3>1社のベンダー、5つの業務機能</h3><p>今回の事案が際立つのは攻撃そのものより影響範囲の広さである。Talentaは人事・給与、Jurnalは会計、Qontakは顧客コミュニケーション、Signは電子署名、Flexは従業員向けサービスを担う。同じ事業者の複数製品を使えば連携は容易になるが、リスクも集中する。アクセスが制限されれば、給与計算、記帳、顧客対応が同時に止まり得る。給料日と重なったことで、遅配が従業員に直接及び、影響が増幅した。</p><h3>まだ分かっていないこと</h3><p>情報源の記事の時点で、Mekariは顧客データ流出の有無、攻撃の種類、全サービスの完全復旧時期を明らかにしていない。CEOの書簡は接続する第三者システムでも異常を検知したとしており、問題の発端がソフトウエアのサプライチェーンにあるかどうかは注視が必要だ。パスワードやOTPを求めないとの注意喚起は、大規模障害に便乗した詐欺を同社が警戒していることを示す。利用者は公式の続報を待ち、SNS上の憶測に頼るべきではない。</p><h3>すべてのSaaS利用企業への問い</h3><p>この事案はMekariの顧客に限らず、中核業務をクラウドに委ねるすべての企業に関係する。給与計算や会計のアプリが2日間使えなくても、給与を支払い、請求書を発行し、顧客に対応できるか。多くの中堅企業にとって、答えはおそらくまだ「否」である。</p>",
-        "actionHtml": "<h3>Mekari利用企業へ</h3><ol><li>続報はMekariの公式チャネルのみで確認し、経理・人事部門に、同社がメール、WhatsApp、電話でパスワード、OTP、支払いを求めることはないと周知する。</li><li>アクセス回復後、11月25〜26日の給与データ、銀行明細、会計仕訳を照合し、二重処理や漏れがないか確認する。</li><li>管理者アカウントのパスワードを変更し、Mekariと他システムをつなぐAPI連携やトークンを見直す。</li></ol><h3>CIO・CFO・人事責任者へ</h3><ol><li>最新の給与データ（従業員一覧、口座、金額）をSaaSの外にも定期的に保存し、アプリが使えない場合でも銀行経由で手動支払いができるようにする。</li><li>SaaS契約にインシデント通知、復旧目標、監査権を盛り込み、ベンダーの第三者システムで起きたインシデントの報告義務も含める。</li><li>給与処理を期限当日に設定せず、1〜2営業日の余裕を持たせる。</li></ol><h3>SaaSベンダーへ</h3><ol><li>発生直後から誠実に伝えるインシデント広報のひな型と、確実な続報スケジュールを用意する。</li></ol>",
-        "faqHtml": "<h3>Mekari Talentaで何が起きたのか</h3><p>2026年11月25日にMekari Talentaへのアクセスが不安定になった。Mekariはその後、外部からのサイバー攻撃があったとして、Talenta、Jurnal、Qontak、Sign、Flexへのアクセスを一時制限した。</p><h3>Mekari Talenta利用企業の給与は支払われたのか</h3><p>Mekari Talentaによると、11月25日予定の振込は26日より前に着金し、影響を受けた振込は自動的に再処理される。</p><h3>Mekariの顧客データは流出したのか</h3><p>現時点で情報はない。Mekariは顧客データの流出の有無を明らかにしていない。</p>",
-        "dataFigure": "5サービス",
-        "dataLabel": "サイバー攻撃後にアクセスが一時制限されたMekariのサービス数",
-        "dataSource": "Mekari（Katadata経由）、2026年11月26日",
-        "seoTitle": "Mekariにサイバー攻撃、5サービス制限・給与に影響",
-        "seoDescription": "Mekariは2026年11月25日のサイバー攻撃を確認し、Talenta、Jurnal等5サービスを制限。CIO・CFO・人事が取るべき対応を解説。",
-        "audience": [
-          "CIO",
-          "CFO",
-          "人事責任者",
-          "SaaSベンダー"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/mekari-serangan-siber-5-layanan-dibatasi-talenta-pembayaran-gaji-ja.jpg"
-      },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/mekari-serangan-siber-5-layanan-dibatasi-talenta-pembayaran-gaji.jpg"
     }
   ]
 }

@@ -1,0 +1,94 @@
+{
+  "slug": "cyble-indonesia-lima-besar-target-data-curian-2026-eksploitasi-celah",
+  "category": "Cybersecurity & Data Protection",
+  "articleType": "analisis",
+  "title": "Cyble: Indonesia Masuk 5 Besar Sasaran Jual-Beli Data Curian 2026, Celah yang Dieksploitasi Naik 7 Kali",
+  "dek": "Laporan tahunan Cyble menempatkan Indonesia di antara lima negara dengan penawaran data curian dan akses jaringan ilegal terbanyak di forum kejahatan siber sepanjang 2026. Jumlah celah keamanan yang benar-benar dieksploitasi naik sekitar tujuh kali lipat, dan sebagian besar tidak berlabel kritis. Bagi tim keamanan, urutan prioritas penambalan perlu ditinjau ulang.",
+  "summaryHtml": "<ul><li>Cyble Research and Intelligence Labs (CRIL) dalam Annual Threat Landscape Report 2026 mencatat Indonesia masuk lima besar negara dengan penawaran data curian dan akses jaringan ilegal, bersama Amerika Serikat, Prancis, India, dan Meksiko (Bisnis.com).</li><li>Secara global tercatat 15.250 insiden: 12.613 berupa data hasil peretasan yang dibocorkan atau dijual dan 1.733 berupa penjualan akses jaringan ilegal. Asia menyumbang 3.267 insiden, kedua setelah Eropa dan Inggris (Bisnis.com).</li><li>Di sektor pemerintahan dan penegakan hukum, Indonesia mencatat 12 korban ransomware, setara Kanada, di bawah Prancis (18) dan Brasil (16). Korban ransomware sektor manufaktur di Asia dan Oseania naik dari 48 menjadi 186 organisasi (Koran Jakarta).</li><li>Celah yang dieksploitasi pada 2026 mencapai 1.679, sekitar tujuh kali lipat 2025; 59% di antaranya tidak berperingkat kritis dan 62% dapat dieksploitasi dari jarak jauh tanpa tindakan pengguna (Bisnis.com, Indotelko).</li><li>Cyble juga menyebut malware Hirudo, yang mengganti aplikasi perbankan resmi di ponsel korban dengan versi modifikasi yang mematikan pemeriksaan tanda tangan digital dan memungkinkan perekaman layar (Bisnis.com).</li></ul>",
+  "analysisHtml": "<h3>Data curian adalah hasil, bukan awal serangan</h3><p>Angka 12.613 kasus data yang dijual atau dibocorkan sering dibaca sebagai statistik kebocoran. Padahal, yang lebih penting bagi perusahaan adalah 1.733 penawaran akses jaringan ilegal. Akses semacam ini biasanya dijual sebelum serangan besar terjadi, termasuk ransomware. Artinya, keberadaan Indonesia di lima besar bukan hanya soal data yang sudah hilang, tetapi juga soal pintu masuk yang mungkin masih terbuka di jaringan perusahaan dan belum disadari pemiliknya.</p><h3>Skor kritis tidak lagi cukup sebagai penentu prioritas</h3><p>Temuan paling praktis dari laporan ini adalah 59% celah yang dieksploitasi tidak berlabel kritis. Banyak tim TI di Indonesia menambal berdasarkan skor CVSS: yang kritis dikerjakan dulu, sisanya menunggu jadwal pemeliharaan. Data Cyble menunjukkan pola itu meninggalkan celah yang justru dipakai penyerang. Rasio eksploitasi juga naik, dari 5,6 menjadi 15,7 per 1.000 celah baru, menurut Indotelko. Dengan kata lain, peluang sebuah celah baru benar-benar dipakai menyerang hampir tiga kali lebih besar dibanding setahun sebelumnya.</p><h3>Manufaktur dan perangkat AI masuk radar</h3><p>Lonjakan korban manufaktur di Asia dan Oseania dari 48 menjadi 186 organisasi perlu dicermati oleh industri pengolahan di Indonesia, yang banyak terhubung dengan rantai pasok regional. Laporan ini juga mencatat 105 celah pada produk AI yang dieksploitasi, termasuk perangkat lunak LiteLLM yang dikaitkan dengan lebih dari 2.000 organisasi. Bagi perusahaan yang sedang bereksperimen dengan AI generatif, komponen seperti gateway model kini perlu diperlakukan sebagai sistem produksi, bukan alat uji coba.</p><h3>Yang tidak dijawab laporan</h3><p>Ringkasan yang kami baca tidak merinci jumlah insiden khusus Indonesia per sektor swasta, juga tidak menyebut nama korban di Indonesia. Angka dari forum kejahatan siber juga berasal dari klaim penjual yang belum tentu terverifikasi. Karena itu, angka ini sebaiknya dipakai sebagai petunjuk arah risiko, bukan ukuran pasti kerugian.</p>",
+  "actionHtml": "<h3>Untuk CISO dan Kepala Keamanan TI</h3><ol><li>Ubah urutan penambalan: dahulukan celah yang sudah aktif dieksploitasi dan sistem yang terbuka ke internet, bukan hanya yang berskor kritis.</li><li>Pantau penawaran akses jaringan dan kredensial perusahaan di forum gelap melalui layanan threat intelligence.</li><li>Masukkan komponen AI seperti gateway model ke inventaris aset dan jadwal penambalan.</li></ol><h3>Untuk CIO di Perbankan dan Manufaktur</h3><ol><li>Bank: uji ketahanan aplikasi mobile terhadap aplikasi tiruan dan perekaman layar.</li><li>Manufaktur: petakan akses jarak jauh pemasok dan vendor ke jaringan produksi.</li></ol><h3>Untuk Vendor Keamanan</h3><ol><li>Siapkan laporan prioritas berbasis eksploitasi aktif yang mudah dibaca manajemen.</li></ol>",
+  "faqHtml": "<h3>Apa isi laporan Cyble Annual Threat Landscape 2026 tentang Indonesia?</h3><p>Indonesia masuk lima besar negara dengan penawaran data curian dan akses jaringan ilegal di forum kejahatan siber, serta mencatat 12 korban ransomware di sektor pemerintahan dan penegakan hukum.</p><h3>Mengapa celah yang tidak kritis tetap berbahaya?</h3><p>Menurut Cyble, 59% celah yang dieksploitasi pada 2026 tidak berlabel kritis, sehingga penambalan yang hanya berdasarkan skor keparahan bisa melewatkan celah yang dipakai penyerang.</p><h3>Apa itu malware Hirudo?</h3><p>Malware yang mengganti aplikasi perbankan resmi dengan versi modifikasi, mematikan pemeriksaan tanda tangan digital, dan memungkinkan perekaman layar.</p>",
+  "dataFigure": "1.679",
+  "dataLabel": "celah keamanan yang dieksploitasi sepanjang 2026, sekitar tujuh kali lipat 2025",
+  "dataSource": "Cyble Annual Threat Landscape Report 2026, via Bisnis.com, 23 Desember 2026",
+  "seoTitle": "Cyble 2026: Indonesia 5 Besar Target Data Curian",
+  "seoDescription": "Laporan Cyble 2026: Indonesia lima besar target jual-beli data curian, 1.679 celah dieksploitasi, 59% tidak kritis. Ini langkah bagi CISO.",
+  "audience": [
+    "CISO",
+    "CIO",
+    "Kepala Keamanan TI",
+    "Vendor Keamanan"
+  ],
+  "tags": [
+    "Cyble",
+    "Threat Landscape 2026",
+    "Data curian",
+    "Ransomware",
+    "Manajemen celah",
+    "Hirudo",
+    "LiteLLM"
+  ],
+  "sources": [
+    {
+      "name": "Bisnis.com",
+      "title": "Indonesia Masuk 5 Besar Negara yang Paling Diincar Data Penduduknya",
+      "url": "https://teknologi.bisnis.com/read/20261223/84/2031816/indonesia-masuk-5-besar-negara-yang-paling-diincar-data-penduduknya",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Koran Jakarta",
+      "title": "Indonesia Masuk Lima Besar Negara dengan Penawaran Data Curian Terbanyak pada 2026",
+      "url": "https://koran-jakarta.com/2026-12-22/indonesia-masuk-lima-besar-negara-dengan-penawaran-data-curian-terbanyak-pada-2026",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "Indotelko",
+      "title": "Indonesia masuk lima negara target data curian selama 2026",
+      "url": "https://www.indotelko.com/read/1797984547/indonesia-masuk-lima-negara-target-data-curian-selama-2026",
+      "date": "2026-12-27"
+    }
+  ],
+  "publishAt": "2026-12-28T06:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Cyble: Indonesia Among Top 5 Targets for Stolen-Data Trading in 2026 as Exploited Vulnerabilities Rise Sevenfold",
+    "dek": "Cyble's annual report places Indonesia among the five countries with the most offers of stolen data and illegal network access on cybercrime forums in 2026. The number of vulnerabilities actually exploited rose about sevenfold, and most were not rated critical. Security teams should revisit how they set patching priorities.",
+    "summaryHtml": "<ul><li>Cyble Research and Intelligence Labs (CRIL), in its Annual Threat Landscape Report 2026, lists Indonesia among the top five countries for offers of stolen data and illegal network access, alongside the United States, France, India and Mexico (Bisnis.com).</li><li>Globally there were 15,250 incidents: 12,613 involved hacked data leaked or sold and 1,733 involved sales of illegal network access. Asia accounted for 3,267, second after Europe and the UK (Bisnis.com).</li><li>In government and law enforcement, Indonesia had 12 ransomware victims, equal to Canada and below France (18) and Brazil (16). Manufacturing ransomware victims in Asia and Oceania rose from 48 to 186 organizations (Koran Jakarta).</li><li>Exploited vulnerabilities reached 1,679 in 2026, about seven times 2025; 59% were not rated critical and 62% could be exploited remotely without user action (Bisnis.com, Indotelko).</li><li>Cyble also names the Hirudo malware, which replaces official banking apps on victims' phones with modified versions that disable digital-signature checks and allow screen recording (Bisnis.com).</li></ul>",
+    "analysisHtml": "<h3>Stolen data is the outcome, not the start of an attack</h3><p>The 12,613 cases of data sold or leaked are often read as a breach statistic. For companies, the 1,733 offers of illegal network access matter more. Such access is usually sold before a major attack, including ransomware. Indonesia's place in the top five is therefore not only about data already lost, but also about entry points that may still be open in corporate networks without their owners knowing.</p><h3>A critical score is no longer enough to set priorities</h3><p>The most practical finding is that 59% of exploited vulnerabilities were not rated critical. Many IT teams in Indonesia patch by CVSS score: critical items first, the rest at the next maintenance window. Cyble's data shows that this pattern leaves gaps that attackers actually use. The exploitation rate also rose, from 5.6 to 15.7 per 1,000 new vulnerabilities, according to Indotelko. In other words, a new vulnerability is almost three times as likely to be used in an attack as a year earlier.</p><h3>Manufacturing and AI tools are on the radar</h3><p>The jump in manufacturing victims in Asia and Oceania from 48 to 186 organizations deserves attention from Indonesian manufacturers, many of which are tied into regional supply chains. The report also records 105 exploited vulnerabilities in AI products, including LiteLLM software linked to more than 2,000 organizations. For companies experimenting with generative AI, components such as model gateways now need to be treated as production systems, not trial tools.</p><h3>What the report does not answer</h3><p>The coverage we read does not break down Indonesian incidents by private-sector industry, nor does it name victims in Indonesia. Figures from cybercrime forums also come from sellers' claims that are not necessarily verified. The numbers are best used as a signal of where risk is heading, not as an exact measure of losses.</p>",
+    "actionHtml": "<h3>For CISOs and Heads of IT Security</h3><ol><li>Change the patching order: put actively exploited vulnerabilities and internet-facing systems first, not only those with a critical score.</li><li>Monitor dark-web offers of company network access and credentials through a threat-intelligence service.</li><li>Add AI components such as model gateways to the asset inventory and patching schedule.</li></ol><h3>For CIOs in Banking and Manufacturing</h3><ol><li>Banks: test mobile apps against counterfeit apps and screen recording.</li><li>Manufacturers: map suppliers' and vendors' remote access to production networks.</li></ol><h3>For Security Vendors</h3><ol><li>Provide priority reports based on active exploitation that management can read easily.</li></ol>",
+    "faqHtml": "<h3>What does Cyble's Annual Threat Landscape 2026 say about Indonesia?</h3><p>Indonesia is among the top five countries for offers of stolen data and illegal network access on cybercrime forums, and recorded 12 ransomware victims in government and law enforcement.</p><h3>Why are non-critical vulnerabilities still dangerous?</h3><p>According to Cyble, 59% of vulnerabilities exploited in 2026 were not rated critical, so patching only by severity score can miss the ones attackers use.</p><h3>What is the Hirudo malware?</h3><p>Malware that replaces official banking apps with modified versions, disables digital-signature checks and allows screen recording.</p>",
+    "dataFigure": "1,679",
+    "dataLabel": "vulnerabilities exploited in 2026, about seven times 2025",
+    "dataSource": "Cyble Annual Threat Landscape Report 2026, via Bisnis.com, December 23, 2026",
+    "seoTitle": "Cyble 2026: Indonesia a Top-5 Stolen-Data Target",
+    "seoDescription": "Cyble 2026: Indonesia is a top-five target for stolen-data trading; 1,679 vulnerabilities exploited, 59% not critical. What CISOs should do.",
+    "audience": [
+      "CISO",
+      "CIO",
+      "Head of IT Security",
+      "Security Vendor"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cyble-indonesia-lima-besar-target-data-curian-2026-eksploitasi-celah-en.png"
+  },
+  "ja": {
+    "title": "Cyble年次報告、盗難データ取引の標的上位5カ国にインドネシア　悪用された脆弱性は7倍に",
+    "dek": "Cybleの年次報告は、2026年にサイバー犯罪フォーラムで盗難データや不正なネットワークアクセスの売り出しが多かった5カ国にインドネシアを挙げた。実際に悪用された脆弱性は約7倍に増え、その多くは「緊急」と評価されていなかった。セキュリティ部門はパッチ適用の優先順位を見直す必要がある。",
+    "summaryHtml": "<ul><li>Cyble Research and Intelligence Labs（CRIL）は「Annual Threat Landscape Report 2026」で、盗難データと不正ネットワークアクセスの売り出しが多い上位5カ国に、米国、フランス、インド、メキシコと並んでインドネシアを挙げた（Bisnis.com）。</li><li>世界の件数は1万5250件で、うち1万2613件がハッキングされたデータの流出・販売、1733件が不正ネットワークアクセスの販売だった。アジアは3267件で、欧州・英国に次ぐ2位である（Bisnis.com）。</li><li>政府・法執行機関分野のランサムウェア被害はインドネシアが12件でカナダと並び、フランス（18件）、ブラジル（16件）に次ぐ。アジア・オセアニアの製造業の被害は48組織から186組織に増えた（Koran Jakarta）。</li><li>2026年に悪用された脆弱性は1679件と2025年の約7倍で、59%は「緊急」評価ではなく、62%は利用者の操作なしに遠隔から悪用可能だった（Bisnis.com、Indotelko）。</li><li>Cybleはマルウェア「Hirudo」にも言及した。被害者のスマートフォンで正規の銀行アプリを改造版に置き換え、電子署名の検証を無効にし、画面録画を可能にする（Bisnis.com）。</li></ul>",
+    "analysisHtml": "<h3>盗難データは攻撃の結果であり、始まりではない</h3><p>販売・流出データ1万2613件は漏えい統計として読まれがちだ。だが企業にとってより重要なのは、不正ネットワークアクセスの売り出し1733件である。こうしたアクセスは、ランサムウェアを含む大規模攻撃の前に売買されることが多い。インドネシアが上位5カ国に入ったことは、すでに失われたデータだけでなく、所有者が気付かないまま企業ネットワークに開いている侵入口の問題でもある。</p><h3>「緊急」評価だけでは優先順位を決められない</h3><p>最も実務的な発見は、悪用された脆弱性の59%が「緊急」評価ではなかった点だ。インドネシアの多くのIT部門はCVSSスコアに沿ってパッチを当て、緊急案件を先に処理し、残りは定期保守に回す。Cybleのデータは、この方式が攻撃者に実際に使われる穴を残すことを示している。Indotelkoによると、新規脆弱性1000件当たりの悪用件数も5.6件から15.7件に増えた。新しい脆弱性が攻撃に使われる確率は、1年前の約3倍になったことになる。</p><h3>製造業とAIツールも標的に</h3><p>アジア・オセアニアの製造業の被害が48組織から186組織に急増したことは、地域のサプライチェーンに組み込まれたインドネシアの製造業にとって注視すべき点だ。報告書はAI製品の脆弱性105件が悪用されたとも記録しており、2000以上の組織と関わるとされるLiteLLMも含まれる。生成AIを試行中の企業は、モデルゲートウェイなどの部品を試験用ツールではなく本番システムとして扱う必要がある。</p><h3>報告が答えていないこと</h3><p>今回確認した報道は、インドネシアの民間部門の業種別件数や国内の被害企業名を示していない。また、サイバー犯罪フォーラムの数字は売り手の主張に基づき、検証済みとは限らない。数値は損失の正確な尺度ではなく、リスクの方向を示す目安として使うべきだ。</p>",
+    "actionHtml": "<h3>CISO・ITセキュリティ責任者</h3><ol><li>パッチの順序を改め、「緊急」評価に限らず、実際に悪用されている脆弱性とインターネットに公開されたシステムを優先する。</li><li>脅威インテリジェンスサービスを通じ、闇フォーラムでの自社のネットワークアクセスや認証情報の売り出しを監視する。</li><li>モデルゲートウェイなどAI関連部品を資産台帳とパッチ計画に加える。</li></ol><h3>銀行・製造業のCIO</h3><ol><li>銀行は、偽アプリや画面録画に対するモバイルアプリの耐性を検証する。</li><li>製造業は、取引先やベンダーによる生産ネットワークへの遠隔アクセスを洗い出す。</li></ol><h3>セキュリティベンダー</h3><ol><li>実際の悪用状況に基づく、経営層にも読みやすい優先度レポートを用意する。</li></ol>",
+    "faqHtml": "<h3>Cybleの2026年版年次報告はインドネシアについて何を示したか</h3><p>サイバー犯罪フォーラムでの盗難データ・不正アクセスの売り出しが多い上位5カ国に入り、政府・法執行機関分野でランサムウェア被害12件を記録した。</p><h3>「緊急」でない脆弱性がなぜ危険なのか</h3><p>Cybleによると2026年に悪用された脆弱性の59%は「緊急」評価ではなく、深刻度スコアだけでパッチを当てると攻撃に使われる穴を見落としかねない。</p><h3>マルウェア「Hirudo」とは何か</h3><p>正規の銀行アプリを改造版に置き換え、電子署名の検証を無効にし、画面録画を可能にするマルウェアである。</p>",
+    "dataFigure": "1679件",
+    "dataLabel": "2026年に悪用された脆弱性（2025年の約7倍）",
+    "dataSource": "Cyble「Annual Threat Landscape Report 2026」（Bisnis.com、2026年12月23日）",
+    "seoTitle": "Cyble年次報告　インドネシア盗難データ標的上位5カ国",
+    "seoDescription": "Cybleの2026年報告でインドネシアは盗難データ取引の標的上位5カ国に。悪用脆弱性は1679件、59%は緊急評価外。CISOの対応策を解説。",
+    "audience": [
+      "CISO",
+      "CIO",
+      "ITセキュリティ責任者",
+      "セキュリティベンダー"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cyble-indonesia-lima-besar-target-data-curian-2026-eksploitasi-celah-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cyble-indonesia-lima-besar-target-data-curian-2026-eksploitasi-celah.png"
+}

@@ -1,0 +1,136 @@
+{
+  "slug": "ieu-cepa-1-januari-2027-90-persen-pos-tarif-nol-e-ska-eksportir",
+  "category": "Legal, Compliance & Governance Tech",
+  "articleType": "penjelasan",
+  "title": "IEU-CEPA Ditargetkan Berlaku 1 Januari 2027: 90,4% Pos Tarif ke Uni Eropa Jadi 0%, Eksportir Perlu e-SKA",
+  "dek": "Perjanjian dagang Indonesia–Uni Eropa ditargetkan mulai diterapkan sementara pada 1 Januari 2027, sehari setelah fasilitas GSP Uni Eropa bagi Indonesia berakhir. Manfaat bea masuk 0% tidak otomatis: eksportir perlu memenuhi aturan asal barang dan terdaftar di sistem e-SKA. Tanggal efektifnya masih bergantung pada pertukaran notifikasi kedua pihak.",
+  "summaryHtml": "<ul><li>Parlemen Eropa menyetujui IEU-CEPA dalam sidang pleno di Strasbourg pada 16 Desember 2026, dengan 471 suara setuju, 91 menolak, dan 80 abstain, menurut Kemenko Perekonomian (Medcom).</li><li>Sebanyak 90,4% pos tarif Uni Eropa menjadi 0% sejak awal berlaku, mencakup 96,31% nilai ekspor Indonesia ke Uni Eropa. Sebanyak 7,92% pos tarif dihapus bertahap dalam 3–15 tahun, dan 44 pos tarif memakai kuota tarif (Medcom).</li><li>Indonesia meratifikasi lewat Perpres Nomor 122 Tahun 2026 untuk IEU-CEPA dan Perpres Nomor 123 Tahun 2026 untuk perjanjian perlindungan investasi. Penerapan sementara ditargetkan 1 Januari 2027 setelah pertukaran notifikasi (Medcom).</li><li>GSP Uni Eropa bagi Indonesia berakhir 31 Desember 2026. Eksportir wajib terdaftar di e-SKA Kementerian Perdagangan, dan aturan kepabeanan kedua pihak masih difinalkan per 18 Desember (Industry.co.id).</li><li>Menko Perekonomian Airlangga Hartarto memproyeksikan perdagangan dengan Uni Eropa sekitar US$25,39 miliar pada 2027, dibanding sekitar US$19,6 miliar tanpa perjanjian (Suara.com).</li></ul>",
+  "analysisHtml": "<h3>Status tanggal: target, bukan kepastian</h3><p>Sumber berbeda soal status 1 Januari. Suara.com menulis perjanjian resmi berlaku efektif pada tanggal itu, sedangkan Industry.co.id dan Medcom menyebutnya target yang masih menunggu pertukaran notifikasi. Perbedaan ini penting bagi tim ekspor: jika notifikasi terlambat, pengiriman awal Januari bisa jatuh di celah antara berakhirnya GSP dan mulainya IEU-CEPA. Airlangga menyatakan \"tidak ada gap untuk produk ekspor Indonesia\", tetapi perusahaan sebaiknya tetap menyiapkan skenario bea masuk normal untuk pengiriman pertama.</p><h3>Tarif nol adalah hak yang harus dibuktikan</h3><p>Fasilitas bea masuk 0% hanya berlaku bila barang memenuhi aturan asal barang dan dokumennya diterima bea cukai Uni Eropa. Inilah sisi kepatuhan yang sering diremehkan. Perusahaan perlu bisa menelusuri asal bahan baku, terutama untuk produk yang memakai komponen impor. Bagi produsen alas kaki dan tekstil, dengan rata-rata tarif Uni Eropa untuk alas kaki sekitar 17% menurut Industry.co.id, kesalahan dokumen bisa langsung menghapus margin.</p><h3>Data rantai pasok menjadi aset kepatuhan</h3><p>Pendaftaran di e-SKA adalah langkah administratif, tetapi pembuktian asal barang menuntut data dari sistem pembelian, produksi, dan persediaan. Perusahaan yang datanya masih tersebar di lembar kerja akan lebih lambat memanfaatkan perjanjian ini. Ini kemungkinan mendorong permintaan modul ERP dan perangkat lunak kepatuhan perdagangan yang dapat menghitung kandungan lokal per produk.</p><h3>Yang belum jelas</h3><p>Sumber kami belum merinci aturan asal barang per produk, prosedur deklarasi asal yang akan dipakai, dan kapan aturan kepabeanan final diumumkan. Pos tarif dengan kuota juga memerlukan pemantauan, karena manfaatnya terbatas pada volume tertentu. Perlu dicermati pengumuman resmi Kemendag dan Kemenko Perekonomian pada pekan pertama Januari.</p>",
+  "actionHtml": "<h3>Untuk Direktur Ekspor dan Kepala Kepatuhan</h3><ol><li>Pastikan perusahaan sudah terdaftar di e-SKA Kementerian Perdagangan sebelum pengiriman Januari.</li><li>Periksa apakah produk Anda termasuk pos tarif 0% langsung, bertahap, atau berkuota.</li><li>Siapkan skenario bea masuk normal untuk pengiriman awal Januari sampai tanggal efektif dikonfirmasi.</li></ol><h3>Untuk CFO dan CIO</h3><ol><li>Petakan data asal bahan baku dari sistem pembelian dan produksi agar bukti asal barang dapat disusun cepat.</li><li>Hitung ulang harga jual ke Uni Eropa dengan dan tanpa fasilitas tarif.</li></ol><h3>Untuk Vendor ERP dan Konsultan Perdagangan</h3><ol><li>Siapkan fitur penghitungan kandungan lokal dan dokumen asal barang untuk pasar Uni Eropa.</li></ol>",
+  "faqHtml": "<h3>Kapan IEU-CEPA mulai berlaku?</h3><p>Penerapan sementara ditargetkan 1 Januari 2027, setelah pertukaran notifikasi antara Indonesia dan Uni Eropa. Sebagian media menyebutnya sudah pasti, sebagian lain masih sebagai target.</p><h3>Berapa produk Indonesia yang bebas bea masuk ke Uni Eropa?</h3><p>Sebanyak 90,4% pos tarif Uni Eropa menjadi 0% sejak awal, mencakup 96,31% nilai ekspor Indonesia ke Uni Eropa.</p><h3>Apa syarat eksportir untuk memakai IEU-CEPA?</h3><p>Eksportir perlu terdaftar di e-SKA Kementerian Perdagangan dan memenuhi aturan asal barang yang ditetapkan dalam perjanjian.</p>",
+  "dataFigure": "90,4%",
+  "dataLabel": "pos tarif Uni Eropa yang menjadi 0% sejak IEU-CEPA berlaku",
+  "dataSource": "Industry.co.id dan Suara.com, 19 Desember 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "2027 tanpa",
+        "value": 19.6,
+        "display": "US$19,6 M"
+      },
+      {
+        "label": "2027 dengan",
+        "value": 25.39,
+        "display": "US$25,4 M"
+      }
+    ]
+  },
+  "seoTitle": "IEU-CEPA 1 Januari 2027: 90,4% Pos Tarif Jadi 0%",
+  "seoDescription": "IEU-CEPA ditargetkan berlaku 1 Januari 2027 saat GSP berakhir. 90,4% pos tarif ke Uni Eropa jadi 0%. Syarat e-SKA dan aturan asal barang bagi eksportir.",
+  "audience": [
+    "Direktur Ekspor",
+    "Kepala Kepatuhan",
+    "CFO",
+    "CIO"
+  ],
+  "tags": [
+    "IEU-CEPA",
+    "Uni Eropa",
+    "GSP",
+    "e-SKA",
+    "Aturan asal barang",
+    "Kemendag",
+    "Ekspor"
+  ],
+  "sources": [
+    {
+      "name": "Industry.co.id",
+      "title": "IEU-CEPA Ditarget Mulai 1 Januari 2027, Ini Persiapan Eksportir",
+      "url": "https://www.industry.co.id/read/160949/ieu-cepa-ditarget-mulai-1-januari-2027-ini-persiapan-eksportir",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "Suara.com",
+      "title": "90 Persen Produk Indonesia Dijamin Langsung Lolos ke Eropa Tanpa Bea Masuk",
+      "url": "https://www.suara.com/bisnis/2026/12/19/060000/90-persen-produk-indonesia-dijamin-langsung-lolos-ke-eropa-tanpa-bea-masuk",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "Medcom.id",
+      "title": "Parlemen Eropa Sahkan IEU-CEPA, Peluang bagi Eksportir Indonesia",
+      "url": "https://www.medcom.id/ekonomi/bisnis/MkM522jk-parlemen-eropa-sahkan-ieu-cepa-peluang-bagi-eksportir-indonesia",
+      "date": "2026-12-22"
+    }
+  ],
+  "publishAt": "2026-12-28T09:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "IEU-CEPA Targeted for January 1, 2027: 90.4% of EU Tariff Lines Go to 0%, Exporters Must Be Registered in e-SKA",
+    "dek": "The Indonesia–EU trade agreement is targeted for provisional application on January 1, 2027, one day after the EU's GSP for Indonesia ends. The 0% duty is not automatic: exporters must meet rules of origin and be registered in the e-SKA system. The effective date still depends on both sides exchanging notifications.",
+    "summaryHtml": "<ul><li>The European Parliament approved IEU-CEPA in a plenary session in Strasbourg on December 16, 2026, with 471 votes in favour, 91 against and 80 abstentions, according to the Coordinating Ministry for Economic Affairs (Medcom).</li><li>90.4% of EU tariff lines go to 0% from entry into force, covering 96.31% of Indonesia's export value to the EU. A further 7.92% of lines are phased out over 3–15 years, and 44 lines fall under tariff-rate quotas (Medcom).</li><li>Indonesia ratified through Presidential Regulation No. 122 of 2026 for IEU-CEPA and No. 123 of 2026 for the investment protection agreement. Provisional application is targeted for January 1, 2027, after the exchange of notifications (Medcom).</li><li>The EU's GSP for Indonesia ends on December 31, 2026. Exporters must be registered in the Trade Ministry's e-SKA, and customs rules on both sides were still being finalized as of December 18 (Industry.co.id).</li><li>Coordinating Minister for Economic Affairs Airlangga Hartarto projects trade with the EU at about US$25.39 billion in 2027, against about US$19.6 billion without the agreement (Suara.com).</li></ul>",
+    "analysisHtml": "<h3>The date: a target, not a certainty</h3><p>Sources differ on the status of January 1. Suara.com writes that the agreement officially takes effect that day, while Industry.co.id and Medcom call it a target that still awaits the exchange of notifications. The difference matters to export teams: if notification is late, early-January shipments could fall into a gap between the end of GSP and the start of IEU-CEPA. Airlangga said there would be no gap for Indonesian exports, but companies should still prepare a normal-duty scenario for the first shipments.</p><h3>A zero tariff is a right that must be proven</h3><p>The 0% duty applies only if goods meet the rules of origin and their documents are accepted by EU customs. This is the compliance side that is often underestimated. Companies need to trace the origin of inputs, especially for products using imported components. For footwear and textile makers, with the average EU tariff on footwear at about 17% according to Industry.co.id, a documentation error can wipe out the margin.</p><h3>Supply-chain data becomes a compliance asset</h3><p>Registering in e-SKA is administrative, but proving origin requires data from purchasing, production and inventory systems. Companies whose data still sits in spreadsheets will be slower to use the agreement. This is likely to raise demand for ERP modules and trade-compliance software that can calculate local content per product.</p><h3>What is still unclear</h3><p>Our sources do not yet detail product-specific rules of origin, the origin-declaration procedure to be used or when final customs rules will be published. Tariff lines under quotas also need monitoring, since their benefit is limited to set volumes. Official announcements from the Trade Ministry and the Coordinating Ministry in the first week of January deserve close attention.</p>",
+    "actionHtml": "<h3>For Export Directors and Heads of Compliance</h3><ol><li>Make sure the company is registered in the Trade Ministry's e-SKA before January shipments.</li><li>Check whether your products fall under immediate 0%, phased or quota tariff lines.</li><li>Prepare a normal-duty scenario for early-January shipments until the effective date is confirmed.</li></ol><h3>For CFOs and CIOs</h3><ol><li>Map input-origin data from purchasing and production systems so proof of origin can be assembled quickly.</li><li>Recalculate EU selling prices with and without the tariff preference.</li></ol><h3>For ERP Vendors and Trade Consultants</h3><ol><li>Prepare local-content calculation and origin-document features for the EU market.</li></ol>",
+    "faqHtml": "<h3>When does IEU-CEPA take effect?</h3><p>Provisional application is targeted for January 1, 2027, after Indonesia and the EU exchange notifications. Some outlets describe it as certain, others as a target.</p><h3>How many Indonesian products enter the EU duty-free?</h3><p>90.4% of EU tariff lines go to 0% from the start, covering 96.31% of Indonesia's export value to the EU.</p><h3>What must exporters do to use IEU-CEPA?</h3><p>Exporters must be registered in the Trade Ministry's e-SKA and meet the agreement's rules of origin.</p>",
+    "dataFigure": "90.4%",
+    "dataLabel": "of EU tariff lines go to 0% when IEU-CEPA takes effect",
+    "dataSource": "Industry.co.id and Suara.com, December 19, 2026",
+    "chart": {
+      "bars": [
+        {
+          "label": "2027 no CEPA",
+          "value": 19.6,
+          "display": "US$19.6B"
+        },
+        {
+          "label": "2027 CEPA",
+          "value": 25.39,
+          "display": "US$25.4B"
+        }
+      ]
+    },
+    "seoTitle": "IEU-CEPA from Jan 1, 2027: 90.4% of Tariff Lines at 0%",
+    "seoDescription": "IEU-CEPA is targeted for January 1, 2027 as GSP ends. 90.4% of EU tariff lines go to 0%. What e-SKA and rules of origin mean for exporters.",
+    "audience": [
+      "Export Director",
+      "Head of Compliance",
+      "CFO",
+      "CIO"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ieu-cepa-1-januari-2027-90-persen-pos-tarif-nol-e-ska-eksportir-en.png"
+  },
+  "ja": {
+    "title": "IEU-CEPA、2027年1月1日の暫定適用目指す　EU関税品目の90.4%がゼロに、輸出業者はe-SKA登録必須",
+    "dek": "インドネシア・EU経済連携協定（IEU-CEPA）は、EUの一般特恵関税（GSP）がインドネシアに対して終了した翌日の2027年1月1日に暫定適用を始める目標だ。関税ゼロは自動的には適用されず、原産地規則を満たし、e-SKAシステムに登録する必要がある。発効日は双方の通告交換次第である。",
+    "summaryHtml": "<ul><li>欧州議会は2026年12月16日、ストラスブールの本会議でIEU-CEPAを承認した。経済担当調整省によると賛成471、反対91、棄権80だった（Medcom）。</li><li>EUの関税品目の90.4%が発効時点でゼロとなり、インドネシアの対EU輸出額の96.31%をカバーする。7.92%は3〜15年で段階的に撤廃され、44品目は関税割当の対象となる（Medcom）。</li><li>インドネシアはIEU-CEPAを大統領令2026年第122号、投資保護協定を同第123号で批准した。暫定適用は通告交換を経て2027年1月1日を目指す（Medcom）。</li><li>EUのGSPは2026年12月31日にインドネシアへの適用を終える。輸出業者は商業省のe-SKAへの登録が必要で、双方の税関規則は12月18日時点でなお最終調整中だった（Industry.co.id）。</li><li>アイルランガ・ハルタルト経済担当調整相は、2027年の対EU貿易額を協定なしの約196億ドルに対し約253億9000万ドルと見込む（Suara.com）。</li></ul>",
+    "analysisHtml": "<h3>日付は「確定」ではなく「目標」</h3><p>1月1日の位置付けは報道によって異なる。Suara.comは同日に正式発効すると書くが、Industry.co.idとMedcomは通告交換を待つ目標だとする。輸出部門にとってこの違いは重い。通告が遅れれば、1月初めの出荷はGSP終了とIEU-CEPA開始の狭間に落ちかねない。アイルランガ氏はインドネシアの輸出品に空白は生じないと述べたが、企業は最初の出荷について通常関税のシナリオも用意すべきだ。</p><h3>関税ゼロは証明すべき権利</h3><p>関税ゼロは、原産地規則を満たし、書類がEU税関に受理された場合にのみ適用される。軽視されがちなコンプライアンスの側面だ。企業は、特に輸入部品を使う製品について原材料の原産地を追跡できなければならない。Industry.co.idによるとEUの履物の平均関税は約17%で、履物や繊維のメーカーにとって書類の不備は利益を一気に失わせかねない。</p><h3>サプライチェーンのデータがコンプライアンス資産に</h3><p>e-SKAへの登録は事務手続きだが、原産地の証明には調達、生産、在庫の各システムのデータが要る。データがまだ表計算ソフトに散在する企業は、協定の活用が遅れるだろう。製品ごとの現地調達比率を計算できるERPモジュールや貿易コンプライアンスソフトの需要が高まる可能性がある。</p><h3>まだ不明な点</h3><p>今回の報道は、品目別の原産地規則、採用される原産地申告の手続き、最終的な税関規則の公表時期を示していない。関税割当の対象品目は数量に上限があるため、継続的な確認も必要だ。1月第1週の商業省と経済担当調整省の正式発表を注視したい。</p>",
+    "actionHtml": "<h3>輸出責任者・コンプライアンス責任者</h3><ol><li>1月の出荷前に、商業省のe-SKAへの登録を済ませる。</li><li>自社製品が即時ゼロ、段階的撤廃、関税割当のどれに該当するかを確認する。</li><li>発効日が確定するまで、1月初めの出荷について通常関税のシナリオを用意する。</li></ol><h3>CFO・CIO</h3><ol><li>原産地証明を迅速に作れるよう、調達・生産システムから原材料の原産地データを整理する。</li><li>関税優遇の有無で対EU販売価格を再計算する。</li></ol><h3>ERPベンダー・貿易コンサルタント</h3><ol><li>EU市場向けに、現地調達比率の計算と原産地書類の作成機能を準備する。</li></ol>",
+    "faqHtml": "<h3>IEU-CEPAはいつ発効するのか</h3><p>インドネシアとEUの通告交換を経て、2027年1月1日の暫定適用を目指す。確定とする報道と、目標とする報道がある。</p><h3>インドネシア製品のどれだけがEUに無関税で入るのか</h3><p>EUの関税品目の90.4%が当初からゼロとなり、インドネシアの対EU輸出額の96.31%をカバーする。</p><h3>IEU-CEPAを利用するための条件は何か</h3><p>商業省のe-SKAに登録し、協定の原産地規則を満たす必要がある。</p>",
+    "dataFigure": "90.4%",
+    "dataLabel": "IEU-CEPA発効時に関税ゼロとなるEUの関税品目の割合",
+    "dataSource": "Industry.co.id、Suara.com（2026年12月19日）",
+    "chart": {
+      "bars": [
+        {
+          "label": "2027年協定なし",
+          "value": 19.6,
+          "display": "196億ドル"
+        },
+        {
+          "label": "2027年協定あり",
+          "value": 25.39,
+          "display": "254億ドル"
+        }
+      ]
+    },
+    "seoTitle": "IEU-CEPA、2027年1月1日適用へ　関税90.4%ゼロ",
+    "seoDescription": "IEU-CEPAはGSP終了に合わせ2027年1月1日の暫定適用を目指す。EU関税品目の90.4%がゼロに。e-SKA登録と原産地規則を解説。",
+    "audience": [
+      "輸出責任者",
+      "コンプライアンス責任者",
+      "CFO",
+      "CIO"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ieu-cepa-1-januari-2027-90-persen-pos-tarif-nol-e-ska-eksportir-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/ieu-cepa-1-januari-2027-90-persen-pos-tarif-nol-e-ska-eksportir.png"
+}
