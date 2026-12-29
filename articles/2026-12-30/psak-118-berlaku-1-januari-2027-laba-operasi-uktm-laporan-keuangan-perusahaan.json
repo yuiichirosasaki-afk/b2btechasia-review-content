@@ -1,0 +1,100 @@
+{
+  "slug": "psak-118-berlaku-1-januari-2027-laba-operasi-uktm-laporan-keuangan-perusahaan",
+  "category": "FinTech & Financial Operations",
+  "articleType": "penjelasan",
+  "title": "PSAK 118 Berlaku 1 Januari 2027: Laporan Laba Rugi Wajib Punya Subtotal Laba Operasi dan Ungkapkan UKTM",
+  "dek": "Mulai periode yang dimulai 1 Januari 2027, PSAK 118 menggantikan PSAK 201 dan mengubah cara semua perusahaan pengguna SAK Indonesia menyajikan laba rugi. Pendapatan dan beban harus dikelompokkan ke kategori operasi, investasi, dan pendanaan, dan ukuran kinerja yang dipakai manajemen di luar laporan keuangan kini wajib diungkapkan. Bagi tim keuangan, perubahan ini menyentuh bagan akun, sistem ERP, dan komunikasi ke investor.",
+  "summaryHtml": "<ul><li>PSAK 118 tentang Penyajian dan Pengungkapan dalam Laporan Keuangan disahkan Dewan Standar Akuntansi Keuangan Ikatan Akuntan Indonesia (DSAK IAI) pada 28 Mei 2025. Standar ini mengadopsi IFRS 18 dari IASB dan menggantikan PSAK 201 (DDTCNews).</li><li>PSAK 118 berlaku untuk periode tahun buku yang dimulai pada atau setelah 1 Januari 2027, dan penerapan dini diizinkan. IAI menulis, \"Penerapan PSAK 118 akan berdampak terhadap penyajian laporan keuangan seluruh perusahaan di seluruh industri\" (DDTCNews).</li><li>Laporan laba rugi wajib menyajikan subtotal laba rugi operasi, laba rugi sebelum pendanaan dan pajak penghasilan, serta laba rugi. Pendapatan dan beban diklasifikasikan ke kategori operasi, investasi, atau pendanaan, sedangkan pajak penghasilan dan operasi yang dihentikan disajikan terpisah (DDTCNews, Fortune Indonesia).</li><li>Standar ini memperkenalkan pengungkapan ukuran kinerja yang ditentukan manajemen (UKTM), yaitu subtotal yang dipakai manajemen dalam komunikasi publik di luar laporan keuangan. Catatan atas laporan keuangan berubah signifikan, laporan arus kas berubah sebagian, sedangkan laporan posisi keuangan dan perubahan ekuitas hanya sedikit berubah (DDTCNews).</li><li>DSAK IAI menerbitkan Buletin Implementasi Volume 12, disetujui 6 Mei 2026, yang memuat empat isu penerapan PSAK 118, antara lain klasifikasi derivatif valuta asing yang tidak ditetapkan sebagai lindung nilai dan selisih kurs pinjaman antarperusahaan dalam grup (DDTCNews). Menurut BATS Consulting, PSAK 118 diterapkan secara retrospektif (BATS Consulting).</li></ul>",
+  "analysisHtml": "<h3>Laba operasi kini punya definisi baku</h3><p>Selama ini setiap perusahaan relatif bebas menyusun pos-pos laporan laba rugi, sehingga angka laba operasi dua perusahaan di sektor yang sama sering tidak bisa dibandingkan. PSAK 118 menutup ruang itu dengan subtotal wajib dan kategori yang seragam. Dampak praktisnya lebih besar dari kelihatannya: pos seperti derivatif valuta asing atau selisih kurs pinjaman antarperusahaan dalam grup harus ditempatkan di kategori yang ditentukan standar, bukan menurut kebiasaan perusahaan. Akibatnya, laba operasi yang dilaporkan pada 2027 bisa berbeda dari angka yang biasa dipakai dalam rapat direksi atau target kinerja.</p><h3>UKTM: angka yang dipakai di luar laporan kini diaudit konteksnya</h3><p>Banyak perusahaan memakai ukuran seperti laba inti dalam paparan publik dan materi investor. PSAK 118 tidak melarang ukuran itu, tetapi bila dipakai dalam komunikasi publik, perusahaan wajib mengungkapkannya dalam catatan laporan keuangan dan membandingkannya dengan subtotal yang ditentukan standar. Fortune Indonesia mencatat bahwa istilah laba inti tidak dikenal dalam standar akuntansi. Konsekuensinya, divisi hubungan investor, keuangan, dan komunikasi korporat perlu sepakat definisi yang sama, karena angka yang disampaikan ke pasar kini terhubung langsung ke laporan yang diaudit.</p><h3>Pekerjaan teknis ada di sistem, bukan di laporan akhir</h3><p>Pengelompokan ke kategori operasi, investasi, dan pendanaan hanya bisa dilakukan dengan rapi bila bagan akun di sistem ERP sudah memetakan setiap akun ke kategori itu. Isu dalam Buletin Implementasi, seperti derivatif valas yang mengikuti kategori pos yang dikelola risikonya atau selisih kurs pinjaman induk dan anak, menunjukkan bahwa satu akun bisa masuk kategori berbeda tergantung tujuannya. Karena penerapan bersifat retrospektif menurut BATS Consulting, angka pembanding tahun sebelumnya kemungkinan juga perlu disajikan ulang. Perusahaan yang baru memetakan akun setelah tutup buku kuartal pertama 2027 berisiko kehabisan waktu.</p><h3>Yang perlu dicermati</h3><p>Sumber yang kami baca tidak merinci ketentuan transisi secara lengkap, misalnya bagaimana angka pembanding disajikan pada laporan interim pertama. Detail itu ada di naskah lengkap PSAK 118 di SAK Online IAI dan perlu dibaca langsung oleh tim akuntansi dan auditor. Perlu dicermati juga bagaimana regulator pasar modal dan sektor keuangan menyesuaikan format laporan yang mereka minta, karena format itu biasanya mengikuti standar akuntansi.</p>",
+  "actionHtml": "<h3>Untuk CFO dan Controller</h3><ol><li>Petakan setiap akun pendapatan dan beban ke kategori operasi, investasi, atau pendanaan, dan dokumentasikan keputusan untuk pos yang ambigu seperti selisih kurs dan derivatif.</li><li>Susun ulang laporan laba rugi 2026 dengan format PSAK 118 sebagai uji coba, untuk melihat seberapa besar perubahan laba operasi.</li><li>Daftar semua ukuran kinerja yang dipakai dalam paparan publik, siaran pers, dan materi investor, lalu putuskan mana yang akan tetap dipakai dan diungkapkan sebagai UKTM.</li></ol><h3>Untuk CIO dan Tim ERP</h3><ol><li>Tambahkan atribut kategori PSAK 118 di bagan akun dan pastikan laporan otomatis dari ERP dapat menghasilkan subtotal yang diwajibkan.</li><li>Siapkan kemampuan menyajikan ulang data periode pembanding tanpa mengubah buku besar yang sudah ditutup.</li></ol><h3>Untuk Vendor Software Akuntansi</h3><ol><li>Pastikan templat laporan keuangan dan modul konsolidasi sudah mendukung struktur PSAK 118 sebelum klien menutup buku kuartal pertama 2027.</li></ol>",
+  "faqHtml": "<h3>Kapan PSAK 118 mulai berlaku?</h3><p>PSAK 118 berlaku untuk periode tahun buku yang dimulai pada atau setelah 1 Januari 2027. Penerapan lebih awal diizinkan.</p><h3>Apa perbedaan PSAK 118 dengan PSAK 201?</h3><p>PSAK 118 mewajibkan subtotal laba rugi operasi dan laba rugi sebelum pendanaan dan pajak penghasilan, mengelompokkan pendapatan dan beban ke kategori operasi, investasi, dan pendanaan, serta mewajibkan pengungkapan ukuran kinerja yang ditentukan manajemen (UKTM).</p><h3>Apakah PSAK 118 berlaku untuk semua perusahaan?</h3><p>Menurut IAI, penerapan PSAK 118 berdampak pada penyajian laporan keuangan seluruh perusahaan di seluruh industri yang memakai SAK Indonesia.</p>",
+  "dataFigure": "1 Jan 2027",
+  "dataLabel": "awal berlakunya PSAK 118 untuk periode tahun buku yang dimulai pada atau setelah tanggal ini",
+  "dataSource": "DSAK IAI, via DDTCNews, 6 Desember 2026",
+  "seoTitle": "PSAK 118 Berlaku 1 Januari 2027: Laba Operasi dan UKTM",
+  "seoDescription": "PSAK 118 gantikan PSAK 201 mulai 1 Januari 2027: subtotal laba operasi wajib, kategori operasi-investasi-pendanaan, dan pengungkapan UKTM.",
+  "audience": [
+    "CFO",
+    "Controller",
+    "CIO",
+    "Kepala Akuntansi"
+  ],
+  "tags": [
+    "PSAK 118",
+    "IFRS 18",
+    "IAI",
+    "DSAK IAI",
+    "Laporan keuangan",
+    "UKTM",
+    "PSAK 201"
+  ],
+  "sources": [
+    {
+      "name": "DDTCNews",
+      "title": "PSAK 118 Mulai 2027, IAI: Laporan Keuangan Semua Perusahaan Terdampak",
+      "url": "https://news.ddtc.co.id/berita/nasional/1824692/psak-118-mulai-2027-iai-laporan-keuangan-semua-perusahaan-terdampak",
+      "date": "2026-12-06"
+    },
+    {
+      "name": "DDTCNews",
+      "title": "PSAK 118 Berlaku 2027, IAI Rilis Panduan untuk 4 Isu Penerapan",
+      "url": "https://news.ddtc.co.id/berita/nasional/1824733/psak-118-berlaku-2027-iai-rilis-panduan-untuk-4-isu-penerapan",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "Fortune Indonesia",
+      "title": "PSAK 118 Berlaku Januari 2027, Bagaimana Dampak ke Lapkeu Emiten?",
+      "url": "https://www.fortuneidn.com/market/psak-118-berlaku-januari-2027-bagaimana-dampak-ke-lapkeu-emiten-00-3dhnm-lq56td",
+      "date": "2025-11-27"
+    },
+    {
+      "name": "BATS Consulting",
+      "title": "PSAK Berlaku 2027: Daftar Standar Baru dan Cara Mengungkapkannya di Laporan Keuangan 2026",
+      "url": "https://news.bats-consulting.com/articles/psak-berlaku-2027-daftar-standar-baru-dan-cara-mengungkapkannya-di-laporan-keuangan-2026",
+      "date": "2026-12-17"
+    }
+  ],
+  "publishAt": "2026-12-30T07:30:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "PSAK 118 Takes Effect 1 January 2027: Income Statements Must Show Operating Profit and Disclose Management Performance Measures",
+    "dek": "For periods beginning on 1 January 2027, PSAK 118 replaces PSAK 201 and changes how every company using Indonesian Financial Accounting Standards (SAK Indonesia) presents profit or loss. Income and expenses must be grouped into operating, investing and financing categories, and performance measures used by management outside the financial statements must now be disclosed. For finance teams, the change reaches the chart of accounts, ERP systems and investor communication.",
+    "summaryHtml": "<ul><li>PSAK 118 on Presentation and Disclosure in Financial Statements was approved by the Financial Accounting Standards Board of the Institute of Indonesia Chartered Accountants (DSAK IAI) on 28 May 2025. It adopts the IASB's IFRS 18 and replaces PSAK 201 (DDTCNews).</li><li>PSAK 118 applies to financial years beginning on or after 1 January 2027, and early application is permitted. IAI wrote that applying PSAK 118 will affect the presentation of financial statements of all companies in all industries (DDTCNews).</li><li>The income statement must show the subtotals operating profit or loss, profit or loss before financing and income tax, and profit or loss. Income and expenses are classified as operating, investing or financing, while income tax and discontinued operations are presented separately (DDTCNews, Fortune Indonesia).</li><li>The standard introduces disclosure of management-defined performance measures (MPMs, UKTM in Indonesian): subtotals management uses in public communication outside the financial statements. The notes change significantly, the cash flow statement partly, and the statement of financial position and statement of changes in equity only slightly (DDTCNews).</li><li>DSAK IAI issued Implementation Bulletin Volume 12, approved on 6 May 2026, covering four PSAK 118 application issues, including the classification of foreign-exchange derivatives not designated as hedges and exchange differences on intragroup loans (DDTCNews). According to BATS Consulting, PSAK 118 is applied retrospectively (BATS Consulting).</li></ul>",
+    "analysisHtml": "<h3>Operating profit now has a standard definition</h3><p>Until now each company has had considerable freedom in arranging income statement line items, so the operating profit of two companies in the same sector often could not be compared. PSAK 118 closes that gap with mandatory subtotals and uniform categories. The practical impact is bigger than it looks: items such as foreign-exchange derivatives or exchange differences on intragroup loans must be placed in the category the standard sets, not according to company habit. As a result, operating profit reported in 2027 may differ from the figure used in board meetings or performance targets.</p><h3>MPMs: figures used outside the report now need context in the audited statements</h3><p>Many companies use measures such as core profit in public presentations and investor materials. PSAK 118 does not ban them, but if they are used in public communication, the company must disclose them in the notes and compare them with the subtotals defined by the standard. Fortune Indonesia notes that the term core profit is not recognised in accounting standards. Investor relations, finance and corporate communications therefore need to agree on the same definitions, because figures given to the market are now linked directly to the audited report.</p><h3>The technical work is in the systems, not the final report</h3><p>Grouping items into operating, investing and financing categories can only be done cleanly if the chart of accounts in the ERP system already maps each account to a category. Issues in the Implementation Bulletin, such as FX derivatives following the category of the item whose risk they manage, or exchange differences on parent-subsidiary loans, show that one account can fall into different categories depending on its purpose. Because application is retrospective according to BATS Consulting, prior-year comparative figures will likely also need to be restated. Companies that only start mapping accounts after closing the first quarter of 2027 risk running out of time.</p><h3>What to watch</h3><p>The sources we read do not set out the transition provisions in full, for example how comparatives are presented in the first interim report. Those details are in the full text of PSAK 118 on IAI's SAK Online and should be read directly by accounting teams and auditors. It is also worth watching how capital market and financial sector regulators adjust the report formats they require, since those formats usually follow accounting standards.</p>",
+    "actionHtml": "<h3>For CFOs and Controllers</h3><ol><li>Map every income and expense account to the operating, investing or financing category, and document decisions for ambiguous items such as exchange differences and derivatives.</li><li>Restate the 2026 income statement in PSAK 118 format as a trial run to see how much operating profit changes.</li><li>List every performance measure used in public presentations, press releases and investor materials, then decide which will remain in use and be disclosed as MPMs.</li></ol><h3>For CIOs and ERP Teams</h3><ol><li>Add a PSAK 118 category attribute to the chart of accounts and make sure automated ERP reports can produce the required subtotals.</li><li>Prepare the ability to restate comparative-period data without changing ledgers that are already closed.</li></ol><h3>For Accounting Software Vendors</h3><ol><li>Make sure financial statement templates and consolidation modules support the PSAK 118 structure before clients close the first quarter of 2027.</li></ol>",
+    "faqHtml": "<h3>When does PSAK 118 take effect?</h3><p>PSAK 118 applies to financial years beginning on or after 1 January 2027. Earlier application is permitted.</p><h3>How does PSAK 118 differ from PSAK 201?</h3><p>PSAK 118 requires the subtotals operating profit or loss and profit or loss before financing and income tax, groups income and expenses into operating, investing and financing categories, and requires disclosure of management-defined performance measures (MPMs).</p><h3>Does PSAK 118 apply to all companies?</h3><p>According to IAI, PSAK 118 affects the presentation of financial statements of all companies in all industries that use SAK Indonesia.</p>",
+    "dataFigure": "1 Jan 2027",
+    "dataLabel": "PSAK 118 applies to financial years beginning on or after this date",
+    "dataSource": "DSAK IAI, via DDTCNews, 6 December 2026",
+    "seoTitle": "PSAK 118 From 1 January 2027: Operating Profit and MPMs",
+    "seoDescription": "PSAK 118 replaces PSAK 201 from 1 January 2027: mandatory operating profit subtotal, operating-investing-financing categories and MPM disclosure.",
+    "audience": [
+      "CFO",
+      "Controller",
+      "CIO",
+      "Head of Accounting"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/psak-118-berlaku-1-januari-2027-laba-operasi-uktm-laporan-keuangan-perusahaan-en.png"
+  },
+  "ja": {
+    "title": "PSAK118が2027年1月1日に適用開始　損益計算書に営業損益の小計、経営者定義の業績指標の開示を義務化",
+    "dek": "2027年1月1日以降に開始する事業年度から、PSAK118がPSAK201に代わり、インドネシア財務会計基準（SAK Indonesia）を使う全企業の損益の表示方法を変える。収益と費用は営業・投資・財務の区分に分類し、経営者が財務諸表の外で使う業績指標の開示も求められる。財務部門にとっては勘定科目体系、ERP、投資家向け説明にまで影響が及ぶ。",
+    "summaryHtml": "<ul><li>財務諸表における表示及び開示に関するPSAK118は、インドネシア公認会計士協会の財務会計基準審議会（DSAK IAI）が2025年5月28日に承認した。IASBのIFRS第18号を採用し、PSAK201を置き換える（DDTCNews）。</li><li>PSAK118は2027年1月1日以降に開始する事業年度に適用され、早期適用も認められる。IAIは、PSAK118の適用があらゆる業種の全企業の財務諸表の表示に影響すると記している（DDTCNews）。</li><li>損益計算書では、営業損益、財務及び法人所得税前損益、当期損益の小計表示が求められる。収益と費用は営業・投資・財務のいずれかに分類し、法人所得税と非継続事業は別に表示する（DDTCNews、Fortune Indonesia）。</li><li>経営者が定義した業績指標（UKTM）の開示が新たに導入される。経営者が財務諸表の外の公表資料で用いる小計を指す。注記は大きく、キャッシュ・フロー計算書は一部変わる一方、財政状態計算書と持分変動計算書の変更はわずかだ（DDTCNews）。</li><li>DSAK IAIは2026年5月6日承認の適用ガイダンス（Buletin Implementasi）第12号を公表し、ヘッジ指定のない為替デリバティブの分類やグループ内貸付の為替差損益など、PSAK118に関する四つの論点を示した（DDTCNews）。BATS Consultingによれば、PSAK118は遡及適用される（BATS Consulting）。</li></ul>",
+    "analysisHtml": "<h3>営業損益に統一定義</h3><p>これまで企業は損益計算書の項目構成を比較的自由に決めることができ、同業他社と営業利益を比べられないことが多かった。PSAK118は必須の小計と統一区分でその余地を狭める。実務上の影響は見た目以上に大きい。為替デリバティブやグループ内貸付の為替差損益などは、企業の慣行ではなく基準が定める区分に置かなければならない。このため2027年に報告される営業利益は、取締役会や業績目標で使ってきた数値と異なる可能性がある。</p><h3>UKTM：財務諸表外の数値にも監査対象の説明が必要に</h3><p>多くの企業はコア利益といった指標を公表資料や投資家向け資料で使っている。PSAK118はこれを禁じないが、公表資料で用いる場合は注記で開示し、基準が定める小計と比較しなければならない。Fortune Indonesiaは、コア利益という用語は会計基準に存在しないと指摘している。市場に示す数値が監査済みの報告書と直接結び付くため、IR、財務、広報の各部門は定義をそろえる必要がある。</p><h3>技術的な作業は最終報告書ではなくシステムにある</h3><p>営業・投資・財務への区分を整然と行うには、ERPの勘定科目体系で各勘定を区分に対応付けておく必要がある。ガイダンスが示す論点、たとえばリスク管理対象の項目の区分に従う為替デリバティブや、親子会社間貸付の為替差損益は、同じ勘定でも目的によって区分が変わり得ることを示す。BATS Consultingによれば遡及適用となるため、前年度の比較数値も組み替えが必要になる可能性が高い。2027年第1四半期の決算後に対応付けを始める企業は時間切れになる恐れがある。</p><h3>注視すべき点</h3><p>今回参照した資料は、最初の期中報告での比較情報の示し方など経過措置の詳細を十分には説明していない。詳細はIAIのSAK OnlineにあるPSAK118の全文に記載されており、会計部門と監査人が直接確認すべきだ。資本市場や金融セクターの規制当局が求める報告様式をどう調整するかも注目点で、こうした様式は通常、会計基準に連動する。</p>",
+    "actionHtml": "<h3>CFO・経理責任者</h3><ol><li>すべての収益・費用勘定を営業・投資・財務の区分に対応付け、為替差損益やデリバティブなど判断が分かれる項目の決定を文書化する。</li><li>試行として2026年度の損益計算書をPSAK118の様式で組み替え、営業利益がどの程度変わるかを確認する。</li><li>公表資料、プレスリリース、投資家向け資料で使う業績指標をすべて洗い出し、継続使用してUKTMとして開示するものを決める。</li></ol><h3>CIO・ERP担当</h3><ol><li>勘定科目体系にPSAK118の区分属性を追加し、ERPの自動帳票で必須の小計を出力できるようにする。</li><li>締め済みの元帳を変更せずに比較期間のデータを組み替えられる仕組みを用意する。</li></ol><h3>会計ソフトベンダー</h3><ol><li>顧客が2027年第1四半期を締める前に、財務諸表テンプレートと連結モジュールをPSAK118の構造に対応させる。</li></ol>",
+    "faqHtml": "<h3>PSAK118はいつから適用されるのか？</h3><p>2027年1月1日以降に開始する事業年度から適用される。早期適用も認められる。</p><h3>PSAK118はPSAK201と何が違うのか？</h3><p>営業損益と財務及び法人所得税前損益の小計を義務付け、収益と費用を営業・投資・財務に区分し、経営者が定義した業績指標（UKTM）の開示を求める点が異なる。</p><h3>PSAK118はすべての企業に適用されるのか？</h3><p>IAIによれば、SAK Indonesiaを使うあらゆる業種の全企業の財務諸表の表示に影響する。</p>",
+    "dataFigure": "2027年1月",
+    "dataLabel": "PSAK118の適用開始（2027年1月1日以降に開始する事業年度）",
+    "dataSource": "DSAK IAI、DDTCNews（2026年12月6日）",
+    "seoTitle": "PSAK118、2027年1月適用　営業損益の小計を義務化",
+    "seoDescription": "PSAK118が2027年1月1日からPSAK201に代わり適用。営業損益の小計、営業・投資・財務の区分、経営者定義の業績指標の開示を義務付ける。",
+    "audience": [
+      "CFO",
+      "経理責任者",
+      "CIO",
+      "会計部門責任者"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/psak-118-berlaku-1-januari-2027-laba-operasi-uktm-laporan-keuangan-perusahaan-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/psak-118-berlaku-1-januari-2027-laba-operasi-uktm-laporan-keuangan-perusahaan.png"
+}

@@ -1,7 +1,512 @@
 {
-  "generatedAt": "2026-12-29T03:06:02+07:00",
+  "generatedAt": "2026-12-30T03:07:18+07:00",
   "site": "B2B Tech Asia Review",
   "articles": [
+    {
+      "slug": "komdigi-145-aduan-kuota-hangus-se-4-2026-jawaban-operator-layanan-pelanggan",
+      "category": "Customer Engagement & CX",
+      "articleType": "analisis",
+      "title": "Komdigi Terima 145 Aduan Internet, 117 soal Kuota Hangus: 18 dari 20 Jawaban Operator Dinilai Belum Tuntas",
+      "dek": "Komdigi mencatat 145 tiket pengaduan layanan internet selama 30 September hingga 15 November 2026, mayoritas terkait sisa kuota yang hangus, dan menilai sebagian besar jawaban operator yang ditinjau belum menjelaskan masalah secara memadai. Regulator meminta operator memperbarui prosedur penanganan keluhan di call center dan gerai. Bagi semua bisnis berbasis langganan dan prabayar, ini contoh bagaimana regulator mulai menilai kualitas jawaban, bukan hanya jumlah keluhan.",
+      "summaryHtml": "<ul><li>Kementerian Komunikasi dan Digital (Komdigi) menerima 145 tiket pengaduan layanan internet untuk periode 30 September–15 November 2026. Sebanyak 131 tiket masuk lewat SPID, dan 117 di antaranya (89,3%) terkait kuota hangus; 14 tiket lainnya masuk lewat SP4N-LAPOR! (Bisnis.com, Investor Trust).</li><li>Komdigi meninjau jawaban operator atas 20 tiket: 18 jawaban dinilai baru sebagian menjawab persoalan dan perlu penjelasan lanjutan, sementara 2 tiket masih membutuhkan penjelasan yang lebih memadai bagi pelanggan. Komdigi meminta operator memperbarui prosedur layanan dan penyelesaian keluhan di call center dan gerai, serta akan memantau secara berkala (Bisnis.com).</li><li>Surat Edaran Komdigi Nomor 4 Tahun 2026, yang terbit menindaklanjuti Putusan MK Nomor 273/PUU-XXIII/2025, mewajibkan operator menyediakan paket dengan dan tanpa akumulasi kuota, melarang biaya tambahan atas sisa kuota, dan mewajibkan informasi harga, masa aktif, serta perlakuan sisa kuota disampaikan sebelum pembelian (Bisnis.com, Investor Trust, Kontan).</li><li>Direktur Strategi dan Kebijakan Infrastruktur Digital Komdigi Denny Setiawan menyatakan, \"Jadi, boleh non-rollover, tapi harus ada perlindungan sisa kuota.\" Mekanisme yang dikaji bersama operator meliputi perpanjangan masa aktif, pengalihan manfaat, serta kompensasi atau pengembalian dana, tanpa menaikkan tarif (Bisnis.com).</li><li>Menurut evaluasi Komdigi, paket dengan akumulasi tercatat 92 dari 101 paket di XLSMART, 23 dari 94 di Indosat, dan 19 dari 95 di Telkomsel. Bisnis.com menyebut angka ini dari laporan September 2026, sedangkan Investor Trust menyebutnya data hingga Oktober 2026. Pada November, ketiga operator menambah jenis paket dengan akumulasi (Bisnis.com, Investor Trust).</li></ul>",
+      "analysisHtml": "<h3>Regulator mulai menilai isi jawaban, bukan hanya jumlah tiket</h3><p>Angka 145 tiket dalam sekitar enam pekan terlihat kecil dibanding jumlah pelanggan seluler. Yang lebih penting adalah cara Komdigi membacanya: regulator membuka jawaban operator dan menilai apakah jawaban itu benar-benar menyelesaikan masalah. Dari 20 jawaban yang ditinjau, 18 dinilai baru sebagian. Ini pergeseran dari pengawasan berbasis angka, seperti waktu respons atau jumlah tiket selesai, ke pengawasan berbasis kualitas. Bagi pemimpin layanan pelanggan, metrik internal seperti tiket ditutup dalam 24 jam tidak lagi cukup bila isi jawabannya tidak menjawab pertanyaan pelanggan.</p><h3>Transparansi sebelum pembelian menjadi kewajiban</h3><p>SE 4/2026 memindahkan sebagian beban layanan pelanggan ke titik penjualan: harga, masa aktif, dan nasib sisa kuota harus jelas sebelum pelanggan membayar. Logikanya sederhana. Banyak keluhan kuota hangus lahir dari ekspektasi yang tidak dikelola saat pembelian. Bila informasi itu disajikan dengan jelas di aplikasi, situs, dan gerai, volume keluhan kemungkinan turun dengan sendirinya. Pendekatan Denny, yang membolehkan paket tanpa akumulasi asalkan ada perlindungan, menunjukkan regulator tidak memaksakan satu model produk, tetapi menuntut kejelasan dan pilihan.</p><h3>Jarak antaroperator masih lebar</h3><p>Data cakupan paket dengan akumulasi menunjukkan pendekatan operator berbeda: satu operator sudah menerapkannya di sebagian besar paket, dua lainnya baru di kurang dari seperempat paket dan lebih mengandalkan notifikasi. Komdigi sendiri menyebut ada kemajuan dan ketiga operator menambah jenis paket pada November. Perlu dicermati bahwa dua sumber berbeda soal periode data, September atau Oktober, dan bahwa jumlah paket tidak sama dengan jumlah pelanggan yang terlindungi, karena sumber tidak menyebut porsi penjualan tiap paket.</p><h3>Yang belum jelas</h3><p>Sumber yang kami baca tidak menyebut tanggal efektif SE 4/2026 secara tegas, tenggat bagi operator untuk melindungi seluruh paket, maupun sanksi bila perlindungan tidak diterapkan. Mekanisme pengalihan manfaat juga masih dikaji. Karena itu, tahap berikutnya yang perlu dipantau adalah apakah Komdigi akan menerbitkan aturan yang lebih mengikat atau cukup mengandalkan pemantauan berkala dan tekanan publik, termasuk dari YLKI yang menyatakan akan memantau pelaksanaan dan membuka kanal pengaduan.</p>",
+      "actionHtml": "<h3>Untuk Kepala Customer Experience dan Contact Center</h3><ol><li>Audit sampel jawaban keluhan, bukan hanya waktu respons: apakah setiap jawaban menyebut penyebab, solusi, dan langkah berikutnya secara spesifik.</li><li>Siapkan templat jawaban untuk keluhan yang sering naik ke regulator, dan pastikan agen di call center dan gerai memakai informasi produk yang sama.</li><li>Lacak tiket yang dieskalasi pelanggan ke kanal pemerintah atau lembaga konsumen sebagai metrik risiko tersendiri.</li></ol><h3>Untuk Product Manager Layanan Prabayar dan Langganan</h3><ol><li>Tampilkan harga, masa aktif, dan perlakuan saldo atau kuota yang tersisa di halaman pembelian sebelum pelanggan membayar.</li><li>Kirim pengingat sebelum masa aktif atau saldo berakhir, seperti yang sudah mulai diterapkan sejumlah operator seluler.</li></ol><h3>Untuk CIO Perusahaan Pengguna Paket Data Korporat</h3><ol><li>Tinjau kontrak paket data karyawan dan perangkat IoT: pastikan ketentuan sisa kuota dan masa aktif tertulis jelas.</li></ol>",
+      "faqHtml": "<h3>Apa isi Surat Edaran Komdigi Nomor 4 Tahun 2026 soal kuota internet?</h3><p>SE ini mewajibkan operator menyediakan paket dengan dan tanpa akumulasi kuota, melarang biaya tambahan atas sisa kuota, dan mewajibkan informasi harga, masa aktif, serta perlakuan sisa kuota disampaikan sebelum pembelian.</p><h3>Apakah semua paket internet wajib rollover?</h3><p>Tidak. Menurut Komdigi, paket tanpa akumulasi tetap boleh, tetapi harus ada perlindungan sisa kuota, misalnya perpanjangan masa aktif, pengalihan manfaat, atau kompensasi.</p><h3>Ke mana mengadukan kuota hangus?</h3><p>Pelanggan diminta menghubungi operator lebih dulu dan menyimpan nomor tiket. Bila tidak selesai, aduan dapat disampaikan ke call center 159 atau lapor.go.id (SP4N-LAPOR!).</p>",
+      "dataFigure": "117",
+      "dataLabel": "dari 131 tiket aduan via SPID terkait kuota hangus, 30 September–15 November 2026",
+      "dataSource": "Komdigi, via Bisnis.com, 22 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Total aduan",
+            "value": 145,
+            "display": "145"
+          },
+          {
+            "label": "Via SPID",
+            "value": 131,
+            "display": "131"
+          },
+          {
+            "label": "Kuota hangus",
+            "value": 117,
+            "display": "117"
+          }
+        ]
+      },
+      "seoTitle": "Komdigi Terima 145 Aduan, 117 soal Kuota Hangus",
+      "seoDescription": "Komdigi terima 145 aduan layanan internet, 117 soal kuota hangus. 18 dari 20 jawaban operator dinilai belum tuntas. Ini isi SE Komdigi 4/2026.",
+      "audience": [
+        "Kepala Customer Experience",
+        "Kepala Contact Center",
+        "Product Manager",
+        "CIO"
+      ],
+      "tags": [
+        "Komdigi",
+        "Kuota hangus",
+        "SE Komdigi 4/2026",
+        "Operator seluler",
+        "Pengaduan konsumen",
+        "Telkomsel",
+        "Indosat",
+        "XLSMART"
+      ],
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "Komdigi Terima 145 Pengaduan Layanan Internet, Mayoritas Keluhkan Sisa Kuota",
+          "url": "https://teknologi.bisnis.com/read/20261222/101/2031553/komdigi-terima-145-pengaduan-layanan-internet-mayoritas-keluhkan-sisa-kuota",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Bisnis.com",
+          "title": "Hasil Evaluasi Kepatuhan Telkomsel, Indosat, dan XLSMART Terkait Kuota Hangus",
+          "url": "https://teknologi.bisnis.com/read/20261222/101/2031547/hasil-evaluasi-kepatuhan-telkomsel-indosat-dan-xlsmart-terkait-kuota-hangus",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Investor Trust",
+          "title": "Kemenkomdigi Terima 145 Aduan, Paling Banyak Soal Keluhan Kuota Hangus",
+          "url": "https://investortrust.id/business/126378/kemenkomdigi-terima-145-aduan-paling-banyak-soal-keluhan-kuota-hangus",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Kontan",
+          "title": "YLKI Apresiasi Aturan Perlindungan Sisa Kuota Internet",
+          "url": "https://industri.kontan.co.id/news/ylki-apresiasi-aturan-perlindungan-sisa-kuota-internet",
+          "date": "2026-08-31"
+        }
+      ],
+      "publishAt": "2026-12-30T10:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Komdigi Receives 145 Internet Service Complaints, 117 on Expired Data Quota: 18 of 20 Operator Replies Judged Incomplete",
+        "dek": "Komdigi recorded 145 internet service complaint tickets between 30 September and 15 November 2026, most about leftover data quota expiring, and found that most of the operator replies it reviewed did not explain the problem adequately. The regulator asked operators to update complaint handling procedures at call centres and outlets. For any subscription or prepaid business, it shows regulators starting to judge the quality of replies, not just the number of complaints.",
+        "summaryHtml": "<ul><li>The Ministry of Communication and Digital Affairs (Komdigi) received 145 internet service complaint tickets for 30 September–15 November 2026. 131 tickets came through SPID, of which 117 (89.3%) concerned expired quota; the other 14 came through SP4N-LAPOR! (Bisnis.com, Investor Trust).</li><li>Komdigi reviewed operator replies on 20 tickets: 18 replies were judged to address the issue only partly and to need further explanation, while 2 tickets still needed a more adequate explanation for the customer. Komdigi asked operators to update service and complaint resolution procedures at call centres and outlets, and will monitor periodically (Bisnis.com).</li><li>Komdigi Circular No. 4 of 2026, issued following Constitutional Court Ruling No. 273/PUU-XXIII/2025, requires operators to offer packages with and without quota accumulation, bans extra fees on leftover quota, and requires price, validity and treatment of leftover quota to be disclosed before purchase (Bisnis.com, Investor Trust, Kontan).</li><li>Komdigi Director of Digital Infrastructure Strategy and Policy Denny Setiawan said non-rollover packages are allowed as long as leftover quota is protected. Mechanisms under study with operators include extending validity, transferring benefits, and compensation or refunds, without raising tariffs (Bisnis.com).</li><li>According to Komdigi's evaluation, packages with accumulation numbered 92 of 101 at XLSMART, 23 of 94 at Indosat and 19 of 95 at Telkomsel. Bisnis.com says these figures come from the September 2026 report, while Investor Trust describes them as data up to October 2026. In November, all three operators added more package types with accumulation (Bisnis.com, Investor Trust).</li></ul>",
+        "analysisHtml": "<h3>The regulator now judges the content of replies, not just ticket counts</h3><p>145 tickets in about six weeks looks small next to the number of mobile subscribers. What matters more is how Komdigi read them: the regulator opened operators' replies and judged whether they actually resolved the problem. Of 20 replies reviewed, 18 were judged only partial. This is a shift from number-based oversight, such as response times or tickets closed, to quality-based oversight. For customer service leaders, internal metrics such as tickets closed within 24 hours are no longer enough if the content of the reply does not answer the customer's question.</p><h3>Transparency before purchase becomes an obligation</h3><p>Circular 4/2026 moves part of the customer service burden to the point of sale: price, validity and what happens to leftover quota must be clear before the customer pays. The logic is simple. Many expired-quota complaints stem from expectations not managed at purchase. If that information is presented clearly in apps, websites and outlets, complaint volumes are likely to fall on their own. Denny's approach, allowing packages without accumulation as long as there is protection, shows the regulator is not imposing a single product model but demanding clarity and choice.</p><h3>The gap between operators is still wide</h3><p>Data on package coverage with accumulation show different operator approaches: one operator already applies it to most packages, while the other two apply it to fewer than a quarter of their packages and rely more on notifications. Komdigi itself says there is progress and that all three operators added package types in November. Note that the two sources differ on the data period, September or October, and that the number of packages is not the same as the number of protected customers, since the sources do not give each package's share of sales.</p><h3>What is still unclear</h3><p>The sources we read do not clearly state the effective date of Circular 4/2026, a deadline for operators to protect all packages, or sanctions if protection is not applied. The benefit-transfer mechanism is also still under study. The next stage to watch is whether Komdigi issues a more binding regulation or relies on periodic monitoring and public pressure, including from the consumer foundation YLKI, which has said it will monitor implementation and open a complaint channel.</p>",
+        "actionHtml": "<h3>For Heads of Customer Experience and Contact Centres</h3><ol><li>Audit a sample of complaint replies, not just response times: does every reply state the cause, the solution and the next step specifically?</li><li>Prepare reply templates for complaints that often escalate to regulators, and make sure agents at call centres and outlets use the same product information.</li><li>Track tickets that customers escalate to government channels or consumer bodies as a separate risk metric.</li></ol><h3>For Prepaid and Subscription Product Managers</h3><ol><li>Show price, validity and treatment of remaining balance or quota on the purchase page before the customer pays.</li><li>Send reminders before validity or balance expires, as some mobile operators have already started doing.</li></ol><h3>For CIOs of Companies Using Corporate Data Plans</h3><ol><li>Review data plan contracts for employees and IoT devices: make sure terms on leftover quota and validity are written clearly.</li></ol>",
+        "faqHtml": "<h3>What does Komdigi Circular No. 4 of 2026 on internet quota say?</h3><p>It requires operators to offer packages with and without quota accumulation, bans extra fees on leftover quota, and requires price, validity and treatment of leftover quota to be disclosed before purchase.</p><h3>Must every internet package roll over unused quota?</h3><p>No. According to Komdigi, packages without accumulation are still allowed, but leftover quota must be protected, for example by extending validity, transferring benefits or compensation.</p><h3>Where can customers complain about expired quota?</h3><p>Customers should contact the operator first and keep the ticket number. If the issue is not resolved, they can complain to call centre 159 or lapor.go.id (SP4N-LAPOR!).</p>",
+        "dataFigure": "117",
+        "dataLabel": "of 131 complaint tickets via SPID concerned expired quota, 30 September–15 November 2026",
+        "dataSource": "Komdigi, via Bisnis.com, 22 December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "All tickets",
+              "value": 145,
+              "display": "145"
+            },
+            {
+              "label": "Via SPID",
+              "value": 131,
+              "display": "131"
+            },
+            {
+              "label": "Expired data",
+              "value": 117,
+              "display": "117"
+            }
+          ]
+        },
+        "seoTitle": "Komdigi Gets 145 Complaints, 117 on Expired Data Quota",
+        "seoDescription": "Komdigi received 145 internet complaints, 117 on expired quota, and judged 18 of 20 operator replies incomplete. What Circular 4/2026 requires.",
+        "audience": [
+          "Head of Customer Experience",
+          "Head of Contact Centre",
+          "Product Manager",
+          "CIO"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/komdigi-145-aduan-kuota-hangus-se-4-2026-jawaban-operator-layanan-pelanggan-en.png"
+      },
+      "ja": {
+        "title": "通信省に通信サービス苦情145件、117件がデータ容量失効　事業者回答20件中18件を「不十分」と評価",
+        "dek": "インドネシア通信デジタル省（Komdigi）は2026年9月30日から11月15日までにインターネットサービスの苦情145件を受け付け、その大半が未使用データ容量の失効に関するものだった。同省は確認した事業者回答の多くが問題を十分に説明していないと評価し、コールセンターと店舗の苦情処理手順の見直しを求めた。前払い・定額制ビジネス全般にとって、規制当局が苦情の件数だけでなく回答の質を評価し始めた例といえる。",
+        "summaryHtml": "<ul><li>Komdigiは2026年9月30日〜11月15日の期間に、インターネットサービスに関する苦情チケット145件を受け付けた。131件はSPID経由で、うち117件（89.3%）がデータ容量の失効に関するもの。残る14件はSP4N-LAPOR!経由だった（Bisnis.com、Investor Trust）。</li><li>同省は20件について事業者の回答を確認し、18件は問題に部分的にしか答えておらず追加説明が必要、2件は顧客へのより十分な説明が必要と判断した。コールセンターと店舗でのサービス・苦情解決手順の更新を事業者に求め、定期的に監視するとしている（Bisnis.com）。</li><li>憲法裁判所判決第273/PUU-XXIII/2025号を受けて出されたKomdigi通達2026年第4号は、データ繰り越しありとなしの両方のパッケージ提供、残容量への追加料金の禁止、購入前の価格・有効期間・残容量の扱いの明示を事業者に義務付けている（Bisnis.com、Investor Trust、Kontan）。</li><li>Komdigiのデジタルインフラ戦略・政策局長、Denny Setiawan氏は、繰り越しのないパッケージも認められるが残容量の保護が必要だと述べた。事業者と検討中の仕組みには有効期間の延長、特典の移転、補償・返金があり、料金を上げない形を目指す（Bisnis.com）。</li><li>Komdigiの評価では、繰り越し可能なパッケージはXLSMARTが101件中92件、Indosatが94件中23件、Telkomselが95件中19件だった。Bisnis.comは2026年9月の報告の数値とし、Investor Trustは同年10月までのデータとしている。11月には3社とも繰り越し可能なパッケージの種類を増やした（Bisnis.com、Investor Trust）。</li></ul>",
+        "analysisHtml": "<h3>規制当局はチケット数ではなく回答の中身を評価</h3><p>約6週間で145件という数字は、携帯電話の加入者数と比べれば小さい。より重要なのはKomdigiの読み方で、同省は事業者の回答を開いて実際に問題が解決されたかを評価した。確認した20件のうち18件は部分的と判断された。応答時間や処理件数といった数値に基づく監督から、質に基づく監督への転換である。カスタマーサービスの責任者にとって、24時間以内のチケット処理といった社内指標は、回答の中身が顧客の疑問に答えていなければもはや十分ではない。</p><h3>購入前の透明性が義務に</h3><p>通達第4号は顧客対応の負担の一部を販売時点に移す。価格、有効期間、残容量の扱いを顧客の支払い前に明示しなければならない。論理は単純で、容量失効の苦情の多くは購入時に期待値が管理されていないことから生じる。アプリやウェブサイト、店舗でこうした情報が明確に示されれば、苦情の件数は自然に減る可能性が高い。保護があれば繰り越しなしのパッケージも認めるというDenny氏の姿勢は、当局が単一の商品モデルを押し付けるのではなく、明確さと選択肢を求めていることを示す。</p><h3>事業者間の差は依然大きい</h3><p>繰り越し可能なパッケージの比率をみると、事業者の対応は異なる。1社はすでに大半のパッケージで適用している一方、残る2社は4分の1未満にとどまり、通知に頼る比重が大きい。Komdigi自身は進展があるとし、3社とも11月にパッケージの種類を増やした。ただし、データの対象期間が9月か10月かで二つの資料が異なること、またパッケージ数は保護される顧客数とは同じではなく、各パッケージの販売比率は示されていないことに注意が必要だ。</p><h3>まだ明確でない点</h3><p>参照した資料は、通達第4号の施行日、全パッケージを保護する期限、保護を実施しない場合の制裁を明示していない。特典移転の仕組みも検討段階にある。次に注目すべきは、Komdigiがより拘束力のある規則を出すのか、それとも定期的な監視と、実施状況を監視し苦情窓口を設けるとしている消費者団体YLKIなどの世論の圧力に委ねるのかである。</p>",
+        "actionHtml": "<h3>カスタマーエクスペリエンス・コンタクトセンター責任者</h3><ol><li>応答時間だけでなく苦情回答のサンプルを監査し、各回答が原因、解決策、次の手順を具体的に示しているかを確認する。</li><li>規制当局に上がりやすい苦情向けの回答テンプレートを用意し、コールセンターと店舗の担当者が同じ商品情報を使うようにする。</li><li>顧客が政府窓口や消費者団体に持ち込んだチケットを、独立したリスク指標として追跡する。</li></ol><h3>前払い・定額制サービスのプロダクトマネージャー</h3><ol><li>顧客の支払い前に、購入画面で価格、有効期間、残高・残容量の扱いを表示する。</li><li>一部の携帯事業者がすでに始めているように、有効期間や残高が切れる前にリマインダーを送る。</li></ol><h3>法人向けデータプランを利用する企業のCIO</h3><ol><li>従業員やIoT機器向けのデータプラン契約を見直し、残容量と有効期間の条件が明記されているか確認する。</li></ol>",
+        "faqHtml": "<h3>インターネット容量に関するKomdigi通達2026年第4号の内容は？</h3><p>繰り越しありとなしの両方のパッケージ提供、残容量への追加料金の禁止、購入前の価格・有効期間・残容量の扱いの明示を事業者に義務付けている。</p><h3>すべてのパッケージで繰り越しが義務なのか？</h3><p>義務ではない。Komdigiによれば、繰り越しのないパッケージも認められるが、有効期間の延長、特典の移転、補償などで残容量を保護する必要がある。</p><h3>容量失効の苦情はどこに申し立てるのか？</h3><p>まず事業者に連絡し、チケット番号を保管する。解決しない場合は、コールセンター159またはlapor.go.id（SP4N-LAPOR!）に申し立てることができる。</p>",
+        "dataFigure": "117件",
+        "dataLabel": "SPID経由の苦情131件のうちデータ容量失効に関するもの（2026年9月30日〜11月15日）",
+        "dataSource": "Komdigi、Bisnis.com（2026年12月22日）",
+        "chart": {
+          "bars": [
+            {
+              "label": "苦情総数",
+              "value": 145,
+              "display": "145件"
+            },
+            {
+              "label": "SPID経由",
+              "value": 131,
+              "display": "131件"
+            },
+            {
+              "label": "容量失効",
+              "value": 117,
+              "display": "117件"
+            }
+          ]
+        },
+        "seoTitle": "通信サービス苦情145件、117件が容量失効",
+        "seoDescription": "インドネシア通信デジタル省が苦情145件を受理、117件がデータ容量失効。事業者回答20件中18件を不十分と評価。通達2026年第4号の内容。",
+        "audience": [
+          "カスタマーエクスペリエンス責任者",
+          "コンタクトセンター責任者",
+          "プロダクトマネージャー",
+          "CIO"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/komdigi-145-aduan-kuota-hangus-se-4-2026-jawaban-operator-layanan-pelanggan-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/komdigi-145-aduan-kuota-hangus-se-4-2026-jawaban-operator-layanan-pelanggan.png"
+    },
+    {
+      "slug": "pmk-108-2025-pelaporan-rekening-crs-xml-3-0-coretax-lembaga-keuangan-2027",
+      "category": "Legal, Compliance & Governance Tech",
+      "articleType": "penjelasan",
+      "title": "Laporan Rekening ke DJP Mulai 2027 Pakai CRS XML Schema 3.0 via Coretax: Yang Berubah dari PMK 108/2025",
+      "dek": "Lembaga jasa keuangan yang wajib melaporkan informasi rekening nasabah untuk kepentingan pajak akan memakai templat dan skema baru mulai pelaporan 2027, mengikuti PMK 108/2025 dan standar CRS hasil amandemen OECD. Kanal penyampaian tetap Coretax DJP, tetapi kewajiban validasi pernyataan diri nasabah dan elemen data yang dilaporkan bertambah. Perubahan ini menyentuh sistem onboarding nasabah, KYC, dan pelaporan di bank, lembaga kustodian, entitas investasi, perusahaan asuransi tertentu, dan penyelenggara uang elektronik.",
+      "summaryHtml": "<ul><li>Pelaporan informasi rekening keuangan untuk kepentingan perpajakan sudah wajib sejak 2018 berdasarkan UU 9/2017, yang mengesahkan Perppu 1/2017 tentang akses informasi keuangan. Laporan 2018–2024 disampaikan lewat portal EOI di pajak.go.id dan sejak 2025 lewat Coretax DJP (Bisnis.com, IKPI).</li><li>Direktur Penyuluhan, Pelayanan, dan Hubungan Masyarakat DJP Inge Diana Rismawanti menyatakan, \"Untuk pelaporan tahun 2027, penyampaian laporan tetap dilakukan melalui Coretax DJP.\" Templat dan skemanya berubah mengikuti PMK 108/2025, yang menggantikan PMK 70/PMK.03/2017 (Bisnis.com).</li><li>Perubahan teknis utama adalah penggunaan CRS XML Schema 3.0 yang selaras dengan Common Reporting Standard OECD. Bisnis.com menyebut skema ini menggantikan XML Schema 2.0, sementara IKPI menyebut versi 1.0 dan 2.0. Pertukaran pertama berdasarkan CRS hasil amandemen dilakukan pada 2027 untuk data tahun 2026 (Bisnis.com, IKPI).</li><li>Lembaga keuangan kini wajib memvalidasi, bukan hanya mengumpulkan, pernyataan diri (self-certification) nasabah, termasuk memastikan negara residensi pajak dan memadukannya dengan uji tuntas KYC dan antipencucian uang. Elemen data baru antara lain status validitas pernyataan diri, status rekening lama atau baru, rekening bersama beserta jumlah pemegangnya, dan jenis rekening (Bisnis.com, IKPI).</li><li>Menurut IKPI, cakupan diperluas ke produk uang elektronik tertentu, seperti e-money dan dompet digital dengan saldo di atas US$10.000, serta mata uang digital bank sentral termasuk rupiah digital. Bisnis.com juga mencatat pertukaran data aset kripto dengan kerangka CARF dimulai pada 2026 untuk disampaikan mulai 2027 (IKPI, Bisnis.com).</li></ul>",
+      "analysisHtml": "<h3>Beban berpindah ke depan: saat nasabah membuka rekening</h3><p>Perubahan terbesar bukan di format file, melainkan di kewajiban memvalidasi pernyataan diri nasabah. Selama ini banyak lembaga keuangan memperlakukan formulir residensi pajak sebagai dokumen pelengkap pembukaan rekening. Dengan PMK 108/2025, lembaga harus memeriksa kewajaran pernyataan itu terhadap data KYC dan antipencucian uang yang dimilikinya. Artinya, proses onboarding digital yang serba cepat perlu menambah langkah pemeriksaan, atau setidaknya aturan otomatis yang menandai ketidaksesuaian, misalnya alamat atau nomor telepon luar negeri pada nasabah yang mengaku hanya residen Indonesia.</p><h3>Dompet digital ikut masuk radar</h3><p>Perluasan ke produk uang elektronik tertentu dan rupiah digital, sebagaimana dicatat IKPI, berarti pelaporan tidak lagi hanya urusan bank, kustodian, dan entitas investasi. Penyelenggara dompet digital yang selama ini tidak terbiasa dengan pelaporan CRS kemungkinan perlu membangun kemampuan identifikasi residensi pajak pengguna. Bersamaan dengan kerangka CARF untuk aset kripto, cakupan data yang mengalir ke otoritas pajak jelas melebar ke seluruh ekosistem keuangan digital. Perlu dicermati juga bahwa sumber yang kami baca tidak sepenuhnya seragam soal versi skema yang diganti, sehingga tim teknis sebaiknya merujuk langsung ke dokumen resmi DJP.</p><h3>Data yang lebih lengkap, bukan otomatis temuan</h3><p>IKPI mencatat bahwa perbedaan antara saldo yang dilaporkan lembaga keuangan dan yang tercantum di SPT tidak otomatis berarti ada harta yang disembunyikan; DJP dapat meminta klarifikasi kepada wajib pajak. Bagi perusahaan dan pemilik usaha, ini tetap menjadi sinyal untuk merapikan pencatatan rekening, termasuk rekening bersama dan rekening di luar negeri, karena data yang diterima DJP semakin rinci. Inge juga menegaskan bahwa kewajiban pelaporan ini sudah berjalan sejak 2018, bukan hal baru.</p><h3>Waktu yang sempit</h3><p>Menurut Bisnis.com, periode pelaporan dimulai 1 Januari, sehingga uji tuntas dengan ketentuan baru harus dijalankan sejak tanggal itu. Lembaga yang sistemnya belum menghasilkan elemen data baru akan menghadapi pekerjaan perbaikan data mundur ke belakang, yang biasanya jauh lebih mahal daripada memperbaiki proses di depan. Kemungkinan besar, vendor sistem core banking, sistem KYC, dan perangkat lunak pelaporan regulasi akan menjadi pihak yang paling sibuk dalam beberapa bulan pertama 2027.</p>",
+      "actionHtml": "<h3>Untuk Chief Compliance Officer dan Kepala Pelaporan Regulasi</h3><ol><li>Bandingkan elemen data di sistem saat ini dengan elemen baru PMK 108/2025: status validitas pernyataan diri, status rekening lama atau baru, rekening bersama dan jumlah pemegang, serta jenis rekening.</li><li>Tetapkan aturan pemeriksaan kewajaran pernyataan diri terhadap data KYC dan dokumentasikan hasilnya untuk keperluan pemeriksaan.</li><li>Pastikan tim teknis memakai spesifikasi CRS XML Schema 3.0 dari dokumen resmi DJP, bukan ringkasan pihak ketiga.</li></ol><h3>Untuk CIO dan Tim Produk Digital</h3><ol><li>Tambahkan pemeriksaan residensi pajak dalam alur onboarding digital tanpa membuat proses pembukaan rekening macet, misalnya dengan penandaan otomatis untuk ditinjau manual.</li><li>Untuk penyelenggara uang elektronik, petakan produk yang mungkin masuk kategori produk uang elektronik tertentu.</li></ol><h3>Untuk CFO Perusahaan</h3><ol><li>Rekonsiliasi saldo rekening perusahaan, termasuk rekening di luar negeri, dengan data yang dilaporkan dalam SPT.</li></ol>",
+      "faqHtml": "<h3>Apa yang berubah dalam pelaporan rekening keuangan ke DJP pada 2027?</h3><p>Penyampaian tetap melalui Coretax DJP, tetapi templat dan skema berubah mengikuti PMK 108/2025, dengan CRS XML Schema 3.0 dan elemen data baru seperti status validitas pernyataan diri dan status rekening bersama.</p><h3>Apakah e-wallet ikut dilaporkan ke DJP?</h3><p>Menurut IKPI, cakupan diperluas ke produk uang elektronik tertentu, seperti e-money dan dompet digital dengan saldo di atas US$10.000, serta mata uang digital bank sentral termasuk rupiah digital.</p><h3>Apakah selisih saldo rekening dan SPT berarti harta disembunyikan?</h3><p>Tidak otomatis. Menurut IKPI, perbedaan itu tidak serta-merta berarti ada harta yang disembunyikan, dan DJP dapat meminta klarifikasi kepada wajib pajak.</p>",
+      "dataFigure": "XML 3.0",
+      "dataLabel": "versi skema CRS untuk laporan rekening keuangan ke DJP mulai 2027",
+      "dataSource": "DJP, via Bisnis.com, 12 Desember 2026",
+      "seoTitle": "PMK 108/2025: Laporan Rekening ke DJP 2027 Pakai CRS XML 3.0",
+      "seoDescription": "Mulai 2027 laporan rekening keuangan ke DJP lewat Coretax memakai CRS XML Schema 3.0. Validasi pernyataan diri nasabah dan elemen data baru wajib.",
+      "audience": [
+        "Chief Compliance Officer",
+        "CIO",
+        "CFO",
+        "Kepala Pelaporan Regulasi"
+      ],
+      "tags": [
+        "PMK 108/2025",
+        "CRS",
+        "Coretax",
+        "DJP",
+        "Akses informasi keuangan",
+        "CARF",
+        "KYC"
+      ],
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "DJP Terapkan Skema Baru Pelaporan Data Rekening via Coretax Mulai 2027",
+          "url": "https://ekonomi.bisnis.com/read/20261212/259/2029050/djp-terapkan-skema-baru-pelaporan-data-rekening-via-coretax-mulai-2027",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "IKPI",
+          "title": "DJP Ubah Skema Pelaporan Rekening Keuangan Mulai 2027, Ini Perubahannya",
+          "url": "https://ikpi.or.id/articles/djp-ubah-skema-pelaporan-rekening-keuangan-mulai-2027-ini-perubahannya",
+          "date": "2026-12-11"
+        }
+      ],
+      "publishAt": "2026-12-30T09:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Financial Account Reports to Indonesia's Tax Office Move to CRS XML Schema 3.0 via Coretax From 2027: What PMK 108/2025 Changes",
+        "dek": "Financial institutions required to report customer account information for tax purposes will use a new template and scheme from the 2027 reporting cycle, under Finance Minister Regulation (PMK) 108/2025 and the OECD's amended Common Reporting Standard. Submission stays on the tax authority's Coretax system, but obligations to validate customer self-certifications and the data elements reported are growing. The change reaches customer onboarding, KYC and reporting systems at banks, custodians, investment entities, certain insurers and e-money issuers.",
+        "summaryHtml": "<ul><li>Reporting financial account information for tax purposes has been mandatory since 2018 under Law 9/2017, which enacted Government Regulation in Lieu of Law (Perppu) 1/2017 on access to financial information. Reports for 2018–2024 went through the EOI portal on pajak.go.id, and since 2025 through the Directorate General of Taxes' (DJP) Coretax system (Bisnis.com, IKPI).</li><li>DJP Director of Counselling, Services and Public Relations Inge Diana Rismawanti said reports for 2027 will still be submitted through Coretax. The template and scheme change under PMK 108/2025, which replaces PMK 70/PMK.03/2017 (Bisnis.com).</li><li>The main technical change is the use of CRS XML Schema 3.0, aligned with the OECD Common Reporting Standard. Bisnis.com says it replaces XML Schema 2.0, while IKPI mentions versions 1.0 and 2.0. The first exchange under the amended CRS takes place in 2027 for 2026 data (Bisnis.com, IKPI).</li><li>Financial institutions must now validate, not merely collect, customers' self-certifications, including confirming the country of tax residence and combining this with KYC and anti-money-laundering due diligence. New data elements include whether a valid self-certification was provided, whether an account is pre-existing or new, joint account status and the number of holders, and account type (Bisnis.com, IKPI).</li><li>According to IKPI, the scope is extended to specified electronic money products, such as e-money and e-wallets with balances above US$10,000, and to central bank digital currency, including the digital rupiah. Bisnis.com also notes that crypto-asset data exchange under the CARF framework begins in 2026, with reporting from 2027 (IKPI, Bisnis.com).</li></ul>",
+        "analysisHtml": "<h3>The burden moves to the front: account opening</h3><p>The biggest change is not the file format but the duty to validate customers' self-certifications. Many financial institutions have treated the tax residency form as a supplementary account-opening document. Under PMK 108/2025, institutions must check the reasonableness of that declaration against the KYC and anti-money-laundering data they hold. Fast digital onboarding will therefore need an extra checking step, or at least automated rules that flag inconsistencies, such as a foreign address or phone number for a customer who claims to be resident only in Indonesia.</p><h3>Digital wallets come onto the radar</h3><p>The extension to specified electronic money products and the digital rupiah, as noted by IKPI, means reporting is no longer only a matter for banks, custodians and investment entities. Digital wallet operators unfamiliar with CRS reporting will likely need to build the ability to identify users' tax residence. Together with the CARF framework for crypto assets, the scope of data flowing to the tax authority clearly widens across the digital finance ecosystem. It is also worth noting that the sources we read are not fully consistent on which schema version is being replaced, so technical teams should refer directly to DJP's official documents.</p><h3>Fuller data, not automatic findings</h3><p>IKPI notes that a difference between the balance reported by a financial institution and the one in a tax return does not automatically mean hidden assets; DJP may ask the taxpayer for clarification. For companies and business owners, this is still a signal to tidy up account records, including joint and offshore accounts, because the data DJP receives is becoming more detailed. Inge also stressed that this reporting obligation has been in place since 2018 and is not new.</p><h3>A narrow window</h3><p>According to Bisnis.com, the reporting period starts on 1 January, so due diligence under the new rules must be applied from that date. Institutions whose systems do not yet produce the new data elements will face backward data remediation, which is usually far more expensive than fixing the process at the front. Vendors of core banking systems, KYC systems and regulatory reporting software are likely to be the busiest parties in the first months of 2027.</p>",
+        "actionHtml": "<h3>For Chief Compliance Officers and Heads of Regulatory Reporting</h3><ol><li>Compare the data elements in current systems with the new PMK 108/2025 elements: self-certification validity, pre-existing or new account status, joint accounts and number of holders, and account type.</li><li>Set rules for checking the reasonableness of self-certifications against KYC data and document the results for audit purposes.</li><li>Make sure technical teams use the CRS XML Schema 3.0 specification from DJP's official documents, not third-party summaries.</li></ol><h3>For CIOs and Digital Product Teams</h3><ol><li>Add a tax residency check to the digital onboarding flow without stalling account opening, for example with automated flags for manual review.</li><li>E-money issuers should map which products may fall into the specified electronic money product category.</li></ol><h3>For Corporate CFOs</h3><ol><li>Reconcile company account balances, including offshore accounts, with the figures reported in tax returns.</li></ol>",
+        "faqHtml": "<h3>What changes in financial account reporting to DJP in 2027?</h3><p>Submission remains through Coretax, but the template and scheme change under PMK 108/2025, with CRS XML Schema 3.0 and new data elements such as self-certification validity and joint account status.</p><h3>Are e-wallets reported to DJP?</h3><p>According to IKPI, the scope is extended to specified electronic money products, such as e-money and e-wallets with balances above US$10,000, and to central bank digital currency, including the digital rupiah.</p><h3>Does a gap between account balances and a tax return mean hidden assets?</h3><p>Not automatically. According to IKPI, such a difference does not by itself mean assets were hidden, and DJP may ask the taxpayer for clarification.</p>",
+        "dataFigure": "XML 3.0",
+        "dataLabel": "CRS schema version for financial account reports to DJP from 2027",
+        "dataSource": "DJP, via Bisnis.com, 12 December 2026",
+        "seoTitle": "PMK 108/2025: Indonesia Account Reports Move to CRS XML 3.0",
+        "seoDescription": "From 2027, financial account reports to Indonesia's DJP via Coretax use CRS XML Schema 3.0, with mandatory self-certification checks and new data fields.",
+        "audience": [
+          "Chief Compliance Officer",
+          "CIO",
+          "CFO",
+          "Head of Regulatory Reporting"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pmk-108-2025-pelaporan-rekening-crs-xml-3-0-coretax-lembaga-keuangan-2027-en.png"
+      },
+      "ja": {
+        "title": "税務当局への金融口座報告、2027年からCoretax経由でCRS XMLスキーマ3.0に　PMK108/2025の変更点",
+        "dek": "税務目的で顧客の口座情報を報告する義務を負う金融機関は、財務大臣規則（PMK）2025年第108号とOECDの改正共通報告基準（CRS）に基づき、2027年の報告から新たな様式と仕組みを使う。提出先は引き続き国税総局（DJP）のCoretaxだが、顧客の自己宣誓の検証義務と報告データ項目が増える。銀行、カストディアン、投資事業体、一部の保険会社、電子マネー事業者の顧客受け入れ、KYC、報告システムに影響が及ぶ。",
+        "summaryHtml": "<ul><li>税務目的の金融口座情報の報告は、金融情報へのアクセスに関する法律代行政令（Perppu）2017年第1号を承認した法律2017年第9号に基づき、2018年から義務化されている。2018〜2024年分はpajak.go.idのEOIポータル、2025年からはDJPのCoretaxを通じて提出されている（Bisnis.com、IKPI）。</li><li>DJPのInge Diana Rismawanti広報・サービス局長は、2027年の報告も引き続きCoretaxで提出すると述べた。様式と仕組みは、PMK70/PMK.03/2017に代わるPMK108/2025に沿って変わる（Bisnis.com）。</li><li>主な技術的変更は、OECDの共通報告基準に沿ったCRS XMLスキーマ3.0の採用である。Bisnis.comは従来のXMLスキーマ2.0に代わるとし、IKPIは1.0と2.0に言及している。改正CRSに基づく初の情報交換は2026年分のデータについて2027年に行われる（Bisnis.com、IKPI）。</li><li>金融機関は顧客の自己宣誓を収集するだけでなく検証する義務を負い、税務上の居住国を確認したうえでKYC・マネーロンダリング対策のデューデリジェンスと突き合わせる。新たなデータ項目には、有効な自己宣誓の有無、既存口座か新規口座か、共同名義口座と名義人数、口座の種類などがある（Bisnis.com、IKPI）。</li><li>IKPIによれば、残高1万ドル超の電子マネーやデジタルウォレットといった特定電子マネー商品や、デジタルルピアを含む中央銀行デジタル通貨にも対象が広がる。Bisnis.comは、暗号資産の情報交換をCARFの枠組みで2026年に開始し、2027年から報告するとも伝えている（IKPI、Bisnis.com）。</li></ul>",
+        "analysisHtml": "<h3>負担は口座開設時へ前倒し</h3><p>最大の変更はファイル形式ではなく、顧客の自己宣誓を検証する義務である。多くの金融機関はこれまで税務上の居住地申告書を口座開設の付属書類として扱ってきた。PMK108/2025の下では、保有するKYC・マネーロンダリング対策のデータと照らして申告内容の妥当性を確認しなければならない。迅速さを重視するデジタル口座開設には確認工程を加えるか、少なくともインドネシアのみの居住者と申告した顧客に海外の住所や電話番号がある場合などに不一致を自動で検知する仕組みが必要になる。</p><h3>デジタルウォレットも捕捉対象に</h3><p>IKPIが指摘する特定電子マネー商品とデジタルルピアへの対象拡大により、報告はもはや銀行やカストディアン、投資事業体だけの問題ではなくなる。CRS報告に不慣れなデジタルウォレット事業者は、利用者の税務上の居住地を特定する体制づくりが必要になるとみられる。暗号資産向けのCARFと合わせ、税務当局に流れるデータの範囲はデジタル金融のエコシステム全体へ明確に広がる。また、置き換えられるスキーマのバージョンについて参照した資料の記述が完全には一致しないため、技術部門はDJPの公式文書を直接参照すべきだ。</p><h3>データは詳細に、ただし自動的な摘発ではない</h3><p>IKPIは、金融機関が報告した残高と申告書の残高の差がそのまま資産隠しを意味するわけではなく、DJPが納税者に説明を求めることができると指摘する。それでも企業や事業オーナーにとっては、DJPが受け取るデータが一段と詳細になる以上、共同名義口座や海外口座を含む口座記録を整理すべきだという合図になる。Inge局長も、この報告義務は2018年から続いており新しいものではないと強調した。</p><h3>限られた時間</h3><p>Bisnis.comによれば報告対象期間は1月1日に始まるため、新ルールに基づくデューデリジェンスは同日から実施しなければならない。新たなデータ項目をまだ出力できないシステムを持つ機関は、過去にさかのぼるデータ修正を迫られ、通常は入り口の工程を直すよりはるかに高くつく。勘定系、KYC、規制報告ソフトのベンダーが2027年の最初の数カ月で最も忙しくなる可能性が高い。</p>",
+        "actionHtml": "<h3>チーフ・コンプライアンス・オフィサー・規制報告責任者</h3><ol><li>現行システムのデータ項目を、有効な自己宣誓の有無、既存・新規口座の区分、共同名義口座と名義人数、口座の種類というPMK108/2025の新項目と比較する。</li><li>自己宣誓の妥当性をKYCデータと照合するルールを定め、検査に備えて結果を記録する。</li><li>技術部門には第三者の要約ではなく、DJPの公式文書にあるCRS XMLスキーマ3.0の仕様を使わせる。</li></ol><h3>CIO・デジタル商品担当</h3><ol><li>口座開設を滞らせない形で、デジタル口座開設の流れに税務上の居住地確認を加える。たとえば自動フラグを立てて人手で確認する。</li><li>電子マネー事業者は、特定電子マネー商品に該当し得る商品を洗い出す。</li></ol><h3>事業会社のCFO</h3><ol><li>海外口座を含む自社口座の残高を、税務申告書に記載した数値と照合する。</li></ol>",
+        "faqHtml": "<h3>2027年にDJPへの金融口座報告で何が変わるのか？</h3><p>提出は引き続きCoretaxで行うが、様式と仕組みはPMK108/2025に沿って変わり、CRS XMLスキーマ3.0と、自己宣誓の有効性や共同名義口座の状況といった新たなデータ項目が加わる。</p><h3>電子ウォレットもDJPに報告されるのか？</h3><p>IKPIによれば、残高1万ドル超の電子マネーやデジタルウォレットといった特定電子マネー商品と、デジタルルピアを含む中央銀行デジタル通貨にも対象が広がる。</p><h3>口座残高と申告書の差は資産隠しを意味するのか？</h3><p>自動的にそうなるわけではない。IKPIによれば、差があっても直ちに資産隠しとはみなされず、DJPは納税者に説明を求めることができる。</p>",
+        "dataFigure": "XML3.0",
+        "dataLabel": "2027年からDJPへの金融口座報告に使うCRSスキーマのバージョン",
+        "dataSource": "DJP、Bisnis.com（2026年12月12日）",
+        "seoTitle": "金融口座報告、2027年からCRS XML3.0に",
+        "seoDescription": "インドネシアでは2027年から、Coretax経由の金融口座報告にCRS XMLスキーマ3.0を採用。顧客の自己宣誓の検証と新たなデータ項目が義務となる。",
+        "audience": [
+          "チーフ・コンプライアンス・オフィサー",
+          "CIO",
+          "CFO",
+          "規制報告責任者"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pmk-108-2025-pelaporan-rekening-crs-xml-3-0-coretax-lembaga-keuangan-2027-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pmk-108-2025-pelaporan-rekening-crs-xml-3-0-coretax-lembaga-keuangan-2027.png"
+    },
+    {
+      "slug": "psak-118-berlaku-1-januari-2027-laba-operasi-uktm-laporan-keuangan-perusahaan",
+      "category": "FinTech & Financial Operations",
+      "articleType": "penjelasan",
+      "title": "PSAK 118 Berlaku 1 Januari 2027: Laporan Laba Rugi Wajib Punya Subtotal Laba Operasi dan Ungkapkan UKTM",
+      "dek": "Mulai periode yang dimulai 1 Januari 2027, PSAK 118 menggantikan PSAK 201 dan mengubah cara semua perusahaan pengguna SAK Indonesia menyajikan laba rugi. Pendapatan dan beban harus dikelompokkan ke kategori operasi, investasi, dan pendanaan, dan ukuran kinerja yang dipakai manajemen di luar laporan keuangan kini wajib diungkapkan. Bagi tim keuangan, perubahan ini menyentuh bagan akun, sistem ERP, dan komunikasi ke investor.",
+      "summaryHtml": "<ul><li>PSAK 118 tentang Penyajian dan Pengungkapan dalam Laporan Keuangan disahkan Dewan Standar Akuntansi Keuangan Ikatan Akuntan Indonesia (DSAK IAI) pada 28 Mei 2025. Standar ini mengadopsi IFRS 18 dari IASB dan menggantikan PSAK 201 (DDTCNews).</li><li>PSAK 118 berlaku untuk periode tahun buku yang dimulai pada atau setelah 1 Januari 2027, dan penerapan dini diizinkan. IAI menulis, \"Penerapan PSAK 118 akan berdampak terhadap penyajian laporan keuangan seluruh perusahaan di seluruh industri\" (DDTCNews).</li><li>Laporan laba rugi wajib menyajikan subtotal laba rugi operasi, laba rugi sebelum pendanaan dan pajak penghasilan, serta laba rugi. Pendapatan dan beban diklasifikasikan ke kategori operasi, investasi, atau pendanaan, sedangkan pajak penghasilan dan operasi yang dihentikan disajikan terpisah (DDTCNews, Fortune Indonesia).</li><li>Standar ini memperkenalkan pengungkapan ukuran kinerja yang ditentukan manajemen (UKTM), yaitu subtotal yang dipakai manajemen dalam komunikasi publik di luar laporan keuangan. Catatan atas laporan keuangan berubah signifikan, laporan arus kas berubah sebagian, sedangkan laporan posisi keuangan dan perubahan ekuitas hanya sedikit berubah (DDTCNews).</li><li>DSAK IAI menerbitkan Buletin Implementasi Volume 12, disetujui 6 Mei 2026, yang memuat empat isu penerapan PSAK 118, antara lain klasifikasi derivatif valuta asing yang tidak ditetapkan sebagai lindung nilai dan selisih kurs pinjaman antarperusahaan dalam grup (DDTCNews). Menurut BATS Consulting, PSAK 118 diterapkan secara retrospektif (BATS Consulting).</li></ul>",
+      "analysisHtml": "<h3>Laba operasi kini punya definisi baku</h3><p>Selama ini setiap perusahaan relatif bebas menyusun pos-pos laporan laba rugi, sehingga angka laba operasi dua perusahaan di sektor yang sama sering tidak bisa dibandingkan. PSAK 118 menutup ruang itu dengan subtotal wajib dan kategori yang seragam. Dampak praktisnya lebih besar dari kelihatannya: pos seperti derivatif valuta asing atau selisih kurs pinjaman antarperusahaan dalam grup harus ditempatkan di kategori yang ditentukan standar, bukan menurut kebiasaan perusahaan. Akibatnya, laba operasi yang dilaporkan pada 2027 bisa berbeda dari angka yang biasa dipakai dalam rapat direksi atau target kinerja.</p><h3>UKTM: angka yang dipakai di luar laporan kini diaudit konteksnya</h3><p>Banyak perusahaan memakai ukuran seperti laba inti dalam paparan publik dan materi investor. PSAK 118 tidak melarang ukuran itu, tetapi bila dipakai dalam komunikasi publik, perusahaan wajib mengungkapkannya dalam catatan laporan keuangan dan membandingkannya dengan subtotal yang ditentukan standar. Fortune Indonesia mencatat bahwa istilah laba inti tidak dikenal dalam standar akuntansi. Konsekuensinya, divisi hubungan investor, keuangan, dan komunikasi korporat perlu sepakat definisi yang sama, karena angka yang disampaikan ke pasar kini terhubung langsung ke laporan yang diaudit.</p><h3>Pekerjaan teknis ada di sistem, bukan di laporan akhir</h3><p>Pengelompokan ke kategori operasi, investasi, dan pendanaan hanya bisa dilakukan dengan rapi bila bagan akun di sistem ERP sudah memetakan setiap akun ke kategori itu. Isu dalam Buletin Implementasi, seperti derivatif valas yang mengikuti kategori pos yang dikelola risikonya atau selisih kurs pinjaman induk dan anak, menunjukkan bahwa satu akun bisa masuk kategori berbeda tergantung tujuannya. Karena penerapan bersifat retrospektif menurut BATS Consulting, angka pembanding tahun sebelumnya kemungkinan juga perlu disajikan ulang. Perusahaan yang baru memetakan akun setelah tutup buku kuartal pertama 2027 berisiko kehabisan waktu.</p><h3>Yang perlu dicermati</h3><p>Sumber yang kami baca tidak merinci ketentuan transisi secara lengkap, misalnya bagaimana angka pembanding disajikan pada laporan interim pertama. Detail itu ada di naskah lengkap PSAK 118 di SAK Online IAI dan perlu dibaca langsung oleh tim akuntansi dan auditor. Perlu dicermati juga bagaimana regulator pasar modal dan sektor keuangan menyesuaikan format laporan yang mereka minta, karena format itu biasanya mengikuti standar akuntansi.</p>",
+      "actionHtml": "<h3>Untuk CFO dan Controller</h3><ol><li>Petakan setiap akun pendapatan dan beban ke kategori operasi, investasi, atau pendanaan, dan dokumentasikan keputusan untuk pos yang ambigu seperti selisih kurs dan derivatif.</li><li>Susun ulang laporan laba rugi 2026 dengan format PSAK 118 sebagai uji coba, untuk melihat seberapa besar perubahan laba operasi.</li><li>Daftar semua ukuran kinerja yang dipakai dalam paparan publik, siaran pers, dan materi investor, lalu putuskan mana yang akan tetap dipakai dan diungkapkan sebagai UKTM.</li></ol><h3>Untuk CIO dan Tim ERP</h3><ol><li>Tambahkan atribut kategori PSAK 118 di bagan akun dan pastikan laporan otomatis dari ERP dapat menghasilkan subtotal yang diwajibkan.</li><li>Siapkan kemampuan menyajikan ulang data periode pembanding tanpa mengubah buku besar yang sudah ditutup.</li></ol><h3>Untuk Vendor Software Akuntansi</h3><ol><li>Pastikan templat laporan keuangan dan modul konsolidasi sudah mendukung struktur PSAK 118 sebelum klien menutup buku kuartal pertama 2027.</li></ol>",
+      "faqHtml": "<h3>Kapan PSAK 118 mulai berlaku?</h3><p>PSAK 118 berlaku untuk periode tahun buku yang dimulai pada atau setelah 1 Januari 2027. Penerapan lebih awal diizinkan.</p><h3>Apa perbedaan PSAK 118 dengan PSAK 201?</h3><p>PSAK 118 mewajibkan subtotal laba rugi operasi dan laba rugi sebelum pendanaan dan pajak penghasilan, mengelompokkan pendapatan dan beban ke kategori operasi, investasi, dan pendanaan, serta mewajibkan pengungkapan ukuran kinerja yang ditentukan manajemen (UKTM).</p><h3>Apakah PSAK 118 berlaku untuk semua perusahaan?</h3><p>Menurut IAI, penerapan PSAK 118 berdampak pada penyajian laporan keuangan seluruh perusahaan di seluruh industri yang memakai SAK Indonesia.</p>",
+      "dataFigure": "1 Jan 2027",
+      "dataLabel": "awal berlakunya PSAK 118 untuk periode tahun buku yang dimulai pada atau setelah tanggal ini",
+      "dataSource": "DSAK IAI, via DDTCNews, 6 Desember 2026",
+      "seoTitle": "PSAK 118 Berlaku 1 Januari 2027: Laba Operasi dan UKTM",
+      "seoDescription": "PSAK 118 gantikan PSAK 201 mulai 1 Januari 2027: subtotal laba operasi wajib, kategori operasi-investasi-pendanaan, dan pengungkapan UKTM.",
+      "audience": [
+        "CFO",
+        "Controller",
+        "CIO",
+        "Kepala Akuntansi"
+      ],
+      "tags": [
+        "PSAK 118",
+        "IFRS 18",
+        "IAI",
+        "DSAK IAI",
+        "Laporan keuangan",
+        "UKTM",
+        "PSAK 201"
+      ],
+      "sources": [
+        {
+          "name": "DDTCNews",
+          "title": "PSAK 118 Mulai 2027, IAI: Laporan Keuangan Semua Perusahaan Terdampak",
+          "url": "https://news.ddtc.co.id/berita/nasional/1824692/psak-118-mulai-2027-iai-laporan-keuangan-semua-perusahaan-terdampak",
+          "date": "2026-12-06"
+        },
+        {
+          "name": "DDTCNews",
+          "title": "PSAK 118 Berlaku 2027, IAI Rilis Panduan untuk 4 Isu Penerapan",
+          "url": "https://news.ddtc.co.id/berita/nasional/1824733/psak-118-berlaku-2027-iai-rilis-panduan-untuk-4-isu-penerapan",
+          "date": "2026-12-07"
+        },
+        {
+          "name": "Fortune Indonesia",
+          "title": "PSAK 118 Berlaku Januari 2027, Bagaimana Dampak ke Lapkeu Emiten?",
+          "url": "https://www.fortuneidn.com/market/psak-118-berlaku-januari-2027-bagaimana-dampak-ke-lapkeu-emiten-00-3dhnm-lq56td",
+          "date": "2025-11-27"
+        },
+        {
+          "name": "BATS Consulting",
+          "title": "PSAK Berlaku 2027: Daftar Standar Baru dan Cara Mengungkapkannya di Laporan Keuangan 2026",
+          "url": "https://news.bats-consulting.com/articles/psak-berlaku-2027-daftar-standar-baru-dan-cara-mengungkapkannya-di-laporan-keuangan-2026",
+          "date": "2026-12-17"
+        }
+      ],
+      "publishAt": "2026-12-30T07:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "PSAK 118 Takes Effect 1 January 2027: Income Statements Must Show Operating Profit and Disclose Management Performance Measures",
+        "dek": "For periods beginning on 1 January 2027, PSAK 118 replaces PSAK 201 and changes how every company using Indonesian Financial Accounting Standards (SAK Indonesia) presents profit or loss. Income and expenses must be grouped into operating, investing and financing categories, and performance measures used by management outside the financial statements must now be disclosed. For finance teams, the change reaches the chart of accounts, ERP systems and investor communication.",
+        "summaryHtml": "<ul><li>PSAK 118 on Presentation and Disclosure in Financial Statements was approved by the Financial Accounting Standards Board of the Institute of Indonesia Chartered Accountants (DSAK IAI) on 28 May 2025. It adopts the IASB's IFRS 18 and replaces PSAK 201 (DDTCNews).</li><li>PSAK 118 applies to financial years beginning on or after 1 January 2027, and early application is permitted. IAI wrote that applying PSAK 118 will affect the presentation of financial statements of all companies in all industries (DDTCNews).</li><li>The income statement must show the subtotals operating profit or loss, profit or loss before financing and income tax, and profit or loss. Income and expenses are classified as operating, investing or financing, while income tax and discontinued operations are presented separately (DDTCNews, Fortune Indonesia).</li><li>The standard introduces disclosure of management-defined performance measures (MPMs, UKTM in Indonesian): subtotals management uses in public communication outside the financial statements. The notes change significantly, the cash flow statement partly, and the statement of financial position and statement of changes in equity only slightly (DDTCNews).</li><li>DSAK IAI issued Implementation Bulletin Volume 12, approved on 6 May 2026, covering four PSAK 118 application issues, including the classification of foreign-exchange derivatives not designated as hedges and exchange differences on intragroup loans (DDTCNews). According to BATS Consulting, PSAK 118 is applied retrospectively (BATS Consulting).</li></ul>",
+        "analysisHtml": "<h3>Operating profit now has a standard definition</h3><p>Until now each company has had considerable freedom in arranging income statement line items, so the operating profit of two companies in the same sector often could not be compared. PSAK 118 closes that gap with mandatory subtotals and uniform categories. The practical impact is bigger than it looks: items such as foreign-exchange derivatives or exchange differences on intragroup loans must be placed in the category the standard sets, not according to company habit. As a result, operating profit reported in 2027 may differ from the figure used in board meetings or performance targets.</p><h3>MPMs: figures used outside the report now need context in the audited statements</h3><p>Many companies use measures such as core profit in public presentations and investor materials. PSAK 118 does not ban them, but if they are used in public communication, the company must disclose them in the notes and compare them with the subtotals defined by the standard. Fortune Indonesia notes that the term core profit is not recognised in accounting standards. Investor relations, finance and corporate communications therefore need to agree on the same definitions, because figures given to the market are now linked directly to the audited report.</p><h3>The technical work is in the systems, not the final report</h3><p>Grouping items into operating, investing and financing categories can only be done cleanly if the chart of accounts in the ERP system already maps each account to a category. Issues in the Implementation Bulletin, such as FX derivatives following the category of the item whose risk they manage, or exchange differences on parent-subsidiary loans, show that one account can fall into different categories depending on its purpose. Because application is retrospective according to BATS Consulting, prior-year comparative figures will likely also need to be restated. Companies that only start mapping accounts after closing the first quarter of 2027 risk running out of time.</p><h3>What to watch</h3><p>The sources we read do not set out the transition provisions in full, for example how comparatives are presented in the first interim report. Those details are in the full text of PSAK 118 on IAI's SAK Online and should be read directly by accounting teams and auditors. It is also worth watching how capital market and financial sector regulators adjust the report formats they require, since those formats usually follow accounting standards.</p>",
+        "actionHtml": "<h3>For CFOs and Controllers</h3><ol><li>Map every income and expense account to the operating, investing or financing category, and document decisions for ambiguous items such as exchange differences and derivatives.</li><li>Restate the 2026 income statement in PSAK 118 format as a trial run to see how much operating profit changes.</li><li>List every performance measure used in public presentations, press releases and investor materials, then decide which will remain in use and be disclosed as MPMs.</li></ol><h3>For CIOs and ERP Teams</h3><ol><li>Add a PSAK 118 category attribute to the chart of accounts and make sure automated ERP reports can produce the required subtotals.</li><li>Prepare the ability to restate comparative-period data without changing ledgers that are already closed.</li></ol><h3>For Accounting Software Vendors</h3><ol><li>Make sure financial statement templates and consolidation modules support the PSAK 118 structure before clients close the first quarter of 2027.</li></ol>",
+        "faqHtml": "<h3>When does PSAK 118 take effect?</h3><p>PSAK 118 applies to financial years beginning on or after 1 January 2027. Earlier application is permitted.</p><h3>How does PSAK 118 differ from PSAK 201?</h3><p>PSAK 118 requires the subtotals operating profit or loss and profit or loss before financing and income tax, groups income and expenses into operating, investing and financing categories, and requires disclosure of management-defined performance measures (MPMs).</p><h3>Does PSAK 118 apply to all companies?</h3><p>According to IAI, PSAK 118 affects the presentation of financial statements of all companies in all industries that use SAK Indonesia.</p>",
+        "dataFigure": "1 Jan 2027",
+        "dataLabel": "PSAK 118 applies to financial years beginning on or after this date",
+        "dataSource": "DSAK IAI, via DDTCNews, 6 December 2026",
+        "seoTitle": "PSAK 118 From 1 January 2027: Operating Profit and MPMs",
+        "seoDescription": "PSAK 118 replaces PSAK 201 from 1 January 2027: mandatory operating profit subtotal, operating-investing-financing categories and MPM disclosure.",
+        "audience": [
+          "CFO",
+          "Controller",
+          "CIO",
+          "Head of Accounting"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/psak-118-berlaku-1-januari-2027-laba-operasi-uktm-laporan-keuangan-perusahaan-en.png"
+      },
+      "ja": {
+        "title": "PSAK118が2027年1月1日に適用開始　損益計算書に営業損益の小計、経営者定義の業績指標の開示を義務化",
+        "dek": "2027年1月1日以降に開始する事業年度から、PSAK118がPSAK201に代わり、インドネシア財務会計基準（SAK Indonesia）を使う全企業の損益の表示方法を変える。収益と費用は営業・投資・財務の区分に分類し、経営者が財務諸表の外で使う業績指標の開示も求められる。財務部門にとっては勘定科目体系、ERP、投資家向け説明にまで影響が及ぶ。",
+        "summaryHtml": "<ul><li>財務諸表における表示及び開示に関するPSAK118は、インドネシア公認会計士協会の財務会計基準審議会（DSAK IAI）が2025年5月28日に承認した。IASBのIFRS第18号を採用し、PSAK201を置き換える（DDTCNews）。</li><li>PSAK118は2027年1月1日以降に開始する事業年度に適用され、早期適用も認められる。IAIは、PSAK118の適用があらゆる業種の全企業の財務諸表の表示に影響すると記している（DDTCNews）。</li><li>損益計算書では、営業損益、財務及び法人所得税前損益、当期損益の小計表示が求められる。収益と費用は営業・投資・財務のいずれかに分類し、法人所得税と非継続事業は別に表示する（DDTCNews、Fortune Indonesia）。</li><li>経営者が定義した業績指標（UKTM）の開示が新たに導入される。経営者が財務諸表の外の公表資料で用いる小計を指す。注記は大きく、キャッシュ・フロー計算書は一部変わる一方、財政状態計算書と持分変動計算書の変更はわずかだ（DDTCNews）。</li><li>DSAK IAIは2026年5月6日承認の適用ガイダンス（Buletin Implementasi）第12号を公表し、ヘッジ指定のない為替デリバティブの分類やグループ内貸付の為替差損益など、PSAK118に関する四つの論点を示した（DDTCNews）。BATS Consultingによれば、PSAK118は遡及適用される（BATS Consulting）。</li></ul>",
+        "analysisHtml": "<h3>営業損益に統一定義</h3><p>これまで企業は損益計算書の項目構成を比較的自由に決めることができ、同業他社と営業利益を比べられないことが多かった。PSAK118は必須の小計と統一区分でその余地を狭める。実務上の影響は見た目以上に大きい。為替デリバティブやグループ内貸付の為替差損益などは、企業の慣行ではなく基準が定める区分に置かなければならない。このため2027年に報告される営業利益は、取締役会や業績目標で使ってきた数値と異なる可能性がある。</p><h3>UKTM：財務諸表外の数値にも監査対象の説明が必要に</h3><p>多くの企業はコア利益といった指標を公表資料や投資家向け資料で使っている。PSAK118はこれを禁じないが、公表資料で用いる場合は注記で開示し、基準が定める小計と比較しなければならない。Fortune Indonesiaは、コア利益という用語は会計基準に存在しないと指摘している。市場に示す数値が監査済みの報告書と直接結び付くため、IR、財務、広報の各部門は定義をそろえる必要がある。</p><h3>技術的な作業は最終報告書ではなくシステムにある</h3><p>営業・投資・財務への区分を整然と行うには、ERPの勘定科目体系で各勘定を区分に対応付けておく必要がある。ガイダンスが示す論点、たとえばリスク管理対象の項目の区分に従う為替デリバティブや、親子会社間貸付の為替差損益は、同じ勘定でも目的によって区分が変わり得ることを示す。BATS Consultingによれば遡及適用となるため、前年度の比較数値も組み替えが必要になる可能性が高い。2027年第1四半期の決算後に対応付けを始める企業は時間切れになる恐れがある。</p><h3>注視すべき点</h3><p>今回参照した資料は、最初の期中報告での比較情報の示し方など経過措置の詳細を十分には説明していない。詳細はIAIのSAK OnlineにあるPSAK118の全文に記載されており、会計部門と監査人が直接確認すべきだ。資本市場や金融セクターの規制当局が求める報告様式をどう調整するかも注目点で、こうした様式は通常、会計基準に連動する。</p>",
+        "actionHtml": "<h3>CFO・経理責任者</h3><ol><li>すべての収益・費用勘定を営業・投資・財務の区分に対応付け、為替差損益やデリバティブなど判断が分かれる項目の決定を文書化する。</li><li>試行として2026年度の損益計算書をPSAK118の様式で組み替え、営業利益がどの程度変わるかを確認する。</li><li>公表資料、プレスリリース、投資家向け資料で使う業績指標をすべて洗い出し、継続使用してUKTMとして開示するものを決める。</li></ol><h3>CIO・ERP担当</h3><ol><li>勘定科目体系にPSAK118の区分属性を追加し、ERPの自動帳票で必須の小計を出力できるようにする。</li><li>締め済みの元帳を変更せずに比較期間のデータを組み替えられる仕組みを用意する。</li></ol><h3>会計ソフトベンダー</h3><ol><li>顧客が2027年第1四半期を締める前に、財務諸表テンプレートと連結モジュールをPSAK118の構造に対応させる。</li></ol>",
+        "faqHtml": "<h3>PSAK118はいつから適用されるのか？</h3><p>2027年1月1日以降に開始する事業年度から適用される。早期適用も認められる。</p><h3>PSAK118はPSAK201と何が違うのか？</h3><p>営業損益と財務及び法人所得税前損益の小計を義務付け、収益と費用を営業・投資・財務に区分し、経営者が定義した業績指標（UKTM）の開示を求める点が異なる。</p><h3>PSAK118はすべての企業に適用されるのか？</h3><p>IAIによれば、SAK Indonesiaを使うあらゆる業種の全企業の財務諸表の表示に影響する。</p>",
+        "dataFigure": "2027年1月",
+        "dataLabel": "PSAK118の適用開始（2027年1月1日以降に開始する事業年度）",
+        "dataSource": "DSAK IAI、DDTCNews（2026年12月6日）",
+        "seoTitle": "PSAK118、2027年1月適用　営業損益の小計を義務化",
+        "seoDescription": "PSAK118が2027年1月1日からPSAK201に代わり適用。営業損益の小計、営業・投資・財務の区分、経営者定義の業績指標の開示を義務付ける。",
+        "audience": [
+          "CFO",
+          "経理責任者",
+          "CIO",
+          "会計部門責任者"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/psak-118-berlaku-1-januari-2027-laba-operasi-uktm-laporan-keuangan-perusahaan-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/psak-118-berlaku-1-januari-2027-laba-operasi-uktm-laporan-keuangan-perusahaan.png"
+    },
+    {
+      "slug": "cloudera-88-persen-perusahaan-indonesia-tambah-investasi-ai-tata-kelola-hambatan",
+      "category": "AI & Automation",
+      "articleType": "analisis",
+      "title": "Survei Cloudera: 88% Perusahaan Indonesia Tambah Investasi AI, 65% Terhambat Tata Kelola dan Kepatuhan",
+      "dek": "Survei global Cloudera terhadap 1.500 pemimpin TI mencatat 88% organisasi di Indonesia menaikkan investasi AI dibanding tahun sebelumnya, dan 70% mengalokasikan sedikitnya US$500.000 per tahun. Namun tata kelola, kekurangan keahlian, dan biaya inferensi kini menjadi penentu apakah AI bisa diperluas, bukan lagi soal anggaran.",
+      "summaryHtml": "<ul><li>Cloudera merilis laporan <em>The State of Enterprise AI 2026: The New Rules of Scale</em> pada 10 Desember 2026. Survei dilakukan Wakefield Research atas pesanan Cloudera terhadap 1.500 pemimpin dan pengambil keputusan TI di berbagai negara pada September 2026 (StorageNewsletter).</li><li>Untuk Indonesia, 88% organisasi menambah investasi AI dibanding tahun sebelumnya dan 70% mengalokasikan minimal US$500.000 per tahun untuk AI. Hambatan terbesar adalah tata kelola dan kepatuhan (65%), disusul kekurangan keahlian (55%), integrasi data (45%), dan mandat kedaulatan data (45%) (IndoTelko).</li><li>Lokasi, residensi, dan yurisdiksi data memengaruhi penempatan beban kerja AI di 88% organisasi Indonesia, lebih tinggi dari 84% secara global. Sebanyak 53% perusahaan Indonesia menjalankan AI di lebih dari satu lingkungan, dan 35% menyebut biaya token dan inferensi sebagai penghambat utama perluasan (IndoTelko).</li><li>Secara global, 89% responden membatasi atau merancang ulang kasus penggunaan AI karena konsumsi token yang naik, tetapi hanya 19% yang memantau biaya itu secara berkelanjutan. Sebanyak 98% pernah menarik kembali penerapan AI karena kegagalan, halusinasi, atau perilaku tak terduga (IndoTelko, StorageNewsletter).</li><li>Country Manager Cloudera Indonesia Sherlie Karnidta menilai perusahaan Indonesia menaikkan investasi AI tetapi menghadapi kompleksitas tata kelola, kesenjangan keahlian teknis, dan biaya inferensi yang berfluktuasi (IndoTelko).</li></ul>",
+      "analysisHtml": "<h3>Anggaran bukan lagi masalah utama</h3><p>Angka 88% menunjukkan bahwa di Indonesia pertanyaan soal AI sudah bergeser dari soal apakah perlu berinvestasi ke soal bagaimana menjalankannya dalam skala besar. Porsi perusahaan yang menaikkan belanja AI di Indonesia jauh di atas angka global, yang menurut laporan yang sama hanya 55%. Namun yang lebih penting adalah daftar hambatannya: tidak ada satu pun yang berkaitan dengan dana. Tata kelola, keahlian, integrasi data, dan kedaulatan data semuanya adalah masalah organisasi dan arsitektur. Artinya, perusahaan yang hanya menambah anggaran tanpa membenahi empat hal itu kemungkinan akan menghadapi proyek yang berhenti di tahap uji coba.</p><h3>Biaya inferensi: risiko yang belum diukur</h3><p>Data global paling mencolok adalah jarak antara 89% perusahaan yang terpaksa merancang ulang AI karena biaya token dan hanya 19% yang memantau biaya itu terus-menerus. Untuk Indonesia, 35% menyebut biaya token dan inferensi sebagai penghambat utama. Bagi CFO, ini mirip masa awal adopsi cloud: tagihan berbasis pemakaian tumbuh lebih cepat dari perkiraan karena tidak ada yang memantau per kasus penggunaan. Perlu dicermati bahwa harga layanan AI dari penyedia global umumnya dalam dolar AS, sehingga fluktuasi kurs ikut menambah ketidakpastian anggaran perusahaan Indonesia.</p><h3>Kedaulatan data membentuk arsitektur</h3><p>Sebanyak 88% organisasi Indonesia menyatakan aturan lokasi dan yurisdiksi data memengaruhi di mana mereka menjalankan AI, dan 53% sudah memakai lebih dari satu lingkungan. Bagi perusahaan Indonesia, ini berkaitan langsung dengan kewajiban pelindungan data pribadi dan aturan penempatan data yang berlaku di sektor tertentu, seperti keuangan. Konsekuensinya, perusahaan perlu merencanakan model yang berjalan di pusat data lokal, cloud berdaulat, dan cloud publik sekaligus, dengan kontrol yang sama di semua lingkungan. Ini menaikkan kebutuhan akan tim platform data, yang justru menjadi titik lemah karena 55% responden Indonesia mengeluhkan kekurangan keahlian.</p><h3>Yang tidak dikatakan survei</h3><p>Survei ini dipesan oleh Cloudera, vendor platform data hibrida, sehingga temuannya sejalan dengan solusi yang dijualnya. Laporan juga tidak menyebut berapa responden yang berasal dari Indonesia, sektor mereka, atau ukuran perusahaannya. Karena itu angka Indonesia sebaiknya dibaca sebagai indikasi arah, bukan ukuran pasar. Meski begitu, pola temuannya konsisten dengan laporan lain yang kami muat bulan ini: minat dan anggaran AI tinggi, tetapi penerapan di level produksi masih tertahan oleh tata kelola dan biaya.</p>",
+      "actionHtml": "<h3>Untuk CTO dan Kepala Data</h3><ol><li>Pasang pemantauan biaya token dan inferensi per kasus penggunaan sebelum memperluas proyek AI, termasuk ambang peringatan anggaran bulanan.</li><li>Petakan setiap kasus penggunaan AI berdasarkan kelas data (data pribadi, data keuangan, data umum) untuk menentukan lingkungan mana yang boleh dipakai.</li><li>Siapkan prosedur penarikan kembali (rollback) untuk setiap model di produksi, karena hampir semua responden global pernah harus menarik penerapan AI.</li></ol><h3>Untuk CFO</h3><ol><li>Minta laporan nilai bisnis versus biaya untuk setiap inisiatif AI, bukan hanya total belanja, sebelum menyetujui anggaran 2027.</li><li>Hitung sensitivitas biaya AI terhadap kurs dolar AS untuk layanan yang ditagih dalam mata uang asing.</li></ol><h3>Untuk Vendor AI dan Integrator</h3><ol><li>Tawarkan paket tata kelola dan kepatuhan PDP bersama solusi AI, karena hambatan inilah yang paling banyak disebut pembeli di Indonesia.</li></ol>",
+      "faqHtml": "<h3>Berapa persen perusahaan Indonesia yang menambah investasi AI?</h3><p>Menurut survei Cloudera yang dilakukan Wakefield Research pada September 2026, 88% organisasi di Indonesia menambah investasi AI dibanding tahun sebelumnya, dan 70% mengalokasikan minimal US$500.000 per tahun.</p><h3>Apa hambatan terbesar penerapan AI di perusahaan Indonesia?</h3><p>Tata kelola dan kepatuhan (65%), kekurangan keahlian (55%), integrasi data (45%), dan mandat kedaulatan data (45%). Sebanyak 35% juga menyebut biaya token dan inferensi sebagai penghambat utama perluasan.</p><h3>Mengapa biaya AI sulit dikendalikan?</h3><p>Biaya model AI dihitung per pemakaian token. Secara global 89% perusahaan harus membatasi atau merancang ulang AI karena biaya ini, tetapi hanya 19% yang memantaunya secara berkelanjutan.</p>",
+      "dataFigure": "88%",
+      "dataLabel": "organisasi di Indonesia menambah investasi AI dibanding tahun sebelumnya",
+      "dataSource": "Cloudera, State of Enterprise AI 2026, via IndoTelko, 28 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Kedaulatan",
+            "value": 45,
+            "display": "45%"
+          },
+          {
+            "label": "Integrasi",
+            "value": 45,
+            "display": "45%"
+          },
+          {
+            "label": "Keahlian",
+            "value": 55,
+            "display": "55%"
+          },
+          {
+            "label": "Tata kelola",
+            "value": 65,
+            "display": "65%"
+          }
+        ]
+      },
+      "seoTitle": "Cloudera: 88% Perusahaan Indonesia Tambah Investasi AI",
+      "seoDescription": "Survei Cloudera: 88% organisasi Indonesia menambah investasi AI, 70% belanja minimal US$500.000 per tahun. Tata kelola jadi hambatan utama (65%).",
+      "audience": [
+        "CTO",
+        "CIO",
+        "CFO",
+        "Kepala Data"
+      ],
+      "tags": [
+        "Cloudera",
+        "Investasi AI",
+        "Tata kelola AI",
+        "Biaya inferensi",
+        "Kedaulatan data",
+        "Wakefield Research"
+      ],
+      "sources": [
+        {
+          "name": "IndoTelko",
+          "title": "88% perusahaan di Indonesia tambah investasi di AI",
+          "url": "https://www.indotelko.com/read/1797985202/88-perusahaan-di-indonesia-tambah-investasi-di-ai",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "StorageNewsletter",
+          "title": "The AI Scale Trap: Why 89% of Enterprises Are Forced to Redesign AI Use Cases Amid Rising Costs",
+          "url": "https://www.storagenewsletter.com/2026/12/10/the-ai-scale-trap-why-89-of-enterprises-are-forced-to-redesign-ai-use-cases-amid-rising-costs/",
+          "date": "2026-12-10"
+        }
+      ],
+      "publishAt": "2026-12-30T06:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Cloudera Survey: 88% of Indonesian Companies Raise AI Investment, 65% Held Back by Governance and Compliance",
+        "dek": "A global Cloudera survey of 1,500 IT leaders found that 88% of organisations in Indonesia increased AI investment compared with the previous year, and 70% allocate at least US$500,000 a year. But governance, skills shortages and inference costs, not budgets, now decide whether AI can be scaled.",
+        "summaryHtml": "<ul><li>Cloudera released its report <em>The State of Enterprise AI 2026: The New Rules of Scale</em> on 10 December 2026. The survey was commissioned by Cloudera and fielded by Wakefield Research among 1,500 IT leaders and decision-makers in several countries in September 2026 (StorageNewsletter).</li><li>In Indonesia, 88% of organisations increased AI investment compared with the previous year and 70% allocate at least US$500,000 a year to AI. The biggest barrier is governance and compliance (65%), followed by skills shortages (55%), data integration (45%) and data sovereignty mandates (45%) (IndoTelko).</li><li>Data location, residency and jurisdiction influence where AI workloads are placed at 88% of Indonesian organisations, above 84% globally. 53% of Indonesian companies run AI across more than one environment, and 35% name token and inference costs as the main barrier to expansion (IndoTelko).</li><li>Globally, 89% of respondents have limited or redesigned AI use cases because of rising token consumption, yet only 19% track those costs continuously. 98% have pulled back an AI deployment because of failures, hallucinations or unexpected behaviour (IndoTelko, StorageNewsletter).</li><li>Cloudera Indonesia Country Manager Sherlie Karnidta said Indonesian companies are raising AI investment but face governance complexity, technical skills gaps and fluctuating inference costs (IndoTelko). Cloudera's CTO for applied AI, Brian Martin, warned that \"what works today may not make economic or operational sense tomorrow\" (StorageNewsletter).</li></ul>",
+        "analysisHtml": "<h3>Budget is no longer the main problem</h3><p>The 88% figure shows that in Indonesia the AI question has moved from whether to invest to how to run it at scale. The share of Indonesian companies raising AI spending is far above the global figure, which the same report puts at only 55%. More important is the list of barriers: none of them is about money. Governance, skills, data integration and data sovereignty are all organisational and architectural problems. Companies that only add budget without fixing these four areas are likely to see projects stall at the pilot stage.</p><h3>Inference costs: a risk not yet measured</h3><p>The most striking global data point is the gap between the 89% of companies forced to redesign AI because of token costs and the only 19% that monitor those costs continuously. In Indonesia, 35% name token and inference costs as the main barrier. For CFOs this resembles the early days of cloud adoption: usage-based bills grow faster than expected because nobody tracks them per use case. It is worth noting that global AI services are generally priced in US dollars, so exchange-rate swings add to budget uncertainty for Indonesian companies.</p><h3>Data sovereignty shapes the architecture</h3><p>88% of Indonesian organisations say data location and jurisdiction rules influence where they run AI, and 53% already use more than one environment. For Indonesian companies this ties directly to personal data protection obligations and to the data placement rules that apply in certain sectors, such as finance. As a result, companies need to plan for models that run in local data centres, sovereign cloud and public cloud at the same time, with the same controls everywhere. That raises demand for data platform teams, which is precisely the weak point, since 55% of Indonesian respondents report a skills shortage.</p><h3>What the survey does not say</h3><p>The survey was commissioned by Cloudera, a hybrid data platform vendor, so its findings align with what it sells. The report also does not say how many respondents were from Indonesia, their sectors or company sizes. The Indonesian figures should therefore be read as a direction of travel, not a market measurement. Even so, the pattern is consistent with other reports we have published this month: interest in and budgets for AI are high, but production deployment is still held back by governance and cost.</p>",
+        "actionHtml": "<h3>For CTOs and Heads of Data</h3><ol><li>Set up token and inference cost monitoring per use case before expanding AI projects, including monthly budget alerts.</li><li>Map each AI use case by data class (personal data, financial data, general data) to decide which environment may be used.</li><li>Prepare a rollback procedure for every model in production, since almost all global respondents have had to pull back an AI deployment.</li></ol><h3>For CFOs</h3><ol><li>Ask for a business value versus cost report for each AI initiative, not only total spend, before approving 2027 budgets.</li><li>Calculate the sensitivity of AI costs to the US dollar exchange rate for services billed in foreign currency.</li></ol><h3>For AI Vendors and Integrators</h3><ol><li>Offer governance and personal data protection compliance packages together with AI solutions, since this is the barrier Indonesian buyers cite most.</li></ol>",
+        "faqHtml": "<h3>What share of Indonesian companies are increasing AI investment?</h3><p>According to the Cloudera survey fielded by Wakefield Research in September 2026, 88% of organisations in Indonesia increased AI investment compared with the previous year, and 70% allocate at least US$500,000 a year.</p><h3>What is the biggest barrier to AI adoption in Indonesian companies?</h3><p>Governance and compliance (65%), skills shortages (55%), data integration (45%) and data sovereignty mandates (45%). 35% also name token and inference costs as the main barrier to expansion.</p><h3>Why are AI costs hard to control?</h3><p>AI model costs are charged per token used. Globally, 89% of companies have had to limit or redesign AI because of these costs, but only 19% monitor them continuously.</p>",
+        "dataFigure": "88%",
+        "dataLabel": "of organisations in Indonesia increased AI investment year on year",
+        "dataSource": "Cloudera, State of Enterprise AI 2026, via IndoTelko, 28 December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "Sovereignty",
+              "value": 45,
+              "display": "45%"
+            },
+            {
+              "label": "Integration",
+              "value": 45,
+              "display": "45%"
+            },
+            {
+              "label": "Skills",
+              "value": 55,
+              "display": "55%"
+            },
+            {
+              "label": "Governance",
+              "value": 65,
+              "display": "65%"
+            }
+          ]
+        },
+        "seoTitle": "Cloudera: 88% of Indonesian Firms Raise AI Investment",
+        "seoDescription": "Cloudera survey: 88% of Indonesian organisations raised AI investment and 70% spend at least US$500,000 a year. Governance is the top barrier (65%).",
+        "audience": [
+          "CTO",
+          "CIO",
+          "CFO",
+          "Head of Data"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cloudera-88-persen-perusahaan-indonesia-tambah-investasi-ai-tata-kelola-hambatan-en.png"
+      },
+      "ja": {
+        "title": "Cloudera調査、インドネシア企業の88%がAI投資を拡大　65%がガバナンス・コンプライアンスを障壁に",
+        "dek": "米Clouderaが1500人のIT責任者を対象に実施した世界調査で、インドネシアの組織の88%が前年よりAI投資を増やし、70%が年間50万ドル以上をAIに充てていることが分かった。ただ、AIを拡大できるかを左右するのは予算ではなく、ガバナンス、人材不足、推論コストになりつつある。",
+        "summaryHtml": "<ul><li>Clouderaは2026年12月10日、報告書<em>The State of Enterprise AI 2026: The New Rules of Scale</em>を公表した。調査はClouderaの委託でWakefield Researchが2026年9月、複数国のIT責任者・意思決定者1500人を対象に実施した（StorageNewsletter）。</li><li>インドネシアでは組織の88%が前年よりAI投資を増やし、70%が年間50万ドル以上をAIに配分している。最大の障壁はガバナンスとコンプライアンス（65%）で、人材不足（55%）、データ統合（45%）、データ主権の要件（45%）が続く（IndoTelko）。</li><li>データの所在地、保管地、管轄はインドネシアの組織の88%でAIワークロードの配置に影響しており、世界平均の84%を上回る。インドネシア企業の53%は複数の環境でAIを運用し、35%がトークン・推論コストを拡大の主な障壁に挙げた（IndoTelko）。</li><li>世界全体では回答者の89%がトークン消費の増加を理由にAIの利用を制限または再設計したが、コストを継続的に監視しているのは19%にとどまる。98%が失敗やハルシネーション、想定外の挙動でAI導入を撤回した経験がある（IndoTelko、StorageNewsletter）。</li><li>Clouderaインドネシアのカントリーマネージャー、Sherlie Karnidta氏は、インドネシア企業はAI投資を増やしているが、ガバナンスの複雑さ、技術人材の不足、変動する推論コストに直面していると指摘した（IndoTelko）。</li></ul>",
+        "analysisHtml": "<h3>もはや予算は主な問題ではない</h3><p>88%という数字は、インドネシアではAIをめぐる問いが「投資するか」から「大規模にどう運用するか」へ移ったことを示す。AI支出を増やした企業の割合は、同じ報告書が示す世界平均の55%を大きく上回る。より重要なのは障壁の中身で、資金に関するものは一つもない。ガバナンス、人材、データ統合、データ主権はいずれも組織とアーキテクチャの問題である。この4点を整えずに予算だけを積み増す企業では、案件が試験段階で止まる可能性が高い。</p><h3>推論コスト：まだ測られていないリスク</h3><p>世界データで最も目を引くのは、トークンコストのためにAIを再設計せざるを得なかった企業が89%に上る一方、継続的にコストを監視しているのは19%にすぎない点だ。インドネシアでは35%がトークン・推論コストを主な障壁に挙げた。CFOにとってはクラウド導入初期に似ており、利用量に応じた請求がユースケースごとに管理されないまま想定以上に膨らむ。世界的なAIサービスは一般に米ドル建てであり、為替変動がインドネシア企業の予算の不確実性を高める点にも注意が必要だ。</p><h3>データ主権がアーキテクチャを決める</h3><p>インドネシアの組織の88%がデータの所在地や管轄に関する規則がAIの運用場所に影響すると答え、53%がすでに複数の環境を使っている。インドネシア企業にとって、これは個人データ保護の義務や、金融など一部セクターに適用されるデータ配置規則と直結する。企業はローカルのデータセンター、ソブリンクラウド、パブリッククラウドで同時に稼働し、どこでも同じ統制が効くモデル運用を計画する必要がある。データ基盤チームの需要が高まるが、インドネシアの回答者の55%が人材不足を訴えており、まさにそこが弱点となる。</p><h3>調査が語っていないこと</h3><p>本調査はハイブリッド型データ基盤を販売するClouderaの委託によるもので、結果は同社の製品と方向性が一致する。インドネシアの回答者数や業種、企業規模も示されていない。このためインドネシアの数値は市場規模の測定ではなく、方向性の指標として読むべきだ。それでも、関心と予算は高いが本番導入はガバナンスとコストで足踏みしているという構図は、今月本紙が報じた他の調査とも一致する。</p>",
+        "actionHtml": "<h3>CTO・データ部門責任者</h3><ol><li>AI案件を拡大する前に、ユースケースごとのトークン・推論コストの監視と月次予算アラートを導入する。</li><li>AIの各ユースケースを個人データ、金融データ、一般データといったデータ区分で整理し、利用可能な環境を決める。</li><li>世界の回答者のほぼ全員がAI導入の撤回を経験していることから、本番稼働中の全モデルに切り戻し手順を用意する。</li></ol><h3>CFO</h3><ol><li>2027年度予算の承認前に、総支出だけでなくAI施策ごとの事業価値とコストの報告を求める。</li><li>外貨建てで請求されるサービスについて、AIコストの米ドル為替感応度を試算する。</li></ol><h3>AIベンダー・システムインテグレーター</h3><ol><li>インドネシアの購買側が最も多く挙げる障壁であるガバナンスと個人データ保護対応を、AIソリューションと一体で提案する。</li></ol>",
+        "faqHtml": "<h3>インドネシア企業のうちAI投資を増やしている割合は？</h3><p>Wakefield Researchが2026年9月に実施したCloudera委託調査によると、インドネシアの組織の88%が前年よりAI投資を増やし、70%が年間50万ドル以上を配分している。</p><h3>インドネシア企業のAI導入における最大の障壁は？</h3><p>ガバナンスとコンプライアンス（65%）、人材不足（55%）、データ統合（45%）、データ主権の要件（45%）である。35%はトークン・推論コストを拡大の主な障壁に挙げた。</p><h3>AIコストの管理が難しいのはなぜか？</h3><p>AIモデルの費用はトークン使用量に応じて課金される。世界では89%の企業がこのコストを理由にAIを制限または再設計したが、継続的に監視しているのは19%にとどまる。</p>",
+        "dataFigure": "88%",
+        "dataLabel": "前年よりAI投資を増やしたインドネシアの組織の割合",
+        "dataSource": "Cloudera「State of Enterprise AI 2026」、IndoTelko（2026年12月28日）",
+        "chart": {
+          "bars": [
+            {
+              "label": "データ主権",
+              "value": 45,
+              "display": "45%"
+            },
+            {
+              "label": "データ統合",
+              "value": 45,
+              "display": "45%"
+            },
+            {
+              "label": "人材不足",
+              "value": 55,
+              "display": "55%"
+            },
+            {
+              "label": "ガバナンス",
+              "value": 65,
+              "display": "65%"
+            }
+          ]
+        },
+        "seoTitle": "インドネシア企業の88%がAI投資拡大　Cloudera調査",
+        "seoDescription": "Cloudera調査で、インドネシアの組織の88%がAI投資を拡大、70%が年50万ドル以上を支出。最大の障壁はガバナンス・コンプライアンス（65%）。",
+        "audience": [
+          "CTO",
+          "CIO",
+          "CFO",
+          "データ部門責任者"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cloudera-88-persen-perusahaan-indonesia-tambah-investasi-ai-tata-kelola-hambatan-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cloudera-88-persen-perusahaan-indonesia-tambah-investasi-ai-tata-kelola-hambatan.png"
+    },
     {
       "slug": "rpm-komdigi-ojol-antar-barang-makanan-tenggat-31-desember-jaminan-pendapatan",
       "category": "HR Tech & Workforce Management",

@@ -1,0 +1,159 @@
+{
+  "slug": "cloudera-88-persen-perusahaan-indonesia-tambah-investasi-ai-tata-kelola-hambatan",
+  "category": "AI & Automation",
+  "articleType": "analisis",
+  "title": "Survei Cloudera: 88% Perusahaan Indonesia Tambah Investasi AI, 65% Terhambat Tata Kelola dan Kepatuhan",
+  "dek": "Survei global Cloudera terhadap 1.500 pemimpin TI mencatat 88% organisasi di Indonesia menaikkan investasi AI dibanding tahun sebelumnya, dan 70% mengalokasikan sedikitnya US$500.000 per tahun. Namun tata kelola, kekurangan keahlian, dan biaya inferensi kini menjadi penentu apakah AI bisa diperluas, bukan lagi soal anggaran.",
+  "summaryHtml": "<ul><li>Cloudera merilis laporan <em>The State of Enterprise AI 2026: The New Rules of Scale</em> pada 10 Desember 2026. Survei dilakukan Wakefield Research atas pesanan Cloudera terhadap 1.500 pemimpin dan pengambil keputusan TI di berbagai negara pada September 2026 (StorageNewsletter).</li><li>Untuk Indonesia, 88% organisasi menambah investasi AI dibanding tahun sebelumnya dan 70% mengalokasikan minimal US$500.000 per tahun untuk AI. Hambatan terbesar adalah tata kelola dan kepatuhan (65%), disusul kekurangan keahlian (55%), integrasi data (45%), dan mandat kedaulatan data (45%) (IndoTelko).</li><li>Lokasi, residensi, dan yurisdiksi data memengaruhi penempatan beban kerja AI di 88% organisasi Indonesia, lebih tinggi dari 84% secara global. Sebanyak 53% perusahaan Indonesia menjalankan AI di lebih dari satu lingkungan, dan 35% menyebut biaya token dan inferensi sebagai penghambat utama perluasan (IndoTelko).</li><li>Secara global, 89% responden membatasi atau merancang ulang kasus penggunaan AI karena konsumsi token yang naik, tetapi hanya 19% yang memantau biaya itu secara berkelanjutan. Sebanyak 98% pernah menarik kembali penerapan AI karena kegagalan, halusinasi, atau perilaku tak terduga (IndoTelko, StorageNewsletter).</li><li>Country Manager Cloudera Indonesia Sherlie Karnidta menilai perusahaan Indonesia menaikkan investasi AI tetapi menghadapi kompleksitas tata kelola, kesenjangan keahlian teknis, dan biaya inferensi yang berfluktuasi (IndoTelko).</li></ul>",
+  "analysisHtml": "<h3>Anggaran bukan lagi masalah utama</h3><p>Angka 88% menunjukkan bahwa di Indonesia pertanyaan soal AI sudah bergeser dari soal apakah perlu berinvestasi ke soal bagaimana menjalankannya dalam skala besar. Porsi perusahaan yang menaikkan belanja AI di Indonesia jauh di atas angka global, yang menurut laporan yang sama hanya 55%. Namun yang lebih penting adalah daftar hambatannya: tidak ada satu pun yang berkaitan dengan dana. Tata kelola, keahlian, integrasi data, dan kedaulatan data semuanya adalah masalah organisasi dan arsitektur. Artinya, perusahaan yang hanya menambah anggaran tanpa membenahi empat hal itu kemungkinan akan menghadapi proyek yang berhenti di tahap uji coba.</p><h3>Biaya inferensi: risiko yang belum diukur</h3><p>Data global paling mencolok adalah jarak antara 89% perusahaan yang terpaksa merancang ulang AI karena biaya token dan hanya 19% yang memantau biaya itu terus-menerus. Untuk Indonesia, 35% menyebut biaya token dan inferensi sebagai penghambat utama. Bagi CFO, ini mirip masa awal adopsi cloud: tagihan berbasis pemakaian tumbuh lebih cepat dari perkiraan karena tidak ada yang memantau per kasus penggunaan. Perlu dicermati bahwa harga layanan AI dari penyedia global umumnya dalam dolar AS, sehingga fluktuasi kurs ikut menambah ketidakpastian anggaran perusahaan Indonesia.</p><h3>Kedaulatan data membentuk arsitektur</h3><p>Sebanyak 88% organisasi Indonesia menyatakan aturan lokasi dan yurisdiksi data memengaruhi di mana mereka menjalankan AI, dan 53% sudah memakai lebih dari satu lingkungan. Bagi perusahaan Indonesia, ini berkaitan langsung dengan kewajiban pelindungan data pribadi dan aturan penempatan data yang berlaku di sektor tertentu, seperti keuangan. Konsekuensinya, perusahaan perlu merencanakan model yang berjalan di pusat data lokal, cloud berdaulat, dan cloud publik sekaligus, dengan kontrol yang sama di semua lingkungan. Ini menaikkan kebutuhan akan tim platform data, yang justru menjadi titik lemah karena 55% responden Indonesia mengeluhkan kekurangan keahlian.</p><h3>Yang tidak dikatakan survei</h3><p>Survei ini dipesan oleh Cloudera, vendor platform data hibrida, sehingga temuannya sejalan dengan solusi yang dijualnya. Laporan juga tidak menyebut berapa responden yang berasal dari Indonesia, sektor mereka, atau ukuran perusahaannya. Karena itu angka Indonesia sebaiknya dibaca sebagai indikasi arah, bukan ukuran pasar. Meski begitu, pola temuannya konsisten dengan laporan lain yang kami muat bulan ini: minat dan anggaran AI tinggi, tetapi penerapan di level produksi masih tertahan oleh tata kelola dan biaya.</p>",
+  "actionHtml": "<h3>Untuk CTO dan Kepala Data</h3><ol><li>Pasang pemantauan biaya token dan inferensi per kasus penggunaan sebelum memperluas proyek AI, termasuk ambang peringatan anggaran bulanan.</li><li>Petakan setiap kasus penggunaan AI berdasarkan kelas data (data pribadi, data keuangan, data umum) untuk menentukan lingkungan mana yang boleh dipakai.</li><li>Siapkan prosedur penarikan kembali (rollback) untuk setiap model di produksi, karena hampir semua responden global pernah harus menarik penerapan AI.</li></ol><h3>Untuk CFO</h3><ol><li>Minta laporan nilai bisnis versus biaya untuk setiap inisiatif AI, bukan hanya total belanja, sebelum menyetujui anggaran 2027.</li><li>Hitung sensitivitas biaya AI terhadap kurs dolar AS untuk layanan yang ditagih dalam mata uang asing.</li></ol><h3>Untuk Vendor AI dan Integrator</h3><ol><li>Tawarkan paket tata kelola dan kepatuhan PDP bersama solusi AI, karena hambatan inilah yang paling banyak disebut pembeli di Indonesia.</li></ol>",
+  "faqHtml": "<h3>Berapa persen perusahaan Indonesia yang menambah investasi AI?</h3><p>Menurut survei Cloudera yang dilakukan Wakefield Research pada September 2026, 88% organisasi di Indonesia menambah investasi AI dibanding tahun sebelumnya, dan 70% mengalokasikan minimal US$500.000 per tahun.</p><h3>Apa hambatan terbesar penerapan AI di perusahaan Indonesia?</h3><p>Tata kelola dan kepatuhan (65%), kekurangan keahlian (55%), integrasi data (45%), dan mandat kedaulatan data (45%). Sebanyak 35% juga menyebut biaya token dan inferensi sebagai penghambat utama perluasan.</p><h3>Mengapa biaya AI sulit dikendalikan?</h3><p>Biaya model AI dihitung per pemakaian token. Secara global 89% perusahaan harus membatasi atau merancang ulang AI karena biaya ini, tetapi hanya 19% yang memantaunya secara berkelanjutan.</p>",
+  "dataFigure": "88%",
+  "dataLabel": "organisasi di Indonesia menambah investasi AI dibanding tahun sebelumnya",
+  "dataSource": "Cloudera, State of Enterprise AI 2026, via IndoTelko, 28 Desember 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "Kedaulatan",
+        "value": 45,
+        "display": "45%"
+      },
+      {
+        "label": "Integrasi",
+        "value": 45,
+        "display": "45%"
+      },
+      {
+        "label": "Keahlian",
+        "value": 55,
+        "display": "55%"
+      },
+      {
+        "label": "Tata kelola",
+        "value": 65,
+        "display": "65%"
+      }
+    ]
+  },
+  "seoTitle": "Cloudera: 88% Perusahaan Indonesia Tambah Investasi AI",
+  "seoDescription": "Survei Cloudera: 88% organisasi Indonesia menambah investasi AI, 70% belanja minimal US$500.000 per tahun. Tata kelola jadi hambatan utama (65%).",
+  "audience": [
+    "CTO",
+    "CIO",
+    "CFO",
+    "Kepala Data"
+  ],
+  "tags": [
+    "Cloudera",
+    "Investasi AI",
+    "Tata kelola AI",
+    "Biaya inferensi",
+    "Kedaulatan data",
+    "Wakefield Research"
+  ],
+  "sources": [
+    {
+      "name": "IndoTelko",
+      "title": "88% perusahaan di Indonesia tambah investasi di AI",
+      "url": "https://www.indotelko.com/read/1797985202/88-perusahaan-di-indonesia-tambah-investasi-di-ai",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "StorageNewsletter",
+      "title": "The AI Scale Trap: Why 89% of Enterprises Are Forced to Redesign AI Use Cases Amid Rising Costs",
+      "url": "https://www.storagenewsletter.com/2026/12/10/the-ai-scale-trap-why-89-of-enterprises-are-forced-to-redesign-ai-use-cases-amid-rising-costs/",
+      "date": "2026-12-10"
+    }
+  ],
+  "publishAt": "2026-12-30T06:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Cloudera Survey: 88% of Indonesian Companies Raise AI Investment, 65% Held Back by Governance and Compliance",
+    "dek": "A global Cloudera survey of 1,500 IT leaders found that 88% of organisations in Indonesia increased AI investment compared with the previous year, and 70% allocate at least US$500,000 a year. But governance, skills shortages and inference costs, not budgets, now decide whether AI can be scaled.",
+    "summaryHtml": "<ul><li>Cloudera released its report <em>The State of Enterprise AI 2026: The New Rules of Scale</em> on 10 December 2026. The survey was commissioned by Cloudera and fielded by Wakefield Research among 1,500 IT leaders and decision-makers in several countries in September 2026 (StorageNewsletter).</li><li>In Indonesia, 88% of organisations increased AI investment compared with the previous year and 70% allocate at least US$500,000 a year to AI. The biggest barrier is governance and compliance (65%), followed by skills shortages (55%), data integration (45%) and data sovereignty mandates (45%) (IndoTelko).</li><li>Data location, residency and jurisdiction influence where AI workloads are placed at 88% of Indonesian organisations, above 84% globally. 53% of Indonesian companies run AI across more than one environment, and 35% name token and inference costs as the main barrier to expansion (IndoTelko).</li><li>Globally, 89% of respondents have limited or redesigned AI use cases because of rising token consumption, yet only 19% track those costs continuously. 98% have pulled back an AI deployment because of failures, hallucinations or unexpected behaviour (IndoTelko, StorageNewsletter).</li><li>Cloudera Indonesia Country Manager Sherlie Karnidta said Indonesian companies are raising AI investment but face governance complexity, technical skills gaps and fluctuating inference costs (IndoTelko). Cloudera's CTO for applied AI, Brian Martin, warned that \"what works today may not make economic or operational sense tomorrow\" (StorageNewsletter).</li></ul>",
+    "analysisHtml": "<h3>Budget is no longer the main problem</h3><p>The 88% figure shows that in Indonesia the AI question has moved from whether to invest to how to run it at scale. The share of Indonesian companies raising AI spending is far above the global figure, which the same report puts at only 55%. More important is the list of barriers: none of them is about money. Governance, skills, data integration and data sovereignty are all organisational and architectural problems. Companies that only add budget without fixing these four areas are likely to see projects stall at the pilot stage.</p><h3>Inference costs: a risk not yet measured</h3><p>The most striking global data point is the gap between the 89% of companies forced to redesign AI because of token costs and the only 19% that monitor those costs continuously. In Indonesia, 35% name token and inference costs as the main barrier. For CFOs this resembles the early days of cloud adoption: usage-based bills grow faster than expected because nobody tracks them per use case. It is worth noting that global AI services are generally priced in US dollars, so exchange-rate swings add to budget uncertainty for Indonesian companies.</p><h3>Data sovereignty shapes the architecture</h3><p>88% of Indonesian organisations say data location and jurisdiction rules influence where they run AI, and 53% already use more than one environment. For Indonesian companies this ties directly to personal data protection obligations and to the data placement rules that apply in certain sectors, such as finance. As a result, companies need to plan for models that run in local data centres, sovereign cloud and public cloud at the same time, with the same controls everywhere. That raises demand for data platform teams, which is precisely the weak point, since 55% of Indonesian respondents report a skills shortage.</p><h3>What the survey does not say</h3><p>The survey was commissioned by Cloudera, a hybrid data platform vendor, so its findings align with what it sells. The report also does not say how many respondents were from Indonesia, their sectors or company sizes. The Indonesian figures should therefore be read as a direction of travel, not a market measurement. Even so, the pattern is consistent with other reports we have published this month: interest in and budgets for AI are high, but production deployment is still held back by governance and cost.</p>",
+    "actionHtml": "<h3>For CTOs and Heads of Data</h3><ol><li>Set up token and inference cost monitoring per use case before expanding AI projects, including monthly budget alerts.</li><li>Map each AI use case by data class (personal data, financial data, general data) to decide which environment may be used.</li><li>Prepare a rollback procedure for every model in production, since almost all global respondents have had to pull back an AI deployment.</li></ol><h3>For CFOs</h3><ol><li>Ask for a business value versus cost report for each AI initiative, not only total spend, before approving 2027 budgets.</li><li>Calculate the sensitivity of AI costs to the US dollar exchange rate for services billed in foreign currency.</li></ol><h3>For AI Vendors and Integrators</h3><ol><li>Offer governance and personal data protection compliance packages together with AI solutions, since this is the barrier Indonesian buyers cite most.</li></ol>",
+    "faqHtml": "<h3>What share of Indonesian companies are increasing AI investment?</h3><p>According to the Cloudera survey fielded by Wakefield Research in September 2026, 88% of organisations in Indonesia increased AI investment compared with the previous year, and 70% allocate at least US$500,000 a year.</p><h3>What is the biggest barrier to AI adoption in Indonesian companies?</h3><p>Governance and compliance (65%), skills shortages (55%), data integration (45%) and data sovereignty mandates (45%). 35% also name token and inference costs as the main barrier to expansion.</p><h3>Why are AI costs hard to control?</h3><p>AI model costs are charged per token used. Globally, 89% of companies have had to limit or redesign AI because of these costs, but only 19% monitor them continuously.</p>",
+    "dataFigure": "88%",
+    "dataLabel": "of organisations in Indonesia increased AI investment year on year",
+    "dataSource": "Cloudera, State of Enterprise AI 2026, via IndoTelko, 28 December 2026",
+    "chart": {
+      "bars": [
+        {
+          "label": "Sovereignty",
+          "value": 45,
+          "display": "45%"
+        },
+        {
+          "label": "Integration",
+          "value": 45,
+          "display": "45%"
+        },
+        {
+          "label": "Skills",
+          "value": 55,
+          "display": "55%"
+        },
+        {
+          "label": "Governance",
+          "value": 65,
+          "display": "65%"
+        }
+      ]
+    },
+    "seoTitle": "Cloudera: 88% of Indonesian Firms Raise AI Investment",
+    "seoDescription": "Cloudera survey: 88% of Indonesian organisations raised AI investment and 70% spend at least US$500,000 a year. Governance is the top barrier (65%).",
+    "audience": [
+      "CTO",
+      "CIO",
+      "CFO",
+      "Head of Data"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cloudera-88-persen-perusahaan-indonesia-tambah-investasi-ai-tata-kelola-hambatan-en.png"
+  },
+  "ja": {
+    "title": "Cloudera調査、インドネシア企業の88%がAI投資を拡大　65%がガバナンス・コンプライアンスを障壁に",
+    "dek": "米Clouderaが1500人のIT責任者を対象に実施した世界調査で、インドネシアの組織の88%が前年よりAI投資を増やし、70%が年間50万ドル以上をAIに充てていることが分かった。ただ、AIを拡大できるかを左右するのは予算ではなく、ガバナンス、人材不足、推論コストになりつつある。",
+    "summaryHtml": "<ul><li>Clouderaは2026年12月10日、報告書<em>The State of Enterprise AI 2026: The New Rules of Scale</em>を公表した。調査はClouderaの委託でWakefield Researchが2026年9月、複数国のIT責任者・意思決定者1500人を対象に実施した（StorageNewsletter）。</li><li>インドネシアでは組織の88%が前年よりAI投資を増やし、70%が年間50万ドル以上をAIに配分している。最大の障壁はガバナンスとコンプライアンス（65%）で、人材不足（55%）、データ統合（45%）、データ主権の要件（45%）が続く（IndoTelko）。</li><li>データの所在地、保管地、管轄はインドネシアの組織の88%でAIワークロードの配置に影響しており、世界平均の84%を上回る。インドネシア企業の53%は複数の環境でAIを運用し、35%がトークン・推論コストを拡大の主な障壁に挙げた（IndoTelko）。</li><li>世界全体では回答者の89%がトークン消費の増加を理由にAIの利用を制限または再設計したが、コストを継続的に監視しているのは19%にとどまる。98%が失敗やハルシネーション、想定外の挙動でAI導入を撤回した経験がある（IndoTelko、StorageNewsletter）。</li><li>Clouderaインドネシアのカントリーマネージャー、Sherlie Karnidta氏は、インドネシア企業はAI投資を増やしているが、ガバナンスの複雑さ、技術人材の不足、変動する推論コストに直面していると指摘した（IndoTelko）。</li></ul>",
+    "analysisHtml": "<h3>もはや予算は主な問題ではない</h3><p>88%という数字は、インドネシアではAIをめぐる問いが「投資するか」から「大規模にどう運用するか」へ移ったことを示す。AI支出を増やした企業の割合は、同じ報告書が示す世界平均の55%を大きく上回る。より重要なのは障壁の中身で、資金に関するものは一つもない。ガバナンス、人材、データ統合、データ主権はいずれも組織とアーキテクチャの問題である。この4点を整えずに予算だけを積み増す企業では、案件が試験段階で止まる可能性が高い。</p><h3>推論コスト：まだ測られていないリスク</h3><p>世界データで最も目を引くのは、トークンコストのためにAIを再設計せざるを得なかった企業が89%に上る一方、継続的にコストを監視しているのは19%にすぎない点だ。インドネシアでは35%がトークン・推論コストを主な障壁に挙げた。CFOにとってはクラウド導入初期に似ており、利用量に応じた請求がユースケースごとに管理されないまま想定以上に膨らむ。世界的なAIサービスは一般に米ドル建てであり、為替変動がインドネシア企業の予算の不確実性を高める点にも注意が必要だ。</p><h3>データ主権がアーキテクチャを決める</h3><p>インドネシアの組織の88%がデータの所在地や管轄に関する規則がAIの運用場所に影響すると答え、53%がすでに複数の環境を使っている。インドネシア企業にとって、これは個人データ保護の義務や、金融など一部セクターに適用されるデータ配置規則と直結する。企業はローカルのデータセンター、ソブリンクラウド、パブリッククラウドで同時に稼働し、どこでも同じ統制が効くモデル運用を計画する必要がある。データ基盤チームの需要が高まるが、インドネシアの回答者の55%が人材不足を訴えており、まさにそこが弱点となる。</p><h3>調査が語っていないこと</h3><p>本調査はハイブリッド型データ基盤を販売するClouderaの委託によるもので、結果は同社の製品と方向性が一致する。インドネシアの回答者数や業種、企業規模も示されていない。このためインドネシアの数値は市場規模の測定ではなく、方向性の指標として読むべきだ。それでも、関心と予算は高いが本番導入はガバナンスとコストで足踏みしているという構図は、今月本紙が報じた他の調査とも一致する。</p>",
+    "actionHtml": "<h3>CTO・データ部門責任者</h3><ol><li>AI案件を拡大する前に、ユースケースごとのトークン・推論コストの監視と月次予算アラートを導入する。</li><li>AIの各ユースケースを個人データ、金融データ、一般データといったデータ区分で整理し、利用可能な環境を決める。</li><li>世界の回答者のほぼ全員がAI導入の撤回を経験していることから、本番稼働中の全モデルに切り戻し手順を用意する。</li></ol><h3>CFO</h3><ol><li>2027年度予算の承認前に、総支出だけでなくAI施策ごとの事業価値とコストの報告を求める。</li><li>外貨建てで請求されるサービスについて、AIコストの米ドル為替感応度を試算する。</li></ol><h3>AIベンダー・システムインテグレーター</h3><ol><li>インドネシアの購買側が最も多く挙げる障壁であるガバナンスと個人データ保護対応を、AIソリューションと一体で提案する。</li></ol>",
+    "faqHtml": "<h3>インドネシア企業のうちAI投資を増やしている割合は？</h3><p>Wakefield Researchが2026年9月に実施したCloudera委託調査によると、インドネシアの組織の88%が前年よりAI投資を増やし、70%が年間50万ドル以上を配分している。</p><h3>インドネシア企業のAI導入における最大の障壁は？</h3><p>ガバナンスとコンプライアンス（65%）、人材不足（55%）、データ統合（45%）、データ主権の要件（45%）である。35%はトークン・推論コストを拡大の主な障壁に挙げた。</p><h3>AIコストの管理が難しいのはなぜか？</h3><p>AIモデルの費用はトークン使用量に応じて課金される。世界では89%の企業がこのコストを理由にAIを制限または再設計したが、継続的に監視しているのは19%にとどまる。</p>",
+    "dataFigure": "88%",
+    "dataLabel": "前年よりAI投資を増やしたインドネシアの組織の割合",
+    "dataSource": "Cloudera「State of Enterprise AI 2026」、IndoTelko（2026年12月28日）",
+    "chart": {
+      "bars": [
+        {
+          "label": "データ主権",
+          "value": 45,
+          "display": "45%"
+        },
+        {
+          "label": "データ統合",
+          "value": 45,
+          "display": "45%"
+        },
+        {
+          "label": "人材不足",
+          "value": 55,
+          "display": "55%"
+        },
+        {
+          "label": "ガバナンス",
+          "value": 65,
+          "display": "65%"
+        }
+      ]
+    },
+    "seoTitle": "インドネシア企業の88%がAI投資拡大　Cloudera調査",
+    "seoDescription": "Cloudera調査で、インドネシアの組織の88%がAI投資を拡大、70%が年50万ドル以上を支出。最大の障壁はガバナンス・コンプライアンス（65%）。",
+    "audience": [
+      "CTO",
+      "CIO",
+      "CFO",
+      "データ部門責任者"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cloudera-88-persen-perusahaan-indonesia-tambah-investasi-ai-tata-kelola-hambatan-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/cloudera-88-persen-perusahaan-indonesia-tambah-investasi-ai-tata-kelola-hambatan.png"
+}
