@@ -1,0 +1,136 @@
+{
+  "slug": "airlangga-182-pusat-data-800-mw-pipeline-1-3-gw-chip-nvidia-aturan-ekspor-as",
+  "category": "Cloud & IT Infrastructure",
+  "articleType": "analisis",
+  "title": "Airlangga: RI Punya 182 Pusat Data Berkapasitas Sekitar 800 MW, Pipeline 1,3 GW di Tengah Aturan Chip AS",
+  "dek": "Menko Perekonomian Airlangga Hartarto menyebut Indonesia kini memiliki 182 fasilitas pusat data dengan kapasitas operasional sekitar 800 MW, ditambah rencana investasi hingga 1,3 GW. Pernyataan itu muncul saat Amerika Serikat memperketat pengawasan ekspor teknologi semikonduktor, sehingga asal-usul dan penggunaan akhir chip AI di pusat data Indonesia akan makin diperiksa.",
+  "summaryHtml": "<ul><li>Menurut Menko Perekonomian Airlangga Hartarto, Indonesia memiliki 182 fasilitas pusat data dengan kapasitas operasional sekitar 800 MW, sementara pipeline rencana investasi menambah hingga 1,3 GW. Jakarta menampung 94 fasilitas dan Batam 16 fasilitas (CNBC Indonesia, 30 Desember 2026).</li><li>Investasi pusat data senilai US$4,5 miliar di Kabil, Batam, yang memakai teknologi NVIDIA disebut sudah memasuki tahap konstruksi, dan kawasan ekonomi khusus telah disiapkan. Rencana AWS membawa GPU rekondisi ke pusat data di Indonesia masih dikaji, dan pemerintah sedang menyiapkan aturan tata kelola komputasi berkinerja tinggi di pusat data (CNBC Indonesia).</li><li>Airlangga menyatakan, “Posisi Indonesia dengan Amerika relatif aman karena kita sudah memiliki ART”, merujuk pada Agreement on Reciprocal Trade yang memuat klausul digital. Pemerintah menekankan transparansi, verifikasi pengguna akhir, dan uji tuntas, serta menyatakan chip NVIDIA dipakai untuk pusat data, bukan dijual ke luar (CNBC Indonesia).</li><li>Di AS, Presiden Donald Trump menolak menandatangani Export Controls Modernization Act tetapi membiarkan undang-undang itu berjalan. DPR AS mengesahkannya 331-0 pada 21 Desember 2026. Aturan yang menggabungkan lima rancangan ini menyasar penjualan peralatan manufaktur semikonduktor ke China, meminta sekutu AS menerapkan pembatasan serupa, dan mewajibkan perusahaan melacak distribusi produk untuk mencegah penyelundupan chip (Bisnis.com, 28 Desember 2026).</li></ul>",
+  "analysisHtml": "<h3>800 MW itu angka operasional, 1,3 GW masih rencana</h3><p>Angka yang disampaikan Airlangga perlu dibaca dalam dua lapis. Sekitar 800 MW adalah kapasitas yang sudah beroperasi, sedangkan 1,3 GW adalah pipeline, yaitu rencana investasi yang belum tentu terwujud sesuai jadwal. Konsentrasinya juga mencolok: lebih dari separuh fasilitas, 94 dari 182, ada di Jakarta. Batam di posisi kedua dengan 16 fasilitas, dan proyek US$4,5 miliar di Kabil menjadi penanda bahwa Batam sedang diposisikan sebagai lokasi beban kerja AI. Bagi pembeli layanan, angka ini berarti pilihan lokasi di luar Jakarta mulai terbuka, tetapi kapasitas baru yang benar-benar siap pakai bergantung pada seberapa cepat pipeline berubah menjadi daya listrik yang tersambung.</p><h3>Chip AI kini datang dengan kewajiban pembuktian</h3><p>Pernyataan pemerintah menonjolkan tiga kata kunci: transparansi, verifikasi pengguna akhir, dan uji tuntas. Itu sejalan dengan arah undang-undang baru AS yang mewajibkan perusahaan melacak distribusi produk dan meminta sekutu menerapkan pembatasan serupa. Artinya, operator pusat data dan penyewa GPU di Indonesia kemungkinan akan makin sering diminta menunjukkan siapa pemakai akhir kapasitas komputasi mereka dan untuk apa. Penegasan Airlangga bahwa chip NVIDIA dipakai di dalam negeri, bukan dijual ke luar, menunjukkan bahwa risiko yang ingin dihindari pemerintah adalah citra Indonesia sebagai negara transit.</p><h3>Yang tidak dikatakan berita ini</h3><p>Judul sebagian media menyiratkan Indonesia tidak terkena blokir AS, tetapi sumber yang kami baca tidak memuat keputusan resmi AS yang mengecualikan Indonesia. Dasarnya adalah penilaian Airlangga sendiri bahwa posisi Indonesia relatif aman karena ART. Bisnis.com juga tidak merinci kapan undang-undang AS itu efektif berlaku dan bagaimana mekanisme pelaksanaannya. Rincian aturan tata kelola komputasi berkinerja tinggi yang disiapkan pemerintah, termasuk siapa yang diawasi dan kewajiban pelaporannya, juga belum diumumkan. Rencana AWS soal GPU rekondisi pun masih sebatas kajian.</p><h3>Yang perlu dicermati pada 2027</h3><p>Perlu dicermati apakah aturan komputasi berkinerja tinggi nantinya mewajibkan pencatatan pengguna akhir di tingkat penyewa, bukan hanya di tingkat operator. Jika ya, perusahaan yang menyewa GPU untuk pelatihan atau inferensi model AI perlu menyiapkan dokumentasi tambahan. Reaksi China dan sekutu AS yang dilaporkan Bisnis.com, termasuk kekhawatiran ASML soal pasokan, juga dapat memengaruhi harga dan waktu tunggu perangkat pusat data.</p>",
+  "actionHtml": "<h3>Untuk CIO dan CTO</h3><ol><li>Saat menegosiasikan kapasitas GPU atau colocation untuk 2027, tanyakan kepada penyedia bagaimana mereka memenuhi verifikasi pengguna akhir dan dokumen apa yang akan diminta dari Anda sebagai penyewa.</li><li>Bedakan kapasitas yang sudah beroperasi dari kapasitas yang masih dalam pipeline ketika menyusun rencana migrasi, dan minta tanggal siap pakai yang tertulis.</li><li>Pertimbangkan lokasi di luar Jakarta, seperti Batam, untuk pemulihan bencana, dengan memperhitungkan latensi dan kesiapan jaringan.</li></ol><h3>Untuk Tim Pengadaan dan Kepatuhan</h3><ol><li>Simpan dokumentasi asal-usul dan penggunaan akhir perangkat AI yang Anda beli atau sewa, karena kewajiban pelacakan distribusi di AS dapat merambat ke rantai pasok.</li><li>Pantau terbitnya aturan tata kelola komputasi berkinerja tinggi dan siapkan pemetaan beban kerja AI yang ada.</li></ol><h3>Untuk Operator Pusat Data dan Vendor</h3><ol><li>Siapkan prosedur uji tuntas pelanggan yang dapat ditunjukkan kepada regulator dan pemasok chip.</li></ol>",
+  "faqHtml": "<h3>Berapa jumlah pusat data di Indonesia saat ini?</h3><p>Menurut Menko Perekonomian Airlangga Hartarto pada 30 Desember 2026, Indonesia memiliki 182 fasilitas pusat data dengan kapasitas operasional sekitar 800 MW, terbanyak di Jakarta (94) dan Batam (16).</p><h3>Apakah chip AI NVIDIA masih bisa masuk ke Indonesia?</h3><p>Pemerintah menyatakan posisi Indonesia relatif aman karena memiliki Agreement on Reciprocal Trade dengan AS, dan menegaskan chip dipakai untuk pusat data dalam negeri. Sumber yang ada tidak memuat keputusan resmi AS yang mengecualikan Indonesia.</p><h3>Apa itu Export Controls Modernization Act?</h3><p>Undang-undang AS yang menggabungkan lima rancangan untuk memperketat ekspor teknologi semikonduktor ke China dan negara yang dianggap lawan, meminta sekutu menerapkan pembatasan serupa, dan mewajibkan perusahaan melacak distribusi chip.</p>",
+  "dataFigure": "800 MW",
+  "dataLabel": "kapasitas operasional sekitar 182 pusat data di Indonesia; pipeline hingga 1,3 GW",
+  "dataSource": "Menko Perekonomian Airlangga Hartarto, via CNBC Indonesia, 30 Desember 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "Pipeline",
+        "value": 1300,
+        "display": "1,3 GW"
+      },
+      {
+        "label": "Operasional",
+        "value": 800,
+        "display": "800 MW"
+      }
+    ]
+  },
+  "seoTitle": "182 Pusat Data RI Berkapasitas 800 MW, Pipeline 1,3 GW",
+  "seoDescription": "Airlangga: Indonesia punya 182 pusat data berkapasitas sekitar 800 MW dan pipeline 1,3 GW, saat AS perketat aturan ekspor chip AI.",
+  "audience": [
+    "CIO",
+    "CTO",
+    "Operator pusat data",
+    "Tim pengadaan TI"
+  ],
+  "tags": [
+    "Pusat data",
+    "Airlangga Hartarto",
+    "NVIDIA",
+    "Chip AI",
+    "Batam",
+    "Kontrol ekspor AS",
+    "Export Controls Modernization Act"
+  ],
+  "sources": [
+    {
+      "name": "CNBC Indonesia",
+      "title": "Airlangga: RI Punya 182 Pusat Data, Kapasitas Tembus 800 MW",
+      "url": "https://www.cnbcindonesia.com/tech/20261230145855-37-798473/airlangga-ri-punya-182-pusat-data-kapasitas-tembus-800-mw",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "title": "Tak Kena Blokir Amerika, Chip AI Nvidia Tetap Bisa Masuk RI",
+      "url": "https://www.cnbcindonesia.com/tech/20261230153048-37-798489/tak-kena-blokir-amerika-chip-ai-nvidia-tetap-bisa-masuk-ri",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Bisnis.com",
+      "title": "Trump Tolak Teken UU Pembatasan Ekspor Cip AI ke Cina",
+      "url": "https://ekonomi.bisnis.com/read/20261228/620/2032397/trump-tolak-teken-uu-pembatasan-ekspor-cip-ai-ke-cina",
+      "date": "2026-12-28"
+    }
+  ],
+  "publishAt": "2026-12-31T06:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Airlangga: Indonesia Has 182 Data Centres with About 800 MW, a 1.3 GW Pipeline as US Tightens Chip Rules",
+    "dek": "Coordinating Minister for Economic Affairs Airlangga Hartarto said Indonesia now has 182 data centre facilities with about 800 MW of operating capacity, plus planned investment of up to 1.3 GW. The statement comes as the United States tightens oversight of semiconductor technology exports, so the origin and end use of AI chips in Indonesian data centres will face more scrutiny.",
+    "summaryHtml": "<ul><li>According to Coordinating Minister for Economic Affairs Airlangga Hartarto, Indonesia has 182 data centre facilities with operating capacity of about 800 MW, while the planned investment pipeline adds up to 1.3 GW. Jakarta hosts 94 facilities and Batam 16 (CNBC Indonesia, 30 December 2026).</li><li>A US$4.5 billion data centre investment in Kabil, Batam, using NVIDIA technology is said to be under construction, and a special economic zone has been prepared. An AWS plan to bring refurbished GPUs into Indonesian data centres is still under study, and the government is preparing rules on the governance of high-performance computing in data centres (CNBC Indonesia).</li><li>Airlangga said Indonesia's position with the US is relatively safe because it already has the Agreement on Reciprocal Trade (ART), which includes a digital clause. The government stresses transparency, end-user verification and due diligence, and says NVIDIA chips are used for data centres, not resold abroad (CNBC Indonesia).</li><li>In the US, President Donald Trump declined to sign the Export Controls Modernization Act but let it proceed. The House passed it 331-0 on 21 December 2026. The law, which combines five bills, targets sales of semiconductor manufacturing equipment to China, asks US allies to apply similar restrictions and requires companies to track product distribution to prevent chip smuggling (Bisnis.com, 28 December 2026).</li></ul>",
+    "analysisHtml": "<h3>800 MW is operating capacity; 1.3 GW is still a plan</h3><p>Airlangga's figures should be read in two layers. About 800 MW is capacity already in operation, while 1.3 GW is pipeline: planned investment that may not arrive on schedule. Concentration is also striking: more than half the facilities, 94 of 182, are in Jakarta. Batam is second with 16, and the US$4.5 billion Kabil project signals that Batam is being positioned for AI workloads. For buyers of services, this means locations outside Jakarta are opening up, but genuinely ready new capacity depends on how quickly the pipeline turns into connected power.</p><h3>AI chips now come with a duty of proof</h3><p>The government's statement highlights three keywords: transparency, end-user verification and due diligence. That matches the direction of the new US law, which requires companies to track product distribution and asks allies to apply similar restrictions. Data centre operators and GPU tenants in Indonesia will likely be asked more often to show who the end users of their compute are and for what purpose. Airlangga's insistence that NVIDIA chips are used domestically, not resold, shows the risk the government wants to avoid is Indonesia being seen as a transit country.</p><h3>What the news does not say</h3><p>Some headlines imply Indonesia is not affected by US blocks, but the sources we read contain no official US decision exempting Indonesia. The basis is Airlangga's own assessment that Indonesia's position is relatively safe because of the ART. Bisnis.com also does not specify when the US law takes effect or how it will be enforced. Details of the planned high-performance computing rules, including who is supervised and what must be reported, have not been announced. The AWS refurbished-GPU plan is still only a study.</p><h3>What to watch in 2027</h3><p>It is worth watching whether the high-performance computing rules will require end-user records at the tenant level, not only at the operator level. If so, companies renting GPUs for AI model training or inference will need extra documentation. Reactions from China and US allies reported by Bisnis.com, including ASML's concern about supply, could also affect the price and lead time of data centre equipment.</p>",
+    "actionHtml": "<h3>For CIOs and CTOs</h3><ol><li>When negotiating GPU or colocation capacity for 2027, ask providers how they meet end-user verification and what documents they will require from you as a tenant.</li><li>Separate operating capacity from pipeline capacity in migration plans, and ask for written ready-for-service dates.</li><li>Consider locations outside Jakarta, such as Batam, for disaster recovery, taking latency and network readiness into account.</li></ol><h3>For Procurement and Compliance Teams</h3><ol><li>Keep records of the origin and end use of AI hardware you buy or rent, since US distribution-tracking duties may flow down the supply chain.</li><li>Monitor the high-performance computing rules and prepare a map of existing AI workloads.</li></ol><h3>For Data Centre Operators and Vendors</h3><ol><li>Prepare customer due-diligence procedures you can show to regulators and chip suppliers.</li></ol>",
+    "faqHtml": "<h3>How many data centres does Indonesia have?</h3><p>According to Coordinating Minister Airlangga Hartarto on 30 December 2026, Indonesia has 182 data centre facilities with about 800 MW of operating capacity, mostly in Jakarta (94) and Batam (16).</p><h3>Can NVIDIA AI chips still enter Indonesia?</h3><p>The government says Indonesia's position is relatively safe because it has an Agreement on Reciprocal Trade with the US, and stresses that chips are used in domestic data centres. The sources contain no official US decision exempting Indonesia.</p><h3>What is the Export Controls Modernization Act?</h3><p>A US law combining five bills to tighten exports of semiconductor technology to China and countries seen as adversaries, asking allies to apply similar restrictions and requiring companies to track chip distribution.</p>",
+    "dataFigure": "800 MW",
+    "dataLabel": "operating capacity of about 182 data centres in Indonesia; pipeline of up to 1.3 GW",
+    "dataSource": "Coordinating Minister Airlangga Hartarto, via CNBC Indonesia, 30 December 2026",
+    "chart": {
+      "bars": [
+        {
+          "label": "Pipeline",
+          "value": 1300,
+          "display": "1.3 GW"
+        },
+        {
+          "label": "Operating",
+          "value": 800,
+          "display": "800 MW"
+        }
+      ]
+    },
+    "seoTitle": "Indonesia Has 182 Data Centres, 800 MW, 1.3 GW Pipeline",
+    "seoDescription": "Airlangga: Indonesia has 182 data centres with about 800 MW and a 1.3 GW pipeline, as the US tightens AI chip export rules.",
+    "audience": [
+      "CIO",
+      "CTO",
+      "Data centre operators",
+      "IT procurement"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/airlangga-182-pusat-data-800-mw-pipeline-1-3-gw-chip-nvidia-aturan-ekspor-as-en.png"
+  },
+  "ja": {
+    "title": "インドネシアのデータセンター182カ所・約800MW、計画1.3GW　米国の半導体輸出規制強化の中で",
+    "dek": "アイルランガ・ハルタルト経済担当調整相は、インドネシアのデータセンターが182施設、稼働容量約800MWに達し、最大1.3GWの投資計画があると明らかにした。米国が半導体技術の輸出管理を強めるなか、国内データセンターで使われるAI半導体の出所と最終用途への目は一段と厳しくなる。",
+    "summaryHtml": "<ul><li>アイルランガ経済担当調整相によると、インドネシアには182のデータセンター施設があり、稼働容量は約800MW。投資計画（パイプライン）として最大1.3GWが加わる。施設数はジャカルタが94、バタムが16（CNBCインドネシア、2026年12月30日）。</li><li>バタム・カビルでNVIDIAの技術を使う45億ドル規模のデータセンター投資は建設段階に入り、経済特区も整備済みとされる。AWSが再生GPUを国内データセンターに持ち込む計画は検討中で、政府はデータセンターにおける高性能計算のガバナンス規則を準備している（同）。</li><li>アイルランガ氏は、デジタル条項を含む相互貿易協定（ART）があるため、対米関係でインドネシアの立場は比較的安全だと述べた。政府は透明性、エンドユーザー確認、デューデリジェンスを重視し、NVIDIA製半導体は国内データセンター向けで国外転売用ではないとしている（同）。</li><li>米国ではトランプ大統領が輸出管理近代化法（Export Controls Modernization Act）への署名を拒否しつつ、成立は容認した。下院は2026年12月21日に331対0で可決。5法案を統合した同法は中国などへの半導体製造装置の販売を対象とし、同盟国に同様の規制を求め、企業に密輸防止のための流通追跡を義務付ける（Bisnis.com、2026年12月28日）。</li></ul>",
+    "analysisHtml": "<h3>800MWは稼働分、1.3GWはまだ計画</h3><p>アイルランガ氏の数字は二層で読む必要がある。約800MWは既に稼働している容量であり、1.3GWは計画段階の投資で、予定通り実現する保証はない。集中度も際立つ。182施設のうち半数超の94がジャカルタにある。バタムは16施設で2位で、カビルの45億ドル案件は同地がAI処理拠点として位置付けられつつあることを示す。利用企業にとってはジャカルタ以外の選択肢が開けつつあるが、実際に使える新規容量は計画がどれだけ早く受電可能な設備に変わるかにかかっている。</p><h3>AI半導体には「証明義務」が伴う時代に</h3><p>政府の説明は透明性、エンドユーザー確認、デューデリジェンスの三つを強調する。これは企業に流通追跡を義務付け、同盟国に同様の規制を求める米国の新法の方向性と一致する。インドネシアのデータセンター事業者やGPU利用企業は、計算資源の最終利用者と用途の提示を求められる機会が増える可能性が高い。半導体は国内で使い国外に転売しないというアイルランガ氏の強調は、政府が避けたいのがインドネシアの「迂回経由国」というイメージであることを示している。</p><h3>報道が語っていないこと</h3><p>一部の見出しはインドネシアが米国の規制対象外であるかのように示唆するが、我々が確認した情報源にインドネシアを適用除外とする米国の公式決定はない。根拠はARTがあるため比較的安全だというアイルランガ氏自身の評価である。Bisnis.comも米新法の施行時期や執行の仕組みには触れていない。政府が準備する高性能計算ガバナンス規則の対象や報告義務の詳細も未公表で、AWSの再生GPU計画も検討段階にとどまる。</p><h3>2027年の注目点</h3><p>高性能計算の規則が、事業者だけでなく利用企業レベルでのエンドユーザー記録を求めるかどうかが注目される。そうなれば、AIモデルの学習や推論のためにGPUを借りる企業は追加の書類を準備する必要がある。Bisnis.comが報じた中国や米同盟国の反発、ASMLの供給懸念も、データセンター機器の価格や納期に影響しうる。</p>",
+    "actionHtml": "<h3>CIO・CTO向け</h3><ol><li>2027年のGPUやコロケーション容量の交渉では、事業者がエンドユーザー確認にどう対応し、利用者にどの書類を求めるかを確認する。</li><li>移行計画では稼働済み容量と計画中の容量を区別し、利用開始日を書面で求める。</li><li>災害復旧拠点として、遅延とネットワーク整備状況を考慮しつつバタムなどジャカルタ以外の立地も検討する。</li></ol><h3>調達・コンプライアンス担当向け</h3><ol><li>米国の流通追跡義務がサプライチェーンに波及する可能性に備え、購入・賃借するAI機器の出所と最終用途の記録を保管する。</li><li>高性能計算ガバナンス規則の公布を注視し、既存のAIワークロードを棚卸しする。</li></ol><h3>データセンター事業者・ベンダー向け</h3><ol><li>規制当局や半導体供給元に提示できる顧客デューデリジェンス手順を整える。</li></ol>",
+    "faqHtml": "<h3>インドネシアのデータセンターは何カ所あるか</h3><p>アイルランガ経済担当調整相の2026年12月30日の説明では182施設、稼働容量は約800MWで、ジャカルタ（94）とバタム（16）に多い。</p><h3>NVIDIAのAI半導体は引き続きインドネシアに輸入できるのか</h3><p>政府は米国との相互貿易協定（ART）があるため立場は比較的安全とし、半導体は国内データセンターで使うと強調している。ただし、インドネシアを適用除外とする米国の公式決定は情報源に含まれていない。</p><h3>輸出管理近代化法とは何か</h3><p>5法案を統合した米国の法律で、中国など敵対国とみなす国への半導体技術の輸出を厳しくし、同盟国に同様の規制を求め、企業に半導体の流通追跡を義務付ける。</p>",
+    "dataFigure": "800MW",
+    "dataLabel": "インドネシアの182データセンターの稼働容量（約）。計画は最大1.3GW",
+    "dataSource": "アイルランガ経済担当調整相、CNBCインドネシア（2026年12月30日）",
+    "chart": {
+      "bars": [
+        {
+          "label": "計画",
+          "value": 1300,
+          "display": "1.3GW"
+        },
+        {
+          "label": "稼働",
+          "value": 800,
+          "display": "800MW"
+        }
+      ]
+    },
+    "seoTitle": "インドネシアのDC182カ所・800MW、計画1.3GW",
+    "seoDescription": "アイルランガ経済担当調整相、国内データセンターは182施設・約800MW、計画1.3GWと説明。米国の半導体輸出規制強化の影響を分析。",
+    "audience": [
+      "CIO",
+      "CTO",
+      "データセンター事業者",
+      "IT調達責任者"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/airlangga-182-pusat-data-800-mw-pipeline-1-3-gw-chip-nvidia-aturan-ekspor-as-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/airlangga-182-pusat-data-800-mw-pipeline-1-3-gw-chip-nvidia-aturan-ekspor-as.png"
+}

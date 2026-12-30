@@ -1,0 +1,151 @@
+{
+  "slug": "akulaku-capital-indonesia-ambil-alih-akulaku-finance-asetku-itruzz-holding-pikk",
+  "category": "FinTech & Financial Operations",
+  "articleType": "analisis",
+  "title": "Akulaku Capital Indonesia Ambil Alih 85% Akulaku Finance dan AsetKu serta 79,38% iTruzz di Bawah Satu Holding",
+  "dek": "PT Akulaku Capital Indonesia mengumumkan rencana pengambilalihan saham tiga perusahaan keuangan digital grup Akulaku: perusahaan pembiayaan, platform pinjaman daring, dan penyedia verifikasi identitas digital. Langkah ini lanjutan persetujuan OJK pada Oktober 2026 yang menjadikan Akulaku Capital induk konglomerasi keuangan nonoperasional, dan memberi gambaran bagaimana POJK 30/2024 mulai mengubah struktur grup fintech.",
+  "summaryHtml": "<ul><li>PT Akulaku Capital Indonesia (ACI) berencana mengambil alih 85% saham PT Akulaku Finance Indonesia, perusahaan pembiayaan digital untuk paylater dan cicilan belanja yang berizin dan diawasi OJK; 85% saham PT Pintar Inovasi Digital, pengelola platform pinjaman daring AsetKu; dan 79,38% saham PT Inovasi Kredit Indonesia (iTruzz), penyedia verifikasi digital e-KYC berbasis AI dan tanda tangan elektronik bagi lembaga keuangan (Bisnis.com, 30 Desember 2026).</li><li>Pihak yang berkeberatan dapat mengajukan keberatan tertulis kepada direksi masing-masing perusahaan dalam 14 hari sejak pengumuman (Bisnis.com).</li><li>Pada 29 Oktober 2026, OJK menyetujui ACI sebagai Perusahaan Induk Konglomerasi Keuangan (PIKK) nonoperasional bagi entitas keuangan Akulaku Group di Indonesia berdasarkan POJK 30/2024. ACI akan mengendalikan dan mengonsolidasikan PT Bank Neo Commerce Tbk, Akulaku Finance, Pintar Inovasi Digital, dan Inovasi Kredit Indonesia, yang sahamnya saat ini dipegang PT Akulaku Silvrr Indonesia. ACI tidak menawarkan produk atau layanan keuangan langsung kepada publik (Kontan).</li><li>Direktur Utama ACI Mukti Wibowo menyatakan, “Kami berkomitmen menjalankan tanggung jawab tersebut” (Kontan).</li><li>POJK 30/2024 berlaku sejak 23 Desember 2024. Aturan ini mewajibkan konglomerasi keuangan membentuk PIKK yang mengendalikan dan mengonsolidasikan seluruh anggotanya, menggeser pengawasan dari per entitas ke berbasis PIKK, dan melarang kepemilikan silang antaranggota (Bisnis.com, 29 Oktober 2026).</li></ul>",
+  "analysisHtml": "<h3>Konsolidasi yang didorong regulasi, bukan ekspansi</h3><p>Transaksi ini bukan akuisisi perusahaan dari luar grup. Ketiga entitas sudah berada dalam lingkup Akulaku, dan yang berubah adalah siapa pemegang sahamnya: dari PT Akulaku Silvrr Indonesia ke ACI sebagai induk yang disetujui OJK. Pendorongnya adalah POJK 30/2024 yang mewajibkan konglomerasi keuangan memiliki satu induk yang mengendalikan dan mengonsolidasikan seluruh anggota. Pengumuman Desember mencakup tiga perusahaan; Bank Neo Commerce, yang juga masuk lingkup ACI, tidak termasuk dalam pengumuman ini dan menurut Kontan setiap transaksi mengikuti prosesnya sendiri.</p><h3>Satu induk untuk pembiayaan, pinjaman daring, dan identitas digital</h3><p>Komposisi grup ini memperlihatkan model fintech yang terintegrasi vertikal: bank digital, perusahaan pembiayaan paylater, platform pinjaman daring, dan penyedia e-KYC serta tanda tangan elektronik. Di bawah pengawasan berbasis PIKK, OJK dapat melihat risiko grup secara menyeluruh, misalnya ketergantungan semua unit pada satu penyedia verifikasi identitas atau satu sumber data kredit. Bagi mitra bisnis, ini berarti tata kelola, manajemen risiko, dan kemungkinan pelaporan akan makin dikoordinasikan dari tingkat induk.</p><h3>Dampak bagi pelanggan korporat iTruzz</h3><p>iTruzz melayani lembaga keuangan dengan verifikasi e-KYC dan tanda tangan elektronik. Masuknya iTruzz ke dalam struktur konglomerasi kemungkinan tidak mengubah layanan dalam waktu dekat, tetapi lembaga keuangan pengguna di luar grup perlu mencermati isu benturan kepentingan dan pemisahan data, karena penyedia verifikasi mereka kini berada di bawah induk yang sama dengan pesaing mereka di pinjaman daring dan paylater. Sumber yang kami baca tidak menjelaskan kebijakan grup tentang hal ini.</p><h3>Yang belum diungkap</h3><p>Pengumuman tidak menyebut nilai transaksi maupun jadwal penyelesaian, dan tidak menjelaskan siapa pemegang sisa saham di luar porsi 85% dan 79,38%. Perlu dicermati pula apakah grup fintech lain yang memiliki lebih dari satu lembaga jasa keuangan akan menempuh restrukturisasi serupa.</p>",
+  "actionHtml": "<h3>Untuk CFO dan Treasury</h3><ol><li>Jika perusahaan Anda bermitra dengan entitas Akulaku, misalnya untuk paylater di kanal penjualan atau pembiayaan rantai pasok, periksa apakah perjanjian kerja sama memuat klausul perubahan pengendalian dan siapa yang harus diberi tahu.</li><li>Petakan eksposur Anda ke grup konglomerasi keuangan secara gabungan, bukan per entitas, sejalan dengan cara OJK kini mengawasi grup.</li></ol><h3>Untuk Kepala Risiko dan Kepatuhan di Lembaga Keuangan</h3><ol><li>Bila memakai layanan e-KYC atau tanda tangan elektronik dari penyedia yang tergabung dalam grup keuangan lain, minta penjelasan tertulis tentang pemisahan data dan akses.</li><li>Pelajari struktur PIKK dalam POJK 30/2024 jika grup Anda memiliki lebih dari satu lembaga jasa keuangan.</li></ol><h3>Untuk Vendor Teknologi</h3><ol><li>Antisipasi pengadaan yang makin terpusat di tingkat induk untuk sistem manajemen risiko dan pelaporan grup.</li></ol>",
+  "faqHtml": "<h3>Perusahaan apa saja yang diambil alih Akulaku Capital Indonesia?</h3><p>PT Akulaku Finance Indonesia (85%), PT Pintar Inovasi Digital pengelola AsetKu (85%), dan PT Inovasi Kredit Indonesia atau iTruzz (79,38%).</p><h3>Apa itu PIKK?</h3><p>Perusahaan Induk Konglomerasi Keuangan, yaitu induk yang wajib dibentuk konglomerasi keuangan berdasarkan POJK 30/2024 untuk mengendalikan dan mengonsolidasikan seluruh anggota grup. PIKK nonoperasional tidak menawarkan produk keuangan langsung kepada publik.</p><h3>Apakah Bank Neo Commerce termasuk?</h3><p>Bank Neo Commerce termasuk entitas yang akan dikendalikan ACI menurut persetujuan OJK Oktober 2026, tetapi tidak termasuk dalam pengumuman pengambilalihan 30 Desember 2026.</p>",
+  "dataFigure": "85%",
+  "dataLabel": "saham PT Akulaku Finance Indonesia yang akan diambil alih Akulaku Capital Indonesia",
+  "dataSource": "Pengumuman pengambilalihan, via Bisnis.com, 30 Desember 2026",
+  "chart": {
+    "bars": [
+      {
+        "label": "iTruzz",
+        "value": 79.38,
+        "display": "79,38%"
+      },
+      {
+        "label": "AsetKu",
+        "value": 85,
+        "display": "85%"
+      },
+      {
+        "label": "Akulaku Fin",
+        "value": 85,
+        "display": "85%"
+      }
+    ]
+  },
+  "seoTitle": "Akulaku Capital Ambil Alih Akulaku Finance, AsetKu, iTruzz",
+  "seoDescription": "Akulaku Capital Indonesia ambil alih 85% Akulaku Finance, 85% pengelola AsetKu, dan 79,38% iTruzz sebagai holding PIKK sesuai POJK 30/2024.",
+  "audience": [
+    "CFO",
+    "Kepala Risiko",
+    "Kepala Kepatuhan",
+    "Vendor fintech"
+  ],
+  "tags": [
+    "Deals",
+    "Akulaku",
+    "Akulaku Capital Indonesia",
+    "iTruzz",
+    "AsetKu",
+    "POJK 30/2024",
+    "Konglomerasi keuangan"
+  ],
+  "sources": [
+    {
+      "name": "Bisnis.com",
+      "title": "Akulaku Capital Indonesia Bakal Akuisisi Tiga Perusahaan Fintech, Ini Targetnya",
+      "url": "https://finansial.bisnis.com/read/20261230/563/2032950/akulaku-capital-indonesia-bakal-akuisisi-tiga-perusahaan-fintech-ini-targetnya",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Kontan",
+      "title": "OJK Restui Akulaku Capital Indonesia Jadi Induk Konglomerasi Keuangan",
+      "url": "https://keuangan.kontan.co.id/news/ojk-restui-akulaku-capital-indonesia-jadi-induk-konglomerasi-keuangan",
+      "date": "2026-10-29"
+    },
+    {
+      "name": "Bisnis.com",
+      "title": "Akulaku Capital Indonesia Kantongi Persetujuan sebagai Holding Keuangan",
+      "url": "https://finansial.bisnis.com/read/20261029/89/2016752/akulaku-capital-indonesia-kantongi-persetujuan-sebagai-holding-keuangan",
+      "date": "2026-10-29"
+    }
+  ],
+  "publishAt": "2026-12-31T09:00:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "Akulaku Capital Indonesia to Take 85% of Akulaku Finance and AsetKu's Operator, 79.38% of iTruzz Under One Holding",
+    "dek": "PT Akulaku Capital Indonesia has announced plans to take over shares in three Akulaku group digital finance companies: a financing company, an online lending platform and a digital identity verification provider. The move follows OJK's October 2026 approval of Akulaku Capital as a non-operating financial conglomerate holding company, and shows how POJK 30/2024 is starting to reshape fintech group structures.",
+    "summaryHtml": "<ul><li>PT Akulaku Capital Indonesia (ACI) plans to take over 85% of PT Akulaku Finance Indonesia, an OJK-licensed digital financing company for paylater and instalment shopping; 85% of PT Pintar Inovasi Digital, operator of the AsetKu online lending platform; and 79.38% of PT Inovasi Kredit Indonesia (iTruzz), a provider of AI-based e-KYC verification and electronic signatures for financial institutions (Bisnis.com, 30 December 2026).</li><li>Parties may file written objections with each company's board of directors within 14 days of the announcement (Bisnis.com).</li><li>On 29 October 2026, OJK approved ACI as a non-operating Financial Conglomerate Holding Company (PIKK) for Akulaku Group's financial entities in Indonesia under POJK 30/2024. ACI will control and consolidate PT Bank Neo Commerce Tbk, Akulaku Finance, Pintar Inovasi Digital and Inovasi Kredit Indonesia, whose shares are currently held by PT Akulaku Silvrr Indonesia. ACI does not offer financial products or services directly to the public (Kontan).</li><li>ACI President Director Mukti Wibowo said the company is committed to carrying out that responsibility (Kontan).</li><li>POJK 30/2024 has been in force since 23 December 2024. It requires financial conglomerates to form a PIKK that controls and consolidates all members, shifts supervision from individual entities to the PIKK level and bans cross-ownership among members (Bisnis.com, 29 October 2026).</li></ul>",
+    "analysisHtml": "<h3>Consolidation driven by regulation, not expansion</h3><p>This is not an acquisition of companies from outside the group. All three entities are already within Akulaku, and what changes is the shareholder: from PT Akulaku Silvrr Indonesia to ACI as the OJK-approved holding company. The driver is POJK 30/2024, which requires a financial conglomerate to have one parent that controls and consolidates all members. The December announcement covers three companies; Bank Neo Commerce, also within ACI's scope, is not part of this announcement, and according to Kontan each transaction follows its own process.</p><h3>One parent for financing, online lending and digital identity</h3><p>The group's make-up shows a vertically integrated fintech model: a digital bank, a paylater financing company, an online lending platform and an e-KYC and e-signature provider. Under PIKK-based supervision, OJK can view group risk as a whole, for example the dependence of all units on one identity verification provider or one source of credit data. For business partners, this means governance, risk management and possibly reporting will increasingly be coordinated from the parent level.</p><h3>Implications for iTruzz's corporate clients</h3><p>iTruzz serves financial institutions with e-KYC and electronic signatures. Its move into the conglomerate structure is unlikely to change services soon, but client institutions outside the group should watch for conflicts of interest and data separation, because their verification provider now sits under the same parent as their competitors in online lending and paylater. The sources we read do not explain the group's policy on this.</p><h3>What has not been disclosed</h3><p>The announcement gives no transaction value or completion timetable and does not say who holds the remaining shares outside the 85% and 79.38% stakes. It is also worth watching whether other fintech groups with more than one financial services institution follow a similar restructuring.</p>",
+    "actionHtml": "<h3>For CFOs and Treasury</h3><ol><li>If your company partners with an Akulaku entity, for example for paylater in sales channels or supply-chain financing, check whether the agreement contains a change-of-control clause and who must be notified.</li><li>Map your exposure to financial conglomerates on a combined basis, not entity by entity, in line with how OJK now supervises groups.</li></ol><h3>For Heads of Risk and Compliance at Financial Institutions</h3><ol><li>If you use e-KYC or e-signature services from a provider that belongs to another financial group, ask for a written explanation of data and access separation.</li><li>Study the PIKK structure in POJK 30/2024 if your group has more than one financial services institution.</li></ol><h3>For Technology Vendors</h3><ol><li>Expect procurement of group risk management and reporting systems to be increasingly centralised at the parent level.</li></ol>",
+    "faqHtml": "<h3>Which companies is Akulaku Capital Indonesia taking over?</h3><p>PT Akulaku Finance Indonesia (85%), PT Pintar Inovasi Digital, operator of AsetKu (85%), and PT Inovasi Kredit Indonesia, or iTruzz (79.38%).</p><h3>What is a PIKK?</h3><p>A Financial Conglomerate Holding Company, the parent that financial conglomerates must form under POJK 30/2024 to control and consolidate all group members. A non-operating PIKK does not offer financial products directly to the public.</p><h3>Is Bank Neo Commerce included?</h3><p>Bank Neo Commerce is among the entities ACI will control under OJK's October 2026 approval, but it is not part of the 30 December 2026 takeover announcement.</p>",
+    "dataFigure": "85%",
+    "dataLabel": "stake in PT Akulaku Finance Indonesia to be taken over by Akulaku Capital Indonesia",
+    "dataSource": "Takeover announcement, via Bisnis.com, 30 December 2026",
+    "chart": {
+      "bars": [
+        {
+          "label": "iTruzz",
+          "value": 79.38,
+          "display": "79.38%"
+        },
+        {
+          "label": "AsetKu",
+          "value": 85,
+          "display": "85%"
+        },
+        {
+          "label": "Akulaku Fin",
+          "value": 85,
+          "display": "85%"
+        }
+      ]
+    },
+    "seoTitle": "Akulaku Capital to Take Over Akulaku Finance, AsetKu, iTruzz",
+    "seoDescription": "Akulaku Capital Indonesia to take 85% of Akulaku Finance, 85% of AsetKu's operator and 79.38% of iTruzz as its PIKK holding under POJK 30/2024.",
+    "audience": [
+      "CFO",
+      "Head of Risk",
+      "Head of Compliance",
+      "Fintech vendors"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/akulaku-capital-indonesia-ambil-alih-akulaku-finance-asetku-itruzz-holding-pikk-en.png"
+  },
+  "ja": {
+    "title": "Akulaku Capital Indonesia、Akulaku FinanceとAsetKu運営会社の85%、iTruzzの79.38%を取得へ",
+    "dek": "PT Akulaku Capital Indonesiaは、アクラク・グループのデジタル金融会社3社（ファイナンス会社、オンライン融資プラットフォーム、デジタル本人確認事業者）の株式を取得する計画を公告した。2026年10月にインドネシア金融庁（OJK）が同社を非事業型の金融コングロマリット持株会社として承認したことを受けた措置で、POJK 30/2024がフィンテック・グループの構造を変え始めていることを示す。",
+    "summaryHtml": "<ul><li>PT Akulaku Capital Indonesia（ACI）は、後払い（ペイレイター）や分割払いを手掛けOJKの認可・監督を受けるデジタル金融会社PT Akulaku Finance Indonesiaの85%、オンライン融資プラットフォームAsetKuを運営するPT Pintar Inovasi Digitalの85%、金融機関向けにAIを使うe-KYC本人確認と電子署名を提供するPT Inovasi Kredit Indonesia（iTruzz）の79.38%を取得する計画だ（Bisnis.com、2026年12月30日）。</li><li>異議のある者は、公告から14日以内に各社の取締役会へ書面で申し立てることができる（同）。</li><li>OJKは2026年10月29日、POJK 30/2024に基づき、ACIをアクラク・グループの国内金融事業体の非事業型金融コングロマリット持株会社（PIKK）として承認した。ACIはPT Bank Neo Commerce Tbk、Akulaku Finance、Pintar Inovasi Digital、Inovasi Kredit Indonesiaを支配・連結する。これらの株式は現在PT Akulaku Silvrr Indonesiaが保有する。ACIは一般向けに金融商品・サービスを直接提供しない（Kontan）。</li><li>ACIのムクティ・ウィボウォ社長は、その責任を果たすことに取り組むと述べた（Kontan）。</li><li>POJK 30/2024は2024年12月23日に施行された。金融コングロマリットに全構成企業を支配・連結するPIKKの設立を義務付け、監督を個社単位からPIKK単位へ移し、構成企業間の持ち合いを禁じる（Bisnis.com、2026年10月29日）。</li></ul>",
+    "analysisHtml": "<h3>拡大ではなく規制主導の再編</h3><p>今回の取引はグループ外企業の買収ではない。3社はいずれも既にアクラク傘下にあり、変わるのは株主で、PT Akulaku Silvrr IndonesiaからOJKが承認した持株会社ACIへ移る。背景には、金融コングロマリットに全構成企業を支配・連結する単一の親会社を求めるPOJK 30/2024がある。12月の公告は3社が対象で、同じくACIの傘下に入るBank Neo Commerceは含まれていない。Kontanによれば各取引はそれぞれの手続きに従う。</p><h3>融資、オンライン貸付、デジタル本人確認を一つの親会社に</h3><p>グループの構成は、デジタル銀行、後払いのファイナンス会社、オンライン融資プラットフォーム、e-KYCと電子署名の事業者という垂直統合型のフィンテック・モデルを示す。PIKK単位の監督の下では、OJKはグループ全体のリスク、例えば全事業が単一の本人確認事業者や単一の信用データ源に依存している状況を把握できる。取引先にとっては、ガバナンスやリスク管理、場合によっては報告も親会社レベルで調整される度合いが強まることを意味する。</p><h3>iTruzzの法人顧客への影響</h3><p>iTruzzは金融機関にe-KYCと電子署名を提供している。コングロマリット構造への編入が近く業務を変える可能性は低いが、グループ外の利用金融機関は利益相反とデータ分離に注意すべきだ。本人確認の委託先が、オンライン融資や後払いの競合と同じ親会社の傘下に入るためである。我々が確認した情報源は、この点に関するグループの方針を説明していない。</p><h3>開示されていないこと</h3><p>公告は取引額も完了時期も示しておらず、85%と79.38%以外の残りの株式の保有者も明らかにしていない。複数の金融機関を持つ他のフィンテック・グループが同様の再編に動くかも注目される。</p>",
+    "actionHtml": "<h3>CFO・財務担当向け</h3><ol><li>販売チャネルでの後払いやサプライチェーン金融などでアクラク系企業と提携している場合、契約に支配権変更条項があるか、誰に通知が必要かを確認する。</li><li>OJKの監督手法に合わせ、金融コングロマリットへのエクスポージャーを個社単位ではなくグループ合算で把握する。</li></ol><h3>金融機関のリスク・コンプライアンス責任者向け</h3><ol><li>他の金融グループに属する事業者のe-KYCや電子署名を利用している場合、データとアクセスの分離について書面での説明を求める。</li><li>自社グループが複数の金融機関を持つ場合、POJK 30/2024のPIKK構造を確認する。</li></ol><h3>テクノロジーベンダー向け</h3><ol><li>グループのリスク管理・報告システムの調達が親会社レベルに集約される流れを見込む。</li></ol>",
+    "faqHtml": "<h3>Akulaku Capital Indonesiaはどの会社を取得するのか</h3><p>PT Akulaku Finance Indonesia（85%）、AsetKuを運営するPT Pintar Inovasi Digital（85%）、iTruzzことPT Inovasi Kredit Indonesia（79.38%）である。</p><h3>PIKKとは何か</h3><p>金融コングロマリット持株会社のこと。POJK 30/2024に基づき、グループの全構成企業を支配・連結するために設立が義務付けられる。非事業型PIKKは一般向けに金融商品を直接提供しない。</p><h3>Bank Neo Commerceは含まれるのか</h3><p>2026年10月のOJK承認ではACIが支配する事業体に含まれるが、2026年12月30日の取得公告の対象には入っていない。</p>",
+    "dataFigure": "85%",
+    "dataLabel": "Akulaku Capital IndonesiaによるPT Akulaku Finance Indonesiaの取得比率",
+    "dataSource": "株式取得公告、Bisnis.com（2026年12月30日）",
+    "chart": {
+      "bars": [
+        {
+          "label": "iTruzz",
+          "value": 79.38,
+          "display": "79.38%"
+        },
+        {
+          "label": "AsetKu",
+          "value": 85,
+          "display": "85%"
+        },
+        {
+          "label": "Akulaku Fin",
+          "value": 85,
+          "display": "85%"
+        }
+      ]
+    },
+    "seoTitle": "アクラク持株会社、Akulaku Finance等3社を取得へ",
+    "seoDescription": "Akulaku Capital IndonesiaがAkulaku FinanceとAsetKu運営会社の85%、iTruzzの79.38%を取得へ。POJK 30/2024に基づく持株会社化の一環。",
+    "audience": [
+      "CFO",
+      "リスク管理責任者",
+      "コンプライアンス責任者",
+      "フィンテックベンダー"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/akulaku-capital-indonesia-ambil-alih-akulaku-finance-asetku-itruzz-holding-pikk-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/akulaku-capital-indonesia-ambil-alih-akulaku-finance-asetku-itruzz-holding-pikk.png"
+}

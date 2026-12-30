@@ -1,0 +1,87 @@
+{
+  "slug": "whatsapp-enkripsi-pascakuantum-chat-pribadi-meta-akhir-2027-layanan-pelanggan",
+  "category": "Customer Engagement & CX",
+  "articleType": "berita",
+  "title": "WhatsApp Mulai Pasang Enkripsi Pascakuantum di Chat Pribadi, Meta Targetkan Perlindungan Tuntas Akhir 2027",
+  "dek": "Meta mulai menerapkan perlindungan pascakuantum hibrida pada enkripsi ujung ke ujung untuk percakapan satu lawan satu di WhatsApp versi ponsel dan web. Bagi perusahaan yang melayani pelanggan lewat WhatsApp, perubahan ini belum menyentuh grup, panggilan, maupun akun bisnis, sehingga perencanaan keamanan percakapan pelanggan tetap menjadi pekerjaan rumah sendiri.",
+  "summaryHtml": "<ul><li>Meta mulai meluncurkan secara bertahap perlindungan pascakuantum hibrida pada enkripsi ujung ke ujung WhatsApp untuk chat satu lawan satu di ponsel dan web. Pengguna tidak perlu mengubah pengaturan apa pun (Bisnis.com, 30 Desember 2026; The Hacker News, 23 Desember 2026).</li><li>Pendekatannya hibrida: enkripsi yang ada dipertahankan dan ditambah metode yang dirancang tahan terhadap komputer kuantum, sehingga penyerang harus membobol keduanya. Koneksi antara aplikasi dan server WhatsApp sudah lebih dulu memakai perlindungan serupa. Ancaman yang disasar adalah pesan terenkripsi yang disimpan sekarang untuk dibuka di masa depan (Bisnis.com, The Hacker News).</li><li>Meta tidak menyebut berapa banyak percakapan yang sudah terlindungi, dan pengguna belum bisa mengetahui apakah sebuah chat sudah tercakup. Ikon atom yang ditemukan WABetaInfo di versi beta Android 2.26.49.2 pada 9 Desember tidak disertakan dalam peluncuran (The Hacker News, Bisnis.com).</li><li>Belum ada jadwal untuk chat grup dan panggilan WhatsApp. Cadangan di cloud (akun Google atau iCloud) memerlukan aktivasi enkripsi ujung ke ujung terpisah oleh pengguna (Bisnis.com, mengutip Digital Trends).</li><li>Meta berencana memperluas perlindungan ke lebih banyak fitur dan platform pada semester I 2027, dengan target seluruh rencana tuntas pada akhir 2027. Microsoft memasang tenggat akhir 2027 yang sama, dimajukan dari 2029 (The Hacker News, Bisnis.com).</li></ul>",
+  "analysisHtml": "<h3>Belum menyentuh percakapan bisnis</h3><p>Banyak perusahaan di Indonesia menjadikan WhatsApp kanal utama layanan pelanggan, dari konfirmasi pesanan sampai pengiriman dokumen tagihan. Namun cakupan yang diumumkan sejauh ini adalah chat pribadi satu lawan satu. Sumber yang kami baca tidak menyebut WhatsApp Business, akun bisnis, atau antarmuka pemrograman yang dipakai penyedia layanan pelanggan. Grup dan panggilan juga belum punya jadwal. Artinya, perusahaan belum bisa mengandalkan pembaruan ini untuk percakapan dengan pelanggan, dan sebaiknya tidak mengklaim kepada pelanggan bahwa kanal WhatsApp mereka sudah tahan serangan kuantum.</p><h3>Ancaman yang dihitung dalam tahun, bukan hari</h3><p>Risiko yang ditangani adalah data yang dicuri hari ini dan dibuka bertahun-tahun kemudian. Bagi layanan pelanggan, data yang rentan adalah yang nilainya bertahan lama: salinan identitas, data kesehatan, informasi rekening, atau dokumen kontrak yang dikirim lewat chat. Pesan promosi atau status pengiriman relatif tidak bernilai setelah beberapa minggu. Perbedaan ini membantu perusahaan menentukan data mana yang sebaiknya tidak lagi dipertukarkan lewat chat sama sekali, terlepas dari jenis enkripsinya.</p><h3>Cadangan dan sistem di belakang chat sering jadi titik lemah</h3><p>Bisnis.com mencatat cadangan cloud memerlukan enkripsi terpisah yang harus diaktifkan pengguna. Pada sisi perusahaan, percakapan pelanggan biasanya juga disalin ke sistem CRM, perangkat lunak pusat kontak, atau arsip internal. Perlindungan pascakuantum pada jalur pesan tidak otomatis berlaku untuk salinan-salinan itu. Kemungkinan besar, titik lemah percakapan pelanggan dalam beberapa tahun ke depan ada di tempat data itu disimpan, bukan di jalur pengirimannya.</p><h3>Tenggat 2027 menjadi patokan industri</h3><p>Meta dan Microsoft sama-sama memasang tenggat akhir 2027, sementara Signal dan iMessage Apple sudah lebih dulu menerapkan perlindungan serupa pada 2023 dan 2024. Perlu dicermati apakah penyedia platform percakapan bisnis dan CRM akan mengikuti ritme yang sama, karena pertanyaan tentang kesiapan pascakuantum kemungkinan akan mulai muncul dalam pengadaan dan audit vendor.</p>",
+  "actionHtml": "<h3>Untuk Kepala Layanan Pelanggan dan CX</h3><ol><li>Petakan jenis data yang dipertukarkan dengan pelanggan lewat WhatsApp dan pindahkan dokumen bernilai jangka panjang, seperti salinan identitas atau kontrak, ke kanal unggah yang aman.</li><li>Jangan menyatakan kepada pelanggan bahwa layanan WhatsApp bisnis Anda sudah terlindungi pascakuantum sebelum ada konfirmasi resmi untuk akun bisnis.</li></ol><h3>Untuk CISO dan CIO</h3><ol><li>Tanyakan kepada penyedia CRM dan pusat kontak bagaimana percakapan pelanggan disimpan dan dienkripsi, serta rencana mereka untuk kriptografi pascakuantum.</li><li>Masukkan inventaris kriptografi untuk sistem yang menyimpan data pelanggan dalam rencana keamanan 2027.</li></ol><h3>Untuk Vendor Platform Percakapan</h3><ol><li>Siapkan peta jalan pascakuantum yang dapat dibagikan kepada pelanggan korporat, termasuk untuk penyimpanan dan cadangan.</li></ol>",
+  "faqHtml": "<h3>Apakah semua chat WhatsApp sudah memakai enkripsi pascakuantum?</h3><p>Belum. Peluncuran bertahap dimulai untuk chat satu lawan satu di ponsel dan web. Meta tidak menyebut jumlah percakapan yang sudah tercakup, dan belum ada jadwal untuk grup dan panggilan.</p><h3>Apakah pengguna perlu mengaktifkan sesuatu?</h3><p>Tidak untuk chat pribadi. Namun cadangan di akun Google atau iCloud memerlukan aktivasi enkripsi ujung ke ujung terpisah oleh pengguna.</p><h3>Apa itu enkripsi pascakuantum hibrida?</h3><p>Pendekatan yang mempertahankan enkripsi yang sudah ada dan menambah metode yang dirancang tahan terhadap komputer kuantum, sehingga penyerang harus membobol keduanya.</p>",
+  "dataFigure": "Akhir 2027",
+  "dataLabel": "target Meta menuntaskan rencana perlindungan pascakuantum di layanannya",
+  "dataSource": "Meta, via The Hacker News (23 Desember 2026) dan Bisnis.com (30 Desember 2026)",
+  "seoTitle": "WhatsApp Mulai Enkripsi Pascakuantum, Dampak bagi Bisnis",
+  "seoDescription": "Meta pasang enkripsi pascakuantum hibrida di chat pribadi WhatsApp, target tuntas akhir 2027. Grup, panggilan, dan akun bisnis belum tercakup.",
+  "audience": [
+    "Kepala Layanan Pelanggan",
+    "CISO",
+    "CIO",
+    "Vendor platform percakapan"
+  ],
+  "tags": [
+    "WhatsApp",
+    "Meta",
+    "Enkripsi pascakuantum",
+    "Layanan pelanggan",
+    "WhatsApp Business",
+    "Kriptografi"
+  ],
+  "sources": [
+    {
+      "name": "Bisnis.com",
+      "title": "WhatsApp Mulai Lindungi Chat Pribadi dengan Enkripsi Pascakuantum",
+      "url": "https://teknologi.bisnis.com/read/20261230/84/2032925/whatsapp-mulai-lindungi-chat-pribadi-dengan-enkripsi-pascakuantum",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "The Hacker News",
+      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+      "date": "2026-12-23"
+    }
+  ],
+  "publishAt": "2026-12-31T10:30:00+07:00",
+  "language": "id",
+  "en": {
+    "title": "WhatsApp Starts Adding Post-Quantum Encryption to Personal Chats, Meta Targets Full Protection by End-2027",
+    "dek": "Meta has begun applying hybrid post-quantum protection to end-to-end encryption for one-on-one WhatsApp conversations on mobile and web. For companies that serve customers over WhatsApp, the change does not yet cover groups, calls or business accounts, so securing customer conversations remains their own task.",
+    "summaryHtml": "<ul><li>Meta has begun a gradual rollout of hybrid post-quantum protection in WhatsApp's end-to-end encryption for one-on-one chats on mobile and web. Users do not need to change any setting (Bisnis.com, 30 December 2026; The Hacker News, 23 December 2026).</li><li>The approach is hybrid: existing encryption is kept and a method designed to resist quantum computers is added, so an attacker must break both. The connection between the app and WhatsApp's servers already uses similar protection. The threat addressed is encrypted messages stored now to be decrypted in the future (Bisnis.com, The Hacker News).</li><li>Meta has not said how many conversations are already protected, and users cannot yet tell whether a chat is covered. An atom icon found by WABetaInfo in Android beta 2.26.49.2 on 9 December was not included in the rollout (The Hacker News, Bisnis.com).</li><li>There is no timetable for group chats and WhatsApp calls. Cloud backups (Google account or iCloud) require users to enable end-to-end encryption separately (Bisnis.com, citing Digital Trends).</li><li>Meta plans to extend protection to more features and platforms in the first half of 2027, with its whole plan to be completed by the end of 2027. Microsoft has set the same end-2027 deadline, brought forward from 2029 (The Hacker News, Bisnis.com).</li></ul>",
+    "analysisHtml": "<h3>Business conversations not yet covered</h3><p>Many companies in Indonesia use WhatsApp as a main customer service channel, from order confirmations to sending invoices. But the coverage announced so far is personal one-on-one chats. The sources we read do not mention WhatsApp Business, business accounts or the programming interfaces used by customer service providers. Groups and calls also have no timetable. Companies therefore cannot yet rely on this update for customer conversations, and should not tell customers that their WhatsApp channel is already quantum-resistant.</p><h3>A threat measured in years, not days</h3><p>The risk addressed is data stolen today and opened years later. In customer service, the vulnerable data is what keeps its value: identity copies, health data, account details or contract documents sent by chat. Promotional messages or delivery updates lose value within weeks. This distinction helps companies decide which data should no longer be exchanged by chat at all, regardless of the type of encryption.</p><h3>Backups and the systems behind chat are often the weak point</h3><p>Bisnis.com notes that cloud backups need separate encryption that users must enable. On the company side, customer conversations are usually also copied into CRM systems, contact centre software or internal archives. Post-quantum protection on the message path does not automatically apply to those copies. Most likely, the weak point of customer conversations in coming years lies where the data is stored, not in how it is delivered.</p><h3>2027 becomes an industry benchmark</h3><p>Meta and Microsoft have both set end-2027 deadlines, while Signal and Apple's iMessage applied similar protection in 2023 and 2024. It is worth watching whether business messaging and CRM platform providers follow the same pace, as questions about post-quantum readiness will likely start appearing in procurement and vendor audits.</p>",
+    "actionHtml": "<h3>For Heads of Customer Service and CX</h3><ol><li>Map the types of data exchanged with customers over WhatsApp and move documents with long-term value, such as identity copies or contracts, to a secure upload channel.</li><li>Do not tell customers that your WhatsApp business service is post-quantum protected until there is official confirmation for business accounts.</li></ol><h3>For CISOs and CIOs</h3><ol><li>Ask CRM and contact centre providers how customer conversations are stored and encrypted, and about their post-quantum cryptography plans.</li><li>Include a cryptography inventory for systems that store customer data in the 2027 security plan.</li></ol><h3>For Messaging Platform Vendors</h3><ol><li>Prepare a post-quantum roadmap you can share with corporate customers, including for storage and backups.</li></ol>",
+    "faqHtml": "<h3>Do all WhatsApp chats already use post-quantum encryption?</h3><p>No. The gradual rollout starts with one-on-one chats on mobile and web. Meta has not said how many conversations are covered, and there is no timetable for groups and calls.</p><h3>Do users need to turn anything on?</h3><p>Not for personal chats. However, backups in Google accounts or iCloud require users to enable end-to-end encryption separately.</p><h3>What is hybrid post-quantum encryption?</h3><p>An approach that keeps existing encryption and adds a method designed to resist quantum computers, so an attacker must break both.</p>",
+    "dataFigure": "End-2027",
+    "dataLabel": "Meta's target for completing its post-quantum protection plan across its services",
+    "dataSource": "Meta, via The Hacker News (23 December 2026) and Bisnis.com (30 December 2026)",
+    "seoTitle": "WhatsApp Adds Post-Quantum Encryption: What It Means",
+    "seoDescription": "Meta adds hybrid post-quantum encryption to WhatsApp personal chats, targeting completion by end-2027. Groups, calls and business accounts not yet covered.",
+    "audience": [
+      "Head of Customer Service",
+      "CISO",
+      "CIO",
+      "Messaging platform vendors"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/whatsapp-enkripsi-pascakuantum-chat-pribadi-meta-akhir-2027-layanan-pelanggan-en.png"
+  },
+  "ja": {
+    "title": "WhatsApp、個人チャットに耐量子暗号を導入開始　メタは2027年末の完了目指す",
+    "dek": "メタはWhatsAppのスマートフォン版とウェブ版で、1対1の会話のエンドツーエンド暗号にハイブリッド型の耐量子保護を導入し始めた。WhatsAppで顧客対応する企業にとって、今回の変更はグループ、通話、ビジネスアカウントにはまだ及ばず、顧客との会話の安全確保は引き続き自社の課題となる。",
+    "summaryHtml": "<ul><li>メタはWhatsAppのエンドツーエンド暗号に、スマートフォンとウェブの1対1チャットを対象としたハイブリッド型の耐量子保護を段階的に導入し始めた。利用者による設定変更は不要（Bisnis.com、2026年12月30日、The Hacker News、同23日）。</li><li>既存の暗号を維持したうえで量子コンピューターへの耐性を持つ方式を加えるハイブリッド型で、攻撃者は両方を破る必要がある。アプリとWhatsAppのサーバー間の通信には既に同様の保護が使われている。想定する脅威は、今暗号化された通信を保存しておき将来解読する攻撃だ（同）。</li><li>メタは保護済みの会話の数を明らかにしておらず、利用者は個々のチャットが対象かどうかを確認できない。WABetaInfoが12月9日にAndroidベータ版2.26.49.2で見つけた原子のアイコンは今回の導入に含まれなかった（The Hacker News、Bisnis.com）。</li><li>グループチャットと通話の導入時期は未定。クラウドのバックアップ（Googleアカウント、iCloud）は利用者が別途エンドツーエンド暗号を有効にする必要がある（Bisnis.com、Digital Trendsを引用）。</li><li>メタは2027年上半期に対象機能とプラットフォームを広げ、計画全体を2027年末までに完了させる方針だ。マイクロソフトも同じ2027年末を期限とし、2029年から前倒しした（The Hacker News、Bisnis.com）。</li></ul>",
+    "analysisHtml": "<h3>ビジネス向けの会話はまだ対象外</h3><p>インドネシアでは多くの企業がWhatsAppを主要な顧客対応チャネルとし、注文確認から請求書の送付まで使っている。しかし、これまでに発表された対象は個人の1対1チャットである。我々が確認した情報源は、WhatsApp Business、ビジネスアカウント、顧客対応事業者が使うプログラミング・インターフェースに触れていない。グループと通話の時期も未定だ。企業は顧客との会話について今回の更新に頼ることはできず、自社のWhatsAppチャネルが量子攻撃に耐えると顧客に説明すべきではない。</p><h3>脅威の時間軸は日単位ではなく年単位</h3><p>対象となるリスクは、今日盗まれたデータが数年後に解読されることだ。顧客対応で危ういのは価値が長く続くデータ、つまり身分証の写し、健康情報、口座情報、チャットで送られる契約書類などである。販促メッセージや配送状況は数週間で価値を失う。この区別は、暗号の種類にかかわらず、チャットでのやり取り自体をやめるべきデータを見極める助けになる。</p><h3>弱点はバックアップとチャットの裏側のシステム</h3><p>Bisnis.comは、クラウドのバックアップには利用者が有効化する別の暗号が必要だと指摘する。企業側でも、顧客との会話は通常、CRMやコンタクトセンターのソフトウエア、社内アーカイブに複製される。メッセージ経路の耐量子保護は、こうした複製には自動的には及ばない。今後数年の顧客会話の弱点は、配信経路ではなく保存場所にある可能性が高い。</p><h3>2027年が業界の目安に</h3><p>メタとマイクロソフトはいずれも2027年末を期限とし、SignalとアップルのiMessageは2023年と2024年に同様の保護を導入済みだ。ビジネス向けメッセージングやCRMの事業者が同じペースで追随するかが注目される。耐量子対応の準備状況は、調達やベンダー監査で問われ始める可能性が高い。</p>",
+    "actionHtml": "<h3>顧客サービス・CX責任者向け</h3><ol><li>WhatsAppで顧客とやり取りするデータの種類を洗い出し、身分証の写しや契約書など長期的な価値を持つ書類は安全なアップロード手段に移す。</li><li>ビジネスアカウントについて公式の確認が出るまで、自社のWhatsApp窓口が耐量子保護済みだと顧客に説明しない。</li></ol><h3>CISO・CIO向け</h3><ol><li>CRMやコンタクトセンターの事業者に、顧客との会話の保存・暗号化の方法と耐量子暗号の計画を確認する。</li><li>顧客データを保存するシステムの暗号資産の棚卸しを2027年のセキュリティー計画に盛り込む。</li></ol><h3>メッセージングプラットフォーム事業者向け</h3><ol><li>保存とバックアップを含め、法人顧客に共有できる耐量子対応のロードマップを用意する。</li></ol>",
+    "faqHtml": "<h3>WhatsAppのすべてのチャットが耐量子暗号になったのか</h3><p>なっていない。段階的な導入はスマートフォンとウェブの1対1チャットから始まった。メタは対象となった会話の数を明らかにしておらず、グループと通話の時期も未定だ。</p><h3>利用者は何かを有効にする必要があるか</h3><p>個人チャットでは不要。ただし、GoogleアカウントやiCloudのバックアップは利用者が別途エンドツーエンド暗号を有効にする必要がある。</p><h3>ハイブリッド型の耐量子暗号とは何か</h3><p>既存の暗号を維持しつつ量子コンピューターに耐える方式を加え、攻撃者に両方の突破を強いる方式である。</p>",
+    "dataFigure": "2027年末",
+    "dataLabel": "メタが耐量子保護計画の完了を目指す時期",
+    "dataSource": "メタ、The Hacker News（2026年12月23日）、Bisnis.com（同30日）",
+    "seoTitle": "WhatsApp、個人チャットに耐量子暗号を導入開始",
+    "seoDescription": "メタがWhatsAppの1対1チャットにハイブリッド型耐量子暗号を導入、2027年末の完了目指す。グループ、通話、ビジネスアカウントは未対象。",
+    "audience": [
+      "顧客サービス責任者",
+      "CISO",
+      "CIO",
+      "メッセージング事業者"
+    ],
+    "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/whatsapp-enkripsi-pascakuantum-chat-pribadi-meta-akhir-2027-layanan-pelanggan-ja.png"
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/whatsapp-enkripsi-pascakuantum-chat-pribadi-meta-akhir-2027-layanan-pelanggan.png"
+}

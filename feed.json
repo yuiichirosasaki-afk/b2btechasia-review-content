@@ -1,7 +1,469 @@
 {
-  "generatedAt": "2026-12-30T03:07:18+07:00",
+  "generatedAt": "2026-12-31T02:58:26+07:00",
   "site": "B2B Tech Asia Review",
   "articles": [
+    {
+      "slug": "whatsapp-enkripsi-pascakuantum-chat-pribadi-meta-akhir-2027-layanan-pelanggan",
+      "category": "Customer Engagement & CX",
+      "articleType": "berita",
+      "title": "WhatsApp Mulai Pasang Enkripsi Pascakuantum di Chat Pribadi, Meta Targetkan Perlindungan Tuntas Akhir 2027",
+      "dek": "Meta mulai menerapkan perlindungan pascakuantum hibrida pada enkripsi ujung ke ujung untuk percakapan satu lawan satu di WhatsApp versi ponsel dan web. Bagi perusahaan yang melayani pelanggan lewat WhatsApp, perubahan ini belum menyentuh grup, panggilan, maupun akun bisnis, sehingga perencanaan keamanan percakapan pelanggan tetap menjadi pekerjaan rumah sendiri.",
+      "summaryHtml": "<ul><li>Meta mulai meluncurkan secara bertahap perlindungan pascakuantum hibrida pada enkripsi ujung ke ujung WhatsApp untuk chat satu lawan satu di ponsel dan web. Pengguna tidak perlu mengubah pengaturan apa pun (Bisnis.com, 30 Desember 2026; The Hacker News, 23 Desember 2026).</li><li>Pendekatannya hibrida: enkripsi yang ada dipertahankan dan ditambah metode yang dirancang tahan terhadap komputer kuantum, sehingga penyerang harus membobol keduanya. Koneksi antara aplikasi dan server WhatsApp sudah lebih dulu memakai perlindungan serupa. Ancaman yang disasar adalah pesan terenkripsi yang disimpan sekarang untuk dibuka di masa depan (Bisnis.com, The Hacker News).</li><li>Meta tidak menyebut berapa banyak percakapan yang sudah terlindungi, dan pengguna belum bisa mengetahui apakah sebuah chat sudah tercakup. Ikon atom yang ditemukan WABetaInfo di versi beta Android 2.26.49.2 pada 9 Desember tidak disertakan dalam peluncuran (The Hacker News, Bisnis.com).</li><li>Belum ada jadwal untuk chat grup dan panggilan WhatsApp. Cadangan di cloud (akun Google atau iCloud) memerlukan aktivasi enkripsi ujung ke ujung terpisah oleh pengguna (Bisnis.com, mengutip Digital Trends).</li><li>Meta berencana memperluas perlindungan ke lebih banyak fitur dan platform pada semester I 2027, dengan target seluruh rencana tuntas pada akhir 2027. Microsoft memasang tenggat akhir 2027 yang sama, dimajukan dari 2029 (The Hacker News, Bisnis.com).</li></ul>",
+      "analysisHtml": "<h3>Belum menyentuh percakapan bisnis</h3><p>Banyak perusahaan di Indonesia menjadikan WhatsApp kanal utama layanan pelanggan, dari konfirmasi pesanan sampai pengiriman dokumen tagihan. Namun cakupan yang diumumkan sejauh ini adalah chat pribadi satu lawan satu. Sumber yang kami baca tidak menyebut WhatsApp Business, akun bisnis, atau antarmuka pemrograman yang dipakai penyedia layanan pelanggan. Grup dan panggilan juga belum punya jadwal. Artinya, perusahaan belum bisa mengandalkan pembaruan ini untuk percakapan dengan pelanggan, dan sebaiknya tidak mengklaim kepada pelanggan bahwa kanal WhatsApp mereka sudah tahan serangan kuantum.</p><h3>Ancaman yang dihitung dalam tahun, bukan hari</h3><p>Risiko yang ditangani adalah data yang dicuri hari ini dan dibuka bertahun-tahun kemudian. Bagi layanan pelanggan, data yang rentan adalah yang nilainya bertahan lama: salinan identitas, data kesehatan, informasi rekening, atau dokumen kontrak yang dikirim lewat chat. Pesan promosi atau status pengiriman relatif tidak bernilai setelah beberapa minggu. Perbedaan ini membantu perusahaan menentukan data mana yang sebaiknya tidak lagi dipertukarkan lewat chat sama sekali, terlepas dari jenis enkripsinya.</p><h3>Cadangan dan sistem di belakang chat sering jadi titik lemah</h3><p>Bisnis.com mencatat cadangan cloud memerlukan enkripsi terpisah yang harus diaktifkan pengguna. Pada sisi perusahaan, percakapan pelanggan biasanya juga disalin ke sistem CRM, perangkat lunak pusat kontak, atau arsip internal. Perlindungan pascakuantum pada jalur pesan tidak otomatis berlaku untuk salinan-salinan itu. Kemungkinan besar, titik lemah percakapan pelanggan dalam beberapa tahun ke depan ada di tempat data itu disimpan, bukan di jalur pengirimannya.</p><h3>Tenggat 2027 menjadi patokan industri</h3><p>Meta dan Microsoft sama-sama memasang tenggat akhir 2027, sementara Signal dan iMessage Apple sudah lebih dulu menerapkan perlindungan serupa pada 2023 dan 2024. Perlu dicermati apakah penyedia platform percakapan bisnis dan CRM akan mengikuti ritme yang sama, karena pertanyaan tentang kesiapan pascakuantum kemungkinan akan mulai muncul dalam pengadaan dan audit vendor.</p>",
+      "actionHtml": "<h3>Untuk Kepala Layanan Pelanggan dan CX</h3><ol><li>Petakan jenis data yang dipertukarkan dengan pelanggan lewat WhatsApp dan pindahkan dokumen bernilai jangka panjang, seperti salinan identitas atau kontrak, ke kanal unggah yang aman.</li><li>Jangan menyatakan kepada pelanggan bahwa layanan WhatsApp bisnis Anda sudah terlindungi pascakuantum sebelum ada konfirmasi resmi untuk akun bisnis.</li></ol><h3>Untuk CISO dan CIO</h3><ol><li>Tanyakan kepada penyedia CRM dan pusat kontak bagaimana percakapan pelanggan disimpan dan dienkripsi, serta rencana mereka untuk kriptografi pascakuantum.</li><li>Masukkan inventaris kriptografi untuk sistem yang menyimpan data pelanggan dalam rencana keamanan 2027.</li></ol><h3>Untuk Vendor Platform Percakapan</h3><ol><li>Siapkan peta jalan pascakuantum yang dapat dibagikan kepada pelanggan korporat, termasuk untuk penyimpanan dan cadangan.</li></ol>",
+      "faqHtml": "<h3>Apakah semua chat WhatsApp sudah memakai enkripsi pascakuantum?</h3><p>Belum. Peluncuran bertahap dimulai untuk chat satu lawan satu di ponsel dan web. Meta tidak menyebut jumlah percakapan yang sudah tercakup, dan belum ada jadwal untuk grup dan panggilan.</p><h3>Apakah pengguna perlu mengaktifkan sesuatu?</h3><p>Tidak untuk chat pribadi. Namun cadangan di akun Google atau iCloud memerlukan aktivasi enkripsi ujung ke ujung terpisah oleh pengguna.</p><h3>Apa itu enkripsi pascakuantum hibrida?</h3><p>Pendekatan yang mempertahankan enkripsi yang sudah ada dan menambah metode yang dirancang tahan terhadap komputer kuantum, sehingga penyerang harus membobol keduanya.</p>",
+      "dataFigure": "Akhir 2027",
+      "dataLabel": "target Meta menuntaskan rencana perlindungan pascakuantum di layanannya",
+      "dataSource": "Meta, via The Hacker News (23 Desember 2026) dan Bisnis.com (30 Desember 2026)",
+      "seoTitle": "WhatsApp Mulai Enkripsi Pascakuantum, Dampak bagi Bisnis",
+      "seoDescription": "Meta pasang enkripsi pascakuantum hibrida di chat pribadi WhatsApp, target tuntas akhir 2027. Grup, panggilan, dan akun bisnis belum tercakup.",
+      "audience": [
+        "Kepala Layanan Pelanggan",
+        "CISO",
+        "CIO",
+        "Vendor platform percakapan"
+      ],
+      "tags": [
+        "WhatsApp",
+        "Meta",
+        "Enkripsi pascakuantum",
+        "Layanan pelanggan",
+        "WhatsApp Business",
+        "Kriptografi"
+      ],
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "WhatsApp Mulai Lindungi Chat Pribadi dengan Enkripsi Pascakuantum",
+          "url": "https://teknologi.bisnis.com/read/20261230/84/2032925/whatsapp-mulai-lindungi-chat-pribadi-dengan-enkripsi-pascakuantum",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "The Hacker News",
+          "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+          "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+          "date": "2026-12-23"
+        }
+      ],
+      "publishAt": "2026-12-31T10:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "WhatsApp Starts Adding Post-Quantum Encryption to Personal Chats, Meta Targets Full Protection by End-2027",
+        "dek": "Meta has begun applying hybrid post-quantum protection to end-to-end encryption for one-on-one WhatsApp conversations on mobile and web. For companies that serve customers over WhatsApp, the change does not yet cover groups, calls or business accounts, so securing customer conversations remains their own task.",
+        "summaryHtml": "<ul><li>Meta has begun a gradual rollout of hybrid post-quantum protection in WhatsApp's end-to-end encryption for one-on-one chats on mobile and web. Users do not need to change any setting (Bisnis.com, 30 December 2026; The Hacker News, 23 December 2026).</li><li>The approach is hybrid: existing encryption is kept and a method designed to resist quantum computers is added, so an attacker must break both. The connection between the app and WhatsApp's servers already uses similar protection. The threat addressed is encrypted messages stored now to be decrypted in the future (Bisnis.com, The Hacker News).</li><li>Meta has not said how many conversations are already protected, and users cannot yet tell whether a chat is covered. An atom icon found by WABetaInfo in Android beta 2.26.49.2 on 9 December was not included in the rollout (The Hacker News, Bisnis.com).</li><li>There is no timetable for group chats and WhatsApp calls. Cloud backups (Google account or iCloud) require users to enable end-to-end encryption separately (Bisnis.com, citing Digital Trends).</li><li>Meta plans to extend protection to more features and platforms in the first half of 2027, with its whole plan to be completed by the end of 2027. Microsoft has set the same end-2027 deadline, brought forward from 2029 (The Hacker News, Bisnis.com).</li></ul>",
+        "analysisHtml": "<h3>Business conversations not yet covered</h3><p>Many companies in Indonesia use WhatsApp as a main customer service channel, from order confirmations to sending invoices. But the coverage announced so far is personal one-on-one chats. The sources we read do not mention WhatsApp Business, business accounts or the programming interfaces used by customer service providers. Groups and calls also have no timetable. Companies therefore cannot yet rely on this update for customer conversations, and should not tell customers that their WhatsApp channel is already quantum-resistant.</p><h3>A threat measured in years, not days</h3><p>The risk addressed is data stolen today and opened years later. In customer service, the vulnerable data is what keeps its value: identity copies, health data, account details or contract documents sent by chat. Promotional messages or delivery updates lose value within weeks. This distinction helps companies decide which data should no longer be exchanged by chat at all, regardless of the type of encryption.</p><h3>Backups and the systems behind chat are often the weak point</h3><p>Bisnis.com notes that cloud backups need separate encryption that users must enable. On the company side, customer conversations are usually also copied into CRM systems, contact centre software or internal archives. Post-quantum protection on the message path does not automatically apply to those copies. Most likely, the weak point of customer conversations in coming years lies where the data is stored, not in how it is delivered.</p><h3>2027 becomes an industry benchmark</h3><p>Meta and Microsoft have both set end-2027 deadlines, while Signal and Apple's iMessage applied similar protection in 2023 and 2024. It is worth watching whether business messaging and CRM platform providers follow the same pace, as questions about post-quantum readiness will likely start appearing in procurement and vendor audits.</p>",
+        "actionHtml": "<h3>For Heads of Customer Service and CX</h3><ol><li>Map the types of data exchanged with customers over WhatsApp and move documents with long-term value, such as identity copies or contracts, to a secure upload channel.</li><li>Do not tell customers that your WhatsApp business service is post-quantum protected until there is official confirmation for business accounts.</li></ol><h3>For CISOs and CIOs</h3><ol><li>Ask CRM and contact centre providers how customer conversations are stored and encrypted, and about their post-quantum cryptography plans.</li><li>Include a cryptography inventory for systems that store customer data in the 2027 security plan.</li></ol><h3>For Messaging Platform Vendors</h3><ol><li>Prepare a post-quantum roadmap you can share with corporate customers, including for storage and backups.</li></ol>",
+        "faqHtml": "<h3>Do all WhatsApp chats already use post-quantum encryption?</h3><p>No. The gradual rollout starts with one-on-one chats on mobile and web. Meta has not said how many conversations are covered, and there is no timetable for groups and calls.</p><h3>Do users need to turn anything on?</h3><p>Not for personal chats. However, backups in Google accounts or iCloud require users to enable end-to-end encryption separately.</p><h3>What is hybrid post-quantum encryption?</h3><p>An approach that keeps existing encryption and adds a method designed to resist quantum computers, so an attacker must break both.</p>",
+        "dataFigure": "End-2027",
+        "dataLabel": "Meta's target for completing its post-quantum protection plan across its services",
+        "dataSource": "Meta, via The Hacker News (23 December 2026) and Bisnis.com (30 December 2026)",
+        "seoTitle": "WhatsApp Adds Post-Quantum Encryption: What It Means",
+        "seoDescription": "Meta adds hybrid post-quantum encryption to WhatsApp personal chats, targeting completion by end-2027. Groups, calls and business accounts not yet covered.",
+        "audience": [
+          "Head of Customer Service",
+          "CISO",
+          "CIO",
+          "Messaging platform vendors"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/whatsapp-enkripsi-pascakuantum-chat-pribadi-meta-akhir-2027-layanan-pelanggan-en.png"
+      },
+      "ja": {
+        "title": "WhatsApp、個人チャットに耐量子暗号を導入開始　メタは2027年末の完了目指す",
+        "dek": "メタはWhatsAppのスマートフォン版とウェブ版で、1対1の会話のエンドツーエンド暗号にハイブリッド型の耐量子保護を導入し始めた。WhatsAppで顧客対応する企業にとって、今回の変更はグループ、通話、ビジネスアカウントにはまだ及ばず、顧客との会話の安全確保は引き続き自社の課題となる。",
+        "summaryHtml": "<ul><li>メタはWhatsAppのエンドツーエンド暗号に、スマートフォンとウェブの1対1チャットを対象としたハイブリッド型の耐量子保護を段階的に導入し始めた。利用者による設定変更は不要（Bisnis.com、2026年12月30日、The Hacker News、同23日）。</li><li>既存の暗号を維持したうえで量子コンピューターへの耐性を持つ方式を加えるハイブリッド型で、攻撃者は両方を破る必要がある。アプリとWhatsAppのサーバー間の通信には既に同様の保護が使われている。想定する脅威は、今暗号化された通信を保存しておき将来解読する攻撃だ（同）。</li><li>メタは保護済みの会話の数を明らかにしておらず、利用者は個々のチャットが対象かどうかを確認できない。WABetaInfoが12月9日にAndroidベータ版2.26.49.2で見つけた原子のアイコンは今回の導入に含まれなかった（The Hacker News、Bisnis.com）。</li><li>グループチャットと通話の導入時期は未定。クラウドのバックアップ（Googleアカウント、iCloud）は利用者が別途エンドツーエンド暗号を有効にする必要がある（Bisnis.com、Digital Trendsを引用）。</li><li>メタは2027年上半期に対象機能とプラットフォームを広げ、計画全体を2027年末までに完了させる方針だ。マイクロソフトも同じ2027年末を期限とし、2029年から前倒しした（The Hacker News、Bisnis.com）。</li></ul>",
+        "analysisHtml": "<h3>ビジネス向けの会話はまだ対象外</h3><p>インドネシアでは多くの企業がWhatsAppを主要な顧客対応チャネルとし、注文確認から請求書の送付まで使っている。しかし、これまでに発表された対象は個人の1対1チャットである。我々が確認した情報源は、WhatsApp Business、ビジネスアカウント、顧客対応事業者が使うプログラミング・インターフェースに触れていない。グループと通話の時期も未定だ。企業は顧客との会話について今回の更新に頼ることはできず、自社のWhatsAppチャネルが量子攻撃に耐えると顧客に説明すべきではない。</p><h3>脅威の時間軸は日単位ではなく年単位</h3><p>対象となるリスクは、今日盗まれたデータが数年後に解読されることだ。顧客対応で危ういのは価値が長く続くデータ、つまり身分証の写し、健康情報、口座情報、チャットで送られる契約書類などである。販促メッセージや配送状況は数週間で価値を失う。この区別は、暗号の種類にかかわらず、チャットでのやり取り自体をやめるべきデータを見極める助けになる。</p><h3>弱点はバックアップとチャットの裏側のシステム</h3><p>Bisnis.comは、クラウドのバックアップには利用者が有効化する別の暗号が必要だと指摘する。企業側でも、顧客との会話は通常、CRMやコンタクトセンターのソフトウエア、社内アーカイブに複製される。メッセージ経路の耐量子保護は、こうした複製には自動的には及ばない。今後数年の顧客会話の弱点は、配信経路ではなく保存場所にある可能性が高い。</p><h3>2027年が業界の目安に</h3><p>メタとマイクロソフトはいずれも2027年末を期限とし、SignalとアップルのiMessageは2023年と2024年に同様の保護を導入済みだ。ビジネス向けメッセージングやCRMの事業者が同じペースで追随するかが注目される。耐量子対応の準備状況は、調達やベンダー監査で問われ始める可能性が高い。</p>",
+        "actionHtml": "<h3>顧客サービス・CX責任者向け</h3><ol><li>WhatsAppで顧客とやり取りするデータの種類を洗い出し、身分証の写しや契約書など長期的な価値を持つ書類は安全なアップロード手段に移す。</li><li>ビジネスアカウントについて公式の確認が出るまで、自社のWhatsApp窓口が耐量子保護済みだと顧客に説明しない。</li></ol><h3>CISO・CIO向け</h3><ol><li>CRMやコンタクトセンターの事業者に、顧客との会話の保存・暗号化の方法と耐量子暗号の計画を確認する。</li><li>顧客データを保存するシステムの暗号資産の棚卸しを2027年のセキュリティー計画に盛り込む。</li></ol><h3>メッセージングプラットフォーム事業者向け</h3><ol><li>保存とバックアップを含め、法人顧客に共有できる耐量子対応のロードマップを用意する。</li></ol>",
+        "faqHtml": "<h3>WhatsAppのすべてのチャットが耐量子暗号になったのか</h3><p>なっていない。段階的な導入はスマートフォンとウェブの1対1チャットから始まった。メタは対象となった会話の数を明らかにしておらず、グループと通話の時期も未定だ。</p><h3>利用者は何かを有効にする必要があるか</h3><p>個人チャットでは不要。ただし、GoogleアカウントやiCloudのバックアップは利用者が別途エンドツーエンド暗号を有効にする必要がある。</p><h3>ハイブリッド型の耐量子暗号とは何か</h3><p>既存の暗号を維持しつつ量子コンピューターに耐える方式を加え、攻撃者に両方の突破を強いる方式である。</p>",
+        "dataFigure": "2027年末",
+        "dataLabel": "メタが耐量子保護計画の完了を目指す時期",
+        "dataSource": "メタ、The Hacker News（2026年12月23日）、Bisnis.com（同30日）",
+        "seoTitle": "WhatsApp、個人チャットに耐量子暗号を導入開始",
+        "seoDescription": "メタがWhatsAppの1対1チャットにハイブリッド型耐量子暗号を導入、2027年末の完了目指す。グループ、通話、ビジネスアカウントは未対象。",
+        "audience": [
+          "顧客サービス責任者",
+          "CISO",
+          "CIO",
+          "メッセージング事業者"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/whatsapp-enkripsi-pascakuantum-chat-pribadi-meta-akhir-2027-layanan-pelanggan-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/whatsapp-enkripsi-pascakuantum-chat-pribadi-meta-akhir-2027-layanan-pelanggan.png"
+    },
+    {
+      "slug": "akulaku-capital-indonesia-ambil-alih-akulaku-finance-asetku-itruzz-holding-pikk",
+      "category": "FinTech & Financial Operations",
+      "articleType": "analisis",
+      "title": "Akulaku Capital Indonesia Ambil Alih 85% Akulaku Finance dan AsetKu serta 79,38% iTruzz di Bawah Satu Holding",
+      "dek": "PT Akulaku Capital Indonesia mengumumkan rencana pengambilalihan saham tiga perusahaan keuangan digital grup Akulaku: perusahaan pembiayaan, platform pinjaman daring, dan penyedia verifikasi identitas digital. Langkah ini lanjutan persetujuan OJK pada Oktober 2026 yang menjadikan Akulaku Capital induk konglomerasi keuangan nonoperasional, dan memberi gambaran bagaimana POJK 30/2024 mulai mengubah struktur grup fintech.",
+      "summaryHtml": "<ul><li>PT Akulaku Capital Indonesia (ACI) berencana mengambil alih 85% saham PT Akulaku Finance Indonesia, perusahaan pembiayaan digital untuk paylater dan cicilan belanja yang berizin dan diawasi OJK; 85% saham PT Pintar Inovasi Digital, pengelola platform pinjaman daring AsetKu; dan 79,38% saham PT Inovasi Kredit Indonesia (iTruzz), penyedia verifikasi digital e-KYC berbasis AI dan tanda tangan elektronik bagi lembaga keuangan (Bisnis.com, 30 Desember 2026).</li><li>Pihak yang berkeberatan dapat mengajukan keberatan tertulis kepada direksi masing-masing perusahaan dalam 14 hari sejak pengumuman (Bisnis.com).</li><li>Pada 29 Oktober 2026, OJK menyetujui ACI sebagai Perusahaan Induk Konglomerasi Keuangan (PIKK) nonoperasional bagi entitas keuangan Akulaku Group di Indonesia berdasarkan POJK 30/2024. ACI akan mengendalikan dan mengonsolidasikan PT Bank Neo Commerce Tbk, Akulaku Finance, Pintar Inovasi Digital, dan Inovasi Kredit Indonesia, yang sahamnya saat ini dipegang PT Akulaku Silvrr Indonesia. ACI tidak menawarkan produk atau layanan keuangan langsung kepada publik (Kontan).</li><li>Direktur Utama ACI Mukti Wibowo menyatakan, “Kami berkomitmen menjalankan tanggung jawab tersebut” (Kontan).</li><li>POJK 30/2024 berlaku sejak 23 Desember 2024. Aturan ini mewajibkan konglomerasi keuangan membentuk PIKK yang mengendalikan dan mengonsolidasikan seluruh anggotanya, menggeser pengawasan dari per entitas ke berbasis PIKK, dan melarang kepemilikan silang antaranggota (Bisnis.com, 29 Oktober 2026).</li></ul>",
+      "analysisHtml": "<h3>Konsolidasi yang didorong regulasi, bukan ekspansi</h3><p>Transaksi ini bukan akuisisi perusahaan dari luar grup. Ketiga entitas sudah berada dalam lingkup Akulaku, dan yang berubah adalah siapa pemegang sahamnya: dari PT Akulaku Silvrr Indonesia ke ACI sebagai induk yang disetujui OJK. Pendorongnya adalah POJK 30/2024 yang mewajibkan konglomerasi keuangan memiliki satu induk yang mengendalikan dan mengonsolidasikan seluruh anggota. Pengumuman Desember mencakup tiga perusahaan; Bank Neo Commerce, yang juga masuk lingkup ACI, tidak termasuk dalam pengumuman ini dan menurut Kontan setiap transaksi mengikuti prosesnya sendiri.</p><h3>Satu induk untuk pembiayaan, pinjaman daring, dan identitas digital</h3><p>Komposisi grup ini memperlihatkan model fintech yang terintegrasi vertikal: bank digital, perusahaan pembiayaan paylater, platform pinjaman daring, dan penyedia e-KYC serta tanda tangan elektronik. Di bawah pengawasan berbasis PIKK, OJK dapat melihat risiko grup secara menyeluruh, misalnya ketergantungan semua unit pada satu penyedia verifikasi identitas atau satu sumber data kredit. Bagi mitra bisnis, ini berarti tata kelola, manajemen risiko, dan kemungkinan pelaporan akan makin dikoordinasikan dari tingkat induk.</p><h3>Dampak bagi pelanggan korporat iTruzz</h3><p>iTruzz melayani lembaga keuangan dengan verifikasi e-KYC dan tanda tangan elektronik. Masuknya iTruzz ke dalam struktur konglomerasi kemungkinan tidak mengubah layanan dalam waktu dekat, tetapi lembaga keuangan pengguna di luar grup perlu mencermati isu benturan kepentingan dan pemisahan data, karena penyedia verifikasi mereka kini berada di bawah induk yang sama dengan pesaing mereka di pinjaman daring dan paylater. Sumber yang kami baca tidak menjelaskan kebijakan grup tentang hal ini.</p><h3>Yang belum diungkap</h3><p>Pengumuman tidak menyebut nilai transaksi maupun jadwal penyelesaian, dan tidak menjelaskan siapa pemegang sisa saham di luar porsi 85% dan 79,38%. Perlu dicermati pula apakah grup fintech lain yang memiliki lebih dari satu lembaga jasa keuangan akan menempuh restrukturisasi serupa.</p>",
+      "actionHtml": "<h3>Untuk CFO dan Treasury</h3><ol><li>Jika perusahaan Anda bermitra dengan entitas Akulaku, misalnya untuk paylater di kanal penjualan atau pembiayaan rantai pasok, periksa apakah perjanjian kerja sama memuat klausul perubahan pengendalian dan siapa yang harus diberi tahu.</li><li>Petakan eksposur Anda ke grup konglomerasi keuangan secara gabungan, bukan per entitas, sejalan dengan cara OJK kini mengawasi grup.</li></ol><h3>Untuk Kepala Risiko dan Kepatuhan di Lembaga Keuangan</h3><ol><li>Bila memakai layanan e-KYC atau tanda tangan elektronik dari penyedia yang tergabung dalam grup keuangan lain, minta penjelasan tertulis tentang pemisahan data dan akses.</li><li>Pelajari struktur PIKK dalam POJK 30/2024 jika grup Anda memiliki lebih dari satu lembaga jasa keuangan.</li></ol><h3>Untuk Vendor Teknologi</h3><ol><li>Antisipasi pengadaan yang makin terpusat di tingkat induk untuk sistem manajemen risiko dan pelaporan grup.</li></ol>",
+      "faqHtml": "<h3>Perusahaan apa saja yang diambil alih Akulaku Capital Indonesia?</h3><p>PT Akulaku Finance Indonesia (85%), PT Pintar Inovasi Digital pengelola AsetKu (85%), dan PT Inovasi Kredit Indonesia atau iTruzz (79,38%).</p><h3>Apa itu PIKK?</h3><p>Perusahaan Induk Konglomerasi Keuangan, yaitu induk yang wajib dibentuk konglomerasi keuangan berdasarkan POJK 30/2024 untuk mengendalikan dan mengonsolidasikan seluruh anggota grup. PIKK nonoperasional tidak menawarkan produk keuangan langsung kepada publik.</p><h3>Apakah Bank Neo Commerce termasuk?</h3><p>Bank Neo Commerce termasuk entitas yang akan dikendalikan ACI menurut persetujuan OJK Oktober 2026, tetapi tidak termasuk dalam pengumuman pengambilalihan 30 Desember 2026.</p>",
+      "dataFigure": "85%",
+      "dataLabel": "saham PT Akulaku Finance Indonesia yang akan diambil alih Akulaku Capital Indonesia",
+      "dataSource": "Pengumuman pengambilalihan, via Bisnis.com, 30 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "iTruzz",
+            "value": 79.38,
+            "display": "79,38%"
+          },
+          {
+            "label": "AsetKu",
+            "value": 85,
+            "display": "85%"
+          },
+          {
+            "label": "Akulaku Fin",
+            "value": 85,
+            "display": "85%"
+          }
+        ]
+      },
+      "seoTitle": "Akulaku Capital Ambil Alih Akulaku Finance, AsetKu, iTruzz",
+      "seoDescription": "Akulaku Capital Indonesia ambil alih 85% Akulaku Finance, 85% pengelola AsetKu, dan 79,38% iTruzz sebagai holding PIKK sesuai POJK 30/2024.",
+      "audience": [
+        "CFO",
+        "Kepala Risiko",
+        "Kepala Kepatuhan",
+        "Vendor fintech"
+      ],
+      "tags": [
+        "Deals",
+        "Akulaku",
+        "Akulaku Capital Indonesia",
+        "iTruzz",
+        "AsetKu",
+        "POJK 30/2024",
+        "Konglomerasi keuangan"
+      ],
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "Akulaku Capital Indonesia Bakal Akuisisi Tiga Perusahaan Fintech, Ini Targetnya",
+          "url": "https://finansial.bisnis.com/read/20261230/563/2032950/akulaku-capital-indonesia-bakal-akuisisi-tiga-perusahaan-fintech-ini-targetnya",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Kontan",
+          "title": "OJK Restui Akulaku Capital Indonesia Jadi Induk Konglomerasi Keuangan",
+          "url": "https://keuangan.kontan.co.id/news/ojk-restui-akulaku-capital-indonesia-jadi-induk-konglomerasi-keuangan",
+          "date": "2026-10-29"
+        },
+        {
+          "name": "Bisnis.com",
+          "title": "Akulaku Capital Indonesia Kantongi Persetujuan sebagai Holding Keuangan",
+          "url": "https://finansial.bisnis.com/read/20261029/89/2016752/akulaku-capital-indonesia-kantongi-persetujuan-sebagai-holding-keuangan",
+          "date": "2026-10-29"
+        }
+      ],
+      "publishAt": "2026-12-31T09:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Akulaku Capital Indonesia to Take 85% of Akulaku Finance and AsetKu's Operator, 79.38% of iTruzz Under One Holding",
+        "dek": "PT Akulaku Capital Indonesia has announced plans to take over shares in three Akulaku group digital finance companies: a financing company, an online lending platform and a digital identity verification provider. The move follows OJK's October 2026 approval of Akulaku Capital as a non-operating financial conglomerate holding company, and shows how POJK 30/2024 is starting to reshape fintech group structures.",
+        "summaryHtml": "<ul><li>PT Akulaku Capital Indonesia (ACI) plans to take over 85% of PT Akulaku Finance Indonesia, an OJK-licensed digital financing company for paylater and instalment shopping; 85% of PT Pintar Inovasi Digital, operator of the AsetKu online lending platform; and 79.38% of PT Inovasi Kredit Indonesia (iTruzz), a provider of AI-based e-KYC verification and electronic signatures for financial institutions (Bisnis.com, 30 December 2026).</li><li>Parties may file written objections with each company's board of directors within 14 days of the announcement (Bisnis.com).</li><li>On 29 October 2026, OJK approved ACI as a non-operating Financial Conglomerate Holding Company (PIKK) for Akulaku Group's financial entities in Indonesia under POJK 30/2024. ACI will control and consolidate PT Bank Neo Commerce Tbk, Akulaku Finance, Pintar Inovasi Digital and Inovasi Kredit Indonesia, whose shares are currently held by PT Akulaku Silvrr Indonesia. ACI does not offer financial products or services directly to the public (Kontan).</li><li>ACI President Director Mukti Wibowo said the company is committed to carrying out that responsibility (Kontan).</li><li>POJK 30/2024 has been in force since 23 December 2024. It requires financial conglomerates to form a PIKK that controls and consolidates all members, shifts supervision from individual entities to the PIKK level and bans cross-ownership among members (Bisnis.com, 29 October 2026).</li></ul>",
+        "analysisHtml": "<h3>Consolidation driven by regulation, not expansion</h3><p>This is not an acquisition of companies from outside the group. All three entities are already within Akulaku, and what changes is the shareholder: from PT Akulaku Silvrr Indonesia to ACI as the OJK-approved holding company. The driver is POJK 30/2024, which requires a financial conglomerate to have one parent that controls and consolidates all members. The December announcement covers three companies; Bank Neo Commerce, also within ACI's scope, is not part of this announcement, and according to Kontan each transaction follows its own process.</p><h3>One parent for financing, online lending and digital identity</h3><p>The group's make-up shows a vertically integrated fintech model: a digital bank, a paylater financing company, an online lending platform and an e-KYC and e-signature provider. Under PIKK-based supervision, OJK can view group risk as a whole, for example the dependence of all units on one identity verification provider or one source of credit data. For business partners, this means governance, risk management and possibly reporting will increasingly be coordinated from the parent level.</p><h3>Implications for iTruzz's corporate clients</h3><p>iTruzz serves financial institutions with e-KYC and electronic signatures. Its move into the conglomerate structure is unlikely to change services soon, but client institutions outside the group should watch for conflicts of interest and data separation, because their verification provider now sits under the same parent as their competitors in online lending and paylater. The sources we read do not explain the group's policy on this.</p><h3>What has not been disclosed</h3><p>The announcement gives no transaction value or completion timetable and does not say who holds the remaining shares outside the 85% and 79.38% stakes. It is also worth watching whether other fintech groups with more than one financial services institution follow a similar restructuring.</p>",
+        "actionHtml": "<h3>For CFOs and Treasury</h3><ol><li>If your company partners with an Akulaku entity, for example for paylater in sales channels or supply-chain financing, check whether the agreement contains a change-of-control clause and who must be notified.</li><li>Map your exposure to financial conglomerates on a combined basis, not entity by entity, in line with how OJK now supervises groups.</li></ol><h3>For Heads of Risk and Compliance at Financial Institutions</h3><ol><li>If you use e-KYC or e-signature services from a provider that belongs to another financial group, ask for a written explanation of data and access separation.</li><li>Study the PIKK structure in POJK 30/2024 if your group has more than one financial services institution.</li></ol><h3>For Technology Vendors</h3><ol><li>Expect procurement of group risk management and reporting systems to be increasingly centralised at the parent level.</li></ol>",
+        "faqHtml": "<h3>Which companies is Akulaku Capital Indonesia taking over?</h3><p>PT Akulaku Finance Indonesia (85%), PT Pintar Inovasi Digital, operator of AsetKu (85%), and PT Inovasi Kredit Indonesia, or iTruzz (79.38%).</p><h3>What is a PIKK?</h3><p>A Financial Conglomerate Holding Company, the parent that financial conglomerates must form under POJK 30/2024 to control and consolidate all group members. A non-operating PIKK does not offer financial products directly to the public.</p><h3>Is Bank Neo Commerce included?</h3><p>Bank Neo Commerce is among the entities ACI will control under OJK's October 2026 approval, but it is not part of the 30 December 2026 takeover announcement.</p>",
+        "dataFigure": "85%",
+        "dataLabel": "stake in PT Akulaku Finance Indonesia to be taken over by Akulaku Capital Indonesia",
+        "dataSource": "Takeover announcement, via Bisnis.com, 30 December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "iTruzz",
+              "value": 79.38,
+              "display": "79.38%"
+            },
+            {
+              "label": "AsetKu",
+              "value": 85,
+              "display": "85%"
+            },
+            {
+              "label": "Akulaku Fin",
+              "value": 85,
+              "display": "85%"
+            }
+          ]
+        },
+        "seoTitle": "Akulaku Capital to Take Over Akulaku Finance, AsetKu, iTruzz",
+        "seoDescription": "Akulaku Capital Indonesia to take 85% of Akulaku Finance, 85% of AsetKu's operator and 79.38% of iTruzz as its PIKK holding under POJK 30/2024.",
+        "audience": [
+          "CFO",
+          "Head of Risk",
+          "Head of Compliance",
+          "Fintech vendors"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/akulaku-capital-indonesia-ambil-alih-akulaku-finance-asetku-itruzz-holding-pikk-en.png"
+      },
+      "ja": {
+        "title": "Akulaku Capital Indonesia、Akulaku FinanceとAsetKu運営会社の85%、iTruzzの79.38%を取得へ",
+        "dek": "PT Akulaku Capital Indonesiaは、アクラク・グループのデジタル金融会社3社（ファイナンス会社、オンライン融資プラットフォーム、デジタル本人確認事業者）の株式を取得する計画を公告した。2026年10月にインドネシア金融庁（OJK）が同社を非事業型の金融コングロマリット持株会社として承認したことを受けた措置で、POJK 30/2024がフィンテック・グループの構造を変え始めていることを示す。",
+        "summaryHtml": "<ul><li>PT Akulaku Capital Indonesia（ACI）は、後払い（ペイレイター）や分割払いを手掛けOJKの認可・監督を受けるデジタル金融会社PT Akulaku Finance Indonesiaの85%、オンライン融資プラットフォームAsetKuを運営するPT Pintar Inovasi Digitalの85%、金融機関向けにAIを使うe-KYC本人確認と電子署名を提供するPT Inovasi Kredit Indonesia（iTruzz）の79.38%を取得する計画だ（Bisnis.com、2026年12月30日）。</li><li>異議のある者は、公告から14日以内に各社の取締役会へ書面で申し立てることができる（同）。</li><li>OJKは2026年10月29日、POJK 30/2024に基づき、ACIをアクラク・グループの国内金融事業体の非事業型金融コングロマリット持株会社（PIKK）として承認した。ACIはPT Bank Neo Commerce Tbk、Akulaku Finance、Pintar Inovasi Digital、Inovasi Kredit Indonesiaを支配・連結する。これらの株式は現在PT Akulaku Silvrr Indonesiaが保有する。ACIは一般向けに金融商品・サービスを直接提供しない（Kontan）。</li><li>ACIのムクティ・ウィボウォ社長は、その責任を果たすことに取り組むと述べた（Kontan）。</li><li>POJK 30/2024は2024年12月23日に施行された。金融コングロマリットに全構成企業を支配・連結するPIKKの設立を義務付け、監督を個社単位からPIKK単位へ移し、構成企業間の持ち合いを禁じる（Bisnis.com、2026年10月29日）。</li></ul>",
+        "analysisHtml": "<h3>拡大ではなく規制主導の再編</h3><p>今回の取引はグループ外企業の買収ではない。3社はいずれも既にアクラク傘下にあり、変わるのは株主で、PT Akulaku Silvrr IndonesiaからOJKが承認した持株会社ACIへ移る。背景には、金融コングロマリットに全構成企業を支配・連結する単一の親会社を求めるPOJK 30/2024がある。12月の公告は3社が対象で、同じくACIの傘下に入るBank Neo Commerceは含まれていない。Kontanによれば各取引はそれぞれの手続きに従う。</p><h3>融資、オンライン貸付、デジタル本人確認を一つの親会社に</h3><p>グループの構成は、デジタル銀行、後払いのファイナンス会社、オンライン融資プラットフォーム、e-KYCと電子署名の事業者という垂直統合型のフィンテック・モデルを示す。PIKK単位の監督の下では、OJKはグループ全体のリスク、例えば全事業が単一の本人確認事業者や単一の信用データ源に依存している状況を把握できる。取引先にとっては、ガバナンスやリスク管理、場合によっては報告も親会社レベルで調整される度合いが強まることを意味する。</p><h3>iTruzzの法人顧客への影響</h3><p>iTruzzは金融機関にe-KYCと電子署名を提供している。コングロマリット構造への編入が近く業務を変える可能性は低いが、グループ外の利用金融機関は利益相反とデータ分離に注意すべきだ。本人確認の委託先が、オンライン融資や後払いの競合と同じ親会社の傘下に入るためである。我々が確認した情報源は、この点に関するグループの方針を説明していない。</p><h3>開示されていないこと</h3><p>公告は取引額も完了時期も示しておらず、85%と79.38%以外の残りの株式の保有者も明らかにしていない。複数の金融機関を持つ他のフィンテック・グループが同様の再編に動くかも注目される。</p>",
+        "actionHtml": "<h3>CFO・財務担当向け</h3><ol><li>販売チャネルでの後払いやサプライチェーン金融などでアクラク系企業と提携している場合、契約に支配権変更条項があるか、誰に通知が必要かを確認する。</li><li>OJKの監督手法に合わせ、金融コングロマリットへのエクスポージャーを個社単位ではなくグループ合算で把握する。</li></ol><h3>金融機関のリスク・コンプライアンス責任者向け</h3><ol><li>他の金融グループに属する事業者のe-KYCや電子署名を利用している場合、データとアクセスの分離について書面での説明を求める。</li><li>自社グループが複数の金融機関を持つ場合、POJK 30/2024のPIKK構造を確認する。</li></ol><h3>テクノロジーベンダー向け</h3><ol><li>グループのリスク管理・報告システムの調達が親会社レベルに集約される流れを見込む。</li></ol>",
+        "faqHtml": "<h3>Akulaku Capital Indonesiaはどの会社を取得するのか</h3><p>PT Akulaku Finance Indonesia（85%）、AsetKuを運営するPT Pintar Inovasi Digital（85%）、iTruzzことPT Inovasi Kredit Indonesia（79.38%）である。</p><h3>PIKKとは何か</h3><p>金融コングロマリット持株会社のこと。POJK 30/2024に基づき、グループの全構成企業を支配・連結するために設立が義務付けられる。非事業型PIKKは一般向けに金融商品を直接提供しない。</p><h3>Bank Neo Commerceは含まれるのか</h3><p>2026年10月のOJK承認ではACIが支配する事業体に含まれるが、2026年12月30日の取得公告の対象には入っていない。</p>",
+        "dataFigure": "85%",
+        "dataLabel": "Akulaku Capital IndonesiaによるPT Akulaku Finance Indonesiaの取得比率",
+        "dataSource": "株式取得公告、Bisnis.com（2026年12月30日）",
+        "chart": {
+          "bars": [
+            {
+              "label": "iTruzz",
+              "value": 79.38,
+              "display": "79.38%"
+            },
+            {
+              "label": "AsetKu",
+              "value": 85,
+              "display": "85%"
+            },
+            {
+              "label": "Akulaku Fin",
+              "value": 85,
+              "display": "85%"
+            }
+          ]
+        },
+        "seoTitle": "アクラク持株会社、Akulaku Finance等3社を取得へ",
+        "seoDescription": "Akulaku Capital IndonesiaがAkulaku FinanceとAsetKu運営会社の85%、iTruzzの79.38%を取得へ。POJK 30/2024に基づく持株会社化の一環。",
+        "audience": [
+          "CFO",
+          "リスク管理責任者",
+          "コンプライアンス責任者",
+          "フィンテックベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/akulaku-capital-indonesia-ambil-alih-akulaku-finance-asetku-itruzz-holding-pikk-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/akulaku-capital-indonesia-ambil-alih-akulaku-finance-asetku-itruzz-holding-pikk.png"
+    },
+    {
+      "slug": "google-8-k-penyusupan-lingkungan-uji-gemini-kode-dua-model-ai-kredensial",
+      "category": "Cybersecurity & Data Protection",
+      "articleType": "analisis",
+      "title": "Google Laporkan ke SEC Penyusupan Lingkungan Uji Gemini 24–25 Desember, Kode Dua Model AI Disalin",
+      "dek": "Alphabet melaporkan insiden keamanan siber material ke regulator pasar modal AS: penyerang memanfaatkan celah terkait kredensial karyawan untuk masuk ke lingkungan uji cloud yang menampung model Gemini dan menyalin kode dua model AI. Bagi perusahaan yang mulai membangun dan menguji model sendiri, insiden ini menunjukkan bahwa lingkungan uji, bukan sistem produksi, kini menjadi sasaran bernilai tinggi.",
+      "summaryHtml": "<ul><li>Alphabet Inc. mengajukan Formulir 8-K ke SEC dengan Item 1.05 tentang insiden keamanan siber material. Laporan bertanggal kejadian 24 Desember 2026 dan ditandatangani Corporate Secretary Kent Walker pada 29 Desember 2026 (SEC).</li><li>Menurut laporan itu, pada 24 dan 25 Desember 2026 Google LLC mengalami penyusupan ke lingkungan uji cloud terpisah yang menampung model Gemini. Penyerang memanfaatkan kerentanan yang melibatkan kredensial seorang karyawan dan memperoleh salinan kode dari versi dua model AI, Gemini 4 Hydrogen dan Gemini 4 Carbon (SEC).</li><li>Google menyatakan tim keamanannya telah memblokir akses penyerang. Perusahaan melaporkan tidak ada tanda manipulasi model, keterlibatan orang dalam, atau akses tidak sah ke data pelanggan, pengguna, maupun data pelatihan, dan tidak ada indikasi model lain diakses. Produk dan operasi berjalan normal, dan Google bekerja sama dengan penegak hukum (SEC).</li><li>Google tidak merinci skala pencurian. Saham Alphabet sempat turun hampir 2% di tengah perdagangan sebelum memangkas penurunan. Perusahaan AI Prancis Mistral dua hari sebelumnya menyatakan mengalami insiden keamanan di lingkungan ujinya; belum dipastikan apakah keduanya berkaitan (CNBC Indonesia, mengutip Reuters).</li><li>Matt Suiche dari perusahaan keamanan AI Tolmo menyatakan, “Kami berasumsi laboratorium-laboratorium AI terdepan memang telah menjadi sasaran” (CNBC Indonesia).</li></ul>",
+      "analysisHtml": "<h3>Pintu masuknya klasik: satu kredensial</h3><p>Yang paling relevan bagi perusahaan di Indonesia bukan nama model yang disalin, melainkan jalur masuknya. Laporan resmi Google menyebut kerentanan yang melibatkan kredensial karyawan, ditujukan ke lingkungan uji yang berdiri sendiri. Lingkungan uji sering diperlakukan lebih longgar daripada sistem produksi: akses dibuka untuk banyak pengembang, pemantauan lebih ringan, dan kredensial berumur panjang. Jika perusahaan dengan sumber daya keamanan sebesar Google pun bisa ditembus lewat celah seperti ini, perusahaan yang baru mulai melatih atau menyetel model AI di cloud perlu menganggap lingkungan uji sebagai aset yang setara nilainya dengan produksi.</p><h3>Kode model, bobot model, dan data: tiga risiko berbeda</h3><p>Google menyatakan tidak ada akses ke data pelanggan, pengguna, atau data pelatihan. Namun istilah kode model bisa berarti banyak hal. Seperti dikutip CNBC Indonesia, Juan Andres Guerrero-Saade dari SentinelOne menilai jika yang dicuri adalah perangkat lunak inferensi, dampaknya tidak terlalu mengkhawatirkan, tetapi jika yang dimaksud adalah bobot model, kekhawatirannya jauh lebih besar. Laporan 8-K tidak menjelaskan mana yang terjadi. Bagi perusahaan, pelajarannya adalah memetakan secara terpisah di mana kode, bobot model hasil penyetelan, dan data pelatihan disimpan, karena masing-masing membutuhkan kontrol akses yang berbeda.</p><h3>Pengungkapan cepat sebagai standar baru</h3><p>Google melaporkan insiden yang terjadi 24–25 Desember dalam laporan yang ditandatangani 29 Desember dan mengklasifikasikannya sebagai material. Kecepatan dan format pengungkapan seperti ini kemungkinan menjadi acuan bagi investor dan regulator di tempat lain. Di Indonesia, kewajiban pelaporan insiden datang dari berbagai arah, termasuk aturan pelindungan data pribadi dan regulator sektor. Perusahaan yang mengembangkan AI perlu memastikan prosedur pelaporan insiden mencakup aset AI, bukan hanya data pribadi.</p><h3>Yang belum diketahui</h3><p>Laporan Google tidak menyebut identitas penyerang, jumlah kode yang disalin, maupun perkiraan dampak keuangan. Hubungan dengan insiden Mistral juga belum dipastikan. Perlu dicermati apakah laporan lanjutan akan merinci jenis kredensial yang disalahgunakan, karena detail itu menentukan kontrol apa yang paling perlu diperkuat.</p>",
+      "actionHtml": "<h3>Untuk CISO</h3><ol><li>Inventarisasi semua lingkungan uji dan pengembangan AI di cloud, termasuk akun sandbox milik tim data, dan terapkan standar akses yang sama dengan produksi.</li><li>Wajibkan autentikasi multifaktor tahan phishing dan masa berlaku pendek untuk kredensial karyawan dan akun layanan yang mengakses lingkungan model.</li><li>Pasang pemantauan untuk unduhan atau penyalinan berkas berukuran besar dari repositori kode dan penyimpanan bobot model.</li></ol><h3>Untuk CTO dan Kepala Data/AI</h3><ol><li>Pisahkan penyimpanan kode, bobot model hasil penyetelan, dan data pelatihan, dengan izin akses masing-masing.</li><li>Masukkan aset AI ke dalam rencana respons insiden dan tentukan siapa yang memutuskan apakah suatu insiden harus dilaporkan.</li></ol><h3>Untuk Vendor Cloud dan Keamanan</h3><ol><li>Siapkan konfigurasi bawaan yang aman untuk lingkungan uji AI pelanggan, termasuk pencatatan akses yang dapat diaudit.</li></ol>",
+      "faqHtml": "<h3>Apa yang dicuri dalam insiden Google Desember 2026?</h3><p>Menurut Formulir 8-K Alphabet, penyerang memperoleh salinan kode dari versi dua model AI, Gemini 4 Hydrogen dan Gemini 4 Carbon, dari lingkungan uji cloud. Google menyatakan tidak ada tanda akses ke data pelanggan, pengguna, atau data pelatihan.</p><h3>Bagaimana penyerang masuk?</h3><p>Google menyebut penyerang memanfaatkan kerentanan yang melibatkan kredensial seorang karyawan. Rincian lebih lanjut belum diungkap.</p><h3>Apa itu Item 1.05 Formulir 8-K?</h3><p>Item 1.05 adalah bagian laporan kepada SEC yang dipakai perusahaan publik AS untuk mengungkapkan insiden keamanan siber yang dinilai material.</p>",
+      "dataFigure": "2 model",
+      "dataLabel": "versi model AI Gemini yang kodenya disalin penyerang dari lingkungan uji Google",
+      "dataSource": "Alphabet Inc., Formulir 8-K Item 1.05, 29 Desember 2026",
+      "seoTitle": "Google Laporkan Penyusupan Lingkungan Uji Gemini ke SEC",
+      "seoDescription": "Alphabet lapor ke SEC: penyerang pakai celah kredensial karyawan, masuki lingkungan uji Gemini 24–25 Desember dan salin kode dua model AI.",
+      "audience": [
+        "CISO",
+        "CTO",
+        "Kepala Data dan AI",
+        "Vendor keamanan"
+      ],
+      "tags": [
+        "Google",
+        "Alphabet",
+        "Gemini",
+        "SEC 8-K",
+        "Keamanan AI",
+        "Kredensial",
+        "Insiden siber"
+      ],
+      "sources": [
+        {
+          "name": "SEC (Alphabet Inc.)",
+          "title": "Alphabet Inc. Form 8-K, Item 1.05 Material Cybersecurity Incidents",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Google Diserang Hacker, Kiamat Internet Makin Nyata",
+          "url": "https://www.cnbcindonesia.com/tech/20261230115738-37-798386/google-diserang-hacker-kiamat-internet-makin-nyata",
+          "date": "2026-12-30"
+        }
+      ],
+      "publishAt": "2026-12-31T07:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Google Reports to the SEC an Intrusion into a Gemini Test Environment on 24–25 December, Code of Two AI Models Copied",
+        "dek": "Alphabet has reported a material cybersecurity incident to the US securities regulator: an attacker exploited a vulnerability involving an employee credential to enter a cloud testing environment hosting Gemini models and copied code from two AI models. For companies starting to build and test their own models, the incident shows that test environments, not just production systems, are now high-value targets.",
+        "summaryHtml": "<ul><li>Alphabet Inc. filed a Form 8-K with the SEC under Item 1.05, Material Cybersecurity Incidents. The report is dated 24 December 2026 and was signed by Corporate Secretary Kent Walker on 29 December 2026 (SEC).</li><li>According to the filing, on 24 and 25 December 2026 Google LLC suffered an intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential and obtained copies of code from versions of two AI models, Gemini 4 Hydrogen and Gemini 4 Carbon (SEC).</li><li>Google said its security teams blocked the attacker's access. It reported no signs of model tampering, insider involvement or unauthorised access to customer, user or training data, and no indication that other models were accessed. Products and operations continue normally, and Google is working with law enforcement (SEC).</li><li>Google did not detail the scale of the theft. Alphabet shares fell almost 2% intraday before paring losses. French AI company Mistral said two days earlier that it had a security incident in its test environment; whether the two are related is not confirmed (CNBC Indonesia, citing Reuters).</li><li>Matt Suiche of AI security firm Tolmo said he assumes leading AI labs have indeed been targeted (CNBC Indonesia).</li></ul>",
+        "analysisHtml": "<h3>A classic entry point: one credential</h3><p>What matters most for companies in Indonesia is not the name of the copied models but the route in. Google's filing cites a vulnerability involving an employee credential, aimed at a standalone test environment. Test environments are often treated more loosely than production: access is open to many developers, monitoring is lighter and credentials live long. If a company with Google's security resources can be breached this way, companies just starting to train or fine-tune AI models in the cloud should treat test environments as assets as valuable as production.</p><h3>Model code, model weights and data: three different risks</h3><p>Google says there was no access to customer, user or training data. But model code can mean many things. As quoted by CNBC Indonesia, Juan Andres Guerrero-Saade of SentinelOne said that if the inference software was stolen, the impact is not too worrying, but if model weights are meant, the concern is much greater. The 8-K does not say which happened. For companies, the lesson is to map separately where code, fine-tuned model weights and training data are stored, because each needs different access controls.</p><h3>Rapid disclosure as a new standard</h3><p>Google reported an incident that occurred on 24–25 December in a filing signed on 29 December and classified it as material. This speed and format of disclosure will likely become a reference for investors and regulators elsewhere. In Indonesia, incident-reporting duties come from several directions, including personal data protection rules and sector regulators. Companies developing AI should make sure incident-reporting procedures cover AI assets, not only personal data.</p><h3>What is still unknown</h3><p>Google's filing does not name the attacker, the amount of code copied or any estimate of financial impact. The link to the Mistral incident is also unconfirmed. It is worth watching whether follow-up disclosures detail the type of credential misused, since that determines which controls most need strengthening.</p>",
+        "actionHtml": "<h3>For CISOs</h3><ol><li>Inventory all AI test and development environments in the cloud, including sandbox accounts owned by data teams, and apply the same access standards as production.</li><li>Require phishing-resistant multi-factor authentication and short lifetimes for employee credentials and service accounts that reach model environments.</li><li>Monitor for large downloads or copies from code repositories and model-weight storage.</li></ol><h3>For CTOs and Heads of Data/AI</h3><ol><li>Separate storage for code, fine-tuned model weights and training data, each with its own permissions.</li><li>Include AI assets in the incident response plan and decide who determines whether an incident must be reported.</li></ol><h3>For Cloud and Security Vendors</h3><ol><li>Provide secure default configurations for customers' AI test environments, including auditable access logs.</li></ol>",
+        "faqHtml": "<h3>What was stolen in the December 2026 Google incident?</h3><p>According to Alphabet's Form 8-K, the attacker obtained copies of code from versions of two AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, from a cloud testing environment. Google says there are no signs of access to customer, user or training data.</p><h3>How did the attacker get in?</h3><p>Google says the attacker exploited a vulnerability involving an employee credential. Further details have not been disclosed.</p><h3>What is Item 1.05 of Form 8-K?</h3><p>Item 1.05 is the section of an SEC report that US public companies use to disclose cybersecurity incidents they consider material.</p>",
+        "dataFigure": "2 models",
+        "dataLabel": "Gemini AI model versions whose code the attacker copied from Google's test environment",
+        "dataSource": "Alphabet Inc., Form 8-K Item 1.05, 29 December 2026",
+        "seoTitle": "Google Reports Gemini Test Environment Intrusion to SEC",
+        "seoDescription": "Alphabet tells the SEC an attacker used an employee credential flaw to enter a Gemini test environment on 24–25 December and copy two AI models' code.",
+        "audience": [
+          "CISO",
+          "CTO",
+          "Head of Data and AI",
+          "Security vendors"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/google-8-k-penyusupan-lingkungan-uji-gemini-kode-dua-model-ai-kredensial-en.png"
+      },
+      "ja": {
+        "title": "グーグル、Gemini試験環境への侵入をSECに報告　12月24～25日、AIモデル2種のコード複製",
+        "dek": "アルファベットは米証券取引委員会（SEC）に重要なサイバーセキュリティー事案を報告した。攻撃者は従業員の認証情報に関わる脆弱性を突き、Geminiモデルを置くクラウド試験環境に侵入して2つのAIモデルのコードを複製した。自社でモデルの構築・試験を始める企業にとって、本番環境だけでなく試験環境が高価値の標的になったことを示す事案だ。",
+        "summaryHtml": "<ul><li>Alphabet Inc.はSECにForm 8-Kを提出し、Item 1.05（重要なサイバーセキュリティー事案）を開示した。報告書の事象日付は2026年12月24日で、12月29日にケント・ウォーカー秘書役が署名した（SEC）。</li><li>報告によると、Google LLCは2026年12月24日と25日、Geminiモデルを置く独立したクラウド試験環境への侵入を受けた。攻撃者は従業員の認証情報に関わる脆弱性を悪用し、Gemini 4 HydrogenとGemini 4 Carbonの2つのAIモデルの特定版のコードの複製を入手した（SEC）。</li><li>グーグルはセキュリティーチームが攻撃者のアクセスを遮断したとした。モデル改ざん、内部関与、顧客・利用者・学習データへの不正アクセスの兆候はなく、他のモデルへのアクセスを示す形跡もないという。製品と業務は通常通りで、法執行機関と協力している（SEC）。</li><li>グーグルは被害の規模を明らかにしていない。アルファベット株は取引時間中に2%近く下落した後、下げ幅を縮めた。仏AI企業ミストラルも2日前に試験環境でのセキュリティー事案を公表したが、両者の関連は確認されていない（CNBCインドネシア、ロイター通信を引用）。</li><li>AIセキュリティー企業TolmoのMatt Suiche氏は、先端AI研究所は実際に標的にされてきたとみていると述べた（CNBCインドネシア）。</li></ul>",
+        "analysisHtml": "<h3>侵入口は古典的な「認証情報一つ」</h3><p>インドネシア企業にとって重要なのは、複製されたモデルの名前ではなく侵入経路である。グーグルの報告は、独立した試験環境を狙った従業員の認証情報に関わる脆弱性を挙げる。試験環境は本番より緩く扱われがちだ。多くの開発者にアクセスが開かれ、監視は軽く、認証情報の有効期間も長い。グーグルほどのセキュリティー資源を持つ企業でもこうした隙を突かれるなら、クラウドでAIモデルの学習や調整を始めたばかりの企業は、試験環境を本番と同等の価値を持つ資産として扱うべきだ。</p><h3>モデルのコード、重み、データは別のリスク</h3><p>グーグルは顧客・利用者・学習データへのアクセスはないとしている。ただ「モデルのコード」が何を指すかは幅がある。CNBCインドネシアによると、SentinelOneのフアン・アンドレス・ゲレロサアデ氏は、盗まれたのが推論用ソフトウエアなら深刻ではないが、モデルの重みであれば懸念ははるかに大きいと指摘した。8-Kはどちらかを明らかにしていない。企業にとっての教訓は、コード、調整済みモデルの重み、学習データの保管場所を個別に把握し、それぞれに異なるアクセス管理を適用することだ。</p><h3>迅速な開示が新たな基準に</h3><p>グーグルは12月24～25日の事案を29日署名の報告で開示し、重要事案と位置付けた。この速度と形式は、各地の投資家や規制当局の参照点になる可能性が高い。インドネシアでも個人データ保護規則や業界規制当局など、事案報告義務は複数の方向から課される。AIを開発する企業は、報告手順が個人データだけでなくAI資産も対象にしているかを確認する必要がある。</p><h3>まだ分かっていないこと</h3><p>グーグルの報告は攻撃者の身元、複製されたコードの量、財務影響の見積もりに触れていない。ミストラルの事案との関連も未確認だ。悪用された認証情報の種類が追加開示で明らかになるかが注目される。それによって、最も強化すべき管理策が決まるからだ。</p>",
+        "actionHtml": "<h3>CISO向け</h3><ol><li>データチームのサンドボックスを含め、クラウド上のAI試験・開発環境をすべて棚卸しし、本番と同じアクセス基準を適用する。</li><li>モデル環境にアクセスする従業員の認証情報とサービスアカウントに、フィッシング耐性のある多要素認証と短い有効期間を義務付ける。</li><li>コードリポジトリやモデル重みの保管先からの大容量のダウンロードや複製を監視する。</li></ol><h3>CTO・データ/AI責任者向け</h3><ol><li>コード、調整済みモデルの重み、学習データの保管を分け、それぞれ権限を設定する。</li><li>インシデント対応計画にAI資産を含め、報告の要否を判断する責任者を決めておく。</li></ol><h3>クラウド・セキュリティーベンダー向け</h3><ol><li>顧客のAI試験環境向けに、監査可能なアクセスログを含む安全な初期設定を用意する。</li></ol>",
+        "faqHtml": "<h3>2026年12月のグーグルの事案で何が盗まれたのか</h3><p>アルファベットのForm 8-Kによると、攻撃者はクラウド試験環境からGemini 4 HydrogenとGemini 4 Carbonの2つのAIモデルの特定版のコードの複製を入手した。顧客・利用者・学習データへのアクセスの兆候はないとしている。</p><h3>攻撃者はどのように侵入したのか</h3><p>グーグルは、従業員の認証情報に関わる脆弱性が悪用されたと説明している。詳細はまだ開示されていない。</p><h3>Form 8-KのItem 1.05とは何か</h3><p>米上場企業が重要と判断したサイバーセキュリティー事案をSECに開示する際に用いる項目である。</p>",
+        "dataFigure": "2モデル",
+        "dataLabel": "攻撃者がグーグルの試験環境からコードを複製したGeminiモデルの数",
+        "dataSource": "Alphabet Inc.、Form 8-K Item 1.05（2026年12月29日）",
+        "seoTitle": "グーグル、Gemini試験環境への侵入をSECに報告",
+        "seoDescription": "アルファベットがSECに報告。従業員の認証情報に関わる脆弱性を突かれ、12月24～25日にGemini試験環境からAIモデル2種のコードが複製された。",
+        "audience": [
+          "CISO",
+          "CTO",
+          "データ・AI責任者",
+          "セキュリティーベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/google-8-k-penyusupan-lingkungan-uji-gemini-kode-dua-model-ai-kredensial-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/google-8-k-penyusupan-lingkungan-uji-gemini-kode-dua-model-ai-kredensial.png"
+    },
+    {
+      "slug": "airlangga-182-pusat-data-800-mw-pipeline-1-3-gw-chip-nvidia-aturan-ekspor-as",
+      "category": "Cloud & IT Infrastructure",
+      "articleType": "analisis",
+      "title": "Airlangga: RI Punya 182 Pusat Data Berkapasitas Sekitar 800 MW, Pipeline 1,3 GW di Tengah Aturan Chip AS",
+      "dek": "Menko Perekonomian Airlangga Hartarto menyebut Indonesia kini memiliki 182 fasilitas pusat data dengan kapasitas operasional sekitar 800 MW, ditambah rencana investasi hingga 1,3 GW. Pernyataan itu muncul saat Amerika Serikat memperketat pengawasan ekspor teknologi semikonduktor, sehingga asal-usul dan penggunaan akhir chip AI di pusat data Indonesia akan makin diperiksa.",
+      "summaryHtml": "<ul><li>Menurut Menko Perekonomian Airlangga Hartarto, Indonesia memiliki 182 fasilitas pusat data dengan kapasitas operasional sekitar 800 MW, sementara pipeline rencana investasi menambah hingga 1,3 GW. Jakarta menampung 94 fasilitas dan Batam 16 fasilitas (CNBC Indonesia, 30 Desember 2026).</li><li>Investasi pusat data senilai US$4,5 miliar di Kabil, Batam, yang memakai teknologi NVIDIA disebut sudah memasuki tahap konstruksi, dan kawasan ekonomi khusus telah disiapkan. Rencana AWS membawa GPU rekondisi ke pusat data di Indonesia masih dikaji, dan pemerintah sedang menyiapkan aturan tata kelola komputasi berkinerja tinggi di pusat data (CNBC Indonesia).</li><li>Airlangga menyatakan, “Posisi Indonesia dengan Amerika relatif aman karena kita sudah memiliki ART”, merujuk pada Agreement on Reciprocal Trade yang memuat klausul digital. Pemerintah menekankan transparansi, verifikasi pengguna akhir, dan uji tuntas, serta menyatakan chip NVIDIA dipakai untuk pusat data, bukan dijual ke luar (CNBC Indonesia).</li><li>Di AS, Presiden Donald Trump menolak menandatangani Export Controls Modernization Act tetapi membiarkan undang-undang itu berjalan. DPR AS mengesahkannya 331-0 pada 21 Desember 2026. Aturan yang menggabungkan lima rancangan ini menyasar penjualan peralatan manufaktur semikonduktor ke China, meminta sekutu AS menerapkan pembatasan serupa, dan mewajibkan perusahaan melacak distribusi produk untuk mencegah penyelundupan chip (Bisnis.com, 28 Desember 2026).</li></ul>",
+      "analysisHtml": "<h3>800 MW itu angka operasional, 1,3 GW masih rencana</h3><p>Angka yang disampaikan Airlangga perlu dibaca dalam dua lapis. Sekitar 800 MW adalah kapasitas yang sudah beroperasi, sedangkan 1,3 GW adalah pipeline, yaitu rencana investasi yang belum tentu terwujud sesuai jadwal. Konsentrasinya juga mencolok: lebih dari separuh fasilitas, 94 dari 182, ada di Jakarta. Batam di posisi kedua dengan 16 fasilitas, dan proyek US$4,5 miliar di Kabil menjadi penanda bahwa Batam sedang diposisikan sebagai lokasi beban kerja AI. Bagi pembeli layanan, angka ini berarti pilihan lokasi di luar Jakarta mulai terbuka, tetapi kapasitas baru yang benar-benar siap pakai bergantung pada seberapa cepat pipeline berubah menjadi daya listrik yang tersambung.</p><h3>Chip AI kini datang dengan kewajiban pembuktian</h3><p>Pernyataan pemerintah menonjolkan tiga kata kunci: transparansi, verifikasi pengguna akhir, dan uji tuntas. Itu sejalan dengan arah undang-undang baru AS yang mewajibkan perusahaan melacak distribusi produk dan meminta sekutu menerapkan pembatasan serupa. Artinya, operator pusat data dan penyewa GPU di Indonesia kemungkinan akan makin sering diminta menunjukkan siapa pemakai akhir kapasitas komputasi mereka dan untuk apa. Penegasan Airlangga bahwa chip NVIDIA dipakai di dalam negeri, bukan dijual ke luar, menunjukkan bahwa risiko yang ingin dihindari pemerintah adalah citra Indonesia sebagai negara transit.</p><h3>Yang tidak dikatakan berita ini</h3><p>Judul sebagian media menyiratkan Indonesia tidak terkena blokir AS, tetapi sumber yang kami baca tidak memuat keputusan resmi AS yang mengecualikan Indonesia. Dasarnya adalah penilaian Airlangga sendiri bahwa posisi Indonesia relatif aman karena ART. Bisnis.com juga tidak merinci kapan undang-undang AS itu efektif berlaku dan bagaimana mekanisme pelaksanaannya. Rincian aturan tata kelola komputasi berkinerja tinggi yang disiapkan pemerintah, termasuk siapa yang diawasi dan kewajiban pelaporannya, juga belum diumumkan. Rencana AWS soal GPU rekondisi pun masih sebatas kajian.</p><h3>Yang perlu dicermati pada 2027</h3><p>Perlu dicermati apakah aturan komputasi berkinerja tinggi nantinya mewajibkan pencatatan pengguna akhir di tingkat penyewa, bukan hanya di tingkat operator. Jika ya, perusahaan yang menyewa GPU untuk pelatihan atau inferensi model AI perlu menyiapkan dokumentasi tambahan. Reaksi China dan sekutu AS yang dilaporkan Bisnis.com, termasuk kekhawatiran ASML soal pasokan, juga dapat memengaruhi harga dan waktu tunggu perangkat pusat data.</p>",
+      "actionHtml": "<h3>Untuk CIO dan CTO</h3><ol><li>Saat menegosiasikan kapasitas GPU atau colocation untuk 2027, tanyakan kepada penyedia bagaimana mereka memenuhi verifikasi pengguna akhir dan dokumen apa yang akan diminta dari Anda sebagai penyewa.</li><li>Bedakan kapasitas yang sudah beroperasi dari kapasitas yang masih dalam pipeline ketika menyusun rencana migrasi, dan minta tanggal siap pakai yang tertulis.</li><li>Pertimbangkan lokasi di luar Jakarta, seperti Batam, untuk pemulihan bencana, dengan memperhitungkan latensi dan kesiapan jaringan.</li></ol><h3>Untuk Tim Pengadaan dan Kepatuhan</h3><ol><li>Simpan dokumentasi asal-usul dan penggunaan akhir perangkat AI yang Anda beli atau sewa, karena kewajiban pelacakan distribusi di AS dapat merambat ke rantai pasok.</li><li>Pantau terbitnya aturan tata kelola komputasi berkinerja tinggi dan siapkan pemetaan beban kerja AI yang ada.</li></ol><h3>Untuk Operator Pusat Data dan Vendor</h3><ol><li>Siapkan prosedur uji tuntas pelanggan yang dapat ditunjukkan kepada regulator dan pemasok chip.</li></ol>",
+      "faqHtml": "<h3>Berapa jumlah pusat data di Indonesia saat ini?</h3><p>Menurut Menko Perekonomian Airlangga Hartarto pada 30 Desember 2026, Indonesia memiliki 182 fasilitas pusat data dengan kapasitas operasional sekitar 800 MW, terbanyak di Jakarta (94) dan Batam (16).</p><h3>Apakah chip AI NVIDIA masih bisa masuk ke Indonesia?</h3><p>Pemerintah menyatakan posisi Indonesia relatif aman karena memiliki Agreement on Reciprocal Trade dengan AS, dan menegaskan chip dipakai untuk pusat data dalam negeri. Sumber yang ada tidak memuat keputusan resmi AS yang mengecualikan Indonesia.</p><h3>Apa itu Export Controls Modernization Act?</h3><p>Undang-undang AS yang menggabungkan lima rancangan untuk memperketat ekspor teknologi semikonduktor ke China dan negara yang dianggap lawan, meminta sekutu menerapkan pembatasan serupa, dan mewajibkan perusahaan melacak distribusi chip.</p>",
+      "dataFigure": "800 MW",
+      "dataLabel": "kapasitas operasional sekitar 182 pusat data di Indonesia; pipeline hingga 1,3 GW",
+      "dataSource": "Menko Perekonomian Airlangga Hartarto, via CNBC Indonesia, 30 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Pipeline",
+            "value": 1300,
+            "display": "1,3 GW"
+          },
+          {
+            "label": "Operasional",
+            "value": 800,
+            "display": "800 MW"
+          }
+        ]
+      },
+      "seoTitle": "182 Pusat Data RI Berkapasitas 800 MW, Pipeline 1,3 GW",
+      "seoDescription": "Airlangga: Indonesia punya 182 pusat data berkapasitas sekitar 800 MW dan pipeline 1,3 GW, saat AS perketat aturan ekspor chip AI.",
+      "audience": [
+        "CIO",
+        "CTO",
+        "Operator pusat data",
+        "Tim pengadaan TI"
+      ],
+      "tags": [
+        "Pusat data",
+        "Airlangga Hartarto",
+        "NVIDIA",
+        "Chip AI",
+        "Batam",
+        "Kontrol ekspor AS",
+        "Export Controls Modernization Act"
+      ],
+      "sources": [
+        {
+          "name": "CNBC Indonesia",
+          "title": "Airlangga: RI Punya 182 Pusat Data, Kapasitas Tembus 800 MW",
+          "url": "https://www.cnbcindonesia.com/tech/20261230145855-37-798473/airlangga-ri-punya-182-pusat-data-kapasitas-tembus-800-mw",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Tak Kena Blokir Amerika, Chip AI Nvidia Tetap Bisa Masuk RI",
+          "url": "https://www.cnbcindonesia.com/tech/20261230153048-37-798489/tak-kena-blokir-amerika-chip-ai-nvidia-tetap-bisa-masuk-ri",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Bisnis.com",
+          "title": "Trump Tolak Teken UU Pembatasan Ekspor Cip AI ke Cina",
+          "url": "https://ekonomi.bisnis.com/read/20261228/620/2032397/trump-tolak-teken-uu-pembatasan-ekspor-cip-ai-ke-cina",
+          "date": "2026-12-28"
+        }
+      ],
+      "publishAt": "2026-12-31T06:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Airlangga: Indonesia Has 182 Data Centres with About 800 MW, a 1.3 GW Pipeline as US Tightens Chip Rules",
+        "dek": "Coordinating Minister for Economic Affairs Airlangga Hartarto said Indonesia now has 182 data centre facilities with about 800 MW of operating capacity, plus planned investment of up to 1.3 GW. The statement comes as the United States tightens oversight of semiconductor technology exports, so the origin and end use of AI chips in Indonesian data centres will face more scrutiny.",
+        "summaryHtml": "<ul><li>According to Coordinating Minister for Economic Affairs Airlangga Hartarto, Indonesia has 182 data centre facilities with operating capacity of about 800 MW, while the planned investment pipeline adds up to 1.3 GW. Jakarta hosts 94 facilities and Batam 16 (CNBC Indonesia, 30 December 2026).</li><li>A US$4.5 billion data centre investment in Kabil, Batam, using NVIDIA technology is said to be under construction, and a special economic zone has been prepared. An AWS plan to bring refurbished GPUs into Indonesian data centres is still under study, and the government is preparing rules on the governance of high-performance computing in data centres (CNBC Indonesia).</li><li>Airlangga said Indonesia's position with the US is relatively safe because it already has the Agreement on Reciprocal Trade (ART), which includes a digital clause. The government stresses transparency, end-user verification and due diligence, and says NVIDIA chips are used for data centres, not resold abroad (CNBC Indonesia).</li><li>In the US, President Donald Trump declined to sign the Export Controls Modernization Act but let it proceed. The House passed it 331-0 on 21 December 2026. The law, which combines five bills, targets sales of semiconductor manufacturing equipment to China, asks US allies to apply similar restrictions and requires companies to track product distribution to prevent chip smuggling (Bisnis.com, 28 December 2026).</li></ul>",
+        "analysisHtml": "<h3>800 MW is operating capacity; 1.3 GW is still a plan</h3><p>Airlangga's figures should be read in two layers. About 800 MW is capacity already in operation, while 1.3 GW is pipeline: planned investment that may not arrive on schedule. Concentration is also striking: more than half the facilities, 94 of 182, are in Jakarta. Batam is second with 16, and the US$4.5 billion Kabil project signals that Batam is being positioned for AI workloads. For buyers of services, this means locations outside Jakarta are opening up, but genuinely ready new capacity depends on how quickly the pipeline turns into connected power.</p><h3>AI chips now come with a duty of proof</h3><p>The government's statement highlights three keywords: transparency, end-user verification and due diligence. That matches the direction of the new US law, which requires companies to track product distribution and asks allies to apply similar restrictions. Data centre operators and GPU tenants in Indonesia will likely be asked more often to show who the end users of their compute are and for what purpose. Airlangga's insistence that NVIDIA chips are used domestically, not resold, shows the risk the government wants to avoid is Indonesia being seen as a transit country.</p><h3>What the news does not say</h3><p>Some headlines imply Indonesia is not affected by US blocks, but the sources we read contain no official US decision exempting Indonesia. The basis is Airlangga's own assessment that Indonesia's position is relatively safe because of the ART. Bisnis.com also does not specify when the US law takes effect or how it will be enforced. Details of the planned high-performance computing rules, including who is supervised and what must be reported, have not been announced. The AWS refurbished-GPU plan is still only a study.</p><h3>What to watch in 2027</h3><p>It is worth watching whether the high-performance computing rules will require end-user records at the tenant level, not only at the operator level. If so, companies renting GPUs for AI model training or inference will need extra documentation. Reactions from China and US allies reported by Bisnis.com, including ASML's concern about supply, could also affect the price and lead time of data centre equipment.</p>",
+        "actionHtml": "<h3>For CIOs and CTOs</h3><ol><li>When negotiating GPU or colocation capacity for 2027, ask providers how they meet end-user verification and what documents they will require from you as a tenant.</li><li>Separate operating capacity from pipeline capacity in migration plans, and ask for written ready-for-service dates.</li><li>Consider locations outside Jakarta, such as Batam, for disaster recovery, taking latency and network readiness into account.</li></ol><h3>For Procurement and Compliance Teams</h3><ol><li>Keep records of the origin and end use of AI hardware you buy or rent, since US distribution-tracking duties may flow down the supply chain.</li><li>Monitor the high-performance computing rules and prepare a map of existing AI workloads.</li></ol><h3>For Data Centre Operators and Vendors</h3><ol><li>Prepare customer due-diligence procedures you can show to regulators and chip suppliers.</li></ol>",
+        "faqHtml": "<h3>How many data centres does Indonesia have?</h3><p>According to Coordinating Minister Airlangga Hartarto on 30 December 2026, Indonesia has 182 data centre facilities with about 800 MW of operating capacity, mostly in Jakarta (94) and Batam (16).</p><h3>Can NVIDIA AI chips still enter Indonesia?</h3><p>The government says Indonesia's position is relatively safe because it has an Agreement on Reciprocal Trade with the US, and stresses that chips are used in domestic data centres. The sources contain no official US decision exempting Indonesia.</p><h3>What is the Export Controls Modernization Act?</h3><p>A US law combining five bills to tighten exports of semiconductor technology to China and countries seen as adversaries, asking allies to apply similar restrictions and requiring companies to track chip distribution.</p>",
+        "dataFigure": "800 MW",
+        "dataLabel": "operating capacity of about 182 data centres in Indonesia; pipeline of up to 1.3 GW",
+        "dataSource": "Coordinating Minister Airlangga Hartarto, via CNBC Indonesia, 30 December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "Pipeline",
+              "value": 1300,
+              "display": "1.3 GW"
+            },
+            {
+              "label": "Operating",
+              "value": 800,
+              "display": "800 MW"
+            }
+          ]
+        },
+        "seoTitle": "Indonesia Has 182 Data Centres, 800 MW, 1.3 GW Pipeline",
+        "seoDescription": "Airlangga: Indonesia has 182 data centres with about 800 MW and a 1.3 GW pipeline, as the US tightens AI chip export rules.",
+        "audience": [
+          "CIO",
+          "CTO",
+          "Data centre operators",
+          "IT procurement"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/airlangga-182-pusat-data-800-mw-pipeline-1-3-gw-chip-nvidia-aturan-ekspor-as-en.png"
+      },
+      "ja": {
+        "title": "インドネシアのデータセンター182カ所・約800MW、計画1.3GW　米国の半導体輸出規制強化の中で",
+        "dek": "アイルランガ・ハルタルト経済担当調整相は、インドネシアのデータセンターが182施設、稼働容量約800MWに達し、最大1.3GWの投資計画があると明らかにした。米国が半導体技術の輸出管理を強めるなか、国内データセンターで使われるAI半導体の出所と最終用途への目は一段と厳しくなる。",
+        "summaryHtml": "<ul><li>アイルランガ経済担当調整相によると、インドネシアには182のデータセンター施設があり、稼働容量は約800MW。投資計画（パイプライン）として最大1.3GWが加わる。施設数はジャカルタが94、バタムが16（CNBCインドネシア、2026年12月30日）。</li><li>バタム・カビルでNVIDIAの技術を使う45億ドル規模のデータセンター投資は建設段階に入り、経済特区も整備済みとされる。AWSが再生GPUを国内データセンターに持ち込む計画は検討中で、政府はデータセンターにおける高性能計算のガバナンス規則を準備している（同）。</li><li>アイルランガ氏は、デジタル条項を含む相互貿易協定（ART）があるため、対米関係でインドネシアの立場は比較的安全だと述べた。政府は透明性、エンドユーザー確認、デューデリジェンスを重視し、NVIDIA製半導体は国内データセンター向けで国外転売用ではないとしている（同）。</li><li>米国ではトランプ大統領が輸出管理近代化法（Export Controls Modernization Act）への署名を拒否しつつ、成立は容認した。下院は2026年12月21日に331対0で可決。5法案を統合した同法は中国などへの半導体製造装置の販売を対象とし、同盟国に同様の規制を求め、企業に密輸防止のための流通追跡を義務付ける（Bisnis.com、2026年12月28日）。</li></ul>",
+        "analysisHtml": "<h3>800MWは稼働分、1.3GWはまだ計画</h3><p>アイルランガ氏の数字は二層で読む必要がある。約800MWは既に稼働している容量であり、1.3GWは計画段階の投資で、予定通り実現する保証はない。集中度も際立つ。182施設のうち半数超の94がジャカルタにある。バタムは16施設で2位で、カビルの45億ドル案件は同地がAI処理拠点として位置付けられつつあることを示す。利用企業にとってはジャカルタ以外の選択肢が開けつつあるが、実際に使える新規容量は計画がどれだけ早く受電可能な設備に変わるかにかかっている。</p><h3>AI半導体には「証明義務」が伴う時代に</h3><p>政府の説明は透明性、エンドユーザー確認、デューデリジェンスの三つを強調する。これは企業に流通追跡を義務付け、同盟国に同様の規制を求める米国の新法の方向性と一致する。インドネシアのデータセンター事業者やGPU利用企業は、計算資源の最終利用者と用途の提示を求められる機会が増える可能性が高い。半導体は国内で使い国外に転売しないというアイルランガ氏の強調は、政府が避けたいのがインドネシアの「迂回経由国」というイメージであることを示している。</p><h3>報道が語っていないこと</h3><p>一部の見出しはインドネシアが米国の規制対象外であるかのように示唆するが、我々が確認した情報源にインドネシアを適用除外とする米国の公式決定はない。根拠はARTがあるため比較的安全だというアイルランガ氏自身の評価である。Bisnis.comも米新法の施行時期や執行の仕組みには触れていない。政府が準備する高性能計算ガバナンス規則の対象や報告義務の詳細も未公表で、AWSの再生GPU計画も検討段階にとどまる。</p><h3>2027年の注目点</h3><p>高性能計算の規則が、事業者だけでなく利用企業レベルでのエンドユーザー記録を求めるかどうかが注目される。そうなれば、AIモデルの学習や推論のためにGPUを借りる企業は追加の書類を準備する必要がある。Bisnis.comが報じた中国や米同盟国の反発、ASMLの供給懸念も、データセンター機器の価格や納期に影響しうる。</p>",
+        "actionHtml": "<h3>CIO・CTO向け</h3><ol><li>2027年のGPUやコロケーション容量の交渉では、事業者がエンドユーザー確認にどう対応し、利用者にどの書類を求めるかを確認する。</li><li>移行計画では稼働済み容量と計画中の容量を区別し、利用開始日を書面で求める。</li><li>災害復旧拠点として、遅延とネットワーク整備状況を考慮しつつバタムなどジャカルタ以外の立地も検討する。</li></ol><h3>調達・コンプライアンス担当向け</h3><ol><li>米国の流通追跡義務がサプライチェーンに波及する可能性に備え、購入・賃借するAI機器の出所と最終用途の記録を保管する。</li><li>高性能計算ガバナンス規則の公布を注視し、既存のAIワークロードを棚卸しする。</li></ol><h3>データセンター事業者・ベンダー向け</h3><ol><li>規制当局や半導体供給元に提示できる顧客デューデリジェンス手順を整える。</li></ol>",
+        "faqHtml": "<h3>インドネシアのデータセンターは何カ所あるか</h3><p>アイルランガ経済担当調整相の2026年12月30日の説明では182施設、稼働容量は約800MWで、ジャカルタ（94）とバタム（16）に多い。</p><h3>NVIDIAのAI半導体は引き続きインドネシアに輸入できるのか</h3><p>政府は米国との相互貿易協定（ART）があるため立場は比較的安全とし、半導体は国内データセンターで使うと強調している。ただし、インドネシアを適用除外とする米国の公式決定は情報源に含まれていない。</p><h3>輸出管理近代化法とは何か</h3><p>5法案を統合した米国の法律で、中国など敵対国とみなす国への半導体技術の輸出を厳しくし、同盟国に同様の規制を求め、企業に半導体の流通追跡を義務付ける。</p>",
+        "dataFigure": "800MW",
+        "dataLabel": "インドネシアの182データセンターの稼働容量（約）。計画は最大1.3GW",
+        "dataSource": "アイルランガ経済担当調整相、CNBCインドネシア（2026年12月30日）",
+        "chart": {
+          "bars": [
+            {
+              "label": "計画",
+              "value": 1300,
+              "display": "1.3GW"
+            },
+            {
+              "label": "稼働",
+              "value": 800,
+              "display": "800MW"
+            }
+          ]
+        },
+        "seoTitle": "インドネシアのDC182カ所・800MW、計画1.3GW",
+        "seoDescription": "アイルランガ経済担当調整相、国内データセンターは182施設・約800MW、計画1.3GWと説明。米国の半導体輸出規制強化の影響を分析。",
+        "audience": [
+          "CIO",
+          "CTO",
+          "データセンター事業者",
+          "IT調達責任者"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/airlangga-182-pusat-data-800-mw-pipeline-1-3-gw-chip-nvidia-aturan-ekspor-as-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/airlangga-182-pusat-data-800-mw-pipeline-1-3-gw-chip-nvidia-aturan-ekspor-as.png"
+    },
     {
       "slug": "komdigi-145-aduan-kuota-hangus-se-4-2026-jawaban-operator-layanan-pelanggan",
       "category": "Customer Engagement & CX",
@@ -9606,366 +10068,6 @@
         "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/aturan-kemitraan-ojol-kementerian-umkm-uji-publik-permen-desember-2026-ja.jpg"
       },
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/aturan-kemitraan-ojol-kementerian-umkm-uji-publik-permen-desember-2026.jpg"
-    },
-    {
-      "slug": "pelindo-siapkan-platform-adhara-digitalisasi-122-pelabuhan-19-8-juta-teus",
-      "title": "Pelindo Siapkan Platform ADHARA, Peti Kemas 2025 Capai 19,8 Juta TEUs: Digitalisasi 122 Pelabuhan Jelang 2027",
-      "category": "Logistics & Supply Chain Tech",
-      "articleType": "analisis",
-      "dek": "Pelindo sedang mengembangkan ADHARA, platform digital yang dirancang menghubungkan seluruh rantai distribusi dari pemilik barang hingga pelanggan akhir. Di saat yang sama, arus peti kemas 2025 naik sekitar 5% menjadi 19,8 juta TEUs, sehingga integrasi data antar pihak menjadi kunci agar lonjakan kargo 2027 tidak tertahan di pelabuhan.",
-      "summaryHtml": "<ul><li>Direktur Pengembangan Usaha Pelindo, Prasetyo, menyampaikan bahwa Pelindo menyiapkan ADHARA untuk mengintegrasikan rantai pasok logistik nasional, dari konsolidator atau pemilik barang, first mile, angkutan, mid mile, hingga last mile. Ia menyebut “ADHARA adalah platform yang dapat mengakomodasi seluruh proses bisnis distribusi logistik.” Platform dikembangkan lebih dulu untuk ekosistem pelabuhan, lalu diperluas ke ekosistem maritim (CNN Indonesia, 26 November 2026).</li><li>Pernyataan itu disampaikan dalam Global Marine Spatial Planning Conference &amp; Expo 2026 di Nusa Dua, Bali. Pelindo, hasil penggabungan empat entitas Pelindo pada Oktober 2021, mengelola lebih dari 122 pelabuhan dan terminal dengan konsep hub and spoke serta pelabuhan berpasangan (CNN Indonesia).</li><li>Menurut Direktur Operasi Pelindo Prasetyadi, arus peti kemas 2025 mencapai 19,8 juta TEUs, naik sekitar 5% dari 18,8 juta TEUs tahun sebelumnya. Jaringan Pelindo mencakup 122 pelabuhan di 32 provinsi (Akurat).</li><li>Digitalisasi diperluas ke operasional terminal, layanan kapal, dan administrasi pelabuhan. Proyek yang disebut antara lain Belawan New Container Terminal, Kuala Tanjung, Terminal Kijing, Makassar New Port, New Priok Container Terminal 2, dan New Priok Eastern Access. Prasetyadi menyebut “peran Pelindo berkembang dari operator pelabuhan menjadi penyedia layanan menyeluruh” (Akurat).</li><li>Dirjen Perdagangan Luar Negeri Kementerian Perdagangan Tommy Andana menyatakan pemerintah memperkuat efisiensi rantai pasok lewat deregulasi, digitalisasi, dan integrasi sistem perdagangan untuk mendukung ekspansi ekspor 2027 (Akurat).</li></ul>",
-      "analysisHtml": "<h3>Dari operator pelabuhan ke pemilik data rantai pasok</h3><p>ADHARA penting bukan karena Pelindo membuat aplikasi baru, tetapi karena cakupannya melampaui pagar pelabuhan. Jika platform ini benar-benar menghubungkan first mile hingga last mile, Pelindo akan memegang data pergerakan barang di luar terminal, wilayah yang selama ini dikuasai forwarder, perusahaan truk, dan penyedia sistem manajemen transportasi. Ini sejalan dengan pernyataan Direktur Operasi bahwa Pelindo bergerak menjadi penyedia layanan menyeluruh. Bagi pemilik barang, peluangnya adalah visibilitas ujung ke ujung. Bagi pelaku logistik swasta, perlu dicermati apakah ADHARA menjadi platform terbuka atau pesaing langsung.</p><h3>Yang belum dijelaskan</h3><p>Sumber-sumber yang ada tidak menyebut jadwal peluncuran, nilai investasi, model bisnis, standar data, maupun cara ADHARA terhubung dengan sistem milik pelaku usaha dan platform pemerintah yang sudah berjalan. CNN Indonesia juga mencatat platform ini masih tahap pengembangan. Tanpa standar antarmuka yang terbuka, platform baru berisiko menambah satu lagi portal yang harus diisi, bukan mengurangi pekerjaan administrasi.</p><h3>Pertumbuhan 5% dan tekanan kapasitas 2027</h3><p>Kenaikan arus peti kemas dari 18,8 juta menjadi 19,8 juta TEUs berarti tambahan sekitar 1 juta TEUs dalam setahun. Pelindo menyatakan menyiapkan kapasitas tambahan agar lonjakan kargo 2027 tidak tertahan di simpul utama, tanpa merinci angka. Penambahan dermaga dan terminal baru memang menambah kapasitas fisik, tetapi waktu tunggu dan bongkar muat juga ditentukan oleh kecepatan pertukaran dokumen dan jadwal antara pelabuhan, kapal, dan angkutan darat. Di sinilah digitalisasi operasional terminal dan layanan kapal kemungkinan memberi dampak lebih cepat dibanding proyek konstruksi.</p><h3>Catatan atas angka dan pernyataan</h3><p>Pernyataan tentang ADHARA dan pernyataan tentang kinerja 2025 datang dari dua direktur berbeda di dua acara berbeda, yaitu konferensi di Bali dan seminar outlook di Jakarta. Target penurunan waktu tunggu dan biaya logistik yang disampaikan masih berupa harapan, belum disertai angka terukur. Pembaca sebaiknya menunggu rincian teknis dan komersial sebelum menyusun rencana integrasi.</p>",
-      "actionHtml": "<h3>Untuk Supply Chain Director dan Operations Head</h3><ol><li>Petakan titik data yang hilang dalam rantai pengiriman Anda (status kapal, jadwal bongkar, posisi truk) untuk menilai manfaat nyata ADHARA saat rinciannya diumumkan.</li><li>Siapkan rencana kapasitas pengiriman 2027 dengan memperhitungkan proyek terminal baru seperti New Priok Container Terminal 2 dan Makassar New Port.</li></ol><h3>Untuk CIO</h3><ol><li>Pastikan sistem TMS, WMS, dan ERP mendukung pertukaran data berbasis API agar siap terhubung ke platform pelabuhan.</li><li>Minta kejelasan soal kepemilikan dan penggunaan data pengiriman sebelum bergabung ke platform pihak ketiga mana pun.</li></ol><h3>Untuk vendor teknologi logistik</h3><ol><li>Jajaki posisi sebagai mitra integrasi ADHARA, misalnya untuk first mile atau last mile, alih-alih bersaing langsung di fungsi yang akan dicakup platform.</li></ol>",
-      "faqHtml": "<h3>Apa itu platform ADHARA Pelindo?</h3><p>Platform digital yang sedang dikembangkan Pelindo untuk mengintegrasikan rantai distribusi logistik, dari pemilik barang, first mile, angkutan, mid mile, hingga last mile. Tahap awal untuk ekosistem pelabuhan, kemudian ekosistem maritim.</p><h3>Berapa arus peti kemas Pelindo pada 2025?</h3><p>19,8 juta TEUs, naik sekitar 5% dari 18,8 juta TEUs pada tahun sebelumnya, menurut Direktur Operasi Pelindo.</p><h3>Berapa pelabuhan yang dikelola Pelindo?</h3><p>Sebanyak 122 pelabuhan di 32 provinsi; CNN Indonesia menyebut lebih dari 122 pelabuhan dan terminal.</p>",
-      "dataFigure": "19,8 juta",
-      "dataLabel": "TEUs arus peti kemas Pelindo pada 2025, naik sekitar 5%",
-      "dataSource": "Pelindo via Akurat, 27 November 2026",
-      "chart": {
-        "bars": [
-          {
-            "label": "2024",
-            "value": 18.8,
-            "display": "18,8 jt"
-          },
-          {
-            "label": "2025",
-            "value": 19.8,
-            "display": "19,8 jt"
-          }
-        ]
-      },
-      "audience": [
-        "Supply Chain Director",
-        "Operations Head",
-        "CIO",
-        "Vendor teknologi logistik"
-      ],
-      "tags": [
-        "Pelindo",
-        "ADHARA",
-        "Pelabuhan",
-        "Digitalisasi pelabuhan",
-        "Peti kemas",
-        "Kementerian Perdagangan"
-      ],
-      "sources": [
-        {
-          "name": "CNN Indonesia",
-          "title": "Pelindo Siapkan Platform ADHARA untuk Integrasikan Logistik Nasional",
-          "url": "https://www.cnnindonesia.com/ekonomi/20261126121949-92-1431763/pelindo-siapkan-platform-adhara-untuk-integrasikan-logistik-nasional",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "Akurat",
-          "title": "Pelindo Perkuat 122 Pelabuhan, Bidik Peluang Bisnis Logistik 2027",
-          "url": "https://www.akurat.co/riil/910281/pelindo-perkuat-122-pelabuhan-bidik-peluang-bisnis-logistik-2027",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "BeritaSela",
-          "title": "Pelindo Genjot Digitalisasi 122 Pelabuhan, Bidik Lonjakan Perdagangan 2027",
-          "url": "https://beritasela.id/detail/598788/pelindo-genjot-digitalisasi-122-pelabuhan-bidik-lonjakan-perdagangan-2027",
-          "date": "2026-11-27"
-        }
-      ],
-      "seoTitle": "Platform ADHARA Pelindo dan Digitalisasi 122 Pelabuhan",
-      "seoDescription": "Pelindo siapkan platform logistik ADHARA dari first mile hingga last mile. Arus peti kemas 2025 capai 19,8 juta TEUs. Dampaknya bagi rantai pasok 2027.",
-      "publishAt": "2026-11-30T09:00:00+07:00",
-      "language": "id",
-      "en": {
-        "title": "Pelindo Prepares ADHARA Platform as 2025 Container Throughput Hits 19.8 Million TEUs: Digitalising 122 Ports Ahead of 2027",
-        "dek": "Pelindo is developing ADHARA, a digital platform designed to connect the entire distribution chain from cargo owners to end customers. Meanwhile, container throughput rose about 5% to 19.8 million TEUs in 2025, making data integration between parties key to keeping the 2027 cargo surge from getting stuck at ports.",
-        "summaryHtml": "<ul><li>Pelindo's Director of Business Development, Prasetyo, said Pelindo is preparing ADHARA to integrate the national logistics supply chain, from consolidators or cargo owners through first mile, transport and mid mile to last mile. He described ADHARA as a platform that can accommodate the entire logistics distribution business process. The platform is being developed first for the port ecosystem and will later expand to the maritime ecosystem (CNN Indonesia, 26 November 2026).</li><li>The remarks were made at the Global Marine Spatial Planning Conference &amp; Expo 2026 in Nusa Dua, Bali. Pelindo, formed by merging four Pelindo entities in October 2021, manages more than 122 ports and terminals using hub-and-spoke and paired-port concepts (CNN Indonesia).</li><li>According to Pelindo's Director of Operations, Prasetyadi, container throughput in 2025 reached 19.8 million TEUs, up about 5% from 18.8 million TEUs the year before. Pelindo's network covers 122 ports in 32 provinces (Akurat).</li><li>Digitalisation is being extended to terminal operations, vessel services and port administration. Projects cited include Belawan New Container Terminal, Kuala Tanjung, Kijing Terminal, Makassar New Port, New Priok Container Terminal 2 and New Priok Eastern Access. Prasetyadi said Pelindo's role has grown from port operator to comprehensive service provider (Akurat).</li><li>Tommy Andana, Director General of Foreign Trade at the Ministry of Trade, said the government is strengthening supply chain efficiency through deregulation, digitalisation and trade system integration to support export expansion in 2027 (Akurat).</li></ul>",
-        "analysisHtml": "<h3>From port operator to supply chain data owner</h3><p>ADHARA matters not because Pelindo is building a new app, but because its scope extends beyond the port gate. If the platform truly connects first mile to last mile, Pelindo will hold data on cargo movements outside the terminal, territory so far dominated by forwarders, trucking companies and transport management system providers. This fits the Director of Operations' statement that Pelindo is becoming a comprehensive service provider. For cargo owners, the opportunity is end-to-end visibility. For private logistics players, it is worth watching whether ADHARA becomes an open platform or a direct competitor.</p><h3>What has not been explained</h3><p>The available sources do not mention a launch schedule, investment value, business model, data standards, or how ADHARA will connect with businesses' own systems and existing government platforms. CNN Indonesia also notes the platform is still in development. Without open interface standards, a new platform risks adding yet another portal to fill in rather than reducing administrative work.</p><h3>5% growth and 2027 capacity pressure</h3><p>The rise in container throughput from 18.8 million to 19.8 million TEUs means about 1 million additional TEUs in a year. Pelindo says it is preparing additional capacity so the 2027 cargo surge does not get stuck at key hubs, without giving figures. New berths and terminals do add physical capacity, but waiting and handling times are also determined by the speed of document exchange and scheduling between ports, vessels and land transport. This is where digitalisation of terminal operations and vessel services is likely to have a faster impact than construction projects.</p><h3>A note on the figures and statements</h3><p>The statements on ADHARA and on 2025 performance came from two different directors at two different events: a conference in Bali and an outlook seminar in Jakarta. The stated aims of cutting waiting times and logistics costs are still expectations, not accompanied by measurable figures. Readers should wait for technical and commercial details before drawing up integration plans.</p>",
-        "actionHtml": "<h3>For Supply Chain Directors and Operations Heads</h3><ol><li>Map the missing data points in your shipping chain (vessel status, unloading schedules, truck positions) to assess ADHARA's real benefit when details are announced.</li><li>Prepare 2027 shipping capacity plans that factor in new terminal projects such as New Priok Container Terminal 2 and Makassar New Port.</li></ol><h3>For CIOs</h3><ol><li>Ensure TMS, WMS and ERP systems support API-based data exchange so they are ready to connect to port platforms.</li><li>Seek clarity on ownership and use of shipment data before joining any third-party platform.</li></ol><h3>For logistics technology vendors</h3><ol><li>Explore positioning as an ADHARA integration partner, for example in first mile or last mile, rather than competing head-on in functions the platform will cover.</li></ol>",
-        "faqHtml": "<h3>What is Pelindo's ADHARA platform?</h3><p>A digital platform Pelindo is developing to integrate the logistics distribution chain, from cargo owners, first mile, transport and mid mile to last mile. The first stage covers the port ecosystem, followed by the maritime ecosystem.</p><h3>What was Pelindo's container throughput in 2025?</h3><p>19.8 million TEUs, up about 5% from 18.8 million TEUs the year before, according to Pelindo's Director of Operations.</p><h3>How many ports does Pelindo manage?</h3><p>122 ports in 32 provinces; CNN Indonesia cites more than 122 ports and terminals.</p>",
-        "dataFigure": "19.8 million",
-        "dataLabel": "TEUs of Pelindo container throughput in 2025, up about 5%",
-        "dataSource": "Pelindo via Akurat, 27 November 2026",
-        "chart": {
-          "bars": [
-            {
-              "label": "2024",
-              "value": 18.8,
-              "display": "18.8M"
-            },
-            {
-              "label": "2025",
-              "value": 19.8,
-              "display": "19.8M"
-            }
-          ]
-        },
-        "seoTitle": "Pelindo's ADHARA Platform and Digitalising 122 Ports",
-        "seoDescription": "Pelindo prepares the ADHARA logistics platform from first mile to last mile. 2025 container throughput hit 19.8 million TEUs. What it means for 2027.",
-        "audience": [
-          "Supply Chain Director",
-          "Operations Head",
-          "CIO",
-          "Logistics tech vendors"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pelindo-siapkan-platform-adhara-digitalisasi-122-pelabuhan-19-8-juta-teus-en.jpg"
-      },
-      "ja": {
-        "title": "Pelindo、物流基盤「ADHARA」を準備　2025年のコンテナ取扱量は1980万TEU、122港のデジタル化進める",
-        "dek": "インドネシア港湾公社Pelindoは、荷主から最終顧客まで流通網全体をつなぐデジタル基盤「ADHARA」を開発している。2025年のコンテナ取扱量は約5%増の1980万TEUとなり、2027年の貨物急増を港で滞らせないためには関係者間のデータ連携が鍵となる。",
-        "summaryHtml": "<ul><li>Pelindoのプラセティヨ事業開発担当取締役は、混載業者・荷主からファーストマイル、輸送、ミドルマイル、ラストマイルまで国内物流のサプライチェーンを統合するADHARAを準備していると述べた。同氏はADHARAを物流流通の全業務プロセスに対応できる基盤と説明した。まず港湾エコシステム向けに開発し、その後海事エコシステムへ拡大する（CNN Indonesia、2026年11月26日）。</li><li>発言はバリ島ヌサドゥアで開かれた「Global Marine Spatial Planning Conference &amp; Expo 2026」でのもの。2021年10月に4つのPelindoを統合して発足した同社は、ハブ・アンド・スポークと「ペア港湾」の考え方の下、122を超える港湾・ターミナルを運営している（CNN Indonesia）。</li><li>Pelindoのプラセティヤディ業務担当取締役によると、2025年のコンテナ取扱量は1980万TEUで、前年の1880万TEUから約5%増えた。同社の港湾網は32州の122港に及ぶ（Akurat）。</li><li>デジタル化はターミナル運営、船舶サービス、港湾管理業務に拡大している。主な事業としてBelawan New Container Terminal、Kuala Tanjung、Kijingターミナル、Makassar New Port、New Priok Container Terminal 2、New Priok Eastern Accessが挙げられた。プラセティヤディ氏は、Pelindoの役割は港湾運営者から総合サービス提供者へと広がったと述べた（Akurat）。</li><li>商業省のトミー・アンダナ外国貿易総局長は、2027年の輸出拡大を支えるため、規制緩和、デジタル化、貿易システムの統合でサプライチェーンの効率化を進めていると述べた（Akurat）。</li></ul>",
-        "analysisHtml": "<h3>港湾運営者からサプライチェーンのデータ保有者へ</h3><p>ADHARAが重要なのは、Pelindoが新しいアプリを作るからではなく、その対象が港の外にまで及ぶからだ。ファーストマイルからラストマイルまで本当につながれば、Pelindoはこれまでフォワーダー、トラック事業者、輸送管理システム事業者が握ってきたターミナル外の貨物移動データを持つことになる。総合サービス提供者になるという業務担当取締役の発言とも一致する。荷主にとってはエンドツーエンドの可視化が期待できる。民間物流事業者にとっては、ADHARAが開かれた基盤になるのか、直接の競合になるのかが注視点だ。</p><h3>説明されていない点</h3><p>入手できた報道は、提供開始時期、投資額、ビジネスモデル、データ標準、民間企業のシステムや既存の政府プラットフォームとの接続方法に触れていない。CNN Indonesiaも、基盤はまだ開発段階にあると伝えている。開かれたインターフェース標準がなければ、新基盤は事務作業を減らすどころか、入力すべきポータルを1つ増やすだけになりかねない。</p><h3>5%成長と2027年の能力圧力</h3><p>コンテナ取扱量が1880万TEUから1980万TEUに増えたことは、1年で約100万TEUの上積みを意味する。Pelindoは2027年の貨物急増が主要拠点で滞らないよう追加能力を準備しているとするが、数値は示していない。岸壁やターミナルの新設は物理的な能力を高めるが、待ち時間や荷役時間は、港・船・陸上輸送の間の書類交換や日程調整の速さにも左右される。ターミナル運営と船舶サービスのデジタル化は、建設事業より早く効果を生む可能性がある。</p><h3>数値と発言に関する注記</h3><p>ADHARAに関する発言と2025年実績に関する発言は、バリの会議とジャカルタの見通しセミナーという別々の場で、別々の取締役が行ったものだ。待ち時間や物流コストの削減も期待として語られており、測定可能な数値は示されていない。統合計画を立てる前に、技術面・商業面の詳細を待つのが賢明だ。</p>",
-        "actionHtml": "<h3>サプライチェーン・オペレーション責任者へ</h3><ol><li>自社の配送網で欠けているデータ（船舶の状況、荷役予定、トラックの位置）を洗い出し、詳細発表時にADHARAの実際の効果を評価できるようにする。</li><li>New Priok Container Terminal 2やMakassar New Portなど新ターミナル事業を織り込んで、2027年の輸送能力計画を準備する。</li></ol><h3>CIOへ</h3><ol><li>TMS、WMS、ERPがAPIによるデータ交換に対応し、港湾プラットフォームと接続できる状態にあるか確認する。</li><li>第三者のプラットフォームに参加する前に、出荷データの所有権と利用範囲を明確にする。</li></ol><h3>物流テックベンダーへ</h3><ol><li>基盤が担う機能で正面から競うのではなく、ファーストマイルやラストマイルなどでADHARAの連携パートナーとなる道を探る。</li></ol>",
-        "faqHtml": "<h3>PelindoのADHARAとは？</h3><p>荷主、ファーストマイル、輸送、ミドルマイルからラストマイルまで物流流通網を統合するため、Pelindoが開発中のデジタル基盤だ。第1段階は港湾エコシステム、その後海事エコシステムに広げる。</p><h3>2025年のPelindoのコンテナ取扱量は？</h3><p>業務担当取締役によると1980万TEUで、前年の1880万TEUから約5%増えた。</p><h3>Pelindoが運営する港湾の数は？</h3><p>32州の122港。CNN Indonesiaは122を超える港湾・ターミナルとしている。</p>",
-        "dataFigure": "1980万TEU",
-        "dataLabel": "2025年のPelindoのコンテナ取扱量（約5%増）",
-        "dataSource": "Pelindo（Akurat）、2026年11月27日",
-        "chart": {
-          "bars": [
-            {
-              "label": "2024年",
-              "value": 18.8,
-              "display": "1880万"
-            },
-            {
-              "label": "2025年",
-              "value": 19.8,
-              "display": "1980万"
-            }
-          ]
-        },
-        "seoTitle": "Pelindo、物流基盤ADHARAと122港のデジタル化",
-        "seoDescription": "Pelindoがファーストマイルからラストマイルまでをつなぐ物流基盤ADHARAを準備。2025年のコンテナ取扱量は1980万TEU。2027年に向けた影響を解説。",
-        "audience": [
-          "サプライチェーン責任者",
-          "オペレーション責任者",
-          "CIO",
-          "物流テックベンダー"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pelindo-siapkan-platform-adhara-digitalisasi-122-pelabuhan-19-8-juta-teus-ja.jpg"
-      },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/pelindo-siapkan-platform-adhara-digitalisasi-122-pelabuhan-19-8-juta-teus.jpg"
-    },
-    {
-      "slug": "alibaba-cloud-gandeng-cbn-vidio-cik-inferensi-ai-lokal-jakarta",
-      "title": "Alibaba Cloud Gandeng CBN, Vidio, dan CIK: Inferensi AI di Region Jakarta, Tagihan Rupiah, Target Efisiensi 30–50%",
-      "category": "Cloud & IT Infrastructure",
-      "articleType": "analisis",
-      "dek": "Alibaba Cloud mengumumkan kemitraan dengan penyedia internet CBN, platform streaming Vidio milik EMTEK, dan perusahaan kopi PT Cerita Inovasi Kopi Indonesia. Pola yang muncul: AI dijual lewat mitra lokal, diproses di pusat data Jakarta, dan dipasang di atas sistem yang sudah ada, bukan menggantinya.",
-      "summaryHtml": "<ul><li>Dalam Qwen Conference Indonesia, Alibaba Cloud mengumumkan kemitraan dengan CBN, Vidio (EMTEK Group), dan PT Cerita Inovasi Kopi Indonesia (CIK). Alibaba Cloud juga memperkenalkan Qwen4-Max dengan 2,4 triliun parameter dan konteks hingga satu juta token, platform video AI WonderClip, serta solusi keamanan berbasis agen AI: Agentic SOC, Agentic EDR, dan Agentic BAS (SWA; Antara).</li><li>CBN, yang disebut memiliki lebih dari 9.000 pelanggan korporat dan 750.000 pelanggan ritel, berencana meluncurkan GanaToken, gerbang akses ke berbagai model AI, dan KoderU, pekerja digital AI untuk fungsi SDM, keuangan, pengadaan, hukum, dan pemasaran. Layanan ini menawarkan pemrosesan inferensi lokal dan penagihan dalam rupiah, dengan sasaran sektor perbankan, telekomunikasi, manufaktur, dan UMKM (Antara).</li><li>EMTEK menargetkan porsi serial dan film yang diproduksi dengan AI lebih besar pada 2027 dan memakai model video WAN 3.0. Menurut Alibaba Cloud, WAN 3.0 menekan biaya produksi video 720p/1080p sebesar 57–65% dan pekerjaan revisi kreatif 20–40%. Vidio berencana mengomersialkan VidioGen (Antara; SWA).</li><li>CIK memakai platform agen AI QwenWork untuk materi promosi dan draf laporan operasional otomatis dari data ERP yang ada, dengan target efisiensi 30–50%. Menurut SWA, CIK tidak perlu mengganti ERP; aksesnya hanya baca (read-only) di lingkungan privat terenkripsi di pusat data Alibaba Cloud Jakarta.</li><li>Managing Director Indonesia Alibaba Cloud Intelligence Vony Tjiu mengatakan, “Kami melihat semakin banyak organisasi di Indonesia mulai mengadopsi teknologi AI” (SWA). Alibaba Cloud mengoperasikan pusat data pertamanya di Indonesia sejak Maret 2018 (Antara).</li></ul>",
-      "analysisHtml": "<h3>Penyedia internet berubah menjadi distributor AI</h3><p>Langkah CBN menunjukkan arah baru bagi penyedia konektivitas: bukan hanya menjual bandwidth, tetapi juga akses model AI yang ditagih dalam rupiah dan diproses di dalam negeri. Bagi perusahaan, model ini menghapus dua hambatan praktis, yaitu pembayaran dalam valuta asing ke penyedia global dan ketidakpastian lokasi data. Dengan basis lebih dari 9.000 pelanggan korporat, CBN punya jalur distribusi yang sudah ada. Namun belum ada informasi harga, kapasitas, atau jadwal peluncuran GanaToken dan KoderU, sehingga daya saingnya belum bisa dinilai.</p><h3>AI dipasang di atas ERP, bukan menggantikannya</h3><p>Kasus CIK patut dicermati oleh CIO. AI membaca data ERP dengan akses hanya baca untuk menyusun laporan dan konten, tanpa proyek migrasi sistem. Pendekatan ini jauh lebih murah dan cepat dibanding modernisasi ERP penuh, dan risikonya lebih kecil karena AI tidak menulis ke sistem inti. Meski begitu, akses baca tetap berarti data operasional dan mungkin data pribadi mengalir ke lingkungan cloud, sehingga perjanjian pemrosesan data dan kontrol akses tetap diperlukan.</p><h3>Angka efisiensi masih target dan klaim vendor</h3><p>Efisiensi 30–50% untuk CIK adalah target, bukan hasil terukur. Penurunan biaya produksi video 57–65% dan revisi 20–40% untuk WAN 3.0 disebut berasal dari Alibaba Cloud. Kedua sumber juga tidak menyebut nilai kontrak. Pembaca sebaiknya memperlakukan angka-angka ini sebagai titik awal negosiasi dan uji coba, bukan patokan anggaran.</p><h3>Persaingan pada lapisan agregator model</h3><p>Fitur Smart Fusion, yang memilih di antara banyak model AI lewat satu API, dan Smart Studio, yang memungkinkan perusahaan membangun layanan model-as-a-service sendiri lengkap dengan penagihan, menunjukkan bahwa persaingan bergeser dari model tunggal ke platform pengelola banyak model. Kemungkinan dampaknya, perusahaan Indonesia akan lebih sering membeli AI lewat perantara lokal seperti penyedia internet atau integrator. Perlu dicermati bagaimana kontrol biaya, audit pemakaian, dan tanggung jawab atas keluaran AI dibagi antara penyedia cloud, mitra lokal, dan pengguna.</p>",
-      "actionHtml": "<h3>Untuk CIO dan CTO</h3><ol><li>Inventarisasi kebutuhan AI yang bisa dipenuhi dengan akses hanya baca ke ERP dan sistem inti, sebelum mempertimbangkan migrasi besar.</li><li>Minta kejelasan tertulis soal lokasi pemrosesan, enkripsi, dan retensi data dari setiap penyedia inferensi AI lokal.</li><li>Bandingkan biaya token dalam rupiah dari beberapa agregator, termasuk batas anggaran dan audit pemakaian per unit kerja.</li></ol><h3>Untuk CISO</h3><ol><li>Evaluasi solusi keamanan berbasis agen AI (SOC, EDR, simulasi serangan) lewat uji coba terbatas dengan metrik deteksi yang jelas, bukan klaim pemasaran.</li></ol><h3>Untuk vendor dan integrator TI</h3><ol><li>Kembangkan paket implementasi AI di atas ERP yang sudah terpasang di pelanggan, karena pola ini menurunkan hambatan adopsi.</li></ol>",
-      "faqHtml": "<h3>Apa saja kemitraan Alibaba Cloud di Indonesia yang diumumkan?</h3><p>Kemitraan dengan CBN (GanaToken dan KoderU), Vidio milik EMTEK (model video WAN 3.0 dan VidioGen), serta PT Cerita Inovasi Kopi Indonesia (QwenWork untuk konten dan laporan dari data ERP).</p><h3>Apakah data diproses di Indonesia?</h3><p>Menurut kedua sumber, pemrosesan dilakukan di lingkungan privat terenkripsi di region atau pusat data Alibaba Cloud Jakarta, dan CBN menawarkan inferensi lokal dengan tagihan rupiah.</p><h3>Apakah perlu mengganti ERP untuk memakai agen AI?</h3><p>Dalam kasus CIK tidak. Agen AI mengakses data ERP secara hanya baca untuk membuat draf laporan dan materi promosi.</p>",
-      "dataFigure": "30–50%",
-      "dataLabel": "target peningkatan efisiensi penyusunan laporan dan konten CIK dengan QwenWork",
-      "dataSource": "Alibaba Cloud via Antara dan SWA, 26–27 November 2026",
-      "audience": [
-        "CIO",
-        "CTO",
-        "CISO",
-        "Integrator TI"
-      ],
-      "tags": [
-        "Enterprise Adoption",
-        "Deals",
-        "Alibaba Cloud",
-        "CBN",
-        "Vidio",
-        "EMTEK",
-        "Qwen",
-        "Inferensi AI lokal"
-      ],
-      "sources": [
-        {
-          "name": "Antara",
-          "title": "Alibaba Cloud gandeng tiga perusahaan Indonesia untuk perluas AI",
-          "url": "https://www.antaranews.com/berita/5882699/alibaba-cloud-gandeng-tiga-perusahaan-indonesia-untuk-perluas-ai",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "SWA",
-          "title": "Alibaba Cloud Perluas Adopsi AI di Indonesia, Gandeng CBN, CIK, dan Vidio",
-          "url": "https://swa.co.id/read/480087/alibaba-cloud-perluas-adopsi-ai-di-indonesia-gandeng-cbn-cik-dan-vidio",
-          "date": "2026-11-26"
-        }
-      ],
-      "seoTitle": "Alibaba Cloud Gandeng CBN dan Vidio: AI Lokal Tagihan Rupiah",
-      "seoDescription": "Alibaba Cloud gandeng CBN, Vidio, dan CIK. Inferensi AI di region Jakarta, tagihan rupiah, agen AI di atas ERP dengan target efisiensi 30–50%.",
-      "publishAt": "2026-11-30T07:30:00+07:00",
-      "language": "id",
-      "en": {
-        "title": "Alibaba Cloud Partners CBN, Vidio and CIK: AI Inference in Jakarta Region, Rupiah Billing, 30–50% Efficiency Target",
-        "dek": "Alibaba Cloud announced partnerships with internet provider CBN, EMTEK's streaming platform Vidio and coffee company PT Cerita Inovasi Kopi Indonesia. The emerging pattern: AI sold through local partners, processed in Jakarta data centres and layered on top of existing systems rather than replacing them.",
-        "summaryHtml": "<ul><li>At the Qwen Conference Indonesia, Alibaba Cloud announced partnerships with CBN, Vidio (EMTEK Group) and PT Cerita Inovasi Kopi Indonesia (CIK). It also introduced Qwen4-Max with 2.4 trillion parameters and a context of up to one million tokens, the AI video platform WonderClip, and AI-agent security solutions: Agentic SOC, Agentic EDR and Agentic BAS (SWA; Antara).</li><li>CBN, described as having more than 9,000 corporate and 750,000 retail customers, plans to launch GanaToken, a gateway to multiple AI models, and KoderU, AI digital workers for HR, finance, procurement, legal and marketing. The services offer local inference processing and billing in rupiah, targeting banking, telecoms, manufacturing and SMEs (Antara).</li><li>EMTEK aims for a larger share of AI-produced series and films by 2027 and uses the WAN 3.0 video model. According to Alibaba Cloud, WAN 3.0 cuts 720p/1080p video production costs by 57–65% and creative revision work by 20–40%. Vidio plans to commercialise VidioGen (Antara; SWA).</li><li>CIK uses the QwenWork AI agent platform for promotional material and automated draft operational reports from its existing ERP data, targeting a 30–50% efficiency gain. According to SWA, CIK does not need to replace its ERP; access is read-only in a private encrypted environment in Alibaba Cloud's Jakarta data centre.</li><li>Vony Tjiu, Managing Director Indonesia of Alibaba Cloud Intelligence, said the company sees more and more organisations in Indonesia starting to adopt AI technology (SWA). Alibaba Cloud has operated its first data centre in Indonesia since March 2018 (Antara).</li></ul>",
-        "analysisHtml": "<h3>Internet providers turn into AI distributors</h3><p>CBN's move points to a new direction for connectivity providers: selling not just bandwidth but access to AI models billed in rupiah and processed domestically. For companies, this removes two practical barriers: paying global providers in foreign currency and uncertainty over data location. With more than 9,000 corporate customers, CBN has an existing distribution channel. However, there is no information yet on pricing, capacity or launch dates for GanaToken and KoderU, so their competitiveness cannot yet be judged.</p><h3>AI layered on ERP, not replacing it</h3><p>The CIK case deserves CIOs' attention. AI reads ERP data with read-only access to compile reports and content, without a system migration project. This approach is far cheaper and faster than a full ERP modernisation, and the risk is lower because the AI does not write to the core system. Even so, read access still means operational and possibly personal data flows into a cloud environment, so data processing agreements and access controls remain necessary.</p><h3>Efficiency figures are still targets and vendor claims</h3><p>The 30–50% efficiency for CIK is a target, not a measured result. The 57–65% cut in video production costs and 20–40% in revisions for WAN 3.0 are attributed to Alibaba Cloud. Neither source mentions contract values. Readers should treat these numbers as a starting point for negotiation and pilots, not a budget benchmark.</p><h3>Competition at the model aggregator layer</h3><p>Smart Fusion, which selects among many AI models through a single API, and Smart Studio, which lets companies build their own model-as-a-service offerings complete with billing, show that competition is shifting from single models to platforms that manage many models. A likely consequence is that Indonesian companies will more often buy AI through local intermediaries such as internet providers or integrators. It is worth watching how cost control, usage auditing and responsibility for AI output are divided between the cloud provider, local partner and user.</p>",
-        "actionHtml": "<h3>For CIOs and CTOs</h3><ol><li>Inventory AI needs that can be met with read-only access to ERP and core systems before considering a major migration.</li><li>Ask every local AI inference provider for written clarity on processing location, encryption and data retention.</li><li>Compare rupiah token costs from several aggregators, including budget limits and usage audits per business unit.</li></ol><h3>For CISOs</h3><ol><li>Evaluate AI-agent security solutions (SOC, EDR, attack simulation) through limited pilots with clear detection metrics, not marketing claims.</li></ol><h3>For IT vendors and integrators</h3><ol><li>Develop AI implementation packages on top of ERP already installed at customers, as this pattern lowers adoption barriers.</li></ol>",
-        "faqHtml": "<h3>Which Alibaba Cloud partnerships in Indonesia were announced?</h3><p>Partnerships with CBN (GanaToken and KoderU), EMTEK's Vidio (the WAN 3.0 video model and VidioGen) and PT Cerita Inovasi Kopi Indonesia (QwenWork for content and reports from ERP data).</p><h3>Is the data processed in Indonesia?</h3><p>According to both sources, processing takes place in a private encrypted environment in Alibaba Cloud's Jakarta region or data centre, and CBN offers local inference with rupiah billing.</p><h3>Do companies need to replace their ERP to use AI agents?</h3><p>In CIK's case, no. The AI agent accesses ERP data read-only to draft reports and promotional material.</p>",
-        "dataFigure": "30–50%",
-        "dataLabel": "CIK's target efficiency gain in report and content preparation with QwenWork",
-        "dataSource": "Alibaba Cloud via Antara and SWA, 26–27 November 2026",
-        "seoTitle": "Alibaba Cloud Partners CBN, Vidio: Local AI, Rupiah Billing",
-        "seoDescription": "Alibaba Cloud partners CBN, Vidio and CIK. AI inference in the Jakarta region, rupiah billing, AI agents on top of ERP with a 30–50% efficiency target.",
-        "audience": [
-          "CIO",
-          "CTO",
-          "CISO",
-          "IT integrators"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/alibaba-cloud-gandeng-cbn-vidio-cik-inferensi-ai-lokal-jakarta-en.jpg"
-      },
-      "ja": {
-        "title": "Alibaba Cloud、CBN・Vidio・CIKと提携　ジャカルタでAI推論、ルピア建て課金、効率30〜50%向上目標",
-        "dek": "Alibaba Cloudは、インターネット接続事業者CBN、EMTEK傘下の動画配信Vidio、コーヒー企業PT Cerita Inovasi Kopi Indonesiaとの提携を発表した。現地パートナー経由でAIを販売し、ジャカルタのデータセンターで処理し、既存システムを置き換えずにその上に載せるという構図が見えてきた。",
-        "summaryHtml": "<ul><li>Alibaba Cloudは「Qwen Conference Indonesia」で、CBN、Vidio（EMTEK Group）、PT Cerita Inovasi Kopi Indonesia（CIK）との提携を発表した。パラメーター数2.4兆、最大100万トークンの文脈に対応するQwen4-Max、AI動画プラットフォームWonderClip、AIエージェント型セキュリティ製品（Agentic SOC、Agentic EDR、Agentic BAS）も披露した（SWA、Antara）。</li><li>法人顧客9000社超、個人顧客75万件超を抱えるとされるCBNは、複数のAIモデルへの共通窓口GanaTokenと、人事・財務・調達・法務・マーケティング向けAIデジタルワーカーKoderUを投入する計画だ。国内での推論処理とルピア建て課金を提供し、銀行、通信、製造、中小企業を主な対象とする（Antara）。</li><li>EMTEKは2027年までにAIで制作するドラマ・映画の比率を高める目標を掲げ、動画生成モデルWAN 3.0を採用した。Alibaba Cloudによると、WAN 3.0は720p/1080p動画の制作費を57〜65%、修正作業を20〜40%削減する。VidioはVidioGenの商用化を計画している（Antara、SWA）。</li><li>CIKはAIエージェント基盤QwenWorkを、販促素材の作成と既存ERPデータからの業務報告書の自動下書きに活用し、30〜50%の効率化を目指す。SWAによると、CIKはERPを置き換える必要がなく、アクセスはAlibaba Cloudジャカルタ・データセンター内の暗号化された専用環境での読み取り専用だ。</li><li>Alibaba Cloud Intelligenceインドネシア担当マネージングディレクターのVony Tjiu氏は、AIを導入するインドネシアの組織が増えていると述べた（SWA）。同社は2018年3月からインドネシアで初のデータセンターを運営している（Antara）。</li></ul>",
-        "analysisHtml": "<h3>接続事業者がAIの販売代理店に</h3><p>CBNの動きは、接続事業者が帯域だけでなく、ルピア建てで課金し国内で処理するAIモデルへのアクセスを売る方向へ転じつつあることを示す。企業にとっては、海外事業者への外貨払いとデータ所在地の不透明さという2つの実務上の障壁が取り除かれる。CBNには法人顧客9000社超という既存の販路がある。ただしGanaTokenとKoderUの価格、処理能力、提供開始時期はまだ明らかでなく、競争力を評価できる段階にはない。</p><h3>ERPを置き換えず、その上にAIを載せる</h3><p>CIOが注目すべきはCIKの事例だ。AIは読み取り専用でERPデータにアクセスし、システム移行なしに報告書やコンテンツを作成する。ERPの全面刷新よりはるかに安く速く、AIが基幹システムに書き込まないためリスクも小さい。それでも読み取りアクセスである以上、業務データや場合によっては個人データがクラウド環境に流れるため、データ処理契約とアクセス管理は欠かせない。</p><h3>効率化の数値は目標とベンダーの主張にとどまる</h3><p>CIKの30〜50%の効率化は目標であり、実測値ではない。WAN 3.0による動画制作費57〜65%減、修正作業20〜40%減はAlibaba Cloudの説明とされる。両報道とも契約金額には触れていない。これらの数値は予算の目安ではなく、交渉と試験導入の出発点として扱うべきだ。</p><h3>競争はモデル集約の層へ</h3><p>1つのAPIで多数のAIモデルから選択するSmart Fusionや、課金機能を含めて自社のモデル提供サービスを構築できるSmart Studioは、競争の軸が単一モデルから多数のモデルを管理する基盤へ移っていることを示す。インドネシア企業がAIを接続事業者やシステムインテグレーターなど現地の仲介者経由で調達する場面が増える可能性がある。コスト管理、利用監査、AI出力の責任をクラウド事業者、現地パートナー、利用企業の間でどう分担するかが注視される。</p>",
-        "actionHtml": "<h3>CIO・CTOへ</h3><ol><li>大規模な移行を検討する前に、ERPや基幹システムへの読み取り専用アクセスで満たせるAI需要を棚卸しする。</li><li>国内のAI推論事業者すべてに、処理場所、暗号化、データ保持期間を書面で明確にするよう求める。</li><li>複数の集約事業者のルピア建てトークン料金を、部門ごとの予算上限や利用監査を含めて比較する。</li></ol><h3>CISOへ</h3><ol><li>AIエージェント型セキュリティ製品（SOC、EDR、攻撃シミュレーション）は、宣伝文句ではなく明確な検知指標を設けた限定的な試験導入で評価する。</li></ol><h3>ITベンダー・インテグレーターへ</h3><ol><li>顧客が導入済みのERPの上で動くAI導入パッケージを開発する。この方式は導入の障壁を下げる。</li></ol>",
-        "faqHtml": "<h3>Alibaba Cloudが発表したインドネシアでの提携は？</h3><p>CBN（GanaTokenとKoderU）、EMTEK傘下のVidio（動画モデルWAN 3.0とVidioGen）、PT Cerita Inovasi Kopi Indonesia（ERPデータを用いたコンテンツ・報告書作成のQwenWork）との提携だ。</p><h3>データはインドネシア国内で処理されるのか？</h3><p>両報道によると、処理はAlibaba Cloudジャカルタ・リージョン（データセンター）内の暗号化された専用環境で行われ、CBNはルピア建て課金の国内推論を提供する。</p><h3>AIエージェントの利用にERPの入れ替えは必要か？</h3><p>CIKの場合は不要だ。AIエージェントは読み取り専用でERPデータにアクセスし、報告書や販促素材の下書きを作成する。</p>",
-        "dataFigure": "30〜50%",
-        "dataLabel": "QwenWork導入によるCIKの報告書・コンテンツ作成の効率化目標",
-        "dataSource": "Alibaba Cloud（Antara、SWA）、2026年11月26〜27日",
-        "seoTitle": "Alibaba Cloud、CBN・Vidioと提携　国内AI推論",
-        "seoDescription": "Alibaba CloudがCBN、Vidio、CIKと提携。ジャカルタでのAI推論、ルピア建て課金、ERP上で動くAIエージェントで効率30〜50%向上を目指す。",
-        "audience": [
-          "CIO",
-          "CTO",
-          "CISO",
-          "ITインテグレーター"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/alibaba-cloud-gandeng-cbn-vidio-cik-inferensi-ai-lokal-jakarta-ja.jpg"
-      },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/alibaba-cloud-gandeng-cbn-vidio-cik-inferensi-ai-lokal-jakarta.jpg"
-    },
-    {
-      "slug": "bi-proyeksi-qris-rp4009-triliun-2027-pembayaran-digital-ptbi-2026",
-      "title": "BI Proyeksikan Nilai QRIS Rp4.009 Triliun pada 2027, Volume Hanya Naik 7,55%: Membaca Angka PTBI 2026",
-      "category": "FinTech & Financial Operations",
-      "articleType": "analisis",
-      "dek": "Dalam Pertemuan Tahunan Bank Indonesia 2026, BI memproyeksikan nilai pembayaran digital naik ke Rp111.967 triliun dan nilai QRIS ke Rp4.008,77 triliun pada 2027. Namun volume transaksi QRIS hanya diperkirakan naik 7,55%, sehingga pertumbuhan nilai akan lebih banyak datang dari transaksi yang lebih besar, bukan dari lebih banyak transaksi.",
-      "summaryHtml": "<ul><li>Pada Pertemuan Tahunan Bank Indonesia (PTBI) 2026 di Jakarta, Jumat (27/11/2026), Gubernur BI Destry Damayanti memaparkan proyeksi nilai pembayaran digital sebesar Rp94.567 triliun pada 2026 dan Rp111.967 triliun pada 2027. Nilai BI-FAST diproyeksikan naik dari Rp14.785 triliun menjadi Rp18.813 triliun (Antara).</li><li>Nilai transaksi QRIS diperkirakan Rp2.597,08 triliun pada 2026 (naik 82,81%) dan Rp4.008,77 triliun pada 2027 (naik 54,36%). Volume QRIS 2026 diperkirakan 25,10 miliar transaksi (naik 61,88%) dan 27 miliar transaksi pada 2027, atau naik 7,55% (Kontan).</li><li>BI menargetkan 80 juta pengguna dan 55 juta merchant QRIS pada 2027. Per Oktober 2026 tercatat 71,91 juta pengguna dan 51,31 juta merchant. BI juga akan mengembangkan QRIS berbasis pindai dan tempel ponsel (tap) (Kontan).</li><li>Mulai 1 Desember 2026, batas maksimum Kebijakan Insentif Likuiditas Makroprudensial (KLM) turun dari 6% menjadi 5% dari DPK. BI memproyeksikan kredit tumbuh 9–13% pada 2027, dibanding 8–12% pada 2026. Destry menyatakan “Digitalisasi sistem pembayaran akan diimbangi dengan kebijakan stabilitas dan manajemen risiko yang memadai” (Antara).</li><li>Di tingkat bank, Bank Mandiri mencatat nilai transaksi QR Rp268 triliun dalam 12 bulan hingga September 2026 (naik 71,5%), sedangkan BTN mencatat 121,4 juta transaksi QRIS hingga Oktober 2026 (naik 160%) (Kontan).</li></ul>",
-      "analysisHtml": "<h3>Proyeksi direvisi naik tajam dalam setahun</h3><p>Dalam Buku PTBI 2025 yang dikutip Kontan pada Desember 2025, BI memproyeksikan nilai pembayaran digital Rp88.310,7 triliun untuk 2026 dan Rp101.410,3 triliun untuk 2027. Angka baru di PTBI 2026 masing-masing sekitar 7% dan 10% lebih tinggi (perhitungan redaksi). Artinya, adopsi pembayaran digital sepanjang 2026 berjalan lebih cepat dari perkiraan bank sentral sendiri. BI tidak menjelaskan sumber revisi tersebut, sehingga perlu dicermati apakah kenaikan datang dari ritel, transfer antarbank, atau transaksi korporasi.</p><h3>Nilai naik 54%, volume naik 7,55%: transaksi makin besar</h3><p>Angka yang paling menarik justru selisih antara nilai dan volume QRIS. Jika nilai 2026 dibagi volume 2026, rata-rata satu transaksi QRIS sekitar Rp103 ribu. Dengan proyeksi 2027, rata-rata itu naik menjadi sekitar Rp148 ribu, atau sekitar 43% lebih besar (perhitungan redaksi dari angka BI). Kemungkinan penjelasannya adalah QRIS makin dipakai untuk belanja bernilai lebih tinggi dan pembayaran antarbisnis, bukan hanya jajan harian. Penjelasan lain adalah proyeksi volume yang konservatif. Kedua kemungkinan ini belum dikonfirmasi BI.</p><h3>QRIS masih kecil dibanding total, BI-FAST jadi tulang punggung</h3><p>Meski tumbuh cepat, nilai QRIS 2027 hanya sekitar 3,6% dari total nilai pembayaran digital yang diproyeksikan (perhitungan redaksi). Nilai BI-FAST, Rp18.813 triliun, hampir lima kali nilai QRIS. Bagi direktur keuangan, ini menegaskan bahwa transfer real-time antarbank, bukan QR, adalah jalur utama perpindahan dana bernilai besar. Pengembangan QRIS tap juga berarti merchant dan penerbit perlu menyiapkan perangkat dan aplikasi yang mendukung pembayaran tanpa pindai.</p><h3>Pertumbuhan pengguna melambat, persaingan bergeser ke nilai</h3><p>Pengguna QRIS per Oktober 2026 sudah 71,91 juta, sehingga target 80 juta pada 2027 hanya membutuhkan tambahan sekitar 8 juta pengguna. Dengan basis pengguna yang mendekati jenuh, bank dan penyedia jasa pembayaran kemungkinan akan bersaing pada frekuensi, nilai transaksi, dan layanan tambahan bagi merchant, bukan lagi pada akuisisi pengguna baru. Di sisi lain, pernyataan Destry soal manajemen risiko memberi sinyal bahwa pengawasan fraud akan berjalan seiring ekspansi.</p>",
-      "actionHtml": "<h3>Untuk CFO dan Treasury Head</h3><ol><li>Petakan porsi penerimaan dan pembayaran yang sudah lewat QRIS dan BI-FAST, lalu hitung potensi penghematan biaya transfer serta percepatan rekonsiliasi.</li><li>Uji QRIS untuk penagihan B2B bernilai menengah (misalnya distributor ke toko), mengingat rata-rata nilai transaksi QRIS diproyeksikan naik.</li><li>Pantau dampak penurunan batas KLM mulai 1 Desember 2026 pada kebijakan kredit bank mitra Anda.</li></ol><h3>Untuk CIO dan Kepala Pembayaran Digital</h3><ol><li>Siapkan dukungan QRIS tap pada aplikasi dan perangkat kasir sebelum penerapannya diumumkan rinci.</li><li>Perkuat deteksi fraud dan pemantauan transaksi real-time seiring naiknya nilai per transaksi.</li></ol><h3>Untuk vendor fintech dan POS</h3><ol><li>Fokuskan pengembangan produk pada layanan merchant bernilai tambah (rekonsiliasi otomatis, pembiayaan, analitik) karena ruang penambahan pengguna baru makin sempit.</li></ol>",
-      "faqHtml": "<h3>Berapa proyeksi transaksi QRIS 2027 menurut BI?</h3><p>BI memproyeksikan nilai QRIS Rp4.008,77 triliun (naik 54,36%) dan volume 27 miliar transaksi (naik 7,55%) pada 2027, dengan target 80 juta pengguna dan 55 juta merchant.</p><h3>Berapa proyeksi nilai pembayaran digital Indonesia 2027?</h3><p>Rp111.967 triliun, naik dari proyeksi Rp94.567 triliun pada 2026, menurut paparan Gubernur BI di PTBI 2026.</p><h3>Apa itu QRIS tap?</h3><p>Pengembangan QRIS dengan cara menempelkan ponsel ke alat pembayaran, sebagai pelengkap QRIS berbasis pindai. BI belum mengumumkan jadwal rinci penerapannya.</p>",
-      "dataFigure": "Rp4.009 T",
-      "dataLabel": "proyeksi nilai transaksi QRIS 2027, naik 54,36% dari 2026",
-      "dataSource": "Bank Indonesia, PTBI 2026 via Kontan dan Antara, 27 November 2026",
-      "chart": {
-        "bars": [
-          {
-            "label": "2026",
-            "value": 2597.08,
-            "display": "Rp2.597 T"
-          },
-          {
-            "label": "2027",
-            "value": 4008.77,
-            "display": "Rp4.009 T"
-          }
-        ]
-      },
-      "audience": [
-        "CFO",
-        "Treasury Head",
-        "CIO",
-        "Vendor fintech"
-      ],
-      "tags": [
-        "Bank Indonesia",
-        "QRIS",
-        "BI-FAST",
-        "PTBI 2026",
-        "Pembayaran digital",
-        "KLM",
-        "Destry Damayanti"
-      ],
-      "sources": [
-        {
-          "name": "Antara",
-          "title": "BI dorong kredit sektor prioritas lewat insentif likuiditas pada 2027",
-          "url": "https://www.antaranews.com/berita/5883843/bi-dorong-kredit-sektor-prioritas-lewat-insentif-likuiditas-pada-2027",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "Kontan",
-          "title": "BI Perkirakan Nilai Transaksi Pembayaran lewat QRIS Tetap Tumbuh Tinggi",
-          "url": "https://keuangan.kontan.co.id/news/bi-perkirakan-nilai-transaksi-pembayaran-lewat-qris-tetap-tumbuh-tinggi",
-          "date": "2026-11-29"
-        },
-        {
-          "name": "Kontan",
-          "title": "BI Prediksi Pembayaran Digital Makin Masif hingga 2027, Begini Strateginya",
-          "url": "https://keuangan.kontan.co.id/news/bi-prediksi-pembayaran-digital-makin-masif-hingga-2027-begini-strateginya",
-          "date": "2025-12-04"
-        }
-      ],
-      "seoTitle": "Proyeksi QRIS 2027 Rp4.009 Triliun: Angka PTBI 2026",
-      "seoDescription": "BI proyeksikan nilai QRIS Rp4.008,77 triliun dan pembayaran digital Rp111.967 triliun pada 2027. Volume QRIS hanya naik 7,55%. Dampaknya bagi CFO.",
-      "publishAt": "2026-11-30T06:00:00+07:00",
-      "language": "id",
-      "en": {
-        "title": "BI Projects QRIS Value at Rp4,009 Trillion in 2027 While Volume Rises Only 7.55%: Reading the PTBI 2026 Numbers",
-        "dek": "At the 2026 Bank Indonesia Annual Meeting, BI projected digital payment value rising to Rp111,967 trillion and QRIS value to Rp4,008.77 trillion in 2027. But QRIS transaction volume is forecast to grow only 7.55%, so value growth will come mostly from larger transactions rather than more of them.",
-        "summaryHtml": "<ul><li>At the Bank Indonesia Annual Meeting (PTBI) 2026 in Jakarta on Friday (27/11/2026), BI Governor Destry Damayanti presented projected digital payment value of Rp94,567 trillion in 2026 and Rp111,967 trillion in 2027. BI-FAST value is projected to rise from Rp14,785 trillion to Rp18,813 trillion (Antara).</li><li>QRIS transaction value is forecast at Rp2,597.08 trillion in 2026 (up 82.81%) and Rp4,008.77 trillion in 2027 (up 54.36%). QRIS volume is forecast at 25.10 billion transactions in 2026 (up 61.88%) and 27 billion in 2027, an increase of 7.55% (Kontan).</li><li>BI targets 80 million QRIS users and 55 million merchants in 2027. As of October 2026 there were 71.91 million users and 51.31 million merchants. BI will also develop both scan-based and tap-to-phone QRIS (Kontan).</li><li>From 1 December 2026, the maximum Macroprudential Liquidity Incentive (KLM) falls from 6% to 5% of third-party funds. BI projects credit growth of 9–13% in 2027, versus 8–12% in 2026. Destry said payment system digitalisation will be balanced with adequate stability and risk management policies (Antara).</li><li>At bank level, Bank Mandiri recorded QR transaction value of Rp268 trillion in the 12 months to September 2026 (up 71.5%), while BTN recorded 121.4 million QRIS transactions through October 2026 (up 160%) (Kontan).</li></ul>",
-        "analysisHtml": "<h3>Projections revised sharply upward in a year</h3><p>In the PTBI 2025 book cited by Kontan in December 2025, BI projected digital payment value of Rp88,310.7 trillion for 2026 and Rp101,410.3 trillion for 2027. The new PTBI 2026 figures are about 7% and 10% higher respectively (our calculation). In other words, digital payment adoption in 2026 ran faster than the central bank's own forecast. BI did not explain the source of the revision, so it is worth watching whether the increase comes from retail, interbank transfers or corporate transactions.</p><h3>Value up 54%, volume up 7.55%: transactions are getting bigger</h3><p>The most interesting figure is the gap between QRIS value and volume. Dividing 2026 value by 2026 volume gives an average QRIS transaction of about Rp103,000. On the 2027 projection, that average rises to about Rp148,000, or roughly 43% larger (our calculation from BI's figures). One possible explanation is that QRIS is increasingly used for higher-value purchases and business-to-business payments, not just small daily spending. Another is a conservative volume projection. Neither has been confirmed by BI.</p><h3>QRIS is still small against the total; BI-FAST is the backbone</h3><p>Despite its rapid growth, 2027 QRIS value is only about 3.6% of total projected digital payment value (our calculation). BI-FAST value, at Rp18,813 trillion, is nearly five times that of QRIS. For finance directors, this confirms that real-time interbank transfer, not QR, is the main channel for large-value fund movements. The development of tap-based QRIS also means merchants and issuers need to prepare devices and apps that support payment without scanning.</p><h3>User growth slows, competition shifts to value</h3><p>QRIS users already numbered 71.91 million in October 2026, so the 80 million target for 2027 requires only about 8 million more users. With a user base nearing saturation, banks and payment providers will likely compete on frequency, transaction value and added merchant services rather than on acquiring new users. Meanwhile, Destry's remarks on risk management signal that fraud supervision will move in step with expansion.</p>",
-        "actionHtml": "<h3>For CFOs and Treasury Heads</h3><ol><li>Map the share of receipts and payments already flowing through QRIS and BI-FAST, then estimate potential savings on transfer costs and faster reconciliation.</li><li>Test QRIS for mid-value B2B collections (for example distributor to store), given that the average QRIS transaction value is projected to rise.</li><li>Monitor the impact of the lower KLM ceiling from 1 December 2026 on your partner banks' lending policies.</li></ol><h3>For CIOs and Heads of Digital Payments</h3><ol><li>Prepare support for tap-based QRIS in apps and point-of-sale devices before detailed implementation is announced.</li><li>Strengthen fraud detection and real-time transaction monitoring as value per transaction rises.</li></ol><h3>For fintech and POS vendors</h3><ol><li>Focus product development on value-added merchant services (automated reconciliation, financing, analytics), as room for adding new users narrows.</li></ol>",
-        "faqHtml": "<h3>What is BI's QRIS projection for 2027?</h3><p>BI projects QRIS value of Rp4,008.77 trillion (up 54.36%) and volume of 27 billion transactions (up 7.55%) in 2027, with targets of 80 million users and 55 million merchants.</p><h3>What is Indonesia's projected digital payment value for 2027?</h3><p>Rp111,967 trillion, up from a projected Rp94,567 trillion in 2026, according to the BI Governor's presentation at PTBI 2026.</p><h3>What is tap-based QRIS?</h3><p>A QRIS development in which users tap their phone on a payment device, complementing scan-based QRIS. BI has not announced a detailed implementation schedule.</p>",
-        "dataFigure": "Rp4,009T",
-        "dataLabel": "projected 2027 QRIS transaction value, up 54.36% from 2026",
-        "dataSource": "Bank Indonesia, PTBI 2026 via Kontan and Antara, 27 November 2026",
-        "chart": {
-          "bars": [
-            {
-              "label": "2026",
-              "value": 2597.08,
-              "display": "Rp2,597T"
-            },
-            {
-              "label": "2027",
-              "value": 4008.77,
-              "display": "Rp4,009T"
-            }
-          ]
-        },
-        "seoTitle": "BI Projects QRIS at Rp4,009 Trillion in 2027",
-        "seoDescription": "BI projects QRIS value of Rp4,008.77 trillion and digital payments of Rp111,967 trillion in 2027, while QRIS volume rises only 7.55%. Impact on CFOs.",
-        "audience": [
-          "CFO",
-          "Treasury Head",
-          "CIO",
-          "Fintech vendors"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bi-proyeksi-qris-rp4009-triliun-2027-pembayaran-digital-ptbi-2026-en.jpg"
-      },
-      "ja": {
-        "title": "インドネシア中銀、2027年のQRIS決済額4009兆ルピアと予測　件数は7.55%増にとどまる",
-        "dek": "インドネシア銀行（BI）は2026年の年次総会で、2027年のデジタル決済額が11京1967兆ルピア、QRIS決済額が4008兆7700億ルピアに拡大するとの見通しを示した。一方、QRISの取引件数は7.55%増にとどまる見込みで、金額の伸びは取引件数ではなく1件当たりの金額拡大によるところが大きい。",
-        "summaryHtml": "<ul><li>BIのデストリー・ダマヤンティ総裁は2026年11月27日（金）、ジャカルタで開かれたBI年次総会（PTBI 2026）で、デジタル決済額が2026年に9京4567兆ルピア、2027年に11京1967兆ルピアになるとの予測を示した。BI-FASTの決済額は1京4785兆ルピアから1京8813兆ルピアに増える見通しだ（Antara）。</li><li>QRIS決済額は2026年に2597兆800億ルピア（82.81%増）、2027年に4008兆7700億ルピア（54.36%増）と予測される。QRISの取引件数は2026年に251億件（61.88%増）、2027年に270億件で、伸び率は7.55%にとどまる（Kontan）。</li><li>BIは2027年にQRIS利用者8000万人、加盟店5500万店を目標とする。2026年10月時点の利用者は7191万人、加盟店は5131万店だった。BIはスキャン型に加え、スマートフォンをかざすタッチ型QRISも開発する（Kontan）。</li><li>2026年12月1日から、マクロプルーデンス流動性インセンティブ（KLM）の上限は預金（DPK）の6%から5%に引き下げられる。BIは2027年の貸出伸び率を9〜13%と予測し、2026年の8〜12%を上回る。総裁は決済システムのデジタル化は十分な安定化策とリスク管理と両立させると述べた（Antara）。</li><li>銀行別では、Bank Mandiriが2026年9月までの12カ月でQR決済額268兆ルピア（71.5%増）、BTNが2026年10月までにQRIS取引1億2140万件（160%増）を記録した（Kontan）。</li></ul>",
-        "analysisHtml": "<h3>1年で予測を大幅に上方修正</h3><p>Kontanが2025年12月に報じたPTBI 2025の資料では、BIはデジタル決済額を2026年8京8310兆7000億ルピア、2027年10京1410兆3000億ルピアと予測していた。PTBI 2026の新たな数値はそれぞれ約7%、約10%高い（編集部試算）。2026年のデジタル決済の普及が中銀自身の想定を上回るペースで進んだことを意味する。BIは修正の要因を説明しておらず、増加分が小売、銀行間送金、企業取引のいずれによるものかは注視する必要がある。</p><h3>金額54%増、件数7.55%増――1件当たりの大型化</h3><p>最も注目すべきはQRISの金額と件数の伸びの差だ。2026年の金額を件数で割ると、1件当たり平均は約10万3000ルピアとなる。2027年の予測では約14万8000ルピアに上昇し、約43%大きくなる（BIの数値に基づく編集部試算）。QRISが日常の少額決済だけでなく、高額の買い物や企業間決済に使われ始めている可能性がある。件数予測が保守的である可能性もある。いずれもBIは確認していない。</p><h3>QRISは全体の一部、主軸はBI-FAST</h3><p>急成長しているとはいえ、2027年のQRIS決済額はデジタル決済額全体の約3.6%にすぎない（編集部試算）。BI-FASTの1京8813兆ルピアはQRISの5倍近くに当たる。財務責任者にとって、高額資金の移動の主な経路はQRではなく銀行間即時送金であることが改めて確認された形だ。タッチ型QRISの開発により、加盟店と発行体はスキャン不要の決済に対応する端末とアプリを準備する必要がある。</p><h3>利用者の伸びは鈍化、競争は金額へ</h3><p>2026年10月時点で利用者は既に7191万人に達しており、2027年の目標8000万人まで約800万人の上積みで足りる。利用者基盤が飽和に近づくなか、銀行と決済事業者は新規獲得ではなく、利用頻度、取引額、加盟店向け付加サービスで競うことになりそうだ。一方、総裁のリスク管理に関する発言は、不正対策の監督が拡大と並行して進むことを示唆している。</p>",
-        "actionHtml": "<h3>CFO・財務責任者へ</h3><ol><li>既にQRISとBI-FASTを経由している入出金の比率を把握し、送金コストの削減と照合作業の迅速化の余地を試算する。</li><li>QRISの平均取引額の上昇が予測されることを踏まえ、中程度の金額のB2B回収（例えば卸から小売店）でQRISを試行する。</li><li>2026年12月1日からのKLM上限引き下げが取引銀行の融資方針に与える影響を注視する。</li></ol><h3>CIO・デジタル決済責任者へ</h3><ol><li>詳細な導入計画の発表前に、アプリとPOS端末でタッチ型QRISへの対応を準備する。</li><li>1件当たりの金額上昇に合わせ、不正検知とリアルタイムの取引監視を強化する。</li></ol><h3>フィンテック・POSベンダーへ</h3><ol><li>新規利用者の獲得余地が狭まるなか、自動照合、融資、分析など加盟店向け付加価値サービスに製品開発を集中させる。</li></ol>",
-        "faqHtml": "<h3>BIによる2027年のQRIS予測は？</h3><p>決済額4008兆7700億ルピア（54.36%増）、取引件数270億件（7.55%増）で、利用者8000万人、加盟店5500万店を目標としている。</p><h3>2027年のインドネシアのデジタル決済額の予測は？</h3><p>PTBI 2026での総裁説明によると11京1967兆ルピアで、2026年予測の9京4567兆ルピアから増加する。</p><h3>タッチ型QRISとは？</h3><p>スマートフォンを決済端末にかざして支払うQRISの新方式で、スキャン型を補完する。BIは詳細な導入時期を発表していない。</p>",
-        "dataFigure": "4009兆ルピア",
-        "dataLabel": "2027年のQRIS決済額予測（2026年比54.36%増）",
-        "dataSource": "インドネシア銀行、PTBI 2026（Kontan、Antara）、2026年11月27日",
-        "chart": {
-          "bars": [
-            {
-              "label": "2026年",
-              "value": 2597.08,
-              "display": "2597兆"
-            },
-            {
-              "label": "2027年",
-              "value": 4008.77,
-              "display": "4009兆"
-            }
-          ]
-        },
-        "seoTitle": "QRIS決済額、2027年に4009兆ルピア予測",
-        "seoDescription": "インドネシア銀行は2027年のQRIS決済額を4008兆7700億ルピア、デジタル決済額を11京1967兆ルピアと予測。件数は7.55%増にとどまる。財務責任者への影響を解説。",
-        "audience": [
-          "CFO",
-          "財務責任者",
-          "CIO",
-          "フィンテックベンダー"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bi-proyeksi-qris-rp4009-triliun-2027-pembayaran-digital-ptbi-2026-ja.jpg"
-      },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bi-proyeksi-qris-rp4009-triliun-2027-pembayaran-digital-ptbi-2026.jpg"
     }
   ]
 }
