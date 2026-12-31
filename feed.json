@@ -1,7 +1,745 @@
 {
-  "generatedAt": "2026-12-31T02:58:26+07:00",
+  "generatedAt": "2027-01-01T03:05:58+07:00",
   "site": "B2B Tech Asia Review",
   "articles": [
+    {
+      "slug": "komdigi-revisi-pp-71-2019-verifikasi-akun-medsos-merchant-suspend-tim-pemasaran",
+      "category": "Marketing Technology",
+      "articleType": "analisis",
+      "title": "Rancangan Revisi PP 71/2019: Akun Medsos dan Merchant Wajib Diverifikasi, Login Banyak Perangkat Perlu Autentikasi",
+      "dek": "Komdigi menyiapkan kewajiban verifikasi faktual dan autentikasi akun bagi platform konten buatan pengguna melalui revisi PP 71/2019, dengan ancaman suspend bertahap bagi akun yang tidak memenuhi syarat. Bagi tim pemasaran, agensi, dan merchant online yang mengelola akun merek dari banyak perangkat, aturan ini menyentuh cara kerja sehari-hari.",
+      "summaryHtml": "<ul><li>Kementerian Komunikasi dan Digital (Komdigi) menyiapkan aturan tata kelola akun bagi penyelenggara sistem elektronik berbasis konten buatan pengguna (PSE UGC) melalui revisi PP Nomor 71 Tahun 2019 tentang Penyelenggaraan Sistem dan Transaksi Elektronik, selaras dengan UU Nomor 1 Tahun 2024 tentang perubahan kedua UU ITE. Konsep ini disampaikan dalam rangka konsultasi publik (Katadata, 30 Desember 2026).</li><li>Konten buatan pengguna yang dicakup meliputi gambar, video, komentar, penawaran produk, pesan dalam aplikasi, serta konten pengguna media sosial dan merchant e-commerce. Verifikasi faktual dapat dilakukan melalui operator seluler, Penyelenggara Sertifikasi Elektronik (PSrE), atau penyedia mekanisme tepercaya lain (Katadata).</li><li>Verifikasi berlaku saat membuka akun baru, memvalidasi akun lama, memulihkan akun, dan mengubah kredensial. Autentikasi diwajibkan sekurang-kurangnya saat login di perangkat baru dan saat login di lebih dari satu perangkat. PSE UGC wajib menangguhkan akses akun yang tidak memenuhi syarat secara bertahap dan mengedukasi pengguna (Katadata).</li><li>Komdigi membahas penggunaan nomor telepon untuk verifikasi akun bersama para ahli pada 13 November 2026. Revisi yang lebih luas juga mencakup identitas digital, transaksi elektronik berisiko tinggi, moderasi konten, transparansi algoritma, dan kewajiban penyelenggara (Katadata).</li><li>Dalam rancangan yang sama, transaksi yang mensyaratkan jaminan identitas digolongkan berisiko tinggi. Aries Kusdaryono, direktur di Komdigi yang membidangi strategi dan kebijakan teknologi pemerintahan digital, menjelaskan, “Pada prinsipnya, setiap transaksi yang mensyaratkan jaminan identitas” masuk kategori tersebut. Koalisi JAGALAH WARGA menilai OTP atau PIN saja tidak membuktikan persetujuan nasabah (Bisnis.com, 18 Desember 2026).</li></ul>",
+      "analysisHtml": "<h3>Akun merek ikut terjaring, bukan hanya akun pribadi</h3><p>Pembahasan publik soal verifikasi akun media sosial biasanya berfokus pada akun anonim dan penyebaran hoaks. Namun cakupan dalam rancangan ini lebih luas: penawaran produk, konten merchant e-commerce, dan pesan dalam aplikasi ikut dihitung sebagai konten buatan pengguna. Artinya, akun resmi merek, toko daring, dan akun kreator yang bekerja sama dengan perusahaan kemungkinan berada dalam lingkup yang sama. Rancangan belum membedakan secara eksplisit antara akun individu dan akun usaha, sehingga detail ini perlu dicermati saat aturan final terbit.</p><h3>Login dari banyak perangkat adalah kebiasaan tim pemasaran</h3><p>Kewajiban autentikasi saat login di perangkat baru dan di lebih dari satu perangkat menyentuh langsung cara kerja tim media sosial. Satu akun merek kerap dikelola beberapa orang di tim internal dan agensi, dari laptop, ponsel, dan alat penjadwalan konten. Jika setiap login tambahan memerlukan autentikasi yang terikat pada nomor seluler atau sertifikat elektronik satu orang, perusahaan perlu menentukan siapa pemilik identitas akun dan bagaimana akses dialihkan ketika karyawan atau agensi berganti. Risiko terburuknya adalah akun merek terkena suspend bertahap karena syarat verifikasi tidak terpenuhi di tengah kampanye.</p><h3>Data audiens bisa berubah</h3><p>Jika verifikasi faktual diterapkan luas, jumlah akun yang tidak terverifikasi kemungkinan berkurang atau akunnya dibatasi. Bagi pemasar, ini dapat berdampak pada metrik jumlah pengikut, jangkauan, dan interaksi, terutama bagi merek atau kreator yang audiensnya memuat banyak akun tidak aktif atau tidak asli. Dampak ini masih spekulatif karena jadwal berlaku dan masa transisi belum diumumkan, tetapi tim analitik sebaiknya bersiap membaca perubahan metrik secara hati-hati, bukan langsung menganggapnya penurunan kinerja.</p><h3>Yang belum jelas</h3><p>Sumber belum menyebut kapan revisi PP 71/2019 ditargetkan terbit, berapa lama masa transisinya, dan bagaimana kewajiban ini berlaku bagi platform global yang melayani pengguna Indonesia. Belum jelas pula siapa yang menanggung biaya verifikasi lewat operator seluler atau PSrE, serta bagaimana kewajiban ini bersinggungan dengan perlindungan data pribadi ketika nomor telepon dan identitas makin terhubung ke akun. Rancangan masih dalam tahap konsultasi, sehingga isinya dapat berubah.</p>",
+      "actionHtml": "<h3>Untuk CMO dan Kepala Media Sosial</h3><ol><li>Inventarisasi semua akun merek, toko daring, dan akun kampanye: siapa pemilik nomor telepon dan email pemulihannya, serta siapa saja yang login dari perangkat mana.</li><li>Pindahkan identitas pemulihan akun dari nomor pribadi karyawan atau agensi ke nomor dan email milik perusahaan agar akses tidak hilang saat terjadi pergantian personel.</li><li>Gunakan fitur akses bertingkat atau akun bisnis yang disediakan platform alih-alih berbagi kata sandi, karena autentikasi multi-perangkat akan makin ketat.</li></ol><h3>Untuk Tim E-Commerce dan Kemitraan Kreator</h3><ol><li>Masukkan klausul kepatuhan verifikasi akun dalam kontrak dengan kreator dan afiliator agar kampanye tidak terhenti bila akun mereka ditangguhkan.</li><li>Pantau hasil konsultasi publik dan sampaikan masukan melalui asosiasi industri, terutama soal pembedaan akun usaha dan masa transisi.</li></ol><h3>Untuk Vendor Martech dan Identitas Digital</h3><ol><li>Kebutuhan alat manajemen akses akun media sosial dan layanan verifikasi identitas yang terhubung dengan operator seluler atau PSrE kemungkinan meningkat.</li></ol>",
+      "faqHtml": "<h3>Apakah akun media sosial akan wajib diverifikasi?</h3><p>Komdigi menyiapkan kewajiban verifikasi faktual dan autentikasi akun bagi platform konten buatan pengguna melalui revisi PP 71/2019. Aturan ini masih rancangan dan dalam tahap konsultasi publik.</p><h3>Bagaimana cara verifikasi akun menurut rancangan Komdigi?</h3><p>Melalui operator seluler, Penyelenggara Sertifikasi Elektronik (PSrE), atau penyedia mekanisme tepercaya lain, saat membuka akun baru, memvalidasi akun lama, memulihkan akun, dan mengubah kredensial.</p><h3>Apa yang terjadi jika akun tidak diverifikasi?</h3><p>Menurut rancangan, platform wajib menangguhkan akses akun yang tidak memenuhi syarat verifikasi atau autentikasi secara bertahap dan mengedukasi pengguna.</p>",
+      "dataFigure": "3 jalur",
+      "dataLabel": "mekanisme verifikasi akun dalam rancangan revisi PP 71/2019: operator seluler, PSrE, penyedia tepercaya lain",
+      "dataSource": "Komdigi, via Katadata, 30 Desember 2026",
+      "seoTitle": "Revisi PP 71/2019: Verifikasi Akun Medsos dan Merchant",
+      "seoDescription": "Komdigi siapkan verifikasi akun medsos dan merchant lewat revisi PP 71/2019, login banyak perangkat wajib autentikasi. Dampak bagi tim pemasaran.",
+      "audience": [
+        "CMO",
+        "Kepala media sosial",
+        "Tim e-commerce",
+        "Vendor martech"
+      ],
+      "tags": [
+        "Komdigi",
+        "PP 71/2019",
+        "Verifikasi akun",
+        "Media sosial",
+        "Merchant e-commerce",
+        "PSrE",
+        "UU ITE"
+      ],
+      "sources": [
+        {
+          "name": "Katadata",
+          "title": "Komdigi Siapkan Aturan Verifikasi Akun Medsos, Pengguna Bisa Kena Suspend",
+          "url": "https://katadata.co.id/digital/teknologi/6b348fb6b6057/komdigi-siapkan-aturan-verifikasi-akun-medsos-pengguna-bisa-kena-suspend",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Bisnis.com",
+          "title": "PP 71/2019 Bakal Direvisi, Transaksi Jaminan Identitas Masuk Kategori Risiko Tinggi",
+          "url": "https://teknologi.bisnis.com/read/20261218/101/2030840/pp-712019-bakal-direvisi-transaksi-jaminan-identitas-masuk-kategori-risiko-tinggi",
+          "date": "2026-12-18"
+        }
+      ],
+      "publishAt": "2027-01-01T13:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Draft Revision of PP 71/2019: Social Media and Merchant Accounts Must Be Verified, Multi-Device Logins Need Authentication",
+        "dek": "Komdigi is preparing factual verification and account authentication requirements for user-generated content platforms through a revision of PP 71/2019, with gradual suspension for accounts that fail to comply. For marketing teams, agencies and online merchants that run brand accounts from many devices, the rule touches everyday work.",
+        "summaryHtml": "<ul><li>The Ministry of Communication and Digital Affairs (Komdigi) is preparing account governance rules for user-generated content electronic system operators (PSE UGC) through a revision of Government Regulation No. 71 of 2019 on Electronic Systems and Transactions, in line with Law No. 1 of 2024, the second amendment to the Electronic Information and Transactions (ITE) Law. The concept was presented for public consultation (Katadata, 30 December 2026).</li><li>The user-generated content covered includes images, videos, comments, product offers, in-app messages and content by social media users and e-commerce merchants. Factual verification can be done through mobile operators, electronic certification providers (PSrE) or other trusted mechanism providers (Katadata).</li><li>Verification applies when opening a new account, validating an existing account, recovering an account and changing credentials. Authentication is required at least when logging in on a new device and when logging in on more than one device. PSE UGC must gradually suspend access to non-compliant accounts and educate users (Katadata).</li><li>Komdigi discussed using phone numbers for account verification with experts on 13 November 2026. The wider revision also covers digital identity, high-risk electronic transactions, content moderation, algorithm transparency and operator obligations (Katadata).</li><li>In the same draft, transactions that require identity assurance are classed as high-risk. Aries Kusdaryono, a Komdigi director responsible for digital government technology strategy and policy, said that in principle every transaction requiring identity assurance falls into that category. The JAGALAH WARGA coalition argued that OTPs or PINs alone do not prove customer consent (Bisnis.com, 18 December 2026).</li></ul>",
+        "analysisHtml": "<h3>Brand accounts are caught too, not only personal ones</h3><p>Public discussion of social media account verification usually focuses on anonymous accounts and hoaxes. But the scope of this draft is wider: product offers, e-commerce merchant content and in-app messages all count as user-generated content. This means official brand accounts, online stores and creator accounts working with companies are likely within the same scope. The draft does not yet explicitly distinguish individual from business accounts, so this detail is worth watching when the final rule is issued.</p><h3>Multi-device logins are how marketing teams work</h3><p>The requirement to authenticate when logging in on a new device and on more than one device directly affects how social media teams work. A single brand account is often run by several people across the in-house team and agencies, from laptops, phones and content scheduling tools. If every additional login requires authentication tied to one person's mobile number or electronic certificate, companies need to decide who owns the account identity and how access is transferred when employees or agencies change. The worst risk is a brand account being gradually suspended mid-campaign because verification requirements were not met.</p><h3>Audience data could change</h3><p>If factual verification is widely applied, the number of unverified accounts is likely to fall or those accounts will be restricted. For marketers, this could affect follower counts, reach and engagement metrics, especially for brands or creators whose audiences include many inactive or inauthentic accounts. This impact is still speculative because the effective date and transition period have not been announced, but analytics teams should be ready to read metric changes carefully rather than treat them immediately as a drop in performance.</p><h3>What is still unclear</h3><p>The sources do not say when the revision of PP 71/2019 is expected to be issued, how long the transition will be, or how the requirement will apply to global platforms serving Indonesian users. It is also unclear who bears the cost of verification through mobile operators or PSrE, and how the requirement intersects with personal data protection as phone numbers and identities become more tightly linked to accounts. The draft is still under consultation, so its content may change.</p>",
+        "actionHtml": "<h3>For CMOs and Heads of Social Media</h3><ol><li>Inventory all brand, online-store and campaign accounts: who owns the recovery phone number and email, and who logs in from which devices.</li><li>Move account recovery identities from employees' or agencies' personal numbers to company-owned numbers and emails so access is not lost when people change.</li><li>Use the tiered access or business account features platforms provide instead of sharing passwords, because multi-device authentication will tighten.</li></ol><h3>For E-Commerce and Creator Partnership Teams</h3><ol><li>Add account-verification compliance clauses to contracts with creators and affiliates so campaigns do not stop if their accounts are suspended.</li><li>Follow the outcome of the public consultation and submit input through industry associations, especially on distinguishing business accounts and the transition period.</li></ol><h3>For Martech and Digital Identity Vendors</h3><ol><li>Demand for social media account access management tools and identity verification services linked to mobile operators or PSrE is likely to grow.</li></ol>",
+        "faqHtml": "<h3>Will social media accounts have to be verified in Indonesia?</h3><p>Komdigi is preparing factual verification and account authentication requirements for user-generated content platforms through a revision of PP 71/2019. The rule is still a draft under public consultation.</p><h3>How would accounts be verified under Komdigi's draft?</h3><p>Through mobile operators, electronic certification providers (PSrE) or other trusted mechanism providers, when opening a new account, validating an existing account, recovering an account and changing credentials.</p><h3>What happens if an account is not verified?</h3><p>Under the draft, platforms must gradually suspend access to accounts that do not meet verification or authentication requirements and educate users.</p>",
+        "dataFigure": "3 routes",
+        "dataLabel": "account verification mechanisms in the draft PP 71/2019 revision: mobile operators, PSrE, other trusted providers",
+        "dataSource": "Komdigi, via Katadata, 30 December 2026",
+        "seoTitle": "PP 71/2019 Revision: Social Media and Merchant Verification",
+        "seoDescription": "Komdigi plans verification of social media and merchant accounts via a PP 71/2019 revision, with authentication for multi-device logins. Impact on brands.",
+        "audience": [
+          "CMO",
+          "Head of Social Media",
+          "E-commerce team",
+          "Martech vendors"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/komdigi-revisi-pp-71-2019-verifikasi-akun-medsos-merchant-suspend-tim-pemasaran-en.png"
+      },
+      "ja": {
+        "title": "政令PP 71/2019改正案：SNSと出店者のアカウントに本人確認義務、複数端末ログインに認証",
+        "dek": "通信デジタル省（Komdigi）は政令PP 71/2019の改正を通じ、ユーザー生成コンテンツ型プラットフォームにアカウントの本人確認と認証を義務付ける準備を進めている。要件を満たさないアカウントは段階的に利用停止となる。複数の端末でブランドアカウントを運用するマーケティング部門、代理店、オンライン出店者の日常業務に関わる規則だ。",
+        "summaryHtml": "<ul><li>通信デジタル省（Komdigi）は、電子情報取引法（ITE法）の第2次改正である2024年法律第1号に沿い、電子システム・取引の運営に関する2019年政令第71号（PP 71/2019）を改正し、ユーザー生成コンテンツ型の電子システム運営者（PSE UGC）向けにアカウント管理の規則を準備している。構想はパブリックコメントの一環として示された（Katadata、2026年12月30日）。</li><li>対象となるユーザー生成コンテンツには、画像、動画、コメント、商品の出品、アプリ内メッセージ、SNS利用者とEコマース出店者のコンテンツが含まれる。本人確認は、携帯通信事業者、電子認証事業者（PSrE）、その他の信頼できる仕組みの提供者を通じて行う（Katadata）。</li><li>本人確認は、新規アカウント開設、既存アカウントの検証、アカウント復旧、認証情報の変更時に適用される。認証は少なくとも、新しい端末でのログイン時と複数端末でのログイン時に義務付けられる。PSE UGCは要件を満たさないアカウントへのアクセスを段階的に停止し、利用者を啓発しなければならない（Katadata）。</li><li>Komdigiは2026年11月13日、アカウント認証への電話番号の利用について専門家と協議した。改正はより広く、デジタルID、高リスクの電子取引、コンテンツモデレーション、アルゴリズムの透明性、運営者の義務も対象とする（Katadata）。</li><li>同じ改正案では、本人性の保証を要する取引が高リスクに分類される。Komdigiでデジタル政府の技術戦略・政策を担当するAries Kusdaryono局長は、原則として本人性の保証を要するすべての取引がこれに該当すると説明した。市民団体連合JAGALAH WARGAは、OTPやPINだけでは顧客の同意を証明できないと主張している（Bisnis.com、2026年12月18日）。</li></ul>",
+        "analysisHtml": "<h3>個人だけでなくブランドアカウントも対象に</h3><p>SNSアカウントの本人確認をめぐる議論は、匿名アカウントやデマの拡散に焦点が当たりがちだ。しかし今回の改正案の対象はより広く、商品の出品、Eコマース出店者のコンテンツ、アプリ内メッセージもユーザー生成コンテンツに数えられる。つまり企業の公式アカウント、オンラインストア、企業と協業するクリエイターのアカウントも同じ範囲に入る可能性が高い。改正案は個人アカウントと事業者アカウントを明確に区別していないため、最終規則でこの点を確認する必要がある。</p><h3>複数端末でのログインはマーケティング部門の日常</h3><p>新しい端末や複数端末でのログイン時の認証義務は、SNS運用部門の働き方に直接影響する。一つのブランドアカウントを社内チームと代理店の複数人が、ノートPC、スマートフォン、投稿予約ツールから運用することは多い。追加のログインごとに一人の携帯番号や電子証明書に結び付いた認証が必要になれば、企業はアカウントの本人性を誰が持つのか、従業員や代理店が交代する際にアクセスをどう引き継ぐのかを決めなければならない。最悪のリスクは、キャンペーンの途中で本人確認要件を満たせずブランドアカウントが段階的に停止されることだ。</p><h3>オーディエンスデータが変わる可能性</h3><p>本人確認が広く適用されれば、未確認アカウントは減少するか利用が制限される可能性が高い。マーケターにとっては、フォロワー数、リーチ、エンゲージメントの指標に影響し得る。特に休眠アカウントや実在しないアカウントを多く抱えるブランドやクリエイターではその傾向が強い。施行時期と移行期間が未発表のため影響はなお推測の域を出ないが、分析部門は指標の変化を直ちに業績悪化とみなさず、慎重に読み解く準備をしておくべきだ。</p><h3>まだ明らかでない点</h3><p>情報源は、PP 71/2019の改正がいつ公布される見通しか、移行期間の長さ、インドネシアの利用者にサービスを提供するグローバルプラットフォームへの適用方法を示していない。携帯通信事業者やPSrEを通じた本人確認の費用を誰が負担するのか、電話番号や本人情報がアカウントとより強く結び付く中で個人データ保護とどう整合させるのかも不明だ。改正案はパブリックコメントの段階にあり、内容は変わり得る。</p>",
+        "actionHtml": "<h3>CMO・SNS運用責任者向け</h3><ol><li>ブランドアカウント、オンラインストア、キャンペーン用アカウントをすべて洗い出し、復旧用の電話番号とメールの所有者、誰がどの端末からログインしているかを把握する。</li><li>人員交代でアクセスを失わないよう、アカウント復旧用の本人情報を従業員や代理店の個人番号から会社所有の番号とメールに移す。</li><li>複数端末の認証が厳格化するため、パスワードの共有ではなく、プラットフォームが提供する権限付与機能やビジネスアカウントを使う。</li></ol><h3>Eコマース・クリエイター連携部門向け</h3><ol><li>クリエイターやアフィリエイターのアカウントが停止されてもキャンペーンが止まらないよう、契約にアカウント本人確認の遵守条項を盛り込む。</li><li>パブリックコメントの結果を注視し、特に事業者アカウントの区別と移行期間について業界団体を通じて意見を伝える。</li></ol><h3>マーテック・デジタルIDベンダー向け</h3><ol><li>SNSアカウントのアクセス管理ツールや、携帯通信事業者・PSrEと連携した本人確認サービスの需要が高まる可能性が高い。</li></ol>",
+        "faqHtml": "<h3>インドネシアでSNSアカウントの本人確認は義務化されるのか？</h3><p>KomdigiはPP 71/2019の改正を通じ、ユーザー生成コンテンツ型プラットフォームにアカウントの本人確認と認証を義務付ける準備を進めている。規則はまだ案の段階で、パブリックコメント中である。</p><h3>Komdigiの案ではどのように本人確認するのか？</h3><p>携帯通信事業者、電子認証事業者（PSrE）、その他の信頼できる仕組みの提供者を通じ、新規開設、既存アカウントの検証、復旧、認証情報の変更の際に行う。</p><h3>本人確認しないとどうなるのか？</h3><p>案によれば、プラットフォームは本人確認や認証の要件を満たさないアカウントへのアクセスを段階的に停止し、利用者を啓発しなければならない。</p>",
+        "dataFigure": "3経路",
+        "dataLabel": "PP 71/2019改正案のアカウント本人確認手段（携帯通信事業者、PSrE、その他の信頼できる提供者）",
+        "dataSource": "Komdigi（Katadata経由、2026年12月30日）",
+        "seoTitle": "PP 71/2019改正案、SNS・出店者に本人確認義務",
+        "seoDescription": "インドネシア通信デジタル省がPP 71/2019改正でSNSと出店者アカウントの本人確認、複数端末ログイン時の認証を義務化へ。マーケティング部門への影響を解説。",
+        "audience": [
+          "CMO",
+          "SNS運用責任者",
+          "Eコマース担当",
+          "マーテックベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/komdigi-revisi-pp-71-2019-verifikasi-akun-medsos-merchant-suspend-tim-pemasaran-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/komdigi-revisi-pp-71-2019-verifikasi-akun-medsos-merchant-suspend-tim-pemasaran.png"
+    },
+    {
+      "slug": "phk-2026-kspi-100-ribu-data-pemerintah-88-ribu-selisih-bpjs-ketenagakerjaan",
+      "category": "HR Tech & Workforce Management",
+      "articleType": "analisis",
+      "title": "PHK 2026 Versi KSPI Hampir 100.000 Orang, Data Pemerintah Sekitar 88.000: Selisihnya Ada di Kepesertaan BPJS",
+      "dek": "KSPI dan Partai Buruh mencatat hampir 100.000 pekerja terkena PHK sepanjang 2026, sementara data pemerintah sekitar 88.000 orang. Selisih itu, menurut KSPI, muncul karena data resmi hanya menghitung pekerja yang terdaftar di BPJS Ketenagakerjaan, sebuah isu kepatuhan dan kualitas data yang langsung menyentuh fungsi HR perusahaan.",
+      "summaryHtml": "<ul><li>Presiden Konfederasi Serikat Pekerja Indonesia (KSPI) Said Iqbal dalam konferensi pers daring Rabu (30/12/2026) menyampaikan data Litbang KSPI dan Partai Buruh bahwa sekitar 100.000 pekerja terkena PHK sepanjang Januari–Desember 2026, sedangkan data pemerintah dari Kemnaker dan BPJS Ketenagakerjaan sekitar 88.000 orang (detikFinance, Kontan, 31 Desember 2026).</li><li>Menurut Said, data pemerintah hanya mencakup pekerja peserta Jaminan Kehilangan Pekerjaan (JKP) dan BPJS Ketenagakerjaan serta dihimpun secara berjenjang, sementara KSPI menerima laporan langsung dari serikat pekerja di tingkat perusahaan. Ia juga mengklaim ada perusahaan yang tidak mendaftarkan seluruh pekerjanya ke BPJS (detikFinance).</li><li>Said menyebut empat pemicu PHK: turunnya pesanan pasar internasional di industri padat karya seperti tekstil, garmen, dan alas kaki; melemahnya daya beli kelas menengah; pemindahan produksi oleh investor asing ke negara asalnya; serta pengambilalihan tambang dan perkebunan ilegal tanpa memperhatikan nasib pekerja (detikFinance, Kontan).</li><li>Satgas PHK yang dibentuk Presiden menangani sekitar 30 perusahaan pada 2026, dan lebih dari 20.000 pekerja menerima pesangon. KSPI mengusulkan pembentukan badan dana cadangan pesangon dan perluasan Bantuan Subsidi Upah bagi kelas menengah (Kontan).</li><li>Said juga merujuk UU Nomor 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan, yang mengatur upah berbasis kebutuhan hidup layak, pembatasan alih daya, kepastian status kerja, dan penegakan hukum (Kontan).</li></ul>",
+      "analysisHtml": "<h3>Dua angka, dua cara menghitung</h3><p>Selisih sekitar 12.000 orang antara data KSPI dan data pemerintah bukan sekadar perbedaan pendapat, melainkan perbedaan metode. Data pemerintah berangkat dari kepesertaan jaminan sosial dan pelaporan berjenjang, sehingga pekerja yang tidak terdaftar tidak tercatat ketika kehilangan pekerjaan. Data serikat berangkat dari laporan langsung di tingkat perusahaan, tetapi hanya menjangkau tempat kerja yang memiliki serikat dan metodologinya tidak dipublikasikan dalam sumber. Kedua angka sebaiknya dibaca sebagai kisaran: PHK 2026 kemungkinan berada di antara 88.000 dan 100.000 orang, dengan catatan bahwa pekerja informal tidak tercakup di keduanya.</p><h3>Kepesertaan BPJS menjadi isu kepatuhan, bukan administrasi</h3><p>Klaim KSPI bahwa sebagian perusahaan tidak mendaftarkan seluruh pekerjanya ke BPJS Ketenagakerjaan perlu diverifikasi, dan sumber tidak menyebut perusahaan tertentu. Namun implikasinya jelas bagi fungsi HR: pekerja yang tidak terdaftar tidak dapat mengakses JKP saat terkena PHK, sehingga beban dan sengketa berpindah ke perusahaan. Dengan UU 27/2026 yang menekankan kepastian status kerja dan penegakan hukum, ketidaksesuaian antara jumlah karyawan di sistem penggajian dan jumlah peserta BPJS kemungkinan akan makin disorot dalam pengawasan.</p><h3>Pola PHK menunjuk ke sektor ekspor padat karya</h3><p>Tiga dari empat pemicu yang disebut KSPI bersifat struktural: pesanan merek internasional yang turun, relokasi produksi ke negara asal investor, dan daya beli kelas menengah yang melemah. Ini berbeda dari PHK siklikal yang biasanya pulih ketika permintaan membaik. Bagi perusahaan di rantai pasok tekstil, garmen, dan alas kaki, sinyal ini berarti perencanaan tenaga kerja 2027 perlu mempertimbangkan skenario penurunan pesanan yang berkepanjangan, bukan hanya fluktuasi musiman.</p><h3>Usulan dana cadangan pesangon patut dicermati CFO</h3><p>Usulan KSPI membentuk badan dana cadangan pesangon masih berupa gagasan dan belum menjadi kebijakan. Jika suatu saat diadopsi dalam bentuk iuran, dampaknya akan langsung terasa pada biaya tenaga kerja. Fakta bahwa Satgas PHK harus turun tangan di sekitar 30 perusahaan agar lebih dari 20.000 pekerja menerima pesangon menunjukkan masalah yang ingin diatasi usulan itu: perusahaan yang tertekan sering tidak memiliki dana pesangon ketika PHK terjadi. Perlu dicermati apakah usulan ini masuk ke pembahasan aturan turunan UU 27/2026.</p>",
+      "actionHtml": "<h3>Untuk Direktur HR</h3><ol><li>Rekonsiliasi jumlah karyawan aktif di sistem penggajian dengan daftar peserta BPJS Ketenagakerjaan, termasuk pekerja kontrak dan alih daya, dan tutup selisihnya sebelum menjadi temuan pengawasan.</li><li>Pastikan data upah yang dilaporkan ke BPJS sesuai, karena hak JKP pekerja yang terkena PHK bergantung pada kepesertaan dan pelaporan tersebut.</li><li>Siapkan prosedur PHK yang terdokumentasi dan mudah diaudit, termasuk komunikasi dengan serikat pekerja, mengingat data serikat kini menjadi pembanding resmi di ruang publik.</li></ol><h3>Untuk CFO</h3><ol><li>Tinjau kecukupan pencadangan imbalan kerja dan pesangon dalam anggaran 2027, terutama di unit usaha yang bergantung pada pesanan ekspor.</li><li>Pantau perkembangan usulan dana cadangan pesangon dan aturan turunan UU 27/2026 yang berpotensi menambah biaya tenaga kerja.</li></ol><h3>Untuk Vendor HR Tech dan Payroll</h3><ol><li>Fitur rekonsiliasi otomatis antara data penggajian dan kepesertaan jaminan sosial kemungkinan makin dibutuhkan klien.</li></ol>",
+      "faqHtml": "<h3>Berapa jumlah PHK di Indonesia sepanjang 2026?</h3><p>Menurut data Litbang KSPI dan Partai Buruh sekitar 100.000 orang pada Januari–Desember 2026, sedangkan data pemerintah dari Kemnaker dan BPJS Ketenagakerjaan sekitar 88.000 orang.</p><h3>Mengapa data PHK KSPI berbeda dengan data Kemnaker?</h3><p>Menurut KSPI, data pemerintah hanya mencakup peserta JKP dan BPJS Ketenagakerjaan dan dihimpun berjenjang, sedangkan KSPI menerima laporan langsung dari serikat pekerja di perusahaan.</p><h3>Apa penyebab utama PHK 2026?</h3><p>KSPI menyebut turunnya pesanan internasional di industri padat karya, melemahnya daya beli kelas menengah, relokasi produksi oleh investor asing, dan pengambilalihan tambang serta perkebunan ilegal.</p>",
+      "dataFigure": "~100 rb",
+      "dataLabel": "pekerja terkena PHK Januari–Desember 2026 menurut KSPI; data pemerintah sekitar 88.000",
+      "dataSource": "Litbang KSPI dan Partai Buruh, via detikFinance dan Kontan, 31 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Pemerintah",
+            "value": 88000,
+            "display": "~88 rb"
+          },
+          {
+            "label": "KSPI",
+            "value": 100000,
+            "display": "~100 rb"
+          }
+        ]
+      },
+      "seoTitle": "PHK 2026 Hampir 100.000 Versi KSPI, Pemerintah 88.000",
+      "seoDescription": "KSPI catat hampir 100.000 PHK sepanjang 2026, data pemerintah sekitar 88.000. Selisihnya terkait kepesertaan BPJS Ketenagakerjaan. Langkah bagi HR dan CFO.",
+      "audience": [
+        "Direktur HR",
+        "CFO",
+        "Manajer payroll",
+        "Vendor HR tech"
+      ],
+      "tags": [
+        "PHK 2026",
+        "KSPI",
+        "Kemnaker",
+        "BPJS Ketenagakerjaan",
+        "JKP",
+        "UU 27/2026",
+        "Pesangon"
+      ],
+      "sources": [
+        {
+          "name": "detikFinance",
+          "title": "Biang Kerok 100 Ribu Orang Jadi Korban PHK",
+          "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8820778/biang-kerok-100-ribu-orang-jadi-korban-phk",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Kontan",
+          "title": "Hampir 100.000 Buruh Kena PHK, Ini Tantangan Ketenagakerjaan Indonesia pada 2027",
+          "url": "https://nasional.kontan.co.id/news/hampir-100000-buruh-kena-phk-ini-tantangan-ketenagakerjaan-indonesia-pada-2027",
+          "date": "2026-12-31"
+        }
+      ],
+      "publishAt": "2027-01-01T12:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "2026 Layoffs Near 100,000 by KSPI's Count, About 88,000 in Government Data: The Gap Lies in BPJS Enrolment",
+        "dek": "The KSPI union confederation and the Labour Party counted nearly 100,000 workers laid off in 2026, while government data show about 88,000. According to KSPI, the gap arises because official data count only workers registered with BPJS Ketenagakerjaan, a compliance and data-quality issue that goes straight to companies' HR functions.",
+        "summaryHtml": "<ul><li>Said Iqbal, President of the Confederation of Indonesian Trade Unions (KSPI), told an online press conference on Wednesday (30 December 2026) that data from the research arms of KSPI and the Labour Party show about 100,000 workers were laid off from January to December 2026, while government data from the Manpower Ministry and BPJS Ketenagakerjaan show about 88,000 (detikFinance, Kontan, 31 December 2026).</li><li>According to Said, government data cover only workers enrolled in Job Loss Insurance (JKP) and BPJS Ketenagakerjaan and are compiled through tiered reporting, while KSPI receives reports directly from company-level unions. He also claimed some companies do not register all their workers with BPJS (detikFinance).</li><li>Said named four drivers of layoffs: falling international orders in labour-intensive industries such as textiles, garments and footwear; weaker middle-class purchasing power; foreign investors moving production back to their home countries; and the takeover of illegal mines and plantations without regard for workers (detikFinance, Kontan).</li><li>The layoff task force set up by the President handled about 30 companies in 2026, and more than 20,000 workers received severance. KSPI proposed a severance reserve fund body and extending the Wage Subsidy Assistance to the middle class (Kontan).</li><li>Said also referred to Law No. 27 of 2026 on Labour Protection, which covers wages based on decent living needs, limits on outsourcing, employment-status certainty and enforcement (Kontan).</li></ul>",
+        "analysisHtml": "<h3>Two figures, two ways of counting</h3><p>The gap of about 12,000 people between KSPI's data and the government's is not just a difference of opinion but a difference of method. Government data start from social-security enrolment and tiered reporting, so unregistered workers are not counted when they lose their jobs. Union data start from direct company-level reports, but reach only workplaces with unions, and the methodology is not published in the sources. Both figures are best read as a range: 2026 layoffs were likely between 88,000 and 100,000 people, noting that informal workers are covered by neither.</p><h3>BPJS enrolment is a compliance issue, not an administrative one</h3><p>KSPI's claim that some companies do not register all their workers with BPJS Ketenagakerjaan needs verification, and the sources do not name any company. But the implication for HR is clear: unregistered workers cannot access JKP when laid off, so the burden and disputes shift to the company. With Law 27/2026 stressing employment-status certainty and enforcement, mismatches between headcount in payroll systems and BPJS membership are likely to draw more attention in inspections.</p><h3>The layoff pattern points to labour-intensive export sectors</h3><p>Three of the four drivers KSPI named are structural: falling orders from international brands, relocation of production to investors' home countries and weaker middle-class purchasing power. This differs from cyclical layoffs that usually recover when demand improves. For companies in textile, garment and footwear supply chains, this signal means 2027 workforce planning should consider a scenario of prolonged order declines, not only seasonal swings.</p><h3>The severance reserve fund proposal deserves CFOs' attention</h3><p>KSPI's proposal for a severance reserve fund body is still an idea and not yet policy. If it were ever adopted in the form of contributions, the impact would be felt directly in labour costs. The fact that the layoff task force had to step in at about 30 companies so that more than 20,000 workers received severance shows the problem the proposal aims to address: companies under pressure often lack severance funds when layoffs happen. It is worth watching whether the proposal enters discussions on the implementing regulations of Law 27/2026.</p>",
+        "actionHtml": "<h3>For HR Directors</h3><ol><li>Reconcile active headcount in the payroll system with the BPJS Ketenagakerjaan membership list, including contract and outsourced workers, and close any gap before it becomes an inspection finding.</li><li>Make sure wage data reported to BPJS are accurate, because laid-off workers' JKP entitlements depend on that enrolment and reporting.</li><li>Prepare a documented, auditable layoff procedure, including communication with unions, since union data are now a public benchmark alongside official figures.</li></ol><h3>For CFOs</h3><ol><li>Review the adequacy of employee-benefit and severance provisions in the 2027 budget, especially in business units that depend on export orders.</li><li>Follow the severance reserve fund proposal and the implementing regulations of Law 27/2026, which could add to labour costs.</li></ol><h3>For HR Tech and Payroll Vendors</h3><ol><li>Automatic reconciliation between payroll data and social-security enrolment is likely to be increasingly needed by clients.</li></ol>",
+        "faqHtml": "<h3>How many layoffs were there in Indonesia in 2026?</h3><p>According to data from KSPI and the Labour Party, about 100,000 people from January to December 2026, while government data from the Manpower Ministry and BPJS Ketenagakerjaan show about 88,000.</p><h3>Why do KSPI's layoff figures differ from the Manpower Ministry's?</h3><p>According to KSPI, government data cover only JKP and BPJS Ketenagakerjaan participants and are compiled in tiers, while KSPI receives reports directly from company unions.</p><h3>What were the main causes of layoffs in 2026?</h3><p>KSPI cited falling international orders in labour-intensive industries, weaker middle-class purchasing power, relocation of production by foreign investors and the takeover of illegal mines and plantations.</p>",
+        "dataFigure": "~100K",
+        "dataLabel": "workers laid off January–December 2026 according to KSPI; government data about 88,000",
+        "dataSource": "KSPI and Labour Party research, via detikFinance and Kontan, 31 December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "Government",
+              "value": 88000,
+              "display": "~88K"
+            },
+            {
+              "label": "KSPI",
+              "value": 100000,
+              "display": "~100K"
+            }
+          ]
+        },
+        "seoTitle": "Indonesia 2026 Layoffs: KSPI Near 100,000, Govt About 88,000",
+        "seoDescription": "KSPI counts nearly 100,000 layoffs in Indonesia in 2026 versus about 88,000 in government data; the gap ties to BPJS enrolment. Steps for HR and CFOs.",
+        "audience": [
+          "HR Director",
+          "CFO",
+          "Payroll Manager",
+          "HR tech vendors"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/phk-2026-kspi-100-ribu-data-pemerintah-88-ribu-selisih-bpjs-ketenagakerjaan-en.png"
+      },
+      "ja": {
+        "title": "2026年の解雇、労組KSPI集計で約10万人、政府データは約8万8000人　差はBPJS加入にあり",
+        "dek": "労働組合連合KSPIと労働党は2026年に約10万人の労働者が解雇されたと集計した一方、政府データは約8万8000人だった。KSPIによると、この差は公式データが社会保障機関BPJS雇用に登録された労働者しか数えていないために生じており、企業の人事機能に直結するコンプライアンスとデータ品質の問題である。",
+        "summaryHtml": "<ul><li>インドネシア労働組合総連合（KSPI）のSaid Iqbal議長は水曜（2026年12月30日）のオンライン記者会見で、KSPIと労働党の調査部門のデータとして、2026年1～12月に約10万人の労働者が解雇されたと述べた。労働省とBPJS雇用による政府データは約8万8000人である（detikFinance、Kontan、2026年12月31日）。</li><li>Said氏によると、政府データは失業保険（JKP）とBPJS雇用の加入者のみを対象とし、段階的な報告で集計される。一方、KSPIは企業単位の労組から直接報告を受けている。同氏は、一部の企業が全労働者をBPJSに登録していないとも主張した（detikFinance）。</li><li>Said氏は解雇の要因として、繊維、縫製、履物などの労働集約型産業での海外受注の減少、中間層の購買力低下、外国投資家による生産の本国回帰、労働者への配慮を欠いた違法鉱山・違法農園の接収の四つを挙げた（detikFinance、Kontan）。</li><li>大統領が設置した解雇対策タスクフォースは2026年に約30社に対応し、2万人超の労働者が退職金を受け取った。KSPIは退職金準備基金機関の設立と、賃金補助（BSU）の中間層への拡大を提案した（Kontan）。</li><li>Said氏はまた、生活必要水準に基づく賃金、外部委託の制限、雇用形態の明確化、法執行を定めた労働保護に関する2026年法律第27号に言及した（Kontan）。</li></ul>",
+        "analysisHtml": "<h3>二つの数字、二つの数え方</h3><p>KSPIと政府のデータの約1万2000人の差は、見解の違いではなく手法の違いである。政府データは社会保障の加入状況と段階的報告を起点とするため、未登録の労働者は職を失っても計上されない。労組のデータは企業単位の直接報告に基づくが、労組のある職場にしか届かず、手法は情報源で公表されていない。両者は幅として読むのがよい。2026年の解雇は8万8000人から10万人の間とみられ、インフォーマル労働者はいずれにも含まれていない点に留意が必要だ。</p><h3>BPJS加入は事務ではなくコンプライアンスの問題</h3><p>一部企業が全労働者をBPJS雇用に登録していないとのKSPIの主張は検証が必要であり、情報源は特定の企業名を挙げていない。しかし人事部門への含意は明確だ。未登録の労働者は解雇時にJKPを利用できず、負担と紛争は企業側に移る。雇用形態の明確化と法執行を重視する2026年法律第27号の下では、給与システム上の従業員数とBPJS加入者数の不一致が監督でより注目される可能性が高い。</p><h3>解雇の傾向は労働集約型の輸出産業を指す</h3><p>KSPIが挙げた四つの要因のうち三つは構造的だ。海外ブランドからの受注減、投資家の本国への生産移転、中間層の購買力低下である。需要が回復すれば戻る循環的な解雇とは異なる。繊維、縫製、履物のサプライチェーンにある企業にとって、2027年の要員計画では季節変動だけでなく受注減の長期化シナリオを考慮すべきだというシグナルである。</p><h3>退職金準備基金の提案はCFOが注視すべき</h3><p>KSPIの退職金準備基金機関の提案はまだ構想段階で、政策にはなっていない。仮に拠出金の形で採用されれば、人件費に直接影響する。解雇対策タスクフォースが約30社に介入して2万人超が退職金を受け取ったという事実は、提案が解決しようとする問題、すなわち経営難の企業が解雇時に退職金の原資を持たないことが多いという実態を示している。この提案が2026年法律第27号の施行規則の議論に入るかが注目される。</p>",
+        "actionHtml": "<h3>人事責任者向け</h3><ol><li>契約社員や外部委託要員を含め、給与システム上の在籍者数とBPJS雇用の加入者名簿を照合し、監督での指摘事項になる前に差を解消する。</li><li>解雇された労働者のJKP受給権は加入と報告に左右されるため、BPJSに報告する賃金データの正確性を確認する。</li><li>労組のデータが公的な比較基準になっていることを踏まえ、労組とのコミュニケーションを含む、文書化され監査可能な解雇手続きを整備する。</li></ol><h3>CFO向け</h3><ol><li>特に輸出受注に依存する事業部門について、2027年予算における従業員給付・退職金引当の十分性を見直す。</li><li>人件費を押し上げ得る退職金準備基金の提案と2026年法律第27号の施行規則の動向を注視する。</li></ol><h3>HRテック・給与計算ベンダー向け</h3><ol><li>給与データと社会保障加入状況の自動照合機能は、顧客にとって一段と必要になる可能性が高い。</li></ol>",
+        "faqHtml": "<h3>2026年のインドネシアの解雇者数は？</h3><p>KSPIと労働党のデータでは2026年1～12月に約10万人、労働省とBPJS雇用の政府データでは約8万8000人である。</p><h3>なぜKSPIと労働省の解雇データは異なるのか？</h3><p>KSPIによると、政府データはJKPとBPJS雇用の加入者のみを対象とし段階的に集計されるのに対し、KSPIは企業内の労組から直接報告を受けているためだ。</p><h3>2026年の解雇の主な原因は？</h3><p>KSPIは、労働集約型産業での海外受注の減少、中間層の購買力低下、外国投資家による生産移転、違法鉱山・農園の接収を挙げている。</p>",
+        "dataFigure": "約10万人",
+        "dataLabel": "KSPIによる2026年1～12月の解雇者数（政府データは約8万8000人）",
+        "dataSource": "KSPI・労働党の調査（detikFinance、Kontan経由、2026年12月31日）",
+        "chart": {
+          "bars": [
+            {
+              "label": "政府",
+              "value": 88000,
+              "display": "約8.8万"
+            },
+            {
+              "label": "KSPI",
+              "value": 100000,
+              "display": "約10万"
+            }
+          ]
+        },
+        "seoTitle": "2026年の解雇、KSPI約10万人・政府約8.8万人",
+        "seoDescription": "インドネシアの2026年の解雇者数は労組KSPI集計で約10万人、政府データで約8万8000人。差の背景にBPJS加入問題。人事・CFOの対応を解説。",
+        "audience": [
+          "人事責任者",
+          "CFO",
+          "給与計算担当",
+          "HRテックベンダー"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/phk-2026-kspi-100-ribu-data-pemerintah-88-ribu-selisih-bpjs-ketenagakerjaan-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/phk-2026-kspi-100-ribu-data-pemerintah-88-ribu-selisih-bpjs-ketenagakerjaan.png"
+    },
+    {
+      "slug": "thailand-marketplace-pemerintah-komisi-5-persen-mei-2027-shopee-lazada-tiktok",
+      "category": "E-Commerce & Retail Tech",
+      "articleType": "analisis",
+      "title": "Thailand Siapkan Marketplace Pemerintah Berkomisi 5% Mulai Mei 2027, Tantang Shopee, Lazada, dan TikTok Shop",
+      "dek": "Pemerintah Thailand akan meluncurkan marketplace milik negara dengan komisi penjual 5% pada Mei 2027, bertepatan dengan berakhirnya kesepakatan sementara penurunan biaya di Shopee, Lazada, dan TikTok Shop. Langkah ini menunjukkan tekanan regulator Asia Tenggara terhadap biaya platform kini bergeser dari negosiasi tarif ke persaingan langsung.",
+      "summaryHtml": "<ul><li>Menteri di Kantor Perdana Menteri Thailand Napintorn Srisunpang pada Selasa (29/12/2026) mengumumkan marketplace yang didukung pemerintah dengan komisi penjual 5%, dikembangkan oleh Office of SMEs Promotion (OSMEP), dengan target 100.000 penjual dan sedikitnya 500.000 produk (The Nation, 29 Desember 2026).</li><li>Jadwalnya: pendaftaran penjual dibuka 30 Desember 2026, uji coba sistem pada Maret 2027, dan operasi komersial penuh pada Mei 2027. Rencana ini akan dilaporkan ke kabinet (The Nation; Khaosod English, 29 Desember 2026).</li><li>Menurut Napintorn, platform asing umumnya mengenakan komisi 15–16%, sedangkan total biaya berjualan dapat mencapai 30–37% dari pendapatan penjualan. Ia menyebut angka itu muncul “jika memperhitungkan biaya tambahan dan biaya tersembunyi”, termasuk biaya pemrosesan pembayaran yang bisa melampaui 3% (Bisnis.com, 31 Desember 2026).</li><li>Shopee, Lazada, dan TikTok Shop sebelumnya sepakat dengan Kementerian Perdagangan Thailand mengembalikan biaya wajib penjual ke level 1 Januari 2026 selama enam bulan, 1 Desember 2026 hingga 31 Mei 2027, dengan perkiraan penghematan sekitar 1,93 miliar baht. Kementerian akan memakai masa itu untuk menyempurnakan draf Platform Economy Act (Khaosod English).</li><li>Rincian biaya tambahan di luar komisi 5% dan syarat penjual di marketplace pemerintah belum dijelaskan. Anggota parlemen dan pendiri Tarad.com Pawoot Pongvitayapanu menilai tidak ada jaminan tarif platform tidak naik lagi setelah 31 Mei 2027 (Bisnis.com, mengutip Thairath).</li></ul>",
+      "analysisHtml": "<h3>Angka 5% belum bisa dibandingkan langsung</h3><p>Komisi 5% terdengar jauh lebih murah dibanding 15–16% di platform asing, tetapi perbandingannya belum setara. Khaosod English mencatat tabel biaya wajib platform tidak dapat dibandingkan langsung dengan angka 5%, dan biaya tambahan di marketplace pemerintah belum diumumkan. Biaya pembayaran, pengiriman, iklan internal, dan program promosi adalah komponen yang membuat total biaya penjual di platform besar mencapai 30–37%. Jika marketplace pemerintah juga membebankan sebagian komponen itu, selisih bersihnya bisa jauh lebih kecil daripada yang terlihat di judul berita.</p><h3>Tantangan sebenarnya adalah pembeli, bukan penjual</h3><p>Menarik 100.000 penjual dengan komisi rendah relatif mudah; yang lebih sulit adalah mendatangkan pembeli. Platform besar memenangkan pasar lewat subsidi ongkos kirim, voucher, logistik yang terintegrasi, dan sistem rekomendasi yang dibangun bertahun-tahun. Usulan Pawoot agar platform lokal menyediakan kupon dan subsidi ongkos kirim menunjukkan bahwa pelaku industri pun melihat komisi bukan satu-satunya penentu. Kemungkinan besar marketplace pemerintah akan berfungsi sebagai pembanding harga dan alat tawar regulator, bukan pesaing yang mengambil pangsa pasar besar dalam waktu singkat.</p><h3>Waktu peluncuran bukan kebetulan</h3><p>Peluncuran komersial pada Mei 2027 bertepatan dengan bulan terakhir kesepakatan penurunan biaya di tiga platform tersebut. Dengan demikian pemerintah Thailand memegang dua alat sekaligus menjelang Juni 2027: alternatif berbiaya rendah yang sudah beroperasi dan draf Platform Economy Act yang sedang disempurnakan. Bagi platform, ini meningkatkan tekanan untuk tidak menaikkan biaya kembali setelah masa enam bulan berakhir. Perlu dicermati apakah pendekatan serupa, yakni kesepakatan tarif sementara yang diikuti alternatif milik negara, menjadi model yang ditiru negara lain di kawasan.</p><h3>Arti bagi pelaku usaha Indonesia</h3><p>Shopee, Lazada, dan TikTok Shop adalah platform yang sama yang mendominasi pasar Indonesia, sehingga kebijakan biaya mereka di satu negara menjadi rujukan di negara lain. Bagi merek Indonesia yang berjualan lintas batas ke Thailand, marketplace pemerintah itu berpotensi menjadi kanal tambahan, meskipun belum jelas apakah penjual asing dapat bergabung karena syarat penjual belum diumumkan. Bagi platform dan penyedia solusi e-commerce di Indonesia, isu transparansi biaya tersembunyi yang diangkat pemerintah Thailand patut diantisipasi sebagai topik yang juga dapat muncul dalam diskusi kebijakan di dalam negeri.</p>",
+      "actionHtml": "<h3>Untuk Direktur E-Commerce dan Kepala Penjualan Digital</h3><ol><li>Hitung total biaya berjualan per platform, bukan hanya komisi: biaya pembayaran, logistik, iklan internal, dan program promosi wajib, agar Anda punya pembanding saat platform mengubah tarif.</li><li>Jika berjualan ke Thailand, pantau syarat penjual marketplace OSMEP yang belum diumumkan dan jadwal uji coba Maret 2027.</li><li>Siapkan skenario kenaikan biaya platform setelah 31 Mei 2027 di Thailand sebagai rujukan risiko di pasar lain.</li></ol><h3>Untuk Platform dan Penyedia Teknologi Ritel</h3><ol><li>Antisipasi tuntutan transparansi biaya dari regulator dengan menyajikan rincian biaya total per transaksi kepada penjual.</li><li>Penyedia layanan pembayaran, logistik, dan livestream commerce dapat menjajaki peran sebagai mitra di marketplace pemerintah, mengingat OSMEP juga melatih 50.000 pelaku usaha dan 5.000 pelajar dalam penjualan livestream.</li></ol>",
+      "faqHtml": "<h3>Kapan marketplace pemerintah Thailand diluncurkan?</h3><p>Pendaftaran penjual dibuka 30 Desember 2026, uji coba sistem pada Maret 2027, dan operasi komersial penuh dijadwalkan Mei 2027.</p><h3>Berapa komisi di marketplace pemerintah Thailand?</h3><p>Komisi penjual 5%, dibandingkan 15–16% yang menurut pemerintah Thailand umumnya dikenakan platform asing. Biaya tambahan di luar komisi belum dijelaskan.</p><h3>Apakah biaya Shopee, Lazada, dan TikTok Shop di Thailand turun?</h3><p>Ketiganya sepakat mengembalikan biaya wajib penjual ke level 1 Januari 2026 selama enam bulan, dari 1 Desember 2026 hingga 31 Mei 2027.</p>",
+      "dataFigure": "5%",
+      "dataLabel": "komisi penjual marketplace pemerintah Thailand, dibanding 15–16% di platform asing",
+      "dataSource": "Pemerintah Thailand, via The Nation dan Bisnis.com, 29–31 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Total biaya",
+            "value": 37,
+            "display": "30–37%"
+          },
+          {
+            "label": "Komisi asing",
+            "value": 16,
+            "display": "15–16%"
+          },
+          {
+            "label": "Pasar Thai",
+            "value": 5,
+            "display": "5%"
+          }
+        ]
+      },
+      "seoTitle": "Marketplace Pemerintah Thailand Berkomisi 5% Mulai Mei 2027",
+      "seoDescription": "Thailand siapkan marketplace pemerintah berkomisi 5% mulai Mei 2027, menantang Shopee, Lazada, dan TikTok Shop. Analisis dampaknya bagi pelaku e-commerce.",
+      "audience": [
+        "Direktur e-commerce",
+        "Kepala penjualan digital",
+        "Platform marketplace",
+        "Penyedia teknologi ritel"
+      ],
+      "tags": [
+        "Thailand",
+        "OSMEP",
+        "Marketplace pemerintah",
+        "Shopee",
+        "Lazada",
+        "TikTok Shop",
+        "Biaya platform"
+      ],
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "New Thai online marketplace to charge sellers 5% commission",
+          "url": "https://www.nationthailand.com/business/economy/40075211",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Khaosod English",
+          "title": "Move over, Shopee? Thailand plans its own online marketplace",
+          "url": "https://www.khaosodenglish.com/tech/2026/12/29/move-over-shopee-thailand-plans-its-own-online-marketplace/",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Bisnis.com",
+          "title": "Tailan Siapkan Marketplace Pesaing Shopee-Lazada Cs, Komisi Seller hanya 5%",
+          "url": "https://teknologi.bisnis.com/read/20261231/564/2033223/tailan-siapkan-marketplace-pesaing-shopee-lazada-cs-komisi-seller-hanya-5",
+          "date": "2026-12-31"
+        }
+      ],
+      "publishAt": "2027-01-01T10:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Thailand Prepares a 5%-Commission Government Marketplace from May 2027, Challenging Shopee, Lazada and TikTok Shop",
+        "dek": "The Thai government will launch a state-backed marketplace charging sellers 5% commission in May 2027, the month a temporary fee rollback at Shopee, Lazada and TikTok Shop ends. The move shows Southeast Asian regulators' pressure on platform fees shifting from tariff negotiations to direct competition.",
+        "summaryHtml": "<ul><li>Napintorn Srisunpang, Minister attached to the Thai Prime Minister's Office, on Tuesday (29 December 2026) announced a government-backed marketplace charging sellers 5% commission, developed by the Office of SMEs Promotion (OSMEP), with targets of 100,000 sellers and at least 500,000 products (The Nation, 29 December 2026).</li><li>The timeline: seller registration opens on 30 December 2026, system trials in March 2027 and full commercial operation in May 2027. The plan will be presented to the Cabinet for acknowledgement (The Nation; Khaosod English, 29 December 2026).</li><li>According to Napintorn, foreign platforms typically charge 15–16% commission, while total selling costs can reach 30–37% of sales revenue once extra and hidden costs are counted, including payment processing fees that can exceed 3% (Bisnis.com, 31 December 2026).</li><li>Shopee, Lazada and TikTok Shop earlier agreed with Thailand's Commerce Ministry to roll mandatory seller fees back to 1 January 2026 levels for six months, from 1 December 2026 to 31 May 2027, with estimated savings of about 1.93 billion baht. The ministry will use the period to refine the draft Platform Economy Act (Khaosod English).</li><li>Details of extra charges beyond the 5% commission and seller requirements for the government marketplace have not been given. MP and Tarad.com founder Pawoot Pongvitayapanu said there is no guarantee platform rates will not rise again after 31 May 2027 (Bisnis.com, citing Thairath).</li></ul>",
+        "analysisHtml": "<h3>The 5% figure cannot yet be compared directly</h3><p>A 5% commission sounds far cheaper than 15–16% on foreign platforms, but the comparison is not like-for-like. Khaosod English notes that the platforms' mandatory fee tables are not directly comparable with the 5% figure, and the government marketplace's extra charges have not been announced. Payment, shipping, in-platform advertising and promotion programmes are the components that push sellers' total costs on the big platforms to 30–37%. If the government marketplace also charges some of these, the net difference could be much smaller than the headline suggests.</p><h3>The real challenge is buyers, not sellers</h3><p>Attracting 100,000 sellers with a low commission is relatively easy; bringing in buyers is harder. The big platforms won the market through shipping subsidies, vouchers, integrated logistics and recommendation systems built over years. Pawoot's proposal that local platforms offer coupons and shipping subsidies shows that industry players also see commission as only one factor. Most likely the government marketplace will serve as a price benchmark and a bargaining tool for regulators rather than a competitor that takes large market share quickly.</p><h3>The launch timing is no coincidence</h3><p>The commercial launch in May 2027 coincides with the final month of the fee rollback at the three platforms. The Thai government will therefore hold two tools heading into June 2027: a low-cost alternative already in operation and a draft Platform Economy Act being refined. For the platforms, this raises pressure not to raise fees again after the six months end. It is worth watching whether a similar approach, a temporary fee deal followed by a state-owned alternative, becomes a model copied by other countries in the region.</p><h3>What it means for Indonesian businesses</h3><p>Shopee, Lazada and TikTok Shop are the same platforms that dominate the Indonesian market, so their fee policies in one country become a reference in others. For Indonesian brands selling cross-border into Thailand, the government marketplace could become an additional channel, though it is unclear whether foreign sellers can join because seller requirements have not been announced. For platforms and e-commerce solution providers in Indonesia, the issue of hidden-cost transparency raised by the Thai government should be anticipated as a topic that could also arise in domestic policy discussions.</p>",
+        "actionHtml": "<h3>For E-Commerce Directors and Heads of Digital Sales</h3><ol><li>Calculate total selling cost per platform, not just commission: payment fees, logistics, in-platform ads and mandatory promotion programmes, so you have a benchmark when platforms change rates.</li><li>If you sell to Thailand, watch for the OSMEP marketplace's seller requirements, not yet announced, and the March 2027 trial schedule.</li><li>Prepare a scenario of higher platform fees after 31 May 2027 in Thailand as a risk reference for other markets.</li></ol><h3>For Platforms and Retail Technology Providers</h3><ol><li>Anticipate regulators' demands for fee transparency by showing sellers a breakdown of total cost per transaction.</li><li>Payment, logistics and livestream commerce providers can explore partner roles in the government marketplace, given that OSMEP is also training 50,000 entrepreneurs and 5,000 students in livestream selling.</li></ol>",
+        "faqHtml": "<h3>When will Thailand's government marketplace launch?</h3><p>Seller registration opens on 30 December 2026, system trials run in March 2027 and full commercial operation is scheduled for May 2027.</p><h3>What commission does Thailand's government marketplace charge?</h3><p>A 5% seller commission, compared with the 15–16% the Thai government says foreign platforms typically charge. Extra charges beyond the commission have not been explained.</p><h3>Have Shopee, Lazada and TikTok Shop cut fees in Thailand?</h3><p>All three agreed to roll mandatory seller fees back to 1 January 2026 levels for six months, from 1 December 2026 to 31 May 2027.</p>",
+        "dataFigure": "5%",
+        "dataLabel": "seller commission on Thailand's government marketplace, versus 15–16% on foreign platforms",
+        "dataSource": "Thai government, via The Nation and Bisnis.com, 29–31 December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "Total cost",
+              "value": 37,
+              "display": "30–37%"
+            },
+            {
+              "label": "Foreign fee",
+              "value": 16,
+              "display": "15–16%"
+            },
+            {
+              "label": "Thai state",
+              "value": 5,
+              "display": "5%"
+            }
+          ]
+        },
+        "seoTitle": "Thailand Plans 5%-Commission State Marketplace from May 2027",
+        "seoDescription": "Thailand prepares a government marketplace with 5% seller commission from May 2027, challenging Shopee, Lazada and TikTok Shop. What it means for sellers.",
+        "audience": [
+          "E-commerce Director",
+          "Head of Digital Sales",
+          "Marketplace platforms",
+          "Retail tech providers"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/thailand-marketplace-pemerintah-komisi-5-persen-mei-2027-shopee-lazada-tiktok-en.png"
+      },
+      "ja": {
+        "title": "タイ政府、手数料5%の公営マーケットプレイスを2027年5月開始へ　Shopee・Lazada・TikTok Shopに対抗",
+        "dek": "タイ政府は出店者手数料5%の公営マーケットプレイスを2027年5月に開始する。Shopee、Lazada、TikTok Shopによる手数料の一時引き下げ合意が終わる月と重なる。東南アジアの規制当局によるプラットフォーム手数料への圧力が、料金交渉から直接競争へと移りつつあることを示す動きだ。",
+        "summaryHtml": "<ul><li>タイ首相府付大臣のNapintorn Srisunpang氏は火曜（2026年12月29日）、中小企業振興庁（OSMEP）が開発する政府支援のマーケットプレイスを発表した。出店者手数料は5%で、出店者10万社、商品50万点以上を目標とする（The Nation、2026年12月29日）。</li><li>日程は、2026年12月30日に出店者登録を開始し、2027年3月にシステムの試験運用、同年5月に本格的な商業運用に入る。計画は閣議に報告される（The Nation、Khaosod English、2026年12月29日）。</li><li>Napintorn氏によると、外資系プラットフォームの手数料は一般に15～16%で、追加費用や隠れたコストを含めると販売総コストは売上高の30～37%に達し得る。3%を超えることもある決済処理手数料も含まれるという（Bisnis.com、2026年12月31日）。</li><li>Shopee、Lazada、TikTok Shopは先に、タイ商務省との間で出店者向け必須手数料を2026年1月1日の水準に6カ月間戻すことで合意した。期間は2026年12月1日から2027年5月31日までで、節約効果は約19億3000万バーツと見込まれる。商務省はこの期間にプラットフォーム経済法案を改善する（Khaosod English）。</li><li>手数料5%以外の追加費用や出店条件はまだ明らかでない。国会議員でTarad.com創業者のPawoot Pongvitayapanu氏は、2027年5月31日以降に手数料が再び上がらない保証はないと指摘した（Bisnis.com、Thairathを引用）。</li></ul>",
+        "analysisHtml": "<h3>「5%」はまだ単純比較できない</h3><p>手数料5%は外資系プラットフォームの15～16%よりはるかに安く聞こえるが、条件をそろえた比較ではない。Khaosod Englishは、各プラットフォームの必須手数料表は5%と直接比較できないと指摘しており、公営マーケットプレイスの追加費用も公表されていない。大手プラットフォームで出店者の総コストを30～37%に押し上げているのは、決済、配送、プラットフォーム内広告、販促プログラムといった費用である。公営マーケットプレイスがこれらの一部を課すなら、実質的な差は見出しの印象よりずっと小さくなり得る。</p><h3>真の課題は出店者ではなく購入者</h3><p>低い手数料で10万社の出店者を集めるのは比較的容易だが、購入者を呼び込むのは難しい。大手プラットフォームは送料補助、クーポン、統合された物流、長年かけて構築したレコメンド機能で市場を勝ち取ってきた。地場プラットフォームがクーポンや送料補助を提供すべきだとするPawoot氏の提案は、業界関係者も手数料を決定要因の一つにすぎないとみていることを示す。公営マーケットプレイスは短期間で大きなシェアを奪う競争相手というより、価格の比較基準や規制当局の交渉材料として機能する可能性が高い。</p><h3>開始時期は偶然ではない</h3><p>2027年5月の商業運用開始は、3社の手数料引き下げ合意の最終月と重なる。タイ政府は2027年6月を前に、すでに稼働する低コストの代替手段と、改善中のプラットフォーム経済法案という二つの手段を手にすることになる。プラットフォーム側には、6カ月の期間終了後に手数料を再び引き上げないよう圧力が強まる。一時的な料金合意の後に公営の代替手段を用意する手法が、域内の他国に模倣されるモデルとなるかが注目される。</p><h3>インドネシア企業にとっての意味</h3><p>Shopee、Lazada、TikTok Shopはインドネシア市場でも支配的なプラットフォームであり、ある国での手数料政策は他国でも参照される。タイへ越境販売するインドネシアのブランドにとって、公営マーケットプレイスは追加の販路となる可能性があるが、出店条件が未公表のため外国の出店者が参加できるかは不明だ。インドネシアのプラットフォームやEコマース関連事業者は、タイ政府が提起した隠れたコストの透明性という論点が、国内の政策議論でも浮上し得るものとして備えておくべきだろう。</p>",
+        "actionHtml": "<h3>Eコマース責任者・デジタル販売責任者向け</h3><ol><li>手数料だけでなく、決済手数料、物流、プラットフォーム内広告、必須販促プログラムを含めたプラットフォーム別の販売総コストを算出し、料金改定時の比較基準を持つ。</li><li>タイで販売している場合は、未公表のOSMEPマーケットプレイスの出店条件と2027年3月の試験運用日程を注視する。</li><li>タイで2027年5月31日以降にプラットフォーム手数料が上昇するシナリオを、他市場のリスク参考として用意する。</li></ol><h3>プラットフォーム・小売テクノロジー事業者向け</h3><ol><li>取引ごとの総コストの内訳を出店者に示し、規制当局からの手数料透明化の要請に先手を打つ。</li><li>OSMEPは事業者5万人と学生5000人にライブ配信販売の研修も行っており、決済、物流、ライブコマースの事業者は公営マーケットプレイスでのパートナーの役割を探れる。</li></ol>",
+        "faqHtml": "<h3>タイの公営マーケットプレイスはいつ始まるのか？</h3><p>2026年12月30日に出店者登録を開始し、2027年3月にシステムの試験運用、同年5月に本格的な商業運用を予定している。</p><h3>タイの公営マーケットプレイスの手数料はいくらか？</h3><p>出店者手数料は5%。タイ政府によると、外資系プラットフォームは一般に15～16%を課している。手数料以外の追加費用は明らかにされていない。</p><h3>タイでShopee、Lazada、TikTok Shopの手数料は下がったのか？</h3><p>3社は出店者向け必須手数料を2026年1月1日の水準に6カ月間戻すことで合意した。期間は2026年12月1日から2027年5月31日まで。</p>",
+        "dataFigure": "5%",
+        "dataLabel": "タイ公営マーケットプレイスの出店者手数料（外資系は15～16%）",
+        "dataSource": "タイ政府（The Nation、Bisnis.com経由、2026年12月29～31日）",
+        "chart": {
+          "bars": [
+            {
+              "label": "販売総コスト",
+              "value": 37,
+              "display": "30～37%"
+            },
+            {
+              "label": "外資手数料",
+              "value": 16,
+              "display": "15～16%"
+            },
+            {
+              "label": "タイ公営",
+              "value": 5,
+              "display": "5%"
+            }
+          ]
+        },
+        "seoTitle": "タイ、手数料5%の公営EC市場を2027年5月開始",
+        "seoDescription": "タイ政府が出店手数料5%の公営マーケットプレイスを2027年5月に開始。Shopee・Lazada・TikTok Shopへの影響とインドネシア企業への示唆を解説。",
+        "audience": [
+          "Eコマース責任者",
+          "デジタル販売責任者",
+          "マーケットプレイス事業者",
+          "小売テック事業者"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/thailand-marketplace-pemerintah-komisi-5-persen-mei-2027-shopee-lazada-tiktok-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/thailand-marketplace-pemerintah-komisi-5-persen-mei-2027-shopee-lazada-tiktok.png"
+    },
+    {
+      "slug": "zero-odol-berlaku-kesiapan-kemenhub-etle-62-persen-12-pelabuhan-operasi-gabungan",
+      "category": "Logistics & Supply Chain Tech",
+      "articleType": "analisis",
+      "title": "Zero ODOL Mulai Hari Ini: Validasi ETLE Hub Baru 62%, Truk Kelebihan Muatan Ditolak di 12 Pelabuhan",
+      "dek": "Kebijakan Zero ODOL berlaku 1 Januari 2027, tetapi data Kemenhub menunjukkan sistem penindakannya belum siap penuh: validasi deteksi ETLE Hub baru 62% dan baru 28 dari 89 UPPKB terhubung. Bagi pemilik barang dan operator armada, titik tekan awal ada di pelabuhan prioritas dan operasi gabungan yang dimulai 6 Januari.",
+      "summaryHtml": "<ul><li>Sekretaris Jenderal Kemenhub Arif Toha Tjahjagama memaparkan kesiapan Zero Over Dimension Over Loading (ODOL) dalam rapat koordinasi pengendalian inflasi daerah Kemendagri, Senin (28/12/2026). Per Desember 2026, 40 dari 44 timbangan portabel berfungsi, validasi deteksi ETLE Hub mencapai 62%, 28 dari 89 UPPKB terhubung ke ETLE Hub, 64 dari 398 PPNS terdaftar, dan integrasi baru berjalan di 3 dari 12 pelabuhan prioritas (CNBC Indonesia, 28 Desember 2026).</li><li>Mulai 1 Januari 2027 kendaraan kelebihan muatan ditolak masuk di 12 pelabuhan prioritas di lima provinsi dengan prinsip no compliance, no clearance, no ticket, sedangkan kendaraan kelebihan dimensi diberi masa normalisasi hingga 30 Juni 2027. Kemenhub juga menyiapkan surat edaran Dirjen Perhubungan Darat untuk menyeragamkan toleransi muatan 5% berdasarkan SK 736/2017 (CNBC Indonesia).</li><li>Pasal 277 UU 22/2009 saat ini hanya menjangkau pengemudi dan pihak yang memodifikasi kendaraan; revisi UU LLAJ diharapkan memperluas penindakan ke pemilik usaha, operator, dan pengelola armada (CNBC Indonesia).</li><li>Kajian bersama BPS, Bank Indonesia, Kemenhub, Kemendag, dan Kemenko Infrawil memperkirakan biaya logistik naik sementara sekitar 4,58% dengan tekanan inflasi bulanan 0,01%–0,16%, sementara output ekonomi bersih diproyeksikan naik Rp14,3 triliun dan penghematan pemeliharaan jalan daerah Rp2,86 triliun per tahun (CNBC Indonesia).</li><li>Operasi gabungan Kemenhub dan Polri tahap pertama berlangsung 6 Januari hingga April 2027 untuk mengukur efektivitas penindakan dan kepatuhan pelaku usaha serta pemilik barang. Dirjen Perhubungan Darat Aan Suhanan menyatakan mulai 1 Januari penindakan tidak lagi sebatas teguran, dan ETLE dipasang di 51 titik (IDX Channel, 18 Desember 2026).</li></ul>",
+      "analysisHtml": "<h3>Kebijakan berlaku, sistemnya menyusul</h3><p>Angka kesiapan yang dipaparkan Kemenhub sendiri menunjukkan bahwa Zero ODOL dimulai dengan infrastruktur penindakan yang belum lengkap. Timbangan portabel hampir seluruhnya siap, tetapi tulang punggung penindakan elektronik masih tertinggal: validasi deteksi ETLE Hub baru 62%, kurang dari sepertiga UPPKB tersambung, dan baru sekitar 16% PPNS yang dibutuhkan terdaftar. Artinya, pada pekan-pekan awal penindakan kemungkinan lebih bergantung pada pemeriksaan fisik di lokasi tertentu daripada deteksi otomatis yang merata di seluruh jalan. Bagi operator, ini bukan alasan untuk menunda kepatuhan, tetapi petunjuk di mana risiko tertinggi berada lebih dulu.</p><h3>Pelabuhan menjadi gerbang paling ketat</h3><p>Penolakan masuk di 12 pelabuhan prioritas berlaku sejak hari pertama untuk kelebihan muatan, dan dampaknya langsung: kendaraan yang ditolak berarti kontainer atau kargo tertahan, jadwal kapal terlewat, dan biaya penumpukan bertambah. Integrasi sistem baru berjalan di 3 dari 12 pelabuhan, sehingga proses pemeriksaan di sembilan pelabuhan lainnya perlu dicermati karena berpotensi menimbulkan antrean. Pemilik barang yang mengirim melalui pelabuhan prioritas adalah pihak pertama yang akan merasakan kebijakan ini.</p><h3>Celah hukum untuk pemilik armada</h3><p>Pengakuan bahwa Pasal 277 UU 22/2009 hanya menjangkau pengemudi dan pemodifikasi kendaraan menunjukkan bahwa tanggung jawab pidana pemilik usaha dan pengelola armada masih menunggu revisi UU LLAJ. Namun, celah ini tidak berarti pemilik barang aman. Operasi gabungan tahap pertama secara eksplisit mengukur kepatuhan pelaku usaha dan pemilik barang, sementara penolakan di pelabuhan dan sanksi administratif tetap berlaku. Kemungkinan besar, tekanan komersial dari sopir dan perusahaan angkutan kepada pemilik barang untuk menanggung biaya tambahan muatan yang dipecah akan meningkat lebih dulu daripada penindakan pidana.</p><h3>Biaya naik di depan, manfaat datang belakangan</h3><p>Proyeksi kenaikan biaya logistik sekitar 4,58% bersifat sementara menurut kajian pemerintah, sedangkan manfaatnya, berupa output bersih Rp14,3 triliun dan penghematan pemeliharaan jalan, baru muncul setelah penyesuaian. Bagi perusahaan, urutan waktu ini penting: kenaikan ongkos angkut dan kebutuhan armada tambahan terasa di kuartal pertama 2027, sementara keuntungan dari jalan yang lebih awet dinikmati bersama dan tidak langsung tercermin dalam laporan keuangan satu perusahaan. Sumber tidak merinci bagaimana angka 4,58% dihitung atau sektor mana yang paling terdampak.</p>",
+      "actionHtml": "<h3>Untuk Kepala Logistik dan Rantai Pasok</h3><ol><li>Prioritaskan audit muatan untuk pengiriman yang melewati 12 pelabuhan prioritas, karena penolakan di sana berlaku sejak 1 Januari dan langsung menunda jadwal kapal.</li><li>Hitung ulang biaya angkut per ton dengan muatan sesuai batas legal dan toleransi 5%, lalu siapkan anggaran untuk kenaikan sementara pada kuartal pertama 2027.</li><li>Inventarisasi armada sendiri maupun armada mitra yang kelebihan dimensi dan jadwalkan normalisasi sebelum 30 Juni 2027.</li></ol><h3>Untuk Direktur Operasional dan Pengadaan</h3><ol><li>Masukkan klausul kepatuhan ODOL dan pembagian biaya bila muatan harus dipecah ke dalam kontrak dengan perusahaan angkutan.</li><li>Gunakan data sistem manajemen armada atau timbangan di gudang untuk membuktikan kepatuhan, karena operasi gabungan 6 Januari hingga April akan menilai kepatuhan pemilik barang.</li></ol><h3>Untuk Penyedia Teknologi Logistik</h3><ol><li>Kebutuhan sistem penimbangan, pelacakan muatan, dan pelaporan kepatuhan yang terhubung dengan data pemerintah kemungkinan meningkat seiring integrasi ETLE Hub dan pelabuhan.</li></ol>",
+      "faqHtml": "<h3>Kapan Zero ODOL mulai berlaku?</h3><p>Zero ODOL berlaku 1 Januari 2027. Kendaraan kelebihan muatan ditolak di 12 pelabuhan prioritas sejak tanggal itu, sedangkan kendaraan kelebihan dimensi diberi masa normalisasi hingga 30 Juni 2027.</p><h3>Kapan operasi gabungan ODOL dimulai?</h3><p>Operasi gabungan Kemenhub dan Polri tahap pertama berlangsung 6 Januari hingga April 2027, mencakup jalan tol, akses pelabuhan, kawasan industri, dan pool kendaraan.</p><h3>Apakah pemilik barang bisa dikenai sanksi pidana ODOL?</h3><p>Menurut Kemenhub, Pasal 277 UU 22/2009 saat ini hanya menjangkau pengemudi dan pemodifikasi kendaraan. Perluasan ke pemilik usaha dan pengelola armada menunggu revisi UU LLAJ, tetapi penolakan di pelabuhan dan sanksi lain tetap berlaku.</p>",
+      "dataFigure": "62%",
+      "dataLabel": "validasi deteksi ETLE Hub per Desember 2026, saat Zero ODOL mulai berlaku",
+      "dataSource": "Kemenhub, via CNBC Indonesia, 28 Desember 2026",
+      "chart": {
+        "bars": [
+          {
+            "label": "Timbangan",
+            "value": 91,
+            "display": "40/44"
+          },
+          {
+            "label": "UPPKB",
+            "value": 31,
+            "display": "28/89"
+          },
+          {
+            "label": "Pelabuhan",
+            "value": 25,
+            "display": "3/12"
+          },
+          {
+            "label": "PPNS",
+            "value": 16,
+            "display": "64/398"
+          },
+          {
+            "label": "ETLE valid",
+            "value": 62,
+            "display": "62%"
+          }
+        ]
+      },
+      "seoTitle": "Zero ODOL Berlaku 1 Januari 2027: Kesiapan dan Dampaknya",
+      "seoDescription": "Zero ODOL berlaku 1 Januari 2027: validasi ETLE Hub baru 62%, truk kelebihan muatan ditolak di 12 pelabuhan, operasi gabungan mulai 6 Januari.",
+      "audience": [
+        "Kepala logistik",
+        "Direktur operasional",
+        "Manajer armada",
+        "Tim pengadaan"
+      ],
+      "tags": [
+        "Zero ODOL",
+        "Kemenhub",
+        "ETLE Hub",
+        "Pelabuhan",
+        "Korlantas Polri",
+        "Biaya logistik",
+        "UU LLAJ"
+      ],
+      "sources": [
+        {
+          "name": "CNBC Indonesia",
+          "title": "Kemenhub Beberkan PR & Kesiapan RI Jelang Zero ODOL per 1 Januari 2027",
+          "url": "https://www.cnbcindonesia.com/news/20261228113706-4-797668/kemenhub-beberkan-pr-kesiapan-ri-jelang-zero-odol-per-1-januari-2027",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "IDX Channel",
+          "title": "Implementasi Zero ODOL, Kemenhub Gelar Operasi Gabungan dengan Polri Mulai 6 Januari 2027",
+          "url": "https://www.idxchannel.com/economics/implementasi-zero-odol-kemenhub-gelar-operasi-gabungan-dengan-polri-mulai-6-januari-2027",
+          "date": "2026-12-18"
+        }
+      ],
+      "publishAt": "2027-01-01T09:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "Zero ODOL Starts Today: ETLE Hub Validation Only 62%, Overloaded Trucks Turned Away at 12 Ports",
+        "dek": "The Zero ODOL policy takes effect on 1 January 2027, but Transport Ministry data show its enforcement system is not fully ready: ETLE Hub detection validation stands at 62% and only 28 of 89 weighing units are connected. For cargo owners and fleet operators, the early pressure points are the priority ports and the joint operations starting on 6 January.",
+        "summaryHtml": "<ul><li>Transport Ministry Secretary-General Arif Toha Tjahjagama presented Zero Over Dimension Over Loading (ODOL) readiness at a Home Affairs Ministry coordination meeting on regional inflation control on Monday (28 December 2026). As of December 2026, 40 of 44 portable scales were working, ETLE Hub detection validation reached 62%, 28 of 89 weighing units (UPPKB) were connected to ETLE Hub, 64 of 398 civil-servant investigators (PPNS) were registered, and integration was running at only 3 of 12 priority ports (CNBC Indonesia, 28 December 2026).</li><li>From 1 January 2027, overloaded vehicles are refused entry at 12 priority ports in five provinces under a no compliance, no clearance, no ticket principle, while over-dimension vehicles have until 30 June 2027 to be normalised. The ministry is also preparing a circular from the Director General of Land Transportation to standardise the 5% load tolerance under SK 736/2017 (CNBC Indonesia).</li><li>Article 277 of Law 22/2009 currently reaches only drivers and those who modify vehicles; a revision of the Road Traffic Law is expected to extend enforcement to business owners, operators and fleet managers (CNBC Indonesia).</li><li>A joint study by BPS, Bank Indonesia, the Transport Ministry, the Trade Ministry and the Coordinating Ministry for Infrastructure estimates logistics costs will rise temporarily by about 4.58%, with monthly inflation pressure of 0.01%–0.16%, while net economic output is projected to rise by Rp14.3 trillion and regional road maintenance savings to reach Rp2.86 trillion a year (CNBC Indonesia).</li><li>The first phase of joint operations by the Transport Ministry and the police runs from 6 January to April 2027 to measure enforcement effectiveness and compliance by businesses and cargo owners. Director General of Land Transportation Aan Suhanan said that from 1 January enforcement goes beyond warnings, and ETLE is installed at 51 points (IDX Channel, 18 December 2026).</li></ul>",
+        "analysisHtml": "<h3>The policy is in force, the system follows</h3><p>The ministry's own readiness figures show that Zero ODOL starts with incomplete enforcement infrastructure. Portable scales are almost all ready, but the backbone of electronic enforcement lags: ETLE Hub detection validation is only 62%, fewer than a third of weighing units are connected, and only about 16% of the required investigators are registered. This means that in the first weeks enforcement is likely to rely more on physical checks at specific locations than on automatic detection across all roads. For operators this is no reason to delay compliance, but it shows where the highest risk lies first.</p><h3>Ports are the strictest gate</h3><p>Refusal of entry at 12 priority ports applies to overloading from day one, and the impact is immediate: a refused vehicle means containers or cargo are held, ship schedules are missed and storage costs rise. System integration runs at only 3 of the 12 ports, so inspection at the other nine is worth watching as it could cause queues. Cargo owners shipping through priority ports will be the first to feel this policy.</p><h3>A legal gap for fleet owners</h3><p>The acknowledgement that Article 277 of Law 22/2009 reaches only drivers and vehicle modifiers shows that criminal liability for business owners and fleet managers still awaits a revision of the Road Traffic Law. But this gap does not mean cargo owners are safe. The first phase of joint operations explicitly measures compliance by businesses and cargo owners, while port refusals and administrative sanctions still apply. Most likely, commercial pressure from drivers and haulage firms on cargo owners to bear the extra cost of splitting loads will rise before criminal enforcement does.</p><h3>Costs rise up front, benefits come later</h3><p>The projected rise of about 4.58% in logistics costs is temporary according to the government study, while the benefits, net output of Rp14.3 trillion and road maintenance savings, appear only after adjustment. For companies this sequence matters: higher freight rates and the need for extra vehicles are felt in the first quarter of 2027, while the gains from longer-lasting roads are shared and are not directly reflected in any one company's accounts. The source does not explain how the 4.58% figure was calculated or which sectors are most affected.</p>",
+        "actionHtml": "<h3>For Heads of Logistics and Supply Chain</h3><ol><li>Prioritise load audits for shipments passing through the 12 priority ports, because refusals there apply from 1 January and immediately delay ship schedules.</li><li>Recalculate freight cost per tonne with loads within legal limits and the 5% tolerance, and budget for a temporary increase in the first quarter of 2027.</li><li>Inventory your own and partners' over-dimension vehicles and schedule normalisation before 30 June 2027.</li></ol><h3>For Operations and Procurement Directors</h3><ol><li>Add ODOL compliance clauses and cost-sharing terms for split loads to contracts with haulage companies.</li><li>Use fleet management system data or warehouse scales to prove compliance, because the joint operations from 6 January to April will assess cargo owners' compliance.</li></ol><h3>For Logistics Technology Providers</h3><ol><li>Demand for weighing, load tracking and compliance reporting systems linked to government data is likely to grow as ETLE Hub and port integration expands.</li></ol>",
+        "faqHtml": "<h3>When does Zero ODOL take effect?</h3><p>Zero ODOL takes effect on 1 January 2027. Overloaded vehicles are refused at 12 priority ports from that date, while over-dimension vehicles have until 30 June 2027 to be normalised.</p><h3>When do ODOL joint operations start?</h3><p>The first phase of joint operations by the Transport Ministry and the police runs from 6 January to April 2027, covering toll roads, port access, industrial estates and vehicle pools.</p><h3>Can cargo owners face criminal sanctions under ODOL?</h3><p>According to the ministry, Article 277 of Law 22/2009 currently reaches only drivers and vehicle modifiers. Extending it to business owners and fleet managers awaits a revision of the Road Traffic Law, but port refusals and other sanctions still apply.</p>",
+        "dataFigure": "62%",
+        "dataLabel": "ETLE Hub detection validation as of December 2026, as Zero ODOL takes effect",
+        "dataSource": "Transport Ministry, via CNBC Indonesia, 28 December 2026",
+        "chart": {
+          "bars": [
+            {
+              "label": "Scales",
+              "value": 91,
+              "display": "40/44"
+            },
+            {
+              "label": "UPPKB",
+              "value": 31,
+              "display": "28/89"
+            },
+            {
+              "label": "Ports",
+              "value": 25,
+              "display": "3/12"
+            },
+            {
+              "label": "PPNS",
+              "value": 16,
+              "display": "64/398"
+            },
+            {
+              "label": "ETLE valid.",
+              "value": 62,
+              "display": "62%"
+            }
+          ]
+        },
+        "seoTitle": "Zero ODOL Takes Effect 1 Jan 2027: Readiness and Impact",
+        "seoDescription": "Zero ODOL starts 1 Jan 2027: ETLE Hub validation only 62%, overloaded trucks refused at 12 ports, joint operations from 6 January. What firms must do.",
+        "audience": [
+          "Head of Logistics",
+          "Operations Director",
+          "Fleet Manager",
+          "Procurement"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/zero-odol-berlaku-kesiapan-kemenhub-etle-62-persen-12-pelabuhan-operasi-gabungan-en.png"
+      },
+      "ja": {
+        "title": "過積載ゼロ政策が本日施行　ETLE Hubの検証は62%、12港で過積載トラックの入場拒否",
+        "dek": "過積載・寸法超過（ODOL）ゼロ政策が2027年1月1日に施行されたが、運輸省のデータは取り締まり体制が万全でないことを示している。ETLE Hubの検知検証は62%にとどまり、計量所89カ所のうち接続済みは28カ所だ。荷主と車両運行事業者にとって当面の焦点は、重点港湾と1月6日に始まる合同取り締まりである。",
+        "summaryHtml": "<ul><li>運輸省のArif Toha Tjahjagama事務総長は月曜（2026年12月28日）、内務省の地方インフレ抑制調整会議でODOLゼロ政策の準備状況を説明した。2026年12月時点で、可搬式計量器44台のうち40台が稼働し、ETLE Hubの検知検証は62%、計量所（UPPKB）89カ所のうち28カ所がETLE Hubに接続、必要な文民捜査官（PPNS）398人のうち64人が登録済みで、重点港湾12港のうちシステム統合は3港にとどまる（CNBC Indonesia、2026年12月28日）。</li><li>2027年1月1日から、5州の重点港湾12港では「no compliance, no clearance, no ticket」の原則のもと過積載車両の入場が拒否される。寸法超過車両には2027年6月30日までの是正期間が設けられた。運輸省はSK 736/2017に基づく積載許容誤差5%を統一する陸運総局長通達も準備している（CNBC Indonesia）。</li><li>2009年法律第22号第277条は現在、運転手と車両の改造者にしか適用されない。道路交通法の改正により、事業者、運行会社、車両管理者にも取り締まりが広がる見通しだ（CNBC Indonesia）。</li><li>中央統計庁（BPS）、インドネシア銀行（BI）、運輸省、商業省、インフラ調整省の共同試算では、物流コストが一時的に約4.58%上昇し、月間のインフレ圧力は0.01～0.16%とされる。一方、調整後の純経済産出は14兆3000億ルピア増、地方道路の維持費削減は年2兆8600億ルピアと見込まれている（CNBC Indonesia）。</li><li>運輸省と国家警察の合同取り締まりの第1段階は2027年1月6日から4月まで実施され、取り締まりの実効性と事業者・荷主の遵守状況を測る。Aan Suhanan陸運総局長は、1月1日以降は警告にとどまらないとし、ETLEを51カ所に設置したと述べた（IDX Channel、2026年12月18日）。</li></ul>",
+        "analysisHtml": "<h3>政策は施行、体制は後追い</h3><p>運輸省自身が示した準備状況は、ODOLゼロ政策が不完全な取り締まり基盤で始まったことを示している。可搬式計量器はほぼ整ったが、電子的取り締まりの中核は遅れている。ETLE Hubの検知検証は62%、接続済みの計量所は3分の1未満、必要な捜査官の登録は約16%にすぎない。このため当初数週間の取り締まりは、全道路での自動検知より特定地点での現場検査に頼る可能性が高い。事業者にとって遵守を先送りする理由にはならないが、まずどこでリスクが最も高いかを示している。</p><h3>最も厳しい関門は港湾</h3><p>重点港湾12港での入場拒否は施行初日から過積載に適用され、影響は即座に表れる。拒否された車両はコンテナや貨物の滞留、本船スケジュールの逸失、保管費の増加を意味する。システム統合は12港中3港にとどまるため、残る9港での検査が渋滞を招かないか注視が必要だ。重点港湾を経由して出荷する荷主が、真っ先にこの政策の影響を受ける。</p><h3>車両保有者をめぐる法の空白</h3><p>2009年法律第22号第277条が運転手と改造者にしか及ばないと認めたことは、事業者や車両管理者の刑事責任が道路交通法の改正待ちであることを示す。ただし、この空白は荷主が安全であることを意味しない。合同取り締まりの第1段階は事業者と荷主の遵守状況を明示的に測るものであり、港湾での入場拒否や行政処分は引き続き適用される。刑事上の取り締まりより先に、積荷の分割に伴う追加費用を荷主に負担させようとする運転手や運送会社からの商業的圧力が強まる可能性が高い。</p><h3>費用は先に、便益は後に</h3><p>政府の試算では約4.58%の物流コスト上昇は一時的とされ、14兆3000億ルピアの純産出増や道路維持費の削減といった便益は調整後に現れる。企業にとってはこの時間差が重要だ。運賃上昇と追加車両の必要は2027年第1四半期に表れるが、道路の長寿命化の利益は社会全体で共有され、個々の企業の決算には直接反映されない。情報源は4.58%の算出方法や影響の大きい業種を明らかにしていない。</p>",
+        "actionHtml": "<h3>物流・サプライチェーン責任者向け</h3><ol><li>重点港湾12港を経由する出荷の積載監査を優先する。同港での入場拒否は1月1日から適用され、本船スケジュールに直結する。</li><li>法定上限と5%の許容誤差内の積載でトン当たり輸送費を再計算し、2027年第1四半期の一時的な上昇分を予算化する。</li><li>自社および協力会社の寸法超過車両を洗い出し、2027年6月30日までに是正を計画する。</li></ol><h3>経営企画・調達責任者向け</h3><ol><li>運送会社との契約に、ODOL遵守条項と積荷分割時の費用負担の取り決めを盛り込む。</li><li>1月6日から4月までの合同取り締まりでは荷主の遵守状況も評価されるため、車両管理システムや倉庫の計量データを遵守の証明に活用する。</li></ol><h3>物流テクノロジー事業者向け</h3><ol><li>ETLE Hubと港湾の統合が進むにつれ、政府データと連携した計量、積荷追跡、遵守報告システムの需要が高まる可能性が高い。</li></ol>",
+        "faqHtml": "<h3>ODOLゼロ政策はいつ施行されたのか？</h3><p>2027年1月1日に施行された。同日から重点港湾12港で過積載車両の入場が拒否され、寸法超過車両には2027年6月30日までの是正期間がある。</p><h3>ODOLの合同取り締まりはいつ始まるのか？</h3><p>運輸省と国家警察の合同取り締まりの第1段階は2027年1月6日から4月まで、高速道路、港湾アクセス、工業団地、車両基地で実施される。</p><h3>荷主はODOLで刑事罰を受けるのか？</h3><p>運輸省によると、2009年法律第22号第277条は現在、運転手と改造者にのみ適用される。事業者や車両管理者への拡大は道路交通法の改正待ちだが、港湾での入場拒否などの措置は適用される。</p>",
+        "dataFigure": "62%",
+        "dataLabel": "ODOLゼロ政策施行時点（2026年12月）のETLE Hub検知検証率",
+        "dataSource": "運輸省（CNBC Indonesia経由、2026年12月28日）",
+        "chart": {
+          "bars": [
+            {
+              "label": "計量器",
+              "value": 91,
+              "display": "40/44"
+            },
+            {
+              "label": "計量所",
+              "value": 31,
+              "display": "28/89"
+            },
+            {
+              "label": "港湾",
+              "value": 25,
+              "display": "3/12"
+            },
+            {
+              "label": "捜査官",
+              "value": 16,
+              "display": "64/398"
+            },
+            {
+              "label": "ETLE検証",
+              "value": 62,
+              "display": "62%"
+            }
+          ]
+        },
+        "seoTitle": "インドネシア過積載ゼロ政策が施行、準備状況と影響",
+        "seoDescription": "インドネシアのODOLゼロ政策が2027年1月1日施行。ETLE Hub検証は62%、12港で過積載車両を拒否、1月6日から合同取り締まり。荷主の対応を解説。",
+        "audience": [
+          "物流責任者",
+          "経営企画責任者",
+          "車両管理者",
+          "調達担当"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/zero-odol-berlaku-kesiapan-kemenhub-etle-62-persen-12-pelabuhan-operasi-gabungan-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/zero-odol-berlaku-kesiapan-kemenhub-etle-62-persen-12-pelabuhan-operasi-gabungan.png"
+    },
+    {
+      "slug": "smpcs-2-sorong-merauke-putus-perbaikan-14-januari-redundansi-kabel-laut-papua",
+      "category": "Cloud & IT Infrastructure",
+      "articleType": "analisis",
+      "title": "Kabel Laut SMPCS 2 Sorong–Merauke Putus Sejak 25 Desember, Telkom Perkirakan Perbaikan Rampung 14 Januari",
+      "dek": "Ruas Sorong–Merauke Sistem Komunikasi Kabel Laut SMPCS 2 milik Telkom terputus sejak 25 Desember 2026 dan baru diperkirakan pulih pada 14 Januari 2027. Selama hampir tiga pekan Merauke dan Tanah Merah bergantung pada satelit berkapasitas hingga 20 Gbps, sebuah pengingat bahwa jaringan di Indonesia timur masih bertumpu pada satu jalur.",
+      "summaryHtml": "<ul><li>Ruas Sorong–Merauke SKKL SMPCS 2 milik PT Telkom Indonesia (Persero) Tbk terputus sejak 25 Desember 2026 dan mengganggu layanan internet di Merauke dan Tanah Merah, Papua Selatan (Bisnis.com, 31 Desember 2026).</li><li>Peralatan perbaikan dan kabel cadangan sepanjang 3 km diterbangkan dengan pesawat Hercules C-130 dari Surabaya dan Makassar dengan dukungan TNI Angkatan Udara, tiba di Sorong pada Rabu (30/12) pukul 15.41 WIT, lalu akan dibawa kapal perbaikan ke titik gangguan. Direktur Utama PT Telkom Infrastruktur Indonesia (InfraNexia) Lukman Hakim Abd. Rauf memperkirakan perbaikan rampung pada 14 Januari 2027.</li><li>Sementara itu TelkomGroup memakai Community Gateway satelit milik Telkomsat dengan kapasitas trafik internet hingga 20 Gbps dan menyiapkan 12 titik WiFi gratis secara bertahap.</li><li>Telkomsel memberi kompensasi paket 3 GB, 300 menit telepon, atau 1.000 SMS selama 7 hari yang dapat diaktifkan hingga 31 Januari 2027, memperpanjang masa aktif kartu prabayar hingga 28 Februari 2027, dan menyesuaikan tagihan Halo secara prorata. Pelanggan IndiHome mendapat penyesuaian tagihan sesuai durasi gangguan ditambah diskon 30%.</li><li>Pakar telekomunikasi ITB Ian Yosef M. Edward menilai posisi Telkom sebagai satu-satunya pembangun kabel laut ke Papua bukan monopoli karena operator lain tidak dilarang masuk, sedangkan pembangunannya tidak ekonomis secara bisnis murni dengan umur kabel 15–20 tahun. Menurut dia, “Kalau orang lain tidak mau bangun”, kondisi itu tidak dapat disebut monopoli (Bisnis.com, 31 Desember 2026).</li></ul>",
+      "analysisHtml": "<h3>Hampir tiga pekan dengan satu jalur cadangan</h3><p>Jika perkiraan 14 Januari terpenuhi, gangguan ini akan berlangsung sekitar 20 hari sejak 25 Desember. Lamanya bukan semata soal teknis penyambungan, melainkan logistik: kabel cadangan dan peralatan harus diterbangkan dari Surabaya dan Makassar, lalu dibawa kapal ke titik putus. Selama itu satelit Telkomsat dengan kapasitas hingga 20 Gbps menjadi penyangga. Sumber tidak menyebut kapasitas normal ruas kabel tersebut, sehingga belum jelas berapa besar kesenjangan layanan yang dirasakan pengguna. Yang pasti, koneksi satelit umumnya memiliki latensi lebih tinggi daripada kabel serat optik, sehingga aplikasi yang sensitif terhadap waktu respons, seperti transaksi perbankan daring, konferensi video, dan sistem berbasis cloud, kemungkinan paling terdampak.</p><h3>Titik tunggal kegagalan di Indonesia timur</h3><p>Pernyataan pakar ITB bahwa jalur cadangan yang redundan dibutuhkan meski mahal menyentuh inti masalah. Merauke dan Tanah Merah tidak memiliki jalur kabel alternatif yang dapat langsung mengambil alih trafik, sehingga satu titik putus di laut berarti seluruh wilayah turun ke kapasitas satelit. Bagi perusahaan yang punya cabang, gudang, atau proyek di Papua Selatan, ini adalah risiko kelangsungan usaha yang nyata, bukan sekadar gangguan layanan konsumen. Kabel laut juga disebut sulit diperbaiki karena dapat bergeser terbawa arus, sehingga operator kerap harus menggelar ruas baru.</p><h3>Kompensasi ritel jelas, layanan korporasi belum disebut</h3><p>Paket kompensasi Telkomsel dan IndiHome dirinci cukup lengkap, mulai dari kuota tambahan hingga diskon 30% di atas penyesuaian tagihan. Namun sumber tidak menyebut perlakuan bagi pelanggan korporasi, misalnya sirkuit data khusus atau layanan VPN untuk kantor cabang, yang biasanya diatur oleh perjanjian tingkat layanan tersendiri. Pelanggan bisnis perlu memeriksa sendiri klausul gangguan akibat kejadian di luar kendali dan besaran restitusi dalam kontraknya, karena kompensasi ritel tidak otomatis berlaku bagi mereka.</p><h3>Siapa yang membayar redundansi?</h3><p>Debat di media sosial soal ketergantungan Merauke pada Telkom dijawab pakar ITB dengan argumen ekonomi: pasar terbuka, tetapi operator lain menimbang untung-rugi dan memilih tidak membangun. Pertanyaan lanjutannya, yang tidak dijawab oleh berita ini, adalah siapa yang seharusnya menanggung biaya jalur kedua di wilayah yang tidak menguntungkan secara komersial. Perlu dicermati apakah insiden ini mendorong pembahasan skema bersama antara operator dan pemerintah, atau komitmen pembangunan sebagai syarat perpanjangan izin spektrum yang juga disinggung dalam sumber.</p>",
+      "actionHtml": "<h3>Untuk CIO dan Kepala Infrastruktur TI</h3><ol><li>Petakan lokasi operasional Anda yang hanya dilayani satu jalur kabel laut atau satu operator, terutama di Papua, Maluku, dan Nusa Tenggara, lalu siapkan jalur cadangan berbasis satelit atau operator kedua.</li><li>Uji aplikasi inti dalam kondisi latensi tinggi dan bandwidth terbatas agar cabang tetap dapat bertransaksi saat jalur utama putus.</li><li>Tetapkan sasaran waktu pemulihan yang realistis untuk lokasi terpencil: insiden ini menunjukkan perbaikan kabel laut dapat memakan waktu berminggu-minggu.</li></ol><h3>Untuk Tim Pengadaan dan Legal</h3><ol><li>Periksa klausul SLA, keadaan kahar, dan restitusi pada kontrak konektivitas korporasi, serta tanyakan kepada penyedia rute cadangan apa yang tersedia untuk tiap lokasi.</li></ol><h3>Untuk Penyedia Layanan dan Vendor</h3><ol><li>Paket konektivitas cadangan berbasis satelit untuk perusahaan dengan cabang di Indonesia timur kemungkinan makin dicari setelah insiden ini.</li></ol>",
+      "faqHtml": "<h3>Kapan internet di Merauke pulih?</h3><p>Telkom memperkirakan perbaikan ruas Sorong–Merauke SKKL SMPCS 2 rampung pada 14 Januari 2027. Sementara itu layanan ditopang satelit Telkomsat berkapasitas hingga 20 Gbps dan 12 titik WiFi gratis.</p><h3>Apa kompensasi Telkomsel untuk pelanggan di Merauke?</h3><p>Paket 3 GB, 300 menit telepon, atau 1.000 SMS selama 7 hari yang dapat diaktifkan hingga 31 Januari 2027, perpanjangan masa aktif prabayar hingga 28 Februari 2027, dan penyesuaian tagihan Halo secara prorata. Pelanggan IndiHome mendapat penyesuaian tagihan dan diskon tambahan 30%.</p><h3>Mengapa hanya Telkom yang membangun kabel laut ke Papua?</h3><p>Menurut pakar ITB, operator lain tidak dilarang masuk, tetapi pembangunan kabel laut ke Papua tidak ekonomis secara bisnis murni, sehingga hanya Telkom yang bersedia menanggung risikonya.</p>",
+      "dataFigure": "14 Jan",
+      "dataLabel": "perkiraan rampungnya perbaikan ruas Sorong–Merauke SKKL SMPCS 2 yang putus sejak 25 Desember",
+      "dataSource": "Telkom, via Bisnis.com, 31 Desember 2026",
+      "seoTitle": "Kabel Laut SMPCS 2 Sorong–Merauke Putus, Pulih 14 Januari",
+      "seoDescription": "Kabel laut SMPCS 2 ruas Sorong–Merauke putus sejak 25 Desember 2026, Telkom perkirakan perbaikan rampung 14 Januari 2027. Dampak bagi perusahaan.",
+      "audience": [
+        "CIO",
+        "Kepala infrastruktur TI",
+        "Tim pengadaan TI",
+        "Operator telekomunikasi"
+      ],
+      "tags": [
+        "SMPCS 2",
+        "Kabel laut",
+        "Telkom Indonesia",
+        "Telkomsat",
+        "Merauke",
+        "Redundansi jaringan",
+        "Kelangsungan usaha"
+      ],
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "SMPCS 2 Ruas Sorong-Merauke Putus, Telkom Kirim Kabel Cadangan 3 Km Pakai Hercules",
+          "url": "https://teknologi.bisnis.com/read/20261231/101/2033248/smpcs-2-ruas-sorong-merauke-putus-telkom-kirim-kabel-cadangan-3-km-pakai-hercules",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Bisnis.com",
+          "title": "Pakar ITB Sebut Cuma Telkom (TLKM) yang Bangun Kabel Laut ke Papua",
+          "url": "https://teknologi.bisnis.com/read/20261231/101/2033192/pakar-itb-sebut-cuma-telkom-tlkm-yang-bangun-kabel-laut-ke-papua",
+          "date": "2026-12-31"
+        }
+      ],
+      "publishAt": "2027-01-01T07:30:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "SMPCS 2 Sorong–Merauke Subsea Cable Cut Since 25 December, Telkom Expects Repair by 14 January",
+        "dek": "The Sorong–Merauke segment of Telkom's SMPCS 2 submarine cable system has been cut since 25 December 2026 and is only expected to be restored on 14 January 2027. For almost three weeks Merauke and Tanah Merah depend on satellite capacity of up to 20 Gbps, a reminder that networks in eastern Indonesia still rest on a single route.",
+        "summaryHtml": "<ul><li>The Sorong–Merauke segment of the SMPCS 2 submarine cable owned by PT Telkom Indonesia (Persero) Tbk has been cut since 25 December 2026, disrupting internet services in Merauke and Tanah Merah, South Papua (Bisnis.com, 31 December 2026).</li><li>Repair equipment and 3 km of spare cable were flown on Hercules C-130 aircraft from Surabaya and Makassar with support from the Indonesian Air Force, arriving in Sorong on Wednesday (30 December) at 15:41 WIT, and will be taken by repair ship to the fault. Lukman Hakim Abd. Rauf, President Director of PT Telkom Infrastruktur Indonesia (InfraNexia), estimated the repair will be completed on 14 January 2027.</li><li>In the meantime TelkomGroup is using a Telkomsat satellite Community Gateway with internet traffic capacity of up to 20 Gbps and is setting up 12 free WiFi points in stages.</li><li>Telkomsel is offering compensation of a 3 GB, 300-minute or 1,000-SMS package valid for 7 days that can be activated until 31 January 2027, extending prepaid card active periods to 28 February 2027 and adjusting Halo bills pro rata. IndiHome customers get a bill adjustment based on the outage duration plus a 30% discount.</li><li>ITB telecom expert Ian Yosef M. Edward said Telkom's position as the only builder of subsea cable to Papua is not a monopoly because other operators are not barred, while building it is not economical on purely commercial terms, with a cable life of 15–20 years. He argued that if others are unwilling to build, the situation cannot be called a monopoly (Bisnis.com, 31 December 2026).</li></ul>",
+        "analysisHtml": "<h3>Almost three weeks on a single backup</h3><p>If the 14 January estimate holds, the outage will have lasted about 20 days from 25 December. The duration is not only about the technical splice but about logistics: spare cable and equipment had to be flown in from Surabaya and Makassar and then taken by ship to the break. In the meantime, Telkomsat satellite capacity of up to 20 Gbps is the buffer. The sources do not state the normal capacity of the cable segment, so it is not clear how large the service gap felt by users is. What is clear is that satellite links generally have higher latency than fibre-optic cable, so latency-sensitive applications such as online banking, video conferencing and cloud-based systems are likely to be hit hardest.</p><h3>A single point of failure in eastern Indonesia</h3><p>The ITB expert's point that redundant backup routes are needed despite their cost goes to the heart of the problem. Merauke and Tanah Merah have no alternative cable route that can immediately take over traffic, so a single break at sea drops the whole area to satellite capacity. For companies with branches, warehouses or projects in South Papua, this is a real business-continuity risk, not just a consumer service disruption. Subsea cables are also described as hard to repair because they can shift with currents, so operators often have to lay new sections.</p><h3>Retail compensation is clear, corporate services are not mentioned</h3><p>The Telkomsel and IndiHome compensation packages are set out in some detail, from extra data to a 30% discount on top of bill adjustments. But the sources say nothing about corporate customers, such as dedicated data circuits or VPN services for branch offices, which are usually governed by their own service-level agreements. Business customers need to check the force majeure clauses and restitution terms in their own contracts, because retail compensation does not automatically apply to them.</p><h3>Who pays for redundancy?</h3><p>The ITB expert answered the social-media debate over Merauke's dependence on Telkom with an economic argument: the market is open, but other operators weigh profit and loss and choose not to build. The follow-up question, which this news does not answer, is who should bear the cost of a second route in an area that is not commercially attractive. It is worth watching whether the incident prompts discussion of a joint scheme between operators and the government, or of build-out commitments as a condition of spectrum licence renewal, which the source also mentions.</p>",
+        "actionHtml": "<h3>For CIOs and Heads of IT Infrastructure</h3><ol><li>Map your operating locations that are served by only one subsea cable route or one operator, especially in Papua, Maluku and Nusa Tenggara, and prepare a satellite-based or second-operator backup.</li><li>Test core applications under high latency and limited bandwidth so branches can keep transacting when the main route is cut.</li><li>Set realistic recovery time objectives for remote locations: this incident shows subsea cable repairs can take weeks.</li></ol><h3>For Procurement and Legal Teams</h3><ol><li>Check SLA, force majeure and restitution clauses in corporate connectivity contracts, and ask providers which backup routes are available for each location.</li></ol><h3>For Service Providers and Vendors</h3><ol><li>Satellite-based backup connectivity packages for companies with branches in eastern Indonesia are likely to be in greater demand after this incident.</li></ol>",
+        "faqHtml": "<h3>When will internet in Merauke be restored?</h3><p>Telkom estimates the repair of the Sorong–Merauke segment of SMPCS 2 will be completed on 14 January 2027. Meanwhile service is supported by Telkomsat satellite capacity of up to 20 Gbps and 12 free WiFi points.</p><h3>What compensation is Telkomsel giving customers in Merauke?</h3><p>A 3 GB, 300-minute or 1,000-SMS package valid for 7 days that can be activated until 31 January 2027, prepaid active periods extended to 28 February 2027, and pro-rata Halo bill adjustments. IndiHome customers get a bill adjustment and an extra 30% discount.</p><h3>Why is Telkom the only one building subsea cable to Papua?</h3><p>According to ITB experts, other operators are not barred, but building subsea cable to Papua is not economical on purely commercial terms, so only Telkom has been willing to take the risk.</p>",
+        "dataFigure": "14 Jan",
+        "dataLabel": "estimated completion of repairs to the SMPCS 2 Sorong–Merauke segment, cut since 25 December",
+        "dataSource": "Telkom, via Bisnis.com, 31 December 2026",
+        "seoTitle": "SMPCS 2 Sorong–Merauke Subsea Cable Cut, Repair by 14 Jan",
+        "seoDescription": "The SMPCS 2 Sorong–Merauke subsea cable has been cut since 25 Dec 2026; Telkom expects repairs by 14 Jan 2027. What it means for companies.",
+        "audience": [
+          "CIO",
+          "Head of IT Infrastructure",
+          "IT procurement",
+          "Telecom operators"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/smpcs-2-sorong-merauke-putus-perbaikan-14-januari-redundansi-kabel-laut-papua-en.png"
+      },
+      "ja": {
+        "title": "海底ケーブルSMPCS 2のソロン―メラウケ区間が12月25日から断線、テルコムは1月14日の復旧見込む",
+        "dek": "テルコムが保有する海底ケーブルSMPCS 2のソロン―メラウケ区間が2026年12月25日から断線しており、復旧は2027年1月14日の見込みだ。3週間近く、メラウケとタナメラは最大20Gbpsの衛星回線に頼ることになり、インドネシア東部のネットワークがなお単一経路に依存していることを示した。",
+        "summaryHtml": "<ul><li>PT Telkom Indonesia (Persero) Tbkが保有する海底ケーブルSMPCS 2のソロン―メラウケ区間が2026年12月25日から断線し、南パプア州のメラウケとタナメラでインターネットサービスに障害が生じている（Bisnis.com、2026年12月31日）。</li><li>修理機材と3kmの予備ケーブルは、空軍の支援を受けてスラバヤとマカッサルからハーキュリーズC-130輸送機で空輸され、水曜（12月30日）午後3時41分（東部時間）にソロンに到着した。今後、修理船で障害地点に運ばれる。PT Telkom Infrastruktur Indonesia（InfraNexia）のLukman Hakim Abd. Rauf社長は、修理完了を2027年1月14日と見込んでいる。</li><li>当面、テルコムグループはTelkomsatの衛星Community Gatewayを使い、最大20Gbpsのインターネット通信容量を確保するとともに、無料Wi-Fi拠点12カ所を順次設置している。</li><li>Telkomselは、2027年1月31日まで有効化できる7日間有効の3GB、通話300分、またはSMS1000通のパッケージを補償として提供し、プリペイドカードの有効期間を2027年2月28日まで延長、Haloの請求額を日割りで調整する。IndiHome利用者には障害期間に応じた請求調整に加え30%の割引が適用される。</li><li>バンドン工科大学（ITB）の通信専門家Ian Yosef M. Edward氏は、他の事業者の参入は禁じられていないため、テルコムがパプア向け海底ケーブルを唯一敷設していることは独占ではないと指摘した。純粋な事業としては採算が合わず、ケーブルの耐用年数は15～20年だという。他社が敷設しようとしないのであれば独占とは言えないとの見方を示した（Bisnis.com、2026年12月31日）。</li></ul>",
+        "analysisHtml": "<h3>3週間近く予備回線1本で</h3><p>1月14日の見込みどおりなら、障害は12月25日から約20日間続くことになる。長期化の理由は接続作業そのものより物流にある。予備ケーブルと機材をスラバヤとマカッサルから空輸し、さらに船で断線地点まで運ぶ必要があった。その間、最大20Gbpsの衛星容量が緩衝材となる。情報源は同区間の通常容量を示しておらず、利用者が感じるサービス低下の程度は明らかでない。確かなのは、衛星回線は一般に光ファイバーより遅延が大きいことであり、オンラインバンキング、ビデオ会議、クラウド型システムなど応答時間に敏感なアプリケーションが最も影響を受けるとみられる。</p><h3>インドネシア東部の単一障害点</h3><p>費用がかかっても冗長な予備経路が必要だというITB専門家の指摘は、問題の核心を突いている。メラウケとタナメラには通信を即座に引き継げる代替ケーブル経路がなく、海中の1カ所の断線で地域全体が衛星容量に落ちる。南パプアに支店、倉庫、事業を持つ企業にとって、これは消費者向けサービスの障害にとどまらない現実の事業継続リスクだ。海底ケーブルは潮流で移動することがあり修理が難しく、事業者は新たな区間を敷設せざるを得ない場合も多いという。</p><h3>個人向け補償は明確、法人向けは言及なし</h3><p>TelkomselとIndiHomeの補償内容は、追加データから請求調整後の30%割引まで比較的詳しく示されている。しかし、支店向けの専用データ回線やVPNサービスなど、通常は個別のサービス品質保証契約（SLA）で定められる法人顧客の扱いには情報源は触れていない。個人向け補償は法人に自動的に適用されるわけではないため、法人顧客は自社契約の不可抗力条項と補償額を自ら確認する必要がある。</p><h3>冗長化の費用は誰が負担するのか</h3><p>メラウケのテルコム依存をめぐるSNS上の議論に対し、ITB専門家は経済的な論拠で答えた。市場は開かれているが、他の事業者は損得を勘案して敷設しないことを選んでいる。今回の報道が答えていない次の問いは、商業的に採算の取れない地域での第2経路の費用を誰が負担すべきかである。今回の事案が事業者と政府の共同スキームの議論や、情報源でも触れられた周波数免許更新の条件としての敷設義務の議論につながるかが注目される。</p>",
+        "actionHtml": "<h3>CIO・ITインフラ責任者向け</h3><ol><li>特にパプア、マルク、ヌサトゥンガラで、海底ケーブル1経路または1事業者のみが提供する拠点を洗い出し、衛星回線または第2事業者による予備回線を用意する。</li><li>主回線が断線しても支店が取引を続けられるよう、高遅延・低帯域の条件で基幹アプリケーションを試験する。</li><li>遠隔地拠点には現実的な目標復旧時間を設定する。今回の事案は、海底ケーブルの修理に数週間かかり得ることを示している。</li></ol><h3>調達・法務部門向け</h3><ol><li>法人向け通信契約のSLA、不可抗力、補償条項を確認し、拠点ごとに利用可能な予備経路を事業者に問い合わせる。</li></ol><h3>サービス事業者・ベンダー向け</h3><ol><li>インドネシア東部に支店を持つ企業向けの衛星ベースの予備回線パッケージは、今回の事案を受けて需要が高まる可能性がある。</li></ol>",
+        "faqHtml": "<h3>メラウケのインターネットはいつ復旧するのか？</h3><p>テルコムは、SMPCS 2のソロン―メラウケ区間の修理が2027年1月14日に完了すると見込んでいる。それまでは最大20GbpsのTelkomsat衛星回線と無料Wi-Fi拠点12カ所でサービスを支える。</p><h3>Telkomselはメラウケの利用者にどんな補償をするのか？</h3><p>2027年1月31日まで有効化できる7日間有効の3GB、通話300分、またはSMS1000通のパッケージ、プリペイドの有効期間の2027年2月28日までの延長、Haloの日割り請求調整である。IndiHome利用者には請求調整と30%の追加割引がある。</p><h3>なぜテルコムだけがパプア向け海底ケーブルを敷設しているのか？</h3><p>ITBの専門家によると、他の事業者の参入は禁じられていないが、パプア向け海底ケーブルは純粋な事業として採算が合わず、リスクを引き受けてきたのはテルコムだけだという。</p>",
+        "dataFigure": "1月14日",
+        "dataLabel": "12月25日から断線しているSMPCS 2ソロン―メラウケ区間の修理完了見込み日",
+        "dataSource": "テルコム（Bisnis.com経由、2026年12月31日）",
+        "seoTitle": "海底ケーブルSMPCS 2が断線、1月14日復旧見込み",
+        "seoDescription": "テルコムの海底ケーブルSMPCS 2ソロン―メラウケ区間が2026年12月25日から断線、復旧は2027年1月14日の見込み。企業への影響と対策を解説。",
+        "audience": [
+          "CIO",
+          "ITインフラ責任者",
+          "IT調達担当",
+          "通信事業者"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/smpcs-2-sorong-merauke-putus-perbaikan-14-januari-redundansi-kabel-laut-papua-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/smpcs-2-sorong-merauke-putus-perbaikan-14-januari-redundansi-kabel-laut-papua.png"
+    },
+    {
+      "slug": "astro-kebocoran-data-pelanggan-quick-commerce-akses-tanpa-izin-28-desember",
+      "category": "Cybersecurity & Data Protection",
+      "articleType": "analisis",
+      "title": "ASTRO Konfirmasi Akses Tanpa Izin 28 Desember: Data Pelanggan hingga Rekening Penarikan Dana Terpapar",
+      "dek": "Aplikasi quick commerce ASTRO mengonfirmasi akses tanpa izin ke sistem internalnya yang teridentifikasi pada 28 Desember 2026 dan memaparkan sebagian data pribadi pelanggan. Cakupan datanya berlapis, dari nama dan nomor telepon hingga nomor rekening penarikan dana dan riwayat chat layanan pelanggan, sehingga risiko terbesar kini ada pada penipuan yang memakai data tersebut.",
+      "summaryHtml": "<ul><li>PT Astro Technologies Indonesia, operator aplikasi belanja cepat ASTRO di Jabodetabek, menyatakan menemukan akses tanpa izin ke sistem internal pada 28 Desember 2026 yang mengakibatkan sebagian data pribadi pelanggan terpapar (Katadata, detikInet, 31 Desember 2026).</li><li>Menurut pemberitahuan ASTRO, data nama, nomor telepon, dan email (bila terdaftar) terdampak. Pada sebagian pelanggan juga terdampak riwayat pesanan dan pembayaran, penggunaan voucher, kode referal, ID perangkat, alamat pengiriman, nomor KTP dalam bentuk terenkripsi, PIN akun dalam bentuk hash, dan informasi kartu pembayaran yang nomornya hampir seluruhnya disamarkan. Pada sejumlah kecil pelanggan terdampak saldo dan poin, nomor rekening untuk penarikan dana, alamat IP dan lokasi perangkat, serta percakapan layanan pelanggan.</li><li>ASTRO menyatakan telah menghentikan akses tanpa izin, menutup celah yang teridentifikasi, menguji ulang perbaikan, serta melaporkan insiden ke Kementerian Komunikasi dan Digital (Komdigi). Associate Vice President of People &amp; Governance ASTRO, David Lusikooy, menyatakan, “Kami dengan tulus memohon maaf atas ketidaknyamanan yang ditimbulkan” (kumparan, 31 Desember 2026).</li><li>Sumber berbeda soal waktu pemberitahuan: Katadata menyebut pemberitahuan terbit Rabu malam (30/12), sedangkan kumparan dan detikInet menyebut pemberitahuan dikirim lewat aplikasi pada Kamis (31/12). Tidak ada sumber yang menyebut jumlah pelanggan terdampak atau pelaku serangan.</li><li>Katadata mencatat aplikasi ASTRO telah diunduh lebih dari lima juta kali di Google Play sejak diluncurkan pada 2021.</li></ul>",
+      "analysisHtml": "<h3>Yang paling berbahaya adalah kombinasi datanya</h3><p>Informasi kartu pembayaran disebut hampir seluruhnya disamarkan dan PIN disimpan dalam bentuk hash, sehingga risiko pembobolan kartu secara langsung tampak terbatas. Risiko yang lebih nyata justru datang dari gabungan data yang lain. Penipu yang memegang nama, nomor telepon, alamat pengiriman, dan riwayat pesanan dapat menyamar sebagai kurir atau petugas layanan pelanggan dengan cerita yang sangat meyakinkan, misalnya menyebut pesanan terakhir korban untuk meminta kode OTP. Karena itu peringatan ASTRO agar pelanggan mewaspadai pesan yang mengatasnamakan ASTRO sendiri adalah bagian terpenting dari pengumumannya. Perlu dicermati pula bahwa enkripsi KTP dan hash PIN hanya seaman pengelolaan kunci dan algoritmanya, dan rincian itu tidak diungkapkan.</p><h3>Riwayat chat layanan pelanggan: gudang data yang sering terlupakan</h3><p>Masuknya percakapan layanan pelanggan dan nomor rekening penarikan dana dalam daftar data terdampak menjadi pelajaran bagi banyak perusahaan konsumen. Dalam chat, pelanggan kerap menuliskan informasi yang tidak pernah diminta formulir resmi, seperti alamat lengkap, foto bukti transfer, atau keluhan yang memuat data pribadi. Sistem layanan pelanggan sering dikelola tim operasional atau vendor terpisah dari tim keamanan, dengan masa simpan data yang panjang. Insiden ini menunjukkan bahwa inventaris data pribadi perusahaan perlu mencakup sistem chat dan tiket, bukan hanya basis data transaksi utama.</p><h3>Yang belum dijelaskan</h3><p>Pengumuman ASTRO belum menjawab beberapa hal penting: berapa jumlah pelanggan di setiap lapisan data, bagaimana penyerang masuk, sejak kapan akses tanpa izin berlangsung sebelum teridentifikasi, dan apakah sistem pihak ketiga terlibat. Belum ada pula pernyataan dari Komdigi yang dilaporkan media. Jeda dua hingga tiga hari antara identifikasi pada 28 Desember dan pemberitahuan kepada pelanggan juga akan menjadi bahan penilaian, terutama karena perbedaan tanggal di antara media. Tanpa angka jumlah terdampak, pelanggan sulit menilai apakah mereka masuk kelompok kecil yang rekening dan lokasinya ikut terpapar.</p><h3>Ujian awal sebelum PP Pelindungan Data Pribadi berlaku</h3><p>Insiden ini terjadi kurang dari tiga pekan sebelum PP 33/2026, aturan pelaksana UU 27/2022 tentang Pelindungan Data Pribadi, berlaku pada 16 Januari 2027. Cara ASTRO memberi tahu pelanggan, melapor ke Komdigi, dan membuka kanal pengaduan kemungkinan akan menjadi rujukan informal bagi perusahaan lain tentang bagaimana pemberitahuan insiden dijalankan di lapangan. Langkah ASTRO mengirim pemberitahuan langsung kepada pihak yang diidentifikasi terdampak dan membuka kanal pengaduan lewat email dan menu chat di aplikasi adalah praktik yang lazim dianjurkan; yang masih kurang adalah keterangan kuantitatif.</p>",
+      "actionHtml": "<h3>Untuk CISO dan DPO</h3><ol><li>Petakan semua sistem yang menyimpan percakapan layanan pelanggan dan lampirannya, termasuk milik vendor, lalu tetapkan masa simpan dan penyamaran otomatis untuk nomor rekening, KTP, dan alamat.</li><li>Uji ulang rencana pemberitahuan insiden Anda sebelum 16 Januari 2027: siapa yang menyetujui isi pemberitahuan, kanal apa yang dipakai, dan berapa lama dari identifikasi hingga pelanggan diberi tahu.</li><li>Siapkan templat pengumuman yang memuat kategori data, perkiraan jumlah terdampak, dan langkah yang diminta dari pelanggan, karena ketiadaan angka memicu spekulasi.</li></ol><h3>Untuk Kepala Layanan Pelanggan dan Fraud</h3><ol><li>Antisipasi lonjakan penipuan yang mengatasnamakan merek Anda setelah insiden di sektor yang sama; ingatkan pelanggan bahwa petugas resmi tidak pernah meminta OTP atau PIN.</li><li>Pantau permintaan perubahan rekening penarikan dana dan login dari perangkat baru dengan verifikasi tambahan dalam beberapa pekan ke depan.</li></ol><h3>Untuk Tim Keamanan Perusahaan Umum</h3><ol><li>Sampaikan kepada karyawan yang memakai aplikasi belanja pribadi di perangkat kerja agar mewaspadai pesan dan telepon yang mengutip riwayat pesanan mereka.</li></ol>",
+      "faqHtml": "<h3>Data apa saja yang bocor dalam insiden ASTRO?</h3><p>Menurut ASTRO, data nama, nomor telepon, dan email terdampak. Sebagian pelanggan juga terdampak riwayat pesanan, alamat, KTP terenkripsi, PIN dalam bentuk hash, dan kartu pembayaran yang disamarkan; sejumlah kecil terdampak saldo, nomor rekening penarikan dana, lokasi perangkat, dan chat layanan pelanggan.</p><h3>Apa yang harus dilakukan pengguna ASTRO?</h3><p>ASTRO meminta pengguna mengganti kata sandi dengan yang kuat dan berbeda dari akun lain, tidak membagikan OTP, PIN, atau kata sandi, serta mewaspadai pesan, email, dan telepon mencurigakan, termasuk yang mengaku dari ASTRO.</p><h3>Apakah pelaku dan jumlah korban sudah diketahui?</h3><p>Belum. Sumber yang ada tidak menyebut kelompok peretas, jumlah pelanggan terdampak, maupun pernyataan Komdigi. ASTRO menyatakan telah melaporkan insiden ke Komdigi dan berkoordinasi dengan otoritas terkait.</p>",
+      "dataFigure": "28 Des",
+      "dataLabel": "tanggal ASTRO mengidentifikasi akses tanpa izin ke sistem internalnya",
+      "dataSource": "Pemberitahuan ASTRO, via Katadata, kumparan, dan detikInet, 31 Desember 2026",
+      "seoTitle": "ASTRO Konfirmasi Kebocoran Data Pelanggan 28 Desember 2026",
+      "seoDescription": "ASTRO konfirmasi akses tanpa izin 28 Desember 2026: data pelanggan, KTP terenkripsi, hingga rekening penarikan dana terpapar. Analisis bagi CISO.",
+      "audience": [
+        "CISO",
+        "DPO",
+        "Kepala layanan pelanggan",
+        "Tim fraud"
+      ],
+      "tags": [
+        "ASTRO",
+        "Kebocoran data",
+        "Quick commerce",
+        "UU PDP",
+        "PP 33/2026",
+        "Komdigi",
+        "Rekayasa sosial"
+      ],
+      "sources": [
+        {
+          "name": "Katadata",
+          "title": "Layanan Belanja ASTRO Dibobol Hacker, Data Pribadi Pelanggan Bocor",
+          "url": "https://katadata.co.id/digital/teknologi/6b359fd00f3cf/layanan-belanja-astro-dibobol-hacker-data-pribadi-pelanggan-bocor",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "kumparan",
+          "title": "ASTRO Buka Suara soal Insiden Kebocoran Data Pribadi di Aplikasi: Kami dengan Tulus Memohon Maaf",
+          "url": "https://kumparan.com/kumparantekno/astro-buka-suara-soal-insiden-kebocoran-data-pribadi-di-aplikasi-kami-dengan-tulus-memohon-maaf-28s5ObFInQC",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "detikInet",
+          "title": "Astro Alami Insiden Siber, Data Pribadi Pengguna Bocor",
+          "url": "https://inet.detik.com/security/d-8821243/astro-alami-insiden-siber-data-pribadi-pengguna-bocor",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Astro Diretas Hacker, Pengguna Diminta Segera Lakukan Ini",
+          "url": "https://www.cnbcindonesia.com/tech/20261231090317-37-798653/astro-diretas-hacker-pengguna-diminta-segera-lakukan-ini",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Datasatu",
+          "title": "Daftar Kebijakan Baru Mulai Berlaku Januari 2027",
+          "url": "https://datasatu.com/hukum-keamanan/2821430/daftar-kebijakan-baru-mulai-berlaku-januari-2027",
+          "date": "2026-12-29"
+        }
+      ],
+      "publishAt": "2027-01-01T06:00:00+07:00",
+      "language": "id",
+      "en": {
+        "title": "ASTRO Confirms Unauthorised Access on 28 December: Customer Data up to Withdrawal Bank Accounts Exposed",
+        "dek": "Quick-commerce app ASTRO confirmed unauthorised access to its internal systems, identified on 28 December 2026, that exposed some customers' personal data. The data is layered, from names and phone numbers to bank account numbers for withdrawals and customer-service chat history, so the biggest risk now is fraud that uses that data.",
+        "summaryHtml": "<ul><li>PT Astro Technologies Indonesia, operator of the ASTRO quick-delivery app in Greater Jakarta, said it found unauthorised access to its internal systems on 28 December 2026 that exposed some customers' personal data (Katadata, detikInet, 31 December 2026).</li><li>According to ASTRO's notice, names, phone numbers and email addresses (where registered) were affected. For some customers, order and payment history, voucher use, referral codes, device IDs, delivery addresses, encrypted national ID (KTP) numbers, hashed account PINs and payment card information with the card number almost entirely masked were also affected. For a small number of customers, balances and points, bank account numbers for withdrawals, IP addresses and device locations, and customer-service conversations were affected.</li><li>ASTRO said it stopped the unauthorised access, closed the gaps it identified, retested the fixes and reported the incident to the Ministry of Communication and Digital Affairs (Komdigi). David Lusikooy, ASTRO's Associate Vice President of People &amp; Governance, said the company sincerely apologised for the inconvenience caused (kumparan, 31 December 2026).</li><li>Sources differ on the timing of the notice: Katadata said it was issued on Wednesday night (30 December), while kumparan and detikInet said it was sent through the app on Thursday (31 December). No source gives the number of affected customers or names the attacker.</li><li>Katadata noted that the ASTRO app has been downloaded more than five million times on Google Play since its launch in 2021.</li></ul>",
+        "analysisHtml": "<h3>The most dangerous part is the combination of data</h3><p>Payment card information is said to be almost entirely masked and PINs are stored as hashes, so the risk of direct card fraud appears limited. The more real risk comes from the other data combined. A fraudster holding a name, phone number, delivery address and order history can pose as a courier or customer-service agent with a very convincing story, for example citing the victim's last order to ask for an OTP code. That is why ASTRO's warning to be wary of messages claiming to come from ASTRO itself is the most important part of its announcement. It is also worth noting that KTP encryption and PIN hashing are only as safe as the key management and algorithms behind them, and those details were not disclosed.</p><h3>Customer-service chat history: an often-forgotten data store</h3><p>The inclusion of customer-service conversations and withdrawal bank account numbers in the list of affected data is a lesson for many consumer companies. In chats, customers often write information that no official form ever asks for, such as full addresses, photos of transfer receipts or complaints containing personal data. Customer-service systems are often run by operations teams or vendors separate from the security team, with long retention periods. This incident shows that a company's inventory of personal data needs to cover chat and ticketing systems, not only the main transaction databases.</p><h3>What has not been explained</h3><p>ASTRO's announcement does not yet answer several important questions: how many customers are in each data layer, how the attacker got in, how long the unauthorised access lasted before it was identified, and whether third-party systems were involved. No statement from Komdigi has been reported by the media either. The gap of two to three days between identification on 28 December and notice to customers will also be scrutinised, especially given the different dates reported by the media. Without a count of those affected, customers find it hard to judge whether they belong to the small group whose bank accounts and locations were also exposed.</p><h3>An early test before the Personal Data Protection regulation takes effect</h3><p>The incident came less than three weeks before PP 33/2026, the implementing regulation of Law 27/2022 on Personal Data Protection, takes effect on 16 January 2027. The way ASTRO notified customers, reported to Komdigi and opened complaint channels is likely to become an informal reference for other companies on how incident notification works in practice. ASTRO's direct notices to those identified as affected and its complaint channels by email and in-app chat are commonly recommended practice; what is still missing is quantitative information.</p>",
+        "actionHtml": "<h3>For CISOs and DPOs</h3><ol><li>Map every system that stores customer-service conversations and their attachments, including vendors' systems, then set retention periods and automatic masking for bank account numbers, KTP numbers and addresses.</li><li>Retest your incident notification plan before 16 January 2027: who approves the content of the notice, which channels are used, and how long it takes from identification to notifying customers.</li><li>Prepare a notice template that states the data categories, an estimated number of people affected and the steps customers are asked to take, because the absence of numbers fuels speculation.</li></ol><h3>For Heads of Customer Service and Fraud</h3><ol><li>Expect a rise in scams using your brand's name after an incident in the same sector; remind customers that official staff never ask for OTPs or PINs.</li><li>Monitor requests to change withdrawal bank accounts and logins from new devices with extra verification over the coming weeks.</li></ol><h3>For Corporate Security Teams</h3><ol><li>Tell employees who use personal shopping apps on work devices to be wary of messages and calls that quote their order history.</li></ol>",
+        "faqHtml": "<h3>What data was leaked in the ASTRO incident?</h3><p>According to ASTRO, names, phone numbers and email addresses were affected. Some customers also had order history, addresses, encrypted KTP numbers, hashed PINs and masked payment cards affected; a small number had balances, withdrawal bank account numbers, device locations and customer-service chats affected.</p><h3>What should ASTRO users do?</h3><p>ASTRO asked users to change their passwords to strong ones that differ from other accounts, not to share OTPs, PINs or passwords, and to be wary of suspicious messages, emails and calls, including those claiming to be from ASTRO.</p><h3>Are the attacker and the number of victims known?</h3><p>Not yet. The available sources do not name a hacker group, the number of affected customers or any statement from Komdigi. ASTRO said it reported the incident to Komdigi and is coordinating with the relevant authorities.</p>",
+        "dataFigure": "28 Dec",
+        "dataLabel": "date ASTRO identified unauthorised access to its internal systems",
+        "dataSource": "ASTRO notice, via Katadata, kumparan and detikInet, 31 December 2026",
+        "seoTitle": "ASTRO Confirms Customer Data Breach Found on 28 Dec 2026",
+        "seoDescription": "ASTRO confirms unauthorised access found on 28 Dec 2026: customer data, encrypted KTP numbers and withdrawal bank accounts exposed. Analysis for CISOs.",
+        "audience": [
+          "CISO",
+          "DPO",
+          "Head of Customer Service",
+          "Fraud team"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/astro-kebocoran-data-pelanggan-quick-commerce-akses-tanpa-izin-28-desember-en.png"
+      },
+      "ja": {
+        "title": "クイックコマースASTRO、12月28日の不正アクセスを確認　顧客データから出金用口座まで流出",
+        "dek": "クイックコマースアプリのASTROは、2026年12月28日に特定した社内システムへの不正アクセスにより、一部顧客の個人データが露出したことを確認した。対象は氏名や電話番号から出金用の銀行口座番号、カスタマーサービスのチャット履歴まで多層に及び、最大のリスクは今後これらのデータを使った詐欺にある。",
+        "summaryHtml": "<ul><li>ジャカルタ首都圏で即時配送アプリASTROを運営するPT Astro Technologies Indonesiaは、2026年12月28日に社内システムへの不正アクセスを発見し、一部顧客の個人データが露出したと明らかにした（Katadata、detikInet、2026年12月31日）。</li><li>ASTROの通知によると、氏名、電話番号、メールアドレス（登録者のみ）が影響を受けた。一部顧客では注文・決済履歴、バウチャー利用、紹介コード、端末ID、配送先住所、暗号化された住民登録番号（KTP）、ハッシュ化されたアカウントPIN、番号のほぼ全体がマスクされた決済カード情報も対象となった。少数の顧客では残高・ポイント、出金用の銀行口座番号、IPアドレスと端末の位置情報、カスタマーサービスでの会話も影響を受けた。</li><li>ASTROは不正アクセスを遮断し、特定した脆弱性を塞ぎ、修正を再検証したうえで、通信デジタル省（Komdigi）に報告したとしている。People &amp; Governance担当アソシエイト・バイスプレジデントのDavid Lusikooy氏は、迷惑をかけたことを心からおわびすると述べた（kumparan、2026年12月31日）。</li><li>通知の時期については報道が分かれる。Katadataは水曜夜（12月30日）としたが、kumparanとdetikInetは木曜（12月31日）にアプリ経由で送られたと報じた。影響を受けた顧客数や攻撃者に触れた情報源はない。</li><li>Katadataによると、ASTROのアプリは2021年の提供開始以来、Google Playで500万回超ダウンロードされている。</li></ul>",
+        "analysisHtml": "<h3>最も危険なのはデータの組み合わせだ</h3><p>決済カード情報はほぼ全体がマスクされ、PINはハッシュ化して保存されているとされるため、カードの直接的な不正利用リスクは限定的とみられる。より現実的なリスクは、その他のデータの組み合わせにある。氏名、電話番号、配送先住所、注文履歴を握った詐欺師は、配達員やカスタマーサービス担当者を装い、たとえば直近の注文内容を挙げてOTPコードを聞き出すといった、極めて説得力のある手口を使える。ASTRO自身を名乗るメッセージにも注意するよう求めた警告が、今回の発表で最も重要な部分である。KTPの暗号化やPINのハッシュ化の安全性は鍵管理とアルゴリズム次第であり、その詳細は開示されていない点にも留意が必要だ。</p><h3>カスタマーサービスのチャット履歴という見落とされがちなデータ</h3><p>影響を受けたデータにカスタマーサービスでの会話と出金用口座番号が含まれたことは、多くの消費者向け企業にとって教訓となる。顧客はチャットで、正式な入力フォームでは求められない情報、たとえば詳細な住所、振込明細の写真、個人データを含む苦情などを書き込みがちだ。カスタマーサービスのシステムはセキュリティ部門とは別の運用部門やベンダーが管理し、保存期間も長いことが多い。企業の個人データ棚卸しは、主要な取引データベースだけでなく、チャットやチケット管理システムも対象にする必要があることを今回の事案は示している。</p><h3>まだ説明されていないこと</h3><p>ASTROの発表は、いくつかの重要な点に答えていない。各データ層の顧客数、攻撃者の侵入経路、特定までに不正アクセスがどれだけ続いていたか、第三者のシステムが関与したかどうかである。Komdigiの声明も報じられていない。12月28日の特定から顧客への通知まで2～3日の差があることも、報道間で日付が異なるだけに検証の対象となろう。影響を受けた人数が示されなければ、顧客は自分が口座や位置情報まで露出した少数の層に含まれるのか判断しにくい。</p><h3>個人データ保護政令の施行前の初期の試金石</h3><p>今回の事案は、個人データ保護法（2022年法律第27号）の施行規則である政令PP 33/2026が2027年1月16日に施行される3週間足らず前に起きた。ASTROの顧客への通知、Komdigiへの報告、苦情窓口の開設の仕方は、インシデント通知を現場でどう運用するかについて、他社の非公式な参考事例になる可能性が高い。影響を受けたと特定した相手への直接通知や、メールとアプリ内チャットによる苦情窓口の開設は一般に推奨される対応であり、足りないのは定量的な情報である。</p>",
+        "actionHtml": "<h3>CISO・データ保護責任者（DPO）向け</h3><ol><li>ベンダー管理分を含め、カスタマーサービスの会話と添付ファイルを保存するすべてのシステムを洗い出し、銀行口座番号、KTP番号、住所について保存期間と自動マスキングを設定する。</li><li>2027年1月16日までにインシデント通知計画を再検証する。通知内容の承認者、使用するチャネル、特定から顧客通知までの所要時間を確認する。</li><li>データの区分、影響を受けた人数の見込み、顧客に求める対応を盛り込んだ通知のひな型を用意する。数字がなければ憶測を招く。</li></ol><h3>カスタマーサービス・不正対策責任者向け</h3><ol><li>同業他社で事案が起きた後は、自社ブランドを名乗る詐欺の増加を想定し、正規の担当者がOTPやPINを求めることはないと顧客に周知する。</li><li>今後数週間は、出金用口座の変更申請や新しい端末からのログインを追加認証付きで監視する。</li></ol><h3>一般企業のセキュリティ部門向け</h3><ol><li>業務端末で個人の買い物アプリを使う従業員に対し、注文履歴に言及するメッセージや電話に注意するよう呼びかける。</li></ol>",
+        "faqHtml": "<h3>ASTROの事案で流出したデータは何か？</h3><p>ASTROによると、氏名、電話番号、メールアドレスが影響を受けた。一部顧客では注文履歴、住所、暗号化されたKTP番号、ハッシュ化されたPIN、マスクされた決済カード、少数の顧客では残高、出金用口座番号、端末の位置情報、カスタマーサービスのチャットも対象となった。</p><h3>ASTROの利用者は何をすべきか？</h3><p>ASTROは、他のアカウントと異なる強固なパスワードへの変更、OTP・PIN・パスワードを共有しないこと、ASTROを名乗るものを含め不審なメッセージ、メール、電話に注意することを求めている。</p><h3>攻撃者や被害者数は判明しているか？</h3><p>まだ判明していない。報道ではハッカー集団名、影響を受けた顧客数、Komdigiの声明はいずれも示されていない。ASTROはKomdigiに報告し、関係当局と連携しているとしている。</p>",
+        "dataFigure": "12月28日",
+        "dataLabel": "ASTROが社内システムへの不正アクセスを特定した日",
+        "dataSource": "ASTROの通知（Katadata、kumparan、detikInet経由、2026年12月31日）",
+        "seoTitle": "ASTRO、12月28日の不正アクセスで顧客データ流出を確認",
+        "seoDescription": "インドネシアの即時配送アプリASTROが2026年12月28日の不正アクセスを確認。顧客データや出金用口座が露出。CISO向けに論点と対応を解説。",
+        "audience": [
+          "CISO",
+          "データ保護責任者",
+          "カスタマーサービス責任者",
+          "不正対策担当"
+        ],
+        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/astro-kebocoran-data-pelanggan-quick-commerce-akses-tanpa-izin-28-desember-ja.png"
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/astro-kebocoran-data-pelanggan-quick-commerce-akses-tanpa-izin-28-desember.png"
+    },
     {
       "slug": "whatsapp-enkripsi-pascakuantum-chat-pribadi-meta-akhir-2027-layanan-pelanggan",
       "category": "Customer Engagement & CX",
@@ -9587,487 +10325,6 @@
         "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/indointernet-edge-resmi-delisting-aset-rp15-triliun-ekspansi-pusat-data-ja.jpg"
       },
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/indointernet-edge-resmi-delisting-aset-rp15-triliun-ekspansi-pusat-data.jpg"
-    },
-    {
-      "slug": "grabacademy-openai-latih-merchant-chatgpt-adopsi-ai-bisnis-26-persen",
-      "title": "GrabAcademy Gandeng OpenAI Latih Merchant Kuliner Pakai ChatGPT, Saat Baru 26% Bisnis Indonesia Terapkan AI",
-      "category": "Marketing Technology",
-      "articleType": "analisis",
-      "dek": "Grab Indonesia dan OpenAI memulai pelatihan AI bagi 50 merchant kuliner di Jakarta dengan akses ChatGPT Plus gratis tiga bulan, bagian dari target regional 30.000 merchant dan pengemudi di Asia Tenggara. Program ini menyasar celah antara keyakinan dan penerapan AI, dan memperlihatkan bagaimana platform mulai menjadi penyedia alat pemasaran bagi mitranya.",
-      "summaryHtml": "<ul><li>GrabAcademy, unit pengembangan keterampilan Grab, bekerja sama dengan OpenAI melatih mitra merchant memakai AI. Peluncuran digelar di Jakarta pada Senin, 30 November 2026, melibatkan 50 perwakilan mitra GrabMerchant kuliner terpilih (Katadata, Koran Jakarta).</li><li>Merchant yang menyelesaikan pelatihan tahap awal mendapat ChatGPT Plus gratis selama tiga bulan. Materi berbasis kurikulum OpenAI Academy yang disesuaikan untuk usaha kuliner: ide menu, memahami pelanggan, strategi pemasaran, konten media sosial, dan respons ulasan pelanggan (Katadata, Koran Jakarta, Suara).</li><li>Mich Goh dari OpenAI menyebut target pelatihan 30.000 merchant dan pengemudi di Asia Tenggara; Indonesia negara ketiga setelah Singapura dan Thailand (Katadata).</li><li>CEO Grab Indonesia Neneng Goenadi mengatakan, “Satu dari empat merchant sudah menggunakan Merchant AI.” Menurutnya, pengguna fitur itu mencatat kenaikan laba 15% (Katadata). Koran Jakarta menyebut fitur asisten AI di aplikasi GrabMerchant, tersedia sejak 2025, dipakai lebih dari 400.000 mitra merchant.</li><li>Mengutip SEA Mid-Market AI Adoption Index 2026 dari Pertama Partners, 93% bisnis Indonesia meyakini manfaat AI, tetapi baru 26% yang menerapkannya. Deputi Kementerian UMKM Temmy Satya Permana mengatakan, “Salah satu kunci untuk mendorong UMKM naik kelas adalah meningkatkan produktivitas” (Koran Jakarta).</li></ul>",
-      "analysisHtml": "<h3>Platform menjadi penyedia alat pemasaran</h3><p>Fitur asisten AI Grab sudah membantu merchant menganalisis data toko, mengelola menu, dan menyusun strategi promosi. Pelatihan ChatGPT menambah lapisan kedua: konten, deskripsi menu, dan balasan ulasan dibuat dengan alat umum. Bagi pemasar, artinya banyak usaha kecil kini memperoleh kemampuan pembuatan konten dan analisis yang dulu membutuhkan agensi atau perangkat lunak berbayar, dengan biaya yang ditanggung platform dan mitra teknologinya.</p><h3>Membaca angka 15% dengan hati-hati</h3><p>Klaim kenaikan laba 15% berasal dari Grab dan tidak disertai metodologi. Merchant yang lebih dulu mengadopsi alat baru biasanya juga lebih aktif dan lebih besar, sehingga sebagian selisih kemungkinan mencerminkan profil penggunanya, bukan semata efek AI. Ada pula perbedaan cara penyajian: satu dari empat merchant menurut Katadata, lebih dari 400.000 merchant menurut Koran Jakarta. Kedua angka belum tentu bertentangan, tetapi tidak bisa dibandingkan tanpa jumlah total merchant.</p><h3>Celah 93% versus 26% adalah soal keterampilan</h3><p>Kesenjangan antara keyakinan dan penerapan menunjukkan hambatan utama bukan kesadaran, melainkan kemampuan memakai alat untuk pekerjaan sehari-hari. Itu sebabnya program memilih pendekatan praktik langsung dan pelatihan melalui pelatih. Skalanya masih kecil, 50 merchant pada tahap awal, sehingga dampaknya terhadap ekosistem baru akan terlihat jika modul daring yang dijanjikan benar-benar diperluas.</p><h3>Yang perlu dicermati</h3><p>Perlu dicermati apa yang terjadi setelah tiga bulan akses gratis berakhir, dan apakah merchant akan bergantung pada alat yang biayanya kelak ditanggung sendiri. Pesan pemerintah agar merchant tetap menjadi pengendali dan kritis terhadap jawaban AI juga relevan: konten yang dihasilkan massal dengan alat yang sama berisiko membuat menu dan promosi antarmerchant makin seragam.</p>",
-      "actionHtml": "<h3>Untuk CMO dan Brand Manager</h3><ol><li>Asumsikan mitra ritel dan merchant di platform mulai memakai AI untuk konten; siapkan pedoman merek, deskripsi produk, dan aset resmi yang mudah dipakai ulang agar tidak terdistorsi.</li><li>Pantau kualitas ulasan dan balasan di platform pengantaran sebagai bagian dari pengukuran reputasi.</li></ol><h3>Untuk Kepala Penjualan dan Kemitraan</h3><ol><li>Pertimbangkan program pelatihan AI serupa bagi distributor atau mitra kecil Anda, dengan metrik hasil yang jelas, bukan hanya jumlah peserta.</li></ol><h3>Untuk Vendor Martech</h3><ol><li>Bersiaplah bersaing dengan alat umum yang dibundel platform; diferensiasi kemungkinan ada pada integrasi data penjualan dan pengukuran dampak, bukan pada pembuatan teks.</li></ol>",
-      "faqHtml": "<h3>Apa program GrabAcademy dan OpenAI?</h3><p>Pelatihan AI bagi mitra merchant Grab, dimulai dengan 50 merchant kuliner di Jakarta pada 30 November 2026. Peserta yang menyelesaikan pelatihan mendapat ChatGPT Plus gratis tiga bulan.</p><h3>Berapa tingkat adopsi AI bisnis di Indonesia?</h3><p>Menurut SEA Mid-Market AI Adoption Index 2026 dari Pertama Partners, 93% bisnis Indonesia meyakini manfaat AI, tetapi baru 26% yang menerapkannya.</p><h3>Berapa target program Grab dan OpenAI di Asia Tenggara?</h3><p>Melatih 30.000 merchant dan pengemudi; Indonesia menjadi negara ketiga setelah Singapura dan Thailand.</p>",
-      "dataFigure": "26%",
-      "dataLabel": "bisnis Indonesia yang sudah menerapkan AI, padahal 93% meyakini manfaatnya",
-      "dataSource": "Pertama Partners, SEA Mid-Market AI Adoption Index 2026, via Koran Jakarta dan Suara, 30 November 2026",
-      "chart": {
-        "bars": [
-          {
-            "label": "Yakin AI",
-            "value": 93,
-            "display": "93%"
-          },
-          {
-            "label": "Sudah pakai",
-            "value": 26,
-            "display": "26%"
-          }
-        ]
-      },
-      "audience": [
-        "CMO",
-        "Brand Manager",
-        "Kepala Kemitraan",
-        "Vendor Martech"
-      ],
-      "tags": [
-        "Deals",
-        "Grab",
-        "GrabAcademy",
-        "OpenAI",
-        "ChatGPT",
-        "UMKM",
-        "Pemasaran AI"
-      ],
-      "sources": [
-        {
-          "name": "Katadata",
-          "title": "GrabAcademy Gandeng OpenAI Dorong Merchant Gunakan Kecerdasan Buatan",
-          "url": "https://katadata.co.id/digital/teknologi/6b0d7134e67ff/grabacademy-gandeng-openai-dorong-merchant-gunakan-kecerdasan-buatan",
-          "date": "2026-11-30"
-        },
-        {
-          "name": "Koran Jakarta",
-          "title": "GrabAcademy dan OpenAI Latih UMKM Kuliner Manfaatkan AI untuk Kembangkan Bisnis",
-          "url": "https://koran-jakarta.com/2026-11-30/grabacademy-dan-openai-latih-umkm-kuliner-manfaatkan-ai-untuk-mengembangkan-bisnis",
-          "date": "2026-11-30"
-        },
-        {
-          "name": "Suara",
-          "title": "Bagaimana ChatGPT Bisa Membantu Warung Kecil Bersaing di Era Digital?",
-          "url": "https://www.suara.com/tekno/2026/11/30/203047/bagaimana-chatgpt-bisa-membantu-warung-kecil-bersaing-di-era-digital",
-          "date": "2026-11-30"
-        }
-      ],
-      "seoTitle": "GrabAcademy dan OpenAI Latih Merchant ChatGPT, Adopsi AI 26%",
-      "seoDescription": "GrabAcademy dan OpenAI latih 50 merchant kuliner pakai ChatGPT, target 30.000 di Asia Tenggara. Baru 26% bisnis Indonesia terapkan AI. Dampak bagi pemasar.",
-      "publishAt": "2026-12-01T10:30:00+07:00",
-      "language": "id",
-      "en": {
-        "title": "GrabAcademy and OpenAI Train Food Merchants on ChatGPT as Only 26% of Indonesian Businesses Apply AI",
-        "dek": "Grab Indonesia and OpenAI began AI training for 50 food merchants in Jakarta with three months of free ChatGPT Plus, part of a regional target of 30,000 merchants and drivers in Southeast Asia. The programme targets the gap between belief in AI and its use, and shows how platforms are becoming marketing tool providers for their partners.",
-        "summaryHtml": "<ul><li>GrabAcademy, Grab's skills unit, is working with OpenAI to train merchant partners to use AI. The launch took place in Jakarta on Monday, 30 November 2026, with 50 selected GrabMerchant food partners (Katadata, Koran Jakarta).</li><li>Merchants who complete the first-stage training receive three months of free ChatGPT Plus. The material is based on the OpenAI Academy curriculum adapted for food businesses: menu ideas, understanding customers, marketing strategy, social media content and responding to customer reviews (Katadata, Koran Jakarta, Suara).</li><li>Mich Goh of OpenAI said the target is to train 30,000 merchants and drivers in Southeast Asia; Indonesia is the third country after Singapore and Thailand (Katadata).</li><li>Grab Indonesia CEO Neneng Goenadi said one in four merchants already uses Merchant AI, and that users of the feature recorded a 15% rise in profit (Katadata). Koran Jakarta says the AI assistant in the GrabMerchant app, available since 2025, is used by more than 400,000 merchant partners.</li><li>Citing Pertama Partners' SEA Mid-Market AI Adoption Index 2026, 93% of Indonesian businesses believe in AI's benefits, but only 26% have applied it. Temmy Satya Permana, Deputy at the Ministry of MSMEs, said raising productivity is one key to helping small businesses scale up (Koran Jakarta).</li></ul>",
-        "analysisHtml": "<h3>The platform becomes a marketing tool provider</h3><p>Grab's AI assistant already helps merchants analyse store data, manage menus and draft promotion strategies. The ChatGPT training adds a second layer: content, menu descriptions and review replies produced with a general-purpose tool. For marketers, this means many small businesses are gaining content and analysis capabilities that once required an agency or paid software, with the cost carried by the platform and its technology partner.</p><h3>Reading the 15% figure with care</h3><p>The 15% profit claim comes from Grab and is not accompanied by a methodology. Merchants who adopt new tools early are often more active and larger, so part of the gap likely reflects the profile of users, not the AI effect alone. The figures are also presented differently: one in four merchants according to Katadata, more than 400,000 merchants according to Koran Jakarta. They do not necessarily conflict, but cannot be compared without the total number of merchants.</p><h3>The 93% versus 26% gap is about skills</h3><p>The gap between belief and adoption suggests the main barrier is not awareness but the ability to use tools for daily work. That is why the programme chose hands-on practice and train-the-trainer delivery. Its scale is still small, 50 merchants in the first stage, so ecosystem impact will only show if the promised online modules are actually expanded.</p><h3>What to watch</h3><p>It is worth watching what happens after the three months of free access end, and whether merchants will depend on tools whose cost they will eventually bear. The government's message that merchants should stay in control and critical of AI answers is also relevant: content mass-produced with the same tool risks making menus and promotions across merchants more uniform.</p>",
-        "actionHtml": "<h3>For CMOs and Brand Managers</h3><ol><li>Assume retail partners and merchants on platforms are starting to use AI for content; prepare brand guidelines, product descriptions and official assets that are easy to reuse so they are not distorted.</li><li>Monitor the quality of reviews and replies on delivery platforms as part of reputation measurement.</li></ol><h3>For Heads of Sales and Partnerships</h3><ol><li>Consider similar AI training for your distributors or small partners, with clear outcome metrics, not only participant counts.</li></ol><h3>For Martech Vendors</h3><ol><li>Prepare to compete with general-purpose tools bundled by platforms; differentiation will likely lie in sales data integration and impact measurement, not text generation.</li></ol>",
-        "faqHtml": "<h3>What is the GrabAcademy and OpenAI programme?</h3><p>AI training for Grab merchant partners, starting with 50 food merchants in Jakarta on 30 November 2026. Participants who complete the training receive three months of free ChatGPT Plus.</p><h3>What is the AI adoption rate among Indonesian businesses?</h3><p>According to Pertama Partners' SEA Mid-Market AI Adoption Index 2026, 93% of Indonesian businesses believe in AI's benefits, but only 26% have applied it.</p><h3>What is the Grab and OpenAI target in Southeast Asia?</h3><p>To train 30,000 merchants and drivers; Indonesia is the third country after Singapore and Thailand.</p>",
-        "dataFigure": "26%",
-        "dataLabel": "Indonesian businesses that have applied AI, although 93% believe in its benefits",
-        "dataSource": "Pertama Partners, SEA Mid-Market AI Adoption Index 2026, via Koran Jakarta and Suara, 30 November 2026",
-        "chart": {
-          "bars": [
-            {
-              "label": "Believe",
-              "value": 93,
-              "display": "93%"
-            },
-            {
-              "label": "Applied",
-              "value": 26,
-              "display": "26%"
-            }
-          ]
-        },
-        "seoTitle": "GrabAcademy, OpenAI Train Merchants; 26% Use AI in Indonesia",
-        "seoDescription": "GrabAcademy and OpenAI train 50 Jakarta food merchants on ChatGPT, targeting 30,000 in SEA. Only 26% of Indonesian businesses apply AI. What it means.",
-        "audience": [
-          "CMO",
-          "Brand Manager",
-          "Head of Partnerships",
-          "Martech Vendor"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/grabacademy-openai-latih-merchant-chatgpt-adopsi-ai-bisnis-26-persen-en.jpg"
-      },
-      "ja": {
-        "title": "GrabAcademyとOpenAI、飲食加盟店にChatGPT研修　AIを導入済みのインドネシア企業は26%",
-        "dek": "Grab IndonesiaとOpenAIは、ジャカルタの飲食加盟店50店を対象に、ChatGPT Plusを3カ月無償提供するAI研修を始めた。東南アジアで加盟店と運転手計3万人を育成する地域目標の一環だ。AIへの期待と実際の導入の差を埋める取り組みで、プラットフォームが提携先へのマーケティングツール提供者になりつつあることも示している。",
-        "summaryHtml": "<ul><li>Grabの人材育成部門GrabAcademyはOpenAIと組み、加盟店にAI活用を教える。発足式は2026年11月30日（月）にジャカルタで開かれ、選抜されたGrabMerchantの飲食加盟店50店が参加した（Katadata、Koran Jakarta）。</li><li>初期段階の研修を修了した加盟店は、ChatGPT Plusを3カ月間無料で使える。教材はOpenAI Academyのカリキュラムを飲食業向けに調整したもので、メニュー開発、顧客理解、マーケティング戦略、SNSコンテンツ、顧客レビューへの返信を扱う（Katadata、Koran Jakarta、Suara）。</li><li>OpenAIのMich Goh氏は、東南アジアで加盟店と運転手計3万人の研修を目標とし、インドネシアはシンガポール、タイに続く3カ国目だと述べた（Katadata）。</li><li>Grab IndonesiaのNeneng Goenadi CEOは、加盟店の4店に1店がすでにMerchant AIを使っており、利用店の利益は15%増えたと述べた（Katadata）。Koran Jakartaによると、2025年から提供されているGrabMerchantアプリのAIアシスタントは40万店超の加盟店が利用している。</li><li>Pertama Partnersの「SEA Mid-Market AI Adoption Index 2026」によると、インドネシア企業の93%がAIの効果を信じているが、導入済みは26%にとどまる。UMKM省のTemmy Satya Permana次官補は、生産性向上が中小零細企業の成長の鍵の一つだと述べた（Koran Jakarta）。</li></ul>",
-        "analysisHtml": "<h3>プラットフォームがマーケティングツールの提供者に</h3><p>GrabのAIアシスタントは、すでに加盟店の店舗データ分析、メニュー管理、販促戦略の立案を支援している。ChatGPT研修はそこに第2の層を加える。コンテンツ、メニュー説明、レビューへの返信を汎用ツールで作るものだ。マーケターにとっては、かつて広告代理店や有料ソフトが必要だったコンテンツ制作と分析の能力を、多数の小規模事業者がプラットフォームとその技術パートナーの負担で手に入れつつあることを意味する。</p><h3>「15%」の数字は慎重に読む</h3><p>利益15%増はGrabの主張で、算出方法は示されていない。新しいツールを早く導入する加盟店は、もともと活動的で規模も大きい傾向があり、差の一部はAIの効果ではなく利用者の属性を反映している可能性がある。数字の示し方も異なる。Katadataでは加盟店の4店に1店、Koran Jakartaでは40万店超だ。両者は必ずしも矛盾しないが、加盟店の総数が分からなければ比較できない。</p><h3>93%と26%の差はスキルの問題</h3><p>期待と導入の差は、主な障壁が認知ではなく、日常業務でツールを使いこなす能力にあることを示す。研修が実践形式と講師育成型を選んだのはそのためだ。ただし初期段階は50店と規模が小さく、エコシステムへの影響は約束されたオンライン教材が実際に拡大されて初めて見えてくる。</p><h3>注目点</h3><p>3カ月の無料期間終了後にどうなるか、加盟店がいずれ自己負担となるツールに依存するようになるかは注視が必要だ。加盟店はAIの回答に批判的であり主導権を保つべきだという政府のメッセージも重要だ。同じツールで大量に作られたコンテンツは、加盟店間のメニューや販促を画一化させる恐れがある。</p>",
-        "actionHtml": "<h3>CMO・ブランドマネジャー</h3><ol><li>小売パートナーやプラットフォーム上の加盟店がコンテンツ作成にAIを使い始めていると想定し、歪められないよう再利用しやすいブランドガイドライン、商品説明、公式素材を整える。</li><li>デリバリープラットフォーム上のレビューと返信の質を、評判管理の指標として監視する。</li></ol><h3>営業・パートナー責任者</h3><ol><li>代理店や小規模パートナー向けに同様のAI研修を検討し、参加者数だけでなく明確な成果指標を設ける。</li></ol><h3>マーテックベンダー</h3><ol><li>プラットフォームが無償で組み込む汎用ツールとの競争に備える。差別化は文章生成ではなく、販売データとの連携と効果測定にある可能性が高い。</li></ol>",
-        "faqHtml": "<h3>GrabAcademyとOpenAIの取り組みとは</h3><p>Grab加盟店向けのAI研修で、2026年11月30日にジャカルタの飲食加盟店50店から始まった。修了者はChatGPT Plusを3カ月無料で利用できる。</p><h3>インドネシア企業のAI導入率は</h3><p>Pertama Partnersの「SEA Mid-Market AI Adoption Index 2026」によると、93%がAIの効果を信じているが、導入済みは26%にとどまる。</p><h3>東南アジアでの目標規模は</h3><p>加盟店と運転手計3万人の研修で、インドネシアはシンガポール、タイに続く3カ国目となる。</p>",
-        "dataFigure": "26%",
-        "dataLabel": "AIを導入済みのインドネシア企業の割合（効果を信じる企業は93%）",
-        "dataSource": "Pertama Partners「SEA Mid-Market AI Adoption Index 2026」（Koran Jakarta、Suara経由、2026年11月30日）",
-        "chart": {
-          "bars": [
-            {
-              "label": "効果を信じる",
-              "value": 93,
-              "display": "93%"
-            },
-            {
-              "label": "導入済み",
-              "value": 26,
-              "display": "26%"
-            }
-          ]
-        },
-        "seoTitle": "Grab×OpenAI加盟店AI研修、導入率26%",
-        "seoDescription": "GrabAcademyとOpenAIがジャカルタの飲食加盟店50店にChatGPT研修、東南アジアで3万人目標。インドネシア企業のAI導入は26%。マーケターへの影響を解説。",
-        "audience": [
-          "CMO",
-          "ブランドマネジャー",
-          "パートナー責任者",
-          "マーテックベンダー"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/grabacademy-openai-latih-merchant-chatgpt-adopsi-ai-bisnis-26-persen-ja.jpg"
-      },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/grabacademy-openai-latih-merchant-chatgpt-adopsi-ai-bisnis-26-persen.jpg"
-    },
-    {
-      "slug": "bssn-koordinasi-insiden-siber-mekari-jurnal-laporan-forensik",
-      "title": "BSSN Terima Laporan Resmi Insiden Siber Mekari Jurnal 27 November, Mekari Janji Serahkan Hasil Forensik",
-      "category": "Cybersecurity & Data Protection",
-      "articleType": "berita",
-      "dek": "Badan Siber dan Sandi Negara (BSSN) menyatakan menerima pemberitahuan resmi insiden keamanan siber dari pengelola Mekari Jurnal pada 27 November 2026 dan kini berkoordinasi menangani kasus itu. Ini perkembangan baru setelah Mekari menyatakan sistemnya diserang pihak eksternal: insiden SaaS keuangan dan HR kini masuk jalur regulator, sementara status data pelanggan belum dijelaskan.",
-      "summaryHtml": "<ul><li>Juru Bicara BSSN Dr. Prabaswari menyatakan BSSN menerima laporan insiden keamanan siber dari pengelola Mekari Jurnal melalui email pada Jumat, 27 November 2026. Surat itu memuat kronologi awal, penonaktifan layanan sebagai langkah pencegahan untuk melindungi data pelanggan, dan investigasi yang masih dijalankan tim teknis dan keamanan internal Mekari (Antara).</li><li>Menurut BSSN, Mekari akan menyampaikan informasi lanjutan dan laporan setelah pemulihan layanan dan investigasi forensik selesai. Prabaswari mengatakan, “BSSN menindaklanjuti informasi tersebut sesuai dengan tugas dan kewenangannya” (Antara, VIVA).</li><li>Sebelumnya, lewat Instagram pada 25 November, Mekari menyebut aktivitas tidak biasa yang terdeteksi sebagai serangan siber eksternal dan menonaktifkan sementara sebagian besar layanannya. Sejumlah perusahaan tidak dapat menyelesaikan penggajian tepat waktu (Antara).</li><li>BSSN meminta penyedia layanan digital membangun Tim Tanggap Insiden Siber (TTIS), melakukan audit dan pengujian keamanan berkala, menerapkan sistem manajemen keamanan informasi, serta menyiapkan deteksi dini, cadangan data, dan pemulihan (Antara, VIVA).</li><li>Kepada pengguna, BSSN menyarankan autentikasi dua faktor, kata sandi unik, pemeriksaan sesi login yang tidak dikenal, dan tidak membagikan OTP. “Pada akhirnya, keamanan siber juga merupakan tanggung jawab bersama,” kata Prabaswari (Antara).</li></ul>",
-      "analysisHtml": "<h3>Dari pengumuman media sosial ke jalur regulator</h3><p>Perkembangan ini menggeser kasus dari ranah komunikasi perusahaan ke ranah pengawasan. Sejak <a href=\"https://www.b2btechasia.com/id/review/mekari-serangan-siber-5-layanan-dibatasi-talenta-pembayaran-gaji\">laporan awal kami</a>, informasi publik hanya berasal dari unggahan dan surat terbuka Mekari. Kini ada catatan resmi bahwa pemberitahuan formal masuk ke BSSN dua hari setelah gangguan terdeteksi, dan bahwa laporan forensik dijanjikan setelah pemulihan. Bagi pelanggan korporat, ini berarti akan ada dokumen yang bisa dirujuk saat menilai risiko, meskipun waktunya belum pasti.</p><h3>Yang belum terjawab: data pelanggan</h3><p>Baik Mekari maupun BSSN, dalam sumber yang tersedia, belum menyatakan apakah ada data pelanggan yang terdampak atau keluar dari sistem. Penonaktifan layanan disebut sebagai pencegahan untuk melindungi data, bukan konfirmasi kebocoran. Pembaca sebaiknya tidak menarik kesimpulan ke arah mana pun sebelum hasil forensik disampaikan. Judul sebagian media menyebut BSSN melakukan investigasi, tetapi isi pernyataan BSSN menggambarkan koordinasi dan tindak lanjut, sementara investigasi teknis dijalankan tim internal Mekari.</p><h3>Pelajaran bagi pembeli SaaS keuangan dan HR</h3><p>Insiden ini menunjukkan bahwa risiko vendor SaaS tidak berhenti pada pertanyaan apakah data aman. Penonaktifan layanan sebagai langkah pencegahan, yang wajar dari sisi keamanan, langsung berdampak pada proses gaji pelanggan. Artinya, rencana kelangsungan bisnis perusahaan pengguna perlu mengasumsikan bahwa vendor bisa sengaja mematikan layanan dalam hitungan jam, bukan hanya mengalami gangguan teknis.</p><h3>Yang perlu dicermati berikutnya</h3><p>Isi laporan forensik, termasuk vektor serangan dan cakupan sistem yang terdampak, akan menentukan apakah insiden ini menjadi kasus tata kelola vendor yang lebih luas. Perlu juga dicermati apakah ada pernyataan resmi soal data pribadi, yang akan menentukan kewajiban lanjutan bagi Mekari maupun pelanggannya sebagai pengendali data.</p>",
-      "actionHtml": "<h3>Untuk CISO</h3><ol><li>Minta salinan atau ringkasan laporan forensik dari setiap vendor SaaS yang mengalami insiden, dan tetapkan hak itu dalam kontrak.</li><li>Rotasi kredensial dan token integrasi yang menghubungkan sistem internal dengan layanan SaaS yang terdampak.</li><li>Waspadai pesan yang mengatasnamakan vendor terdampak; BSSN mengingatkan agar OTP dan kata sandi tidak dibagikan.</li></ol><h3>Untuk CIO dan CFO</h3><ol><li>Uji prosedur penggajian dan penagihan manual jika platform SaaS dinonaktifkan selama beberapa hari.</li><li>Simpan ekspor data penggajian dan akuntansi berkala di luar platform vendor.</li></ol><h3>Untuk Vendor SaaS</h3><ol><li>Siapkan TTIS dan alur pemberitahuan ke BSSN serta pelanggan sebelum insiden terjadi, termasuk templat komunikasi status layanan.</li></ol>",
-      "faqHtml": "<h3>Apakah BSSN menyelidiki insiden Mekari?</h3><p>BSSN menyatakan menerima pemberitahuan resmi pada 27 November 2026 dan berkoordinasi serta menindaklanjuti sesuai kewenangannya. Investigasi teknis dijalankan tim internal Mekari, yang akan menyerahkan laporan forensik setelah pemulihan.</p><h3>Apakah data pelanggan Mekari bocor?</h3><p>Hingga sumber terbaru, baik Mekari maupun BSSN belum menyatakan ada data pelanggan yang bocor. Mekari menyebut penonaktifan layanan sebagai langkah pencegahan untuk melindungi data.</p><h3>Apa yang disarankan BSSN kepada pengguna platform digital?</h3><p>Mengaktifkan autentikasi dua faktor, memakai kata sandi unik, memeriksa sesi login yang tidak dikenal, dan tidak membagikan kata sandi atau OTP.</p>",
-      "dataFigure": "27 Nov",
-      "dataLabel": "tanggal BSSN menerima pemberitahuan resmi insiden siber dari pengelola Mekari Jurnal",
-      "dataSource": "BSSN via Antara, 29 November 2026",
-      "audience": [
-        "CISO",
-        "CIO",
-        "CFO",
-        "Direktur HR"
-      ],
-      "tags": [
-        "Mekari",
-        "Mekari Jurnal",
-        "BSSN",
-        "Insiden siber",
-        "SaaS",
-        "Risiko vendor"
-      ],
-      "sources": [
-        {
-          "name": "Antara",
-          "title": "BSSN koordinasikan penanganan insiden keamanan siber Mekari",
-          "url": "https://www.antaranews.com/berita/5886175/bssn-koordinasikan-penanganan-insiden-keamanan-siber-mekari",
-          "date": "2026-11-29"
-        },
-        {
-          "name": "VIVA",
-          "title": "BSSN Turun Tangan Investigasi Insiden Keamanan Siber Mekari Jurnal",
-          "url": "https://gadget.viva.co.id/tech/53807-bssn-turun-tangan-investigasi-insiden-keamanan-siber-mekari-jurnal",
-          "date": "2026-11-30"
-        },
-        {
-          "name": "Antara",
-          "title": "BSSN imbau pengguna platform digital terapkan praktik keamanan siber",
-          "url": "https://www.antaranews.com/berita/5886379/bssn-imbau-pengguna-platform-digital-terapkan-praktik-keamanan-siber",
-          "date": "2026-11-29"
-        }
-      ],
-      "seoTitle": "BSSN Terima Laporan Insiden Siber Mekari Jurnal 27 November",
-      "seoDescription": "BSSN terima laporan resmi insiden siber Mekari Jurnal pada 27 November 2026 dan berkoordinasi. Mekari janji serahkan laporan forensik. Pelajaran SaaS.",
-      "publishAt": "2026-12-01T09:00:00+07:00",
-      "language": "id",
-      "en": {
-        "title": "BSSN Received Formal Notice of Mekari Jurnal Cyber Incident on 27 November; Mekari Pledges Forensic Findings",
-        "dek": "Indonesia's National Cyber and Crypto Agency (BSSN) says it received a formal cybersecurity incident notice from the operator of Mekari Jurnal on 27 November 2026 and is coordinating the response. It is a new development after Mekari said its systems were attacked by an external party: the finance and HR SaaS incident has now entered the regulator's channel, while the status of customer data has not been explained.",
-        "summaryHtml": "<ul><li>BSSN spokesperson Dr. Prabaswari said BSSN received an incident report from the operator of Mekari Jurnal by email on Friday, 27 November 2026. The letter covered an initial chronology, service deactivation as a precaution to protect customer data, and an investigation still being run by Mekari's internal technical and security teams (Antara).</li><li>According to BSSN, Mekari will share further information and a report after service recovery and the forensic investigation are complete. Prabaswari said BSSN is following up on the information in line with its duties and authority (Antara, VIVA).</li><li>Earlier, on Instagram on 25 November, Mekari described the unusual activity it detected as an external cyberattack and temporarily disabled most of its services. Several companies could not complete payroll on time (Antara).</li><li>BSSN urged digital service providers to build a Cyber Incident Response Team (TTIS), run periodic security audits and tests, apply an information security management system, and prepare early detection, backup and recovery (Antara, VIVA).</li><li>For users, BSSN advised two-factor authentication, unique passwords, checking unknown login sessions and not sharing OTPs. Prabaswari said cybersecurity is ultimately a shared responsibility (Antara).</li></ul>",
-        "analysisHtml": "<h3>From a social media notice to the regulator's channel</h3><p>This development moves the case from corporate communications to oversight. Since <a href=\"https://www.b2btechasia.com/review/mekari-serangan-siber-5-layanan-dibatasi-talenta-pembayaran-gaji\">our first report</a>, public information came only from Mekari's posts and open letter. There is now an official record that a formal notice reached BSSN two days after the disruption was detected, and that a forensic report has been promised after recovery. For corporate customers, this means there will be a document to refer to when assessing risk, although the timing is not yet certain.</p><h3>Still unanswered: customer data</h3><p>In the available sources, neither Mekari nor BSSN has said whether any customer data was affected or left the system. The service shutdown is described as a precaution to protect data, not as confirmation of a leak. Readers should not draw conclusions either way before the forensic results are shared. Some headlines say BSSN is investigating, but BSSN's statement describes coordination and follow-up, while the technical investigation is run by Mekari's internal team.</p><h3>Lessons for buyers of finance and HR SaaS</h3><p>The incident shows that SaaS vendor risk does not stop at whether data is safe. A precautionary shutdown, reasonable from a security standpoint, immediately hit customers' payroll. Customer business continuity plans therefore need to assume that a vendor may deliberately switch off services within hours, not only suffer technical outages.</p><h3>What to watch next</h3><p>The content of the forensic report, including the attack vector and the scope of affected systems, will determine whether this becomes a broader vendor governance case. It is also worth watching for any official statement on personal data, which would determine further obligations for Mekari and for its customers as data controllers.</p>",
-        "actionHtml": "<h3>For CISOs</h3><ol><li>Request a copy or summary of the forensic report from any SaaS vendor that suffers an incident, and make that a contractual right.</li><li>Rotate credentials and integration tokens connecting internal systems with affected SaaS services.</li><li>Be alert to messages impersonating the affected vendor; BSSN warns users not to share OTPs or passwords.</li></ol><h3>For CIOs and CFOs</h3><ol><li>Test manual payroll and billing procedures in case a SaaS platform is disabled for several days.</li><li>Keep regular exports of payroll and accounting data outside the vendor's platform.</li></ol><h3>For SaaS Vendors</h3><ol><li>Set up a TTIS and a notification path to BSSN and customers before an incident occurs, including service-status communication templates.</li></ol>",
-        "faqHtml": "<h3>Is BSSN investigating the Mekari incident?</h3><p>BSSN says it received a formal notice on 27 November 2026 and is coordinating and following up within its authority. The technical investigation is run by Mekari's internal team, which will submit a forensic report after recovery.</p><h3>Was Mekari customer data leaked?</h3><p>As of the latest sources, neither Mekari nor BSSN has said that customer data was leaked. Mekari describes the service shutdown as a precaution to protect data.</p><h3>What does BSSN advise digital platform users?</h3><p>Enable two-factor authentication, use unique passwords, check unknown login sessions, and never share passwords or OTPs.</p>",
-        "dataFigure": "Nov 27",
-        "dataLabel": "date BSSN received a formal cyber incident notice from the operator of Mekari Jurnal",
-        "dataSource": "BSSN via Antara, 29 November 2026",
-        "seoTitle": "BSSN Gets Formal Notice of Mekari Jurnal Cyber Incident",
-        "seoDescription": "Indonesia's BSSN received a formal Mekari Jurnal cyber incident notice on 27 Nov 2026 and is coordinating; Mekari pledges forensic findings. SaaS lessons.",
-        "audience": [
-          "CISO",
-          "CIO",
-          "CFO",
-          "HR Director"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bssn-koordinasi-insiden-siber-mekari-jurnal-laporan-forensik-en.jpg"
-      },
-      "ja": {
-        "title": "BSSN、Mekari Jurnalのサイバー事案で11月27日に正式報告受理　Mekariはフォレンジック結果の提出を約束",
-        "dek": "インドネシア国家サイバー暗号庁（BSSN）は、会計SaaS「Mekari Jurnal」の運営会社から2026年11月27日にサイバーセキュリティ事案の正式通知を受け、対応を調整していると明らかにした。Mekariが外部からの攻撃を公表した後の新たな展開で、財務・人事SaaSの事案が規制当局の経路に入った一方、顧客データの状況はまだ説明されていない。",
-        "summaryHtml": "<ul><li>BSSNのPrabaswari報道官によると、BSSNは2026年11月27日（金）、Mekari Jurnalの運営会社から電子メールで事案報告を受けた。報告には初期の経緯、顧客データ保護のための予防的なサービス停止、Mekari社内の技術・セキュリティチームが進める調査が含まれていた（Antara）。</li><li>BSSNによると、Mekariはサービス復旧とフォレンジック調査の完了後に追加情報と報告書を提出する。Prabaswari報道官は、BSSNは職務と権限に沿ってこの情報に対応すると述べた（Antara、VIVA）。</li><li>Mekariはこれに先立つ11月25日、Instagramで、検知した不審な動きは外部からのサイバー攻撃だとし、サービスの大半を一時停止した。複数の企業で給与処理が期日どおりに完了できなかった（Antara）。</li><li>BSSNはデジタルサービス事業者に対し、サイバーインシデント対応チーム（TTIS）の設置、定期的なセキュリティ監査と検査、情報セキュリティマネジメントシステムの導入、早期検知・バックアップ・復旧体制の整備を求めた（Antara、VIVA）。</li><li>利用者には、二要素認証、固有のパスワード、不明なログインセッションの確認、ワンタイムパスワード（OTP）を共有しないことを勧めた。Prabaswari報道官は、サイバーセキュリティは結局のところ共同の責任だと述べた（Antara）。</li></ul>",
-        "analysisHtml": "<h3>SNSでの告知から規制当局の経路へ</h3><p>今回の展開で、事案は企業広報の領域から監督の領域へ移った。<a href=\"https://www.b2btechasia.com/jp/review/mekari-serangan-siber-5-layanan-dibatasi-talenta-pembayaran-gaji\">当初の報道</a>以降、公開情報はMekariの投稿と公開書簡に限られていた。今は、障害検知から2日後にBSSNへ正式通知が届き、復旧後にフォレンジック報告が約束されたという公式の記録がある。法人顧客にとっては、時期は未定ながら、リスク評価の際に参照できる文書が出てくることを意味する。</p><h3>未回答の論点：顧客データ</h3><p>入手可能な情報源では、MekariもBSSNも、顧客データが影響を受けたか、外部に流出したかを明らかにしていない。サービス停止はデータ保護のための予防措置とされ、漏洩の確認ではない。フォレンジック結果が示されるまで、どちらの方向にも結論を急ぐべきではない。一部メディアの見出しはBSSNが調査しているとするが、BSSNの説明は調整と対応のフォローであり、技術的な調査はMekari社内チームが行っている。</p><h3>財務・人事SaaSの利用企業への教訓</h3><p>この事案は、SaaSベンダーのリスクがデータの安全性だけにとどまらないことを示す。セキュリティ上は妥当な予防的停止が、顧客の給与処理に即座に影響した。利用企業の事業継続計画は、技術的障害だけでなく、ベンダーが数時間のうちに意図的にサービスを止める可能性も前提にする必要がある。</p><h3>今後の注目点</h3><p>攻撃経路や影響を受けたシステムの範囲を含むフォレンジック報告の内容が、より広いベンダーガバナンスの問題に発展するかを左右する。個人データに関する公式説明が出るかどうかも注目点で、Mekariとデータ管理者である顧客双方の今後の義務を決めることになる。</p>",
-        "actionHtml": "<h3>CISO</h3><ol><li>事案が起きたSaaSベンダーにはフォレンジック報告の写しか要約を求め、その権利を契約に明記する。</li><li>社内システムと影響を受けたSaaSを結ぶ認証情報と連携トークンを更新する。</li><li>当該ベンダーを装うメッセージに警戒する。BSSNはOTPやパスワードを共有しないよう呼びかけている。</li></ol><h3>CIO・CFO</h3><ol><li>SaaSが数日間停止した場合に備え、給与と請求の手作業手順を検証する。</li><li>給与・会計データを定期的にエクスポートし、ベンダーの基盤外に保管する。</li></ol><h3>SaaSベンダー</h3><ol><li>事案発生前にTTISと、BSSNおよび顧客への通知経路を整え、サービス状況を伝える定型文も用意する。</li></ol>",
-        "faqHtml": "<h3>BSSNはMekariの事案を調査しているのか</h3><p>BSSNは2026年11月27日に正式通知を受け、権限の範囲で調整と対応を行っているとしている。技術的調査はMekari社内チームが担い、復旧後にフォレンジック報告を提出する。</p><h3>Mekariの顧客データは漏洩したのか</h3><p>最新の情報源の時点で、MekariもBSSNも顧客データの漏洩を明らかにしていない。Mekariはサービス停止をデータ保護のための予防措置と説明している。</p><h3>BSSNは利用者に何を勧めているか</h3><p>二要素認証の有効化、固有のパスワードの使用、不明なログインセッションの確認、パスワードやOTPを共有しないことだ。</p>",
-        "dataFigure": "11月27日",
-        "dataLabel": "BSSNがMekari Jurnal運営会社からサイバー事案の正式通知を受けた日",
-        "dataSource": "BSSN（Antara経由）、2026年11月29日",
-        "seoTitle": "BSSN、Mekari Jurnal事案の正式報告を受理",
-        "seoDescription": "インドネシアBSSNは11月27日にMekari Jurnalのサイバー事案の正式通知を受け対応を調整。Mekariはフォレンジック結果提出を約束。SaaS利用企業への教訓。",
-        "audience": [
-          "CISO",
-          "CIO",
-          "CFO",
-          "人事責任者"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bssn-koordinasi-insiden-siber-mekari-jurnal-laporan-forensik-ja.jpg"
-      },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/bssn-koordinasi-insiden-siber-mekari-jurnal-laporan-forensik.jpg"
-    },
-    {
-      "slug": "harbolnas-2026-target-rp37-39-triliun-volume-jnt-naik-30-persen",
-      "title": "Target Harbolnas 2026 Disebut Rp37–39 Triliun, Volume Kiriman J&T Naik Lebih dari 30% Menjelang 10–16 Desember",
-      "category": "E-Commerce & Retail Tech",
-      "articleType": "analisis",
-      "dek": "Dalam konferensi pers 27 November, pemerintah menyebut target transaksi Harbolnas 2026 Rp37–39 triliun, lebih rendah dari angka Rp40 triliun yang diumumkan Oktober. Di sisi logistik, satu perusahaan kurir besar mencatat volume kiriman di Indonesia naik lebih dari 30% pada awal November, sementara asosiasi kurir menyebut lonjakan kini tersebar sepanjang tahun.",
-      "summaryHtml": "<ul><li>Harbolnas 2026 digelar 10–16 Desember 2026. Dalam konferensi pers di Kantor Kemenko Perekonomian pada 27 November 2026, target transaksi disebut Rp37–39 triliun dengan hingga 2.000 pelaku usaha, termasuk UMKM dan merek lokal (Republika). Menteri Perdagangan Budi Santoso menyebut tujuannya, “Bagaimana kita meningkatkan daya beli masyarakat”.</li><li>Pada 19 Oktober, Katadata melaporkan target Rp40 triliun, 10% di atas realisasi Harbolnas 2025 sebesar Rp36,4 triliun. Realisasi 2025 itu naik 17% dari Rp31,2 triliun pada 2024. Kontan pada 30 November memuat kedua angka.</li><li>Cakupan Harbolnas diperluas dari e-commerce ke agen perjalanan daring, ojol, dan social commerce. Transaksi produk lokal pada 2025 mencapai Rp16,6 triliun atau 45,6% dari total (Katadata).</li><li>J&T Express mencatat volume kiriman di Indonesia tumbuh lebih dari 30% secara tahunan pada 1–12 November 2026, menambah 36.000 m² area operasional di pusat sortir, dan memasang enam mesin sortir otomatis (Kontan).</li><li>Ketua Umum Asperindo Budiyanto mengatakan, “Kami melihat pola lonjakan pengiriman saat ini semakin terdistribusi sepanjang tahun”, seiring promo tanggal kembar dan musim Ramadan-Lebaran (Kontan).</li></ul>",
-      "analysisHtml": "<h3>Angka target yang bergeser memberi sinyal pertumbuhan lebih pelan</h3><p>Perbedaan Rp40 triliun dan Rp37–39 triliun tidak sepele. Dihitung dari realisasi 2025 sebesar Rp36,4 triliun, target Oktober berarti pertumbuhan sekitar 10%, sedangkan rentang terbaru hanya sekitar 1,6% hingga 7,1%. Bandingkan dengan lompatan 17% dari 2024 ke 2025. Sumber tidak menjelaskan apakah rentang baru adalah revisi resmi atau sekadar cara penyampaian yang berbeda, dan Kontan memuat kedua angka sekaligus. Yang bisa dibaca dengan aman: pemerintah memasang ekspektasi yang lebih hati-hati, sejalan dengan penekanan Menteri Perdagangan pada daya beli.</p><h3>Cakupan lebih luas, perbandingan lebih sulit</h3><p>Harbolnas kini mencakup agen perjalanan daring, ojol, dan social commerce. Artinya, sebagian pertumbuhan angka transaksi bisa datang dari perluasan definisi, bukan dari kenaikan belanja di e-commerce inti. Bagi pengecer, angka agregat Harbolnas karenanya kurang berguna sebagai tolok ukur; data kategori dan kanal sendiri lebih relevan.</p><h3>Logistik siap, tetapi puncak tidak lagi satu hari</h3><p>Data J&T menunjukkan volume sudah tumbuh lebih dari 30% sebelum Harbolnas dimulai, dan perusahaan menambah kapasitas fisik serta otomatisasi sortir. Pernyataan Asperindo bahwa lonjakan kini tersebar sepanjang tahun berarti kapasitas yang dibangun untuk satu musim puncak kemungkinan terpakai lebih merata. Perlu dicermati bahwa pertumbuhan volume J&T jauh di atas rentang target transaksi Harbolnas; kemungkinan penjelasannya adalah nilai per paket yang lebih kecil atau pengiriman di luar program Harbolnas, tetapi sumber tidak merinci hal ini.</p><h3>Yang tidak dikatakan</h3><p>Belum ada rincian target per platform, porsi produk lokal untuk 2026, atau mekanisme verifikasi realisasi transaksi. Tanpa itu, angka akhir Harbolnas sulit dibandingkan antartahun secara apel-ke-apel.</p>",
-      "actionHtml": "<h3>Untuk Kepala E-Commerce dan Ritel</h3><ol><li>Tetapkan target internal dari data kanal sendiri, bukan dari target nasional Harbolnas yang cakupannya berubah.</li><li>Uji kesiapan stok dan promosi untuk periode 10–16 Desember dengan skenario pertumbuhan rendah dan tinggi.</li><li>Jika menjual lewat social commerce, pastikan pelacakan transaksi terpisah agar kontribusinya terukur.</li></ol><h3>Untuk Direktur Operasional dan Rantai Pasok</h3><ol><li>Konfirmasi kapasitas dan batas waktu penjemputan dengan mitra kurir sebelum 10 Desember.</li><li>Rencanakan kapasitas gudang untuk lonjakan berulang sepanjang tahun, bukan hanya musim akhir tahun.</li></ol><h3>Untuk Vendor Teknologi Ritel</h3><ol><li>Tawarkan analitik yang memisahkan dampak promo tanggal kembar dan Harbolnas, karena pola puncak kini lebih tersebar.</li></ol>",
-      "faqHtml": "<h3>Kapan Harbolnas 2026 berlangsung?</h3><p>Harbolnas 2026 digelar 10–16 Desember 2026.</p><h3>Berapa target transaksi Harbolnas 2026?</h3><p>Konferensi pers 27 November menyebut Rp37–39 triliun, sedangkan pengumuman Oktober menyebut Rp40 triliun. Realisasi Harbolnas 2025 adalah Rp36,4 triliun.</p><h3>Apakah logistik siap menghadapi Harbolnas 2026?</h3><p>Asperindo menyatakan anggotanya telah menyiapkan kapasitas operasional, SDM, armada, dan infrastruktur. J&T menambah 36.000 m² area sortir dan enam mesin sortir otomatis.</p>",
-      "dataFigure": "Rp37–39 T",
-      "dataLabel": "target transaksi Harbolnas 2026 menurut konferensi pers 27 November",
-      "dataSource": "Republika, Kontan, Katadata; 19 Oktober–30 November 2026",
-      "chart": {
-        "bars": [
-          {
-            "label": "2024",
-            "value": 31.2,
-            "display": "Rp31,2 T"
-          },
-          {
-            "label": "2025",
-            "value": 36.4,
-            "display": "Rp36,4 T"
-          },
-          {
-            "label": "Target Okt",
-            "value": 40,
-            "display": "Rp40 T"
-          },
-          {
-            "label": "Target Nov",
-            "value": 39,
-            "display": "Rp37–39 T"
-          }
-        ]
-      },
-      "audience": [
-        "Kepala E-Commerce",
-        "Direktur Ritel",
-        "Direktur Rantai Pasok",
-        "CMO"
-      ],
-      "tags": [
-        "Harbolnas 2026",
-        "E-commerce",
-        "J&T Express",
-        "Asperindo",
-        "Kemenko Perekonomian",
-        "Logistik"
-      ],
-      "sources": [
-        {
-          "name": "Republika",
-          "title": "Transaksi Harbolnas 2026 Ditargetkan Rp 37–39 Triliun, Libatkan 2.000 Pelaku Usaha",
-          "url": "https://ekonomi.republika.co.id/berita/tp70o9370/transaksi-harbolnas-2026-ditargetkan-rp-3739-triliun-libatkan-2000-pelaku-usaha",
-          "date": "2026-11-28"
-        },
-        {
-          "name": "Kontan",
-          "title": "Harbolnas 2026 Bidik Transaksi Rp 40 Triliun, Industri Logistik Siapkan Kapasitas",
-          "url": "https://industri.kontan.co.id/news/harbolnas-2026-bidik-transaksi-rp-40-triliun-industri-logistik-siapkan-kapasitas",
-          "date": "2026-11-30"
-        },
-        {
-          "name": "Katadata",
-          "title": "Pemerintah Target Belanja Online Akhir Tahun Harbolnas Capai Rp 40 Triliun",
-          "url": "https://katadata.co.id/digital/e-commerce/6ad5753368c8c/pemerintah-target-belanja-online-akhir-tahun-harbolnas-capai-rp-40-triliun",
-          "date": "2026-10-19"
-        }
-      ],
-      "seoTitle": "Target Harbolnas 2026 Rp37–39 Triliun, Volume J&T Naik 30%",
-      "seoDescription": "Target Harbolnas 2026 disebut Rp37–39 triliun, di bawah angka Rp40 triliun pada Oktober. Volume J&T naik lebih dari 30%. Dampaknya bagi pengecer.",
-      "publishAt": "2026-12-01T07:30:00+07:00",
-      "language": "id",
-      "en": {
-        "title": "Harbolnas 2026 Target Put at Rp37–39 Trillion as J&T Shipment Volume Rises More Than 30% Ahead of 10–16 December",
-        "dek": "At a 27 November press conference, the government put the Harbolnas 2026 transaction target at Rp37–39 trillion, below the Rp40 trillion announced in October. On the logistics side, J&T Express recorded Indonesian shipment volume up more than 30% in early November, while the courier association says peaks are now spread through the year.",
-        "summaryHtml": "<ul><li>Harbolnas (National Online Shopping Day) 2026 runs 10–16 December 2026. At a press conference at the Coordinating Ministry for Economic Affairs on 27 November 2026, the transaction target was put at Rp37–39 trillion with up to 2,000 businesses, including MSMEs and local brands (Republika). Trade Minister Budi Santoso said the aim is to raise people's purchasing power.</li><li>On 19 October, Katadata reported a Rp40 trillion target, 10% above the Harbolnas 2025 result of Rp36.4 trillion. That 2025 result was up 17% from Rp31.2 trillion in 2024. Kontan on 30 November carried both figures.</li><li>Harbolnas has widened from e-commerce to online travel agents, ride-hailing and social commerce. Local-product transactions in 2025 reached Rp16.6 trillion, or 45.6% of the total (Katadata).</li><li>J&T Express recorded Indonesian shipment volume up more than 30% year on year on 1–12 November 2026, added 36,000 m² of operating area at sorting centres and installed six automatic sorting machines (Kontan).</li><li>Asperindo chairman Budiyanto said shipment surges are now increasingly distributed across the year, driven by double-date promotions and the Ramadan–Lebaran season (Kontan).</li></ul>",
-        "analysisHtml": "<h3>A shifting target signals slower growth</h3><p>The gap between Rp40 trillion and Rp37–39 trillion is not trivial. Against the 2025 result of Rp36.4 trillion, the October target implied growth of about 10%, while the latest range implies only about 1.6% to 7.1%. Compare that with the 17% jump from 2024 to 2025. The sources do not say whether the new range is a formal revision or simply a different way of stating it, and Kontan carries both numbers. What can be read safely: the government is setting more cautious expectations, in line with the Trade Minister's emphasis on purchasing power.</p><h3>Wider scope, harder comparison</h3><p>Harbolnas now covers online travel agents, ride-hailing and social commerce. Part of any growth in the transaction figure may therefore come from a broader definition rather than higher spending in core e-commerce. For retailers, the aggregate Harbolnas figure is less useful as a benchmark; their own category and channel data is more relevant.</p><h3>Logistics is ready, but the peak is no longer a single day</h3><p>J&T's data shows volume already growing more than 30% before Harbolnas begins, and the company has added physical capacity and sorting automation. Asperindo's view that surges are now spread through the year means capacity built for one peak season is likely to be used more evenly. Note that J&T's volume growth is far above the Harbolnas target range; possible explanations include smaller value per parcel or shipments outside the Harbolnas programme, but the sources do not detail this.</p><h3>What is not said</h3><p>There is no breakdown of targets by platform, no 2026 local-product share and no mechanism for verifying actual transactions. Without these, the final Harbolnas figure is hard to compare like for like across years.</p>",
-        "actionHtml": "<h3>For Heads of E-Commerce and Retail</h3><ol><li>Set internal targets from your own channel data, not the national Harbolnas target whose scope has changed.</li><li>Test stock and promotion readiness for 10–16 December under low- and high-growth scenarios.</li><li>If selling via social commerce, track those transactions separately so their contribution is measurable.</li></ol><h3>For Operations and Supply Chain Directors</h3><ol><li>Confirm capacity and pickup cut-off times with courier partners before 10 December.</li><li>Plan warehouse capacity for recurring surges throughout the year, not only the year-end season.</li></ol><h3>For Retail Technology Vendors</h3><ol><li>Offer analytics that separate the impact of double-date promotions from Harbolnas, as peaks are now more spread out.</li></ol>",
-        "faqHtml": "<h3>When is Harbolnas 2026?</h3><p>Harbolnas 2026 runs 10–16 December 2026.</p><h3>What is the Harbolnas 2026 transaction target?</h3><p>The 27 November press conference cited Rp37–39 trillion, while the October announcement cited Rp40 trillion. Harbolnas 2025 recorded Rp36.4 trillion.</p><h3>Is logistics ready for Harbolnas 2026?</h3><p>Asperindo says members have prepared operating capacity, staff, fleets and infrastructure. J&T added 36,000 m² of sorting area and six automatic sorting machines.</p>",
-        "dataFigure": "Rp37–39T",
-        "dataLabel": "Harbolnas 2026 transaction target cited at the 27 November press conference",
-        "dataSource": "Republika, Kontan, Katadata; 19 October–30 November 2026",
-        "chart": {
-          "bars": [
-            {
-              "label": "2024",
-              "value": 31.2,
-              "display": "Rp31.2T"
-            },
-            {
-              "label": "2025",
-              "value": 36.4,
-              "display": "Rp36.4T"
-            },
-            {
-              "label": "Oct target",
-              "value": 40,
-              "display": "Rp40T"
-            },
-            {
-              "label": "Nov target",
-              "value": 39,
-              "display": "Rp37–39T"
-            }
-          ]
-        },
-        "seoTitle": "Harbolnas 2026 Target Rp37–39 Trillion; J&T Volume Up 30%",
-        "seoDescription": "Indonesia's Harbolnas 2026 target is cited at Rp37–39 trillion, below October's Rp40 trillion. J&T volume up over 30%. What it means for retailers.",
-        "audience": [
-          "Head of E-Commerce",
-          "Retail Director",
-          "Supply Chain Director",
-          "CMO"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/harbolnas-2026-target-rp37-39-triliun-volume-jnt-naik-30-persen-en.jpg"
-      },
-      "ja": {
-        "title": "ハルボルナス2026の目標は37〜39兆ルピア、J&Tの配送量は30%超増　12月10〜16日開催",
-        "dek": "政府は11月27日の記者会見で、ネット通販セール「ハルボルナス（Harbolnas）2026」の取引目標を37〜39兆ルピアとした。10月に発表した40兆ルピアを下回る。物流面では、J&T Expressのインドネシアでの配送量が11月上旬に30%超増え、宅配業者団体は需要の山が年間を通じて分散していると指摘する。",
-        "summaryHtml": "<ul><li>ハルボルナス2026は2026年12月10〜16日に開催される。2026年11月27日に経済担当調整省で開かれた記者会見で、取引目標は37〜39兆ルピア、参加事業者は中小零細企業や地場ブランドを含め最大2000社とされた（Republika）。Budi Santoso商業相は、国民の購買力を高めることが目的だと述べた。</li><li>Katadataは10月19日、目標を40兆ルピアと報じた。2025年実績の36兆4000億ルピアを10%上回る水準だ。2025年実績は2024年の31兆2000億ルピアから17%増えた。Kontanは11月30日、両方の数字を掲載した。</li><li>対象はEC（電子商取引）からオンライン旅行代理店、配車アプリ、ソーシャルコマースに広がった。2025年の国産品の取引額は16兆6000億ルピアで全体の45.6%を占めた（Katadata）。</li><li>J&T Expressは、2026年11月1〜12日のインドネシアでの配送量が前年同期比30%超増えたとし、仕分けセンターの作業面積を3万6000平方メートル拡張し、自動仕分け機6台を導入した（Kontan）。</li><li>宅配業者協会（Asperindo）のBudiyanto会長は、ゾロ目日のセールやラマダン・レバラン期を背景に、配送の急増が年間を通じて分散しつつあると述べた（Kontan）。</li></ul>",
-        "analysisHtml": "<h3>目標の揺れは成長鈍化のシグナル</h3><p>40兆ルピアと37〜39兆ルピアの差は小さくない。2025年実績の36兆4000億ルピアを基準にすると、10月の目標は約10%の伸びを意味したが、最新のレンジは約1.6〜7.1%にとどまる。2024年から2025年の17%増と比べれば違いは明らかだ。新たなレンジが正式な下方修正なのか、単なる表現の違いなのかは情報源からは分からず、Kontanは両方の数字を併記している。確実に言えるのは、商業相が購買力を強調したことと符合して、政府がより慎重な期待値を示している点である。</p><h3>対象拡大で比較は難しく</h3><p>ハルボルナスはオンライン旅行代理店、配車アプリ、ソーシャルコマースも含むようになった。取引額の伸びの一部は、中核のEC消費の増加ではなく定義の拡大による可能性がある。小売企業にとって、全体の数字はベンチマークとしての有用性が下がり、自社のカテゴリー別・チャネル別データの方が重要になる。</p><h3>物流は準備済み、ただしピークはもはや1日ではない</h3><p>J&Tのデータは、ハルボルナス開始前から配送量が30%超伸びていることを示し、同社は物理的な能力と仕分けの自動化を増強した。需要の山が年間に分散しているというAsperindoの見方は、1つの繁忙期向けに整えた能力がより平準的に使われる可能性を示す。なお、J&Tの配送量の伸びはハルボルナスの目標レンジを大きく上回る。1件あたりの単価低下やハルボルナス対象外の配送などが考えられるが、情報源は詳細を示していない。</p><h3>語られていないこと</h3><p>プラットフォーム別の目標、2026年の国産品比率、実績の検証方法はまだ示されていない。これらがなければ、最終実績を年ごとに同じ基準で比較することは難しい。</p>",
-        "actionHtml": "<h3>EC・小売事業責任者</h3><ol><li>対象範囲が変わった国の目標ではなく、自社チャネルのデータから社内目標を設定する。</li><li>12月10〜16日に向け、低成長と高成長の両シナリオで在庫と販促の準備を点検する。</li><li>ソーシャルコマースで販売する場合は、貢献度を測れるよう取引を分けて追跡する。</li></ol><h3>オペレーション・サプライチェーン責任者</h3><ol><li>12月10日までに宅配パートナーと処理能力と集荷締め切り時刻を確認する。</li><li>年末だけでなく年間を通じて繰り返す需要増を前提に倉庫能力を計画する。</li></ol><h3>小売テクノロジーベンダー</h3><ol><li>ピークが分散している以上、ゾロ目日セールとハルボルナスの効果を切り分ける分析を提案する。</li></ol>",
-        "faqHtml": "<h3>ハルボルナス2026はいつ開催されるか</h3><p>2026年12月10〜16日に開催される。</p><h3>ハルボルナス2026の取引目標はいくらか</h3><p>11月27日の記者会見では37〜39兆ルピア、10月の発表では40兆ルピアとされた。2025年の実績は36兆4000億ルピアだった。</p><h3>物流の準備は整っているか</h3><p>Asperindoは会員各社が処理能力、人員、車両、インフラを準備したとしている。J&Tは仕分け面積を3万6000平方メートル拡張し、自動仕分け機6台を導入した。</p>",
-        "dataFigure": "37〜39兆",
-        "dataLabel": "11月27日の記者会見で示されたハルボルナス2026の取引目標（ルピア）",
-        "dataSource": "Republika、Kontan、Katadata（2026年10月19日〜11月30日）",
-        "chart": {
-          "bars": [
-            {
-              "label": "2024年",
-              "value": 31.2,
-              "display": "31.2兆"
-            },
-            {
-              "label": "2025年",
-              "value": 36.4,
-              "display": "36.4兆"
-            },
-            {
-              "label": "10月目標",
-              "value": 40,
-              "display": "40兆"
-            },
-            {
-              "label": "11月目標",
-              "value": 39,
-              "display": "37〜39兆"
-            }
-          ]
-        },
-        "seoTitle": "ハルボルナス2026目標37〜39兆ルピア",
-        "seoDescription": "インドネシアのネット通販セール「ハルボルナス2026」の目標は37〜39兆ルピアと10月の40兆を下回る。J&Tの配送量は30%超増。小売への影響を解説。",
-        "audience": [
-          "EC事業責任者",
-          "小売事業責任者",
-          "サプライチェーン責任者",
-          "CMO"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/harbolnas-2026-target-rp37-39-triliun-volume-jnt-naik-30-persen-ja.jpg"
-      },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/harbolnas-2026-target-rp37-39-triliun-volume-jnt-naik-30-persen.jpg"
-    },
-    {
-      "slug": "aturan-kemitraan-ojol-kementerian-umkm-uji-publik-permen-desember-2026",
-      "title": "Aturan Kemitraan Ojol Masuk Uji Publik, Permen UMKM Ditargetkan Terbit Desember Sebelum Tenggat 31 Desember 2026",
-      "category": "HR Tech & Workforce Management",
-      "articleType": "analisis",
-      "dek": "Kementerian UMKM akan menguji publik rancangan aturan kemitraan antara pengemudi ojol dan perusahaan aplikasi, turunan Perpres 27/2026, dan menargetkan peraturan menteri terbit pada pekan kedua atau ketiga Desember. Bagi perusahaan yang bergantung pada tenaga kerja mitra, aturan ini akan menjadi rujukan pertama tentang batas hubungan kemitraan di platform digital.",
-      "summaryHtml": "<ul><li>Perpres Nomor 27 Tahun 2026 tentang Pelindungan Ekosistem Transportasi Berbasis Platform Digital, yang disahkan awal Oktober 2026, memiliki tiga aturan turunan yang dibagi ke tiga kementerian (Katadata).</li><li>Kementerian UMKM mengatur kemitraan pengemudi dan aplikator, Komdigi mengatur layanan antar barang dan makanan, dan Kemenhub mengatur tarif angkutan penumpang, termasuk potongan aplikator paling tinggi 8% untuk layanan penumpang (Katadata, Warta Finansial).</li><li>Deputi Bidang Usaha Kecil Kementerian UMKM Temmy Satya Permana mengatakan, “Kami sedang proses, mungkin minggu depan kami akan melakukan uji publik”; peraturan menteri ditargetkan disahkan pada pekan kedua atau ketiga Desember 2026. Seluruh aturan turunan wajib terbit paling lambat 31 Desember 2026.</li><li>Aturan Kementerian UMKM juga akan membuka akses Kredit Usaha Rakyat (KUR) bagi pengemudi. Menteri UMKM Maman Abdurrahman menegaskan, “Jadi tetap melalui penyalur bank,” dan kementerian akan memakai basis data mitra pengemudi dari platform.</li><li>Menurut Wakil Ketua DPR Sufmi Dasco Ahmad, tiga kementerian membentuk forum bersama untuk menyelaraskan aturan; DPR mengingatkan risiko tumpang tindih kewenangan (Katadata, Warta Finansial).</li></ul>",
-      "analysisHtml": "<h3>Kemitraan didefinisikan oleh kementerian UMKM, bukan ketenagakerjaan</h3><p>Pilihan kelembagaan ini penting. Dengan menempatkan aturan kemitraan di Kementerian UMKM, pemerintah memperlakukan pengemudi sebagai pelaku usaha mikro yang bermitra dengan aplikator, bukan sebagai pekerja. Akses KUR lewat bank mempertegas kerangka itu: pengemudi diposisikan sebagai debitur usaha, bukan penerima upah. Bagi direktur HR, ini berarti batas antara mitra dan karyawan akan semakin ditentukan oleh dokumen kemitraan dan praktik operasional, sehingga isi rancangan saat uji publik perlu dibaca baris per baris.</p><h3>Tiga regulator, satu ekosistem: risiko celah dan tumpang tindih</h3><p>Satu perusahaan aplikasi yang melayani penumpang, makanan, dan barang akan tunduk pada tiga aturan dari tiga kementerian yang terbit dalam jendela waktu sempit sebelum 31 Desember. Peringatan DPR soal tumpang tindih menunjukkan bahwa sinkronisasi belum selesai. Perlu dicermati apakah definisi mitra, kewajiban pelaporan, dan mekanisme sengketa di aturan UMKM selaras dengan aturan antar barang dan makanan dari Komdigi dan batas potongan 8% di Kemenhub. Jika tidak, tim kepatuhan aplikator kemungkinan harus mengelola tiga rezim pelaporan berbeda untuk mitra yang sama.</p><h3>Data mitra menjadi aset kebijakan</h3><p>Rencana kementerian memakai basis data mitra pengemudi dari platform menandai pergeseran: data operasional yang selama ini internal akan menjadi masukan kebijakan, setidaknya untuk penyaluran KUR. Sumber belum menjelaskan format, frekuensi, dan dasar hukum berbagi data tersebut, termasuk perlindungan data pribadi pengemudi. Ini titik yang paling mungkin memunculkan beban teknis baru bagi aplikator dan penyedia sistem manajemen armada.</p><h3>Yang belum diketahui</h3><p>Rancangan aturan belum dipublikasikan, sehingga isi pembagian pendapatan, standar perjanjian kemitraan, dan sanksi belum dapat dinilai. Jadwalnya juga ketat: uji publik pada awal Desember dan pengesahan pada pertengahan bulan menyisakan sedikit waktu untuk menampung masukan. Perusahaan yang ingin memengaruhi isi aturan sebaiknya menyiapkan posisi tertulis sebelum uji publik dibuka.</p>",
-      "actionHtml": "<h3>Untuk Direktur HR dan Legal</h3><ol><li>Inventarisasi seluruh hubungan kerja berbasis kemitraan (pengemudi, kurir, tenaga lapangan) dan tandai klausul yang bergantung pada definisi kemitraan.</li><li>Pantau pengumuman uji publik Kementerian UMKM dan siapkan masukan tertulis, terutama soal standar perjanjian dan mekanisme sengketa.</li><li>Siapkan skenario jika aturan menuntut perubahan kontrak kemitraan mulai 2027.</li></ol><h3>Untuk CIO dan tim data aplikator</h3><ol><li>Petakan data mitra yang kemungkinan diminta pemerintah dan dasar pemrosesannya menurut perlindungan data pribadi.</li><li>Rancang mekanisme berbagi data yang bisa diaudit, bukan ekspor manual.</li></ol><h3>Untuk Direktur Operasional pengguna jasa ojol dan kurir</h3><ol><li>Tanyakan kepada mitra platform bagaimana aturan baru akan memengaruhi tarif dan ketersediaan armada pada kuartal I 2027.</li></ol>",
-      "faqHtml": "<h3>Kapan aturan kemitraan ojol terbit?</h3><p>Kementerian UMKM menargetkan peraturan menteri disahkan pada pekan kedua atau ketiga Desember 2026, setelah uji publik. Semua aturan turunan Perpres 27/2026 wajib terbit paling lambat 31 Desember 2026.</p><h3>Kementerian mana yang mengatur apa dalam Perpres ojol?</h3><p>Kementerian UMKM mengatur kemitraan pengemudi dan aplikator, Komdigi mengatur antar barang dan makanan, dan Kemenhub mengatur tarif penumpang termasuk potongan aplikator maksimal 8%.</p><h3>Apakah pengemudi ojol bisa mendapat KUR?</h3><p>Rancangan aturan Kementerian UMKM akan membuka akses KUR bagi pengemudi, dengan penyaluran tetap melalui bank.</p>",
-      "dataFigure": "31 Des",
-      "dataLabel": "batas akhir penerbitan tiga aturan turunan Perpres 27/2026 tentang ojol",
-      "dataSource": "Katadata dan Warta Finansial, 30 November 2026",
-      "audience": [
-        "Direktur HR",
-        "Legal dan Kepatuhan",
-        "Direktur Operasional",
-        "CIO"
-      ],
-      "tags": [
-        "Perpres 27/2026",
-        "Kementerian UMKM",
-        "Ojol",
-        "Pekerja platform",
-        "Kemitraan",
-        "KUR"
-      ],
-      "sources": [
-        {
-          "name": "Katadata",
-          "title": "Aturan Kemitraan Ojol dan Aplikator Segera Terbit, Ini Bocorannya",
-          "url": "https://katadata.co.id/digital/startup/6b0d5ae143c79/aturan-kemitraan-ojol-dan-aplikator-segera-terbit-ini-bocorannya",
-          "date": "2026-11-30"
-        },
-        {
-          "name": "Warta Finansial",
-          "title": "Kementerian UMKM Uji Publik Aturan Kemitraan Ojol Pekan Depan, Permen Ditargetkan Terbit Desember",
-          "url": "https://wartafinansial.com/detail/805806/kementerian-umkm-uji-publik-aturan-kemitraan-ojol-pekan-depan-permen-ditargetkan-terbit-desember",
-          "date": "2026-11-30"
-        }
-      ],
-      "seoTitle": "Aturan Kemitraan Ojol Diuji Publik, Permen Terbit Desember",
-      "seoDescription": "Kementerian UMKM uji publik aturan kemitraan ojol turunan Perpres 27/2026. Permen ditargetkan terbit Desember, tenggat 31 Desember 2026. Dampak bagi HR.",
-      "publishAt": "2026-12-01T06:00:00+07:00",
-      "language": "id",
-      "en": {
-        "title": "Ride-Hailing Partnership Rule Goes to Public Consultation; MSME Ministry Targets December Issuance Ahead of 31 December Deadline",
-        "dek": "The Ministry of MSMEs will hold a public consultation on draft rules governing partnerships between ride-hailing drivers and platform companies, derived from Presidential Regulation 27/2026, and aims to issue a ministerial regulation in the second or third week of December. For companies that rely on partner-based labour, it will be the first reference point on the limits of partnership on digital platforms.",
-        "summaryHtml": "<ul><li>Presidential Regulation (Perpres) No. 27 of 2026 on the Protection of the Digital Platform-Based Transport Ecosystem, enacted in early October 2026, has three implementing rules split across three ministries (Katadata).</li><li>The Ministry of MSMEs regulates driver–platform partnerships, the Ministry of Communication and Digital (Komdigi) regulates goods and food delivery, and the Ministry of Transportation regulates passenger fares, including a platform cut of at most 8% for passenger services (Katadata, Warta Finansial).</li><li>Temmy Satya Permana, Deputy for Small Business at the Ministry of MSMEs, said the ministry is still working on it and may hold the public consultation next week; the ministerial regulation is targeted for approval in the second or third week of December 2026. All implementing rules must be issued by 31 December 2026.</li><li>The Ministry of MSMEs rule will also open access to People's Business Credit (KUR) for drivers. MSME Minister Maman Abdurrahman stressed that disbursement will still go through banks, and ministries will use platforms' driver databases.</li><li>According to House Deputy Speaker Sufmi Dasco Ahmad, the three ministries formed a joint forum to align the rules; the House warned of overlapping authority (Katadata, Warta Finansial).</li></ul>",
-        "analysisHtml": "<h3>Partnership defined by the MSME ministry, not the manpower ministry</h3><p>This institutional choice matters. By placing partnership rules under the Ministry of MSMEs, the government treats drivers as micro-entrepreneurs partnering with platforms, not as employees. KUR access through banks reinforces that framing: drivers are positioned as business borrowers, not wage earners. For HR directors, the line between partner and employee will increasingly be set by partnership documents and operating practice, so the draft should be read line by line during consultation.</p><h3>Three regulators, one ecosystem: risk of gaps and overlap</h3><p>A single platform serving passengers, food and goods will be subject to three rules from three ministries issued in a narrow window before 31 December. The House warning on overlap suggests alignment is not finished. It is worth watching whether the definition of partners, reporting duties and dispute mechanisms in the MSME rule match Komdigi's rules on goods and food delivery and the 8% cap at the Ministry of Transportation. If not, platform compliance teams will likely have to run three reporting regimes for the same partners.</p><h3>Partner data becomes a policy asset</h3><p>The plan to use platforms' driver databases marks a shift: operating data that was internal will become a policy input, at least for KUR disbursement. The sources do not explain the format, frequency or legal basis for that data sharing, including protection of drivers' personal data. This is the point most likely to create new technical burdens for platforms and fleet management system providers.</p><h3>What is not yet known</h3><p>The draft has not been published, so revenue sharing, standard partnership agreements and sanctions cannot be assessed. The timetable is also tight: consultation in early December and approval mid-month leaves little time to absorb input. Companies that want to influence the rule should prepare written positions before the consultation opens.</p>",
-        "actionHtml": "<h3>For HR and Legal Directors</h3><ol><li>Inventory all partnership-based work relationships (drivers, couriers, field staff) and flag clauses that depend on the definition of partnership.</li><li>Watch for the Ministry of MSMEs consultation notice and prepare written input, especially on standard agreements and dispute mechanisms.</li><li>Prepare scenarios in case the rule requires changes to partnership contracts from 2027.</li></ol><h3>For CIOs and platform data teams</h3><ol><li>Map partner data the government is likely to request and its processing basis under personal data protection rules.</li><li>Design an auditable data-sharing mechanism rather than manual exports.</li></ol><h3>For Operations Directors using ride-hailing and courier services</h3><ol><li>Ask platform partners how the new rules will affect rates and fleet availability in Q1 2027.</li></ol>",
-        "faqHtml": "<h3>When will the ride-hailing partnership rule be issued?</h3><p>The Ministry of MSMEs targets approval of the ministerial regulation in the second or third week of December 2026, after public consultation. All implementing rules of Perpres 27/2026 must be issued by 31 December 2026.</p><h3>Which ministry regulates what under the ride-hailing regulation?</h3><p>The Ministry of MSMEs covers driver–platform partnerships, Komdigi covers goods and food delivery, and the Ministry of Transportation covers passenger fares, including a maximum 8% platform cut.</p><h3>Can ride-hailing drivers get KUR loans?</h3><p>The Ministry of MSMEs draft will open KUR access for drivers, with disbursement still through banks.</p>",
-        "dataFigure": "Dec 31",
-        "dataLabel": "deadline for the three implementing rules of Perpres 27/2026 on ride-hailing",
-        "dataSource": "Katadata and Warta Finansial, 30 November 2026",
-        "seoTitle": "Indonesia Ride-Hailing Partnership Rule Due in December",
-        "seoDescription": "Indonesia's MSME ministry opens consultation on ride-hailing partnership rules under Perpres 27/2026; issuance targeted for December, deadline 31 Dec 2026.",
-        "audience": [
-          "HR Director",
-          "Legal and Compliance",
-          "Operations Director",
-          "CIO"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/aturan-kemitraan-ojol-kementerian-umkm-uji-publik-permen-desember-2026-en.jpg"
-      },
-      "ja": {
-        "title": "配車アプリのパートナー規則、パブリックコメントへ　中小企業省令は12月発出目標、期限は12月31日",
-        "dek": "インドネシア中小零細企業（UMKM）省は、大統領令2026年第27号の下位規則として、配車アプリ運転手とプラットフォーム企業のパートナーシップ規則案をパブリックコメントにかけ、12月第2〜3週の省令発出を目指す。パートナー型の労働力に依存する企業にとって、デジタルプラットフォーム上のパートナー関係の線引きを示す初の基準となる。",
-        "summaryHtml": "<ul><li>2026年10月初めに制定された「デジタルプラットフォーム型輸送エコシステム保護に関する大統領令2026年第27号」には、3つの省に分担された下位規則がある（Katadata）。</li><li>UMKM省が運転手とアプリ事業者のパートナーシップを、通信デジタル省（Komdigi）が物品・食品の配送を、運輸省が旅客運賃を所管する。旅客サービスでのアプリ事業者の手数料上限は8%とされる（Katadata、Warta Finansial）。</li><li>UMKM省のTemmy Satya Permana小規模事業担当次官補は、作業を進めており来週にもパブリックコメントを実施する可能性があると述べた。省令は2026年12月第2〜3週の承認を目指す。すべての下位規則は2026年12月31日までに発出しなければならない。</li><li>UMKM省の規則は運転手に庶民事業融資（KUR）への道も開く。Maman Abdurrahman UMKM相は、融資は引き続き銀行を通じて行うと強調した。各省はプラットフォームの運転手データベースを活用する。</li><li>Sufmi Dasco Ahmad国会副議長によると、3省は規則調整のための合同フォーラムを設けた。国会は権限の重複に注意を促している（Katadata、Warta Finansial）。</li></ul>",
-        "analysisHtml": "<h3>パートナーを定義するのは労働省ではなくUMKM省</h3><p>この所管の選択は重要だ。パートナーシップ規則をUMKM省に置くことで、政府は運転手を労働者ではなく、アプリ事業者と提携する零細事業者として扱っている。銀行経由のKURへのアクセスもこの枠組みを強める。運転手は賃金労働者ではなく事業借り手と位置付けられる。人事責任者にとって、パートナーと従業員の境界は今後ますますパートナー契約書と運用実態で決まることになり、パブリックコメント段階で規則案を一行ずつ読む必要がある。</p><h3>3つの規制当局、1つのエコシステム：空白と重複のリスク</h3><p>旅客、食品、物流を手がける1つのアプリ事業者が、12月31日までの短期間に3省が出す3つの規則に従うことになる。国会が重複を警告したことは、調整が終わっていないことを示す。UMKM省規則のパートナーの定義、報告義務、紛争処理が、Komdigiの物品・食品配送規則や運輸省の8%上限と整合するかを注視すべきだ。整合しなければ、アプリ事業者のコンプライアンス部門は同じパートナーについて3つの報告制度を運用せざるを得なくなる可能性がある。</p><h3>パートナーデータが政策資産に</h3><p>プラットフォームの運転手データベースを活用する計画は転換点を示す。これまで社内にとどまっていた運用データが、少なくともKUR融資については政策の入力となる。情報源は、データ共有の形式、頻度、法的根拠、運転手の個人データ保護について説明していない。アプリ事業者や車両管理システム事業者に新たな技術的負担が生じる可能性が最も高い点だ。</p><h3>まだ分からないこと</h3><p>規則案は未公表で、収入配分、標準パートナー契約、制裁の内容はまだ評価できない。日程も厳しい。12月初めのパブリックコメントと月半ばの承認では、意見を反映する時間は限られる。内容に影響を与えたい企業は、パブリックコメント開始前に書面で意見を準備すべきだ。</p>",
-        "actionHtml": "<h3>人事・法務責任者</h3><ol><li>運転手、配達員、現場要員などパートナー型の就業関係をすべて棚卸しし、パートナーシップの定義に依存する条項を洗い出す。</li><li>UMKM省のパブリックコメント告知を注視し、特に標準契約と紛争処理について書面意見を準備する。</li><li>2027年からパートナー契約の変更が必要になる場合のシナリオを用意する。</li></ol><h3>CIO・アプリ事業者のデータ部門</h3><ol><li>政府から求められる可能性のあるパートナーデータと、個人データ保護上の処理根拠を整理する。</li><li>手作業のエクスポートではなく、監査可能なデータ共有の仕組みを設計する。</li></ol><h3>配車・配送サービスを利用する事業部門責任者</h3><ol><li>新規則が2027年第1四半期の料金と車両確保にどう影響するか、提携プラットフォームに確認する。</li></ol>",
-        "faqHtml": "<h3>配車アプリのパートナー規則はいつ出るのか</h3><p>UMKM省はパブリックコメントを経て、2026年12月第2〜3週の省令承認を目指している。大統領令2026年第27号の下位規則はすべて2026年12月31日までに発出が必要だ。</p><h3>各省の分担はどうなっているか</h3><p>UMKM省が運転手とアプリ事業者の提携、Komdigiが物品・食品配送、運輸省が旅客運賃（アプリ手数料上限8%を含む）を所管する。</p><h3>運転手はKURを利用できるのか</h3><p>UMKM省の規則案は運転手にKURへのアクセスを開く。融資は引き続き銀行経由となる。</p>",
-        "dataFigure": "12月31日",
-        "dataLabel": "配車アプリに関する大統領令2026年第27号の下位規則3本の発出期限",
-        "dataSource": "Katadata、Warta Finansial、2026年11月30日",
-        "seoTitle": "配車アプリ提携規則、12月発出へ　インドネシア",
-        "seoDescription": "インドネシアUMKM省が大統領令27/2026に基づく配車アプリ運転手の提携規則案をパブコメへ。12月発出目標、期限は12月31日。人事への影響を解説。",
-        "audience": [
-          "人事責任者",
-          "法務・コンプライアンス",
-          "事業部門責任者",
-          "CIO"
-        ],
-        "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/aturan-kemitraan-ojol-kementerian-umkm-uji-publik-permen-desember-2026-ja.jpg"
-      },
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/b2btechasia-review-content/main/images/aturan-kemitraan-ojol-kementerian-umkm-uji-publik-permen-desember-2026.jpg"
     }
   ]
 }
